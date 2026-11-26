@@ -1,0 +1,9 @@
+interaction,pos_1,pos_2,description,AncRVBG_pair,AncRVBG_dist_A,AncRVB_pair,AncRVB_dist_A,RVBactive_GU_391303_pair,RVBactive_GU_391303_dist_A,AncRVG_pair,AncRVG_dist_A,AncRVG_chicken_pair,AncRVG_chicken_dist_A,RVGinactive_NC_021589_pair,RVGinactive_NC_021589_dist_A
+N_to_C_lock_pos3_R115,3,115,D3-R115 bidentate salt bridge (broken by D3Y in RVGinactive),D3-R115,2.64,D3-R115,2.574,D3-R115,2.725,D3-R115,2.655,D3-R115,2.643,Y3-R115,7.403
+Motif1_loop_pos14_pos93,14,93,K14-D93/E93 polar/salt-bridge clamp (present in AncRVBG/AncRVB/AncRVG_chicken; absent in nonpolar V14/I14/M14),K14-D93,2.765,K14-D93,2.773,V14-T93,,I14-D93,,K14-E93,2.622,M14-E93,
+Motif1_loop_pos15_pos96,15,96,N15/S15 H-bond bridging Motif1 to Motif2 trailing loop,N15-D96,2.756,N15-D96,2.75,N15-N96,3.629,N15-D96,2.773,S15-D96,2.567,S15-D96,2.551
+Beta_clamp_pos54_pos90_91,54,90,Pos54 (K54N) direct contact with Motif2 pos90 (aberrant N54.O-N90.OD1=3.30A in RVGinactive),K54-T90,5.019,K54-T90,4.984,K54-T90,5.222,K54-T90,5.395,K54-S90,4.726,N54-N90,3.304
+Loop_coupling_pos23_pos78,23,78,T23/E23 backbone H-bond directly to P78/A78 upstream of AMP-binding R83,T23-P78,3.247,T23-P78,3.226,T23-P78,3.292,T23-P78,3.185,T23-P78,3.195,E23-A78,3.229
+Substrate_loop_pos82_D2,82,2,H82/S82 polar lock to conserved ADDP D2,H82-D2,2.791,H82-D2,2.782,H82-D2,2.78,H82-D2,2.857,S82-D2,2.724,S82-D2,2.88
+Sub_R83_Q81_lock,83,81,Conserved Q81-R83 intramolecular clamp positioning R83 against AMP ribose,R83-Q81,2.808,R83-Q81,2.86,R83-Q81,2.767,R83-Q81,2.767,R83-Q81,2.784,R83-Q81,2.777
+Loop_saltbridge_pos105_pos35,105,35,R105-N35/D35 H-bond/salt bridge (abolished by R105E+D35F in RVGinactive),R105-N35,2.833,R105-N35,2.833,R105-N35,3.434,R105-D35,2.662,R105-D35,2.808,E105-F35,

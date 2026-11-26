@@ -1,0 +1,6 @@
+clade,struct_anchor,usalign_L_ali,usalign_RMSD_A,usalign_TM_norm_viral,usalign_TM_norm_2VFK,n_3d_lt5A_pairs,n_mafft_scored_pairs,n_mafft_exact_3d_matches,n_mafft_ca_lt5A,n_mafft_ca_gt10A,precision_pct,recall_pct,f1_pct,mafft_median_ca_dist_A,mafft_mean_ca_dist_A,pct_mafft_pairs_gt10A
+Embeco,AncEmbeco_Core_AF2,173,2.25,0.8167,0.7321,170,157,82,96,39,52.23,48.24,50.15,2.58,6.49,24.84
+Merbeco,AncMerbeco_Core_AF3_m0,180,3.13,0.7169,0.705,162,175,78,96,46,44.57,48.15,46.29,4.16,8.22,26.29
+RVA,4RPT_RVA_VP3_crystal,141,2.92,0.757,0.5634,130,138,54,67,37,39.13,41.54,40.3,5.47,8.56,26.81
+RVBG,AncRVBG_AF2,108,2.33,0.7623,0.461,104,103,38,41,36,36.89,36.54,36.71,6.76,9.47,34.95
+ToV,AncToV_AF2,136,2.14,0.8023,0.5798,135,130,71,80,43,54.62,52.59,53.58,2.61,8.52,33.08

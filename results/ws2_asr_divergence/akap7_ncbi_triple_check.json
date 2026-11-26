@@ -1,0 +1,877 @@
+{
+  "timestamp_note": "Live API verification against RCSB PDB, PDBe SIFTS, NCBI E-utilities, UniProt, and PubMed/Europe PMC",
+  "rcsb_pdb_and_sifts_live_check": {
+    "2VFK": {
+      "rcsb_title": "AKAP18 delta central domain - AMP",
+      "rcsb_deposition_date": "2007-11-05T00:00:00.000+00:00",
+      "rcsb_revision_date": "2024-05-01T00:00:00.000+00:00",
+      "rcsb_primary_citation": {
+        "country": "UK",
+        "id": "primary",
+        "journal_abbrev": "J.Mol.Biol.",
+        "journal_id_ASTM": "JMOBAK",
+        "journal_id_CSD": "0070",
+        "journal_id_ISSN": "0022-2836",
+        "journal_volume": "375",
+        "page_first": "1329",
+        "pdbx_database_id_DOI": "10.1016/J.JMB.2007.11.037",
+        "pdbx_database_id_PubMed": 18082768,
+        "rcsb_ORCID_identifiers": [
+          "?",
+          "?",
+          "?",
+          "?"
+        ],
+        "rcsb_authors": [
+          "Gold, M.G.",
+          "Smith, F.D.",
+          "Scott, J.D.",
+          "Barford, D."
+        ],
+        "rcsb_journal_abbrev": "J Mol Biol",
+        "title": "Akap18 Contains a Phosphoesterase Domain that Binds AMP",
+        "year": 2008
+      },
+      "rcsb_entity_source_organism": [
+        {
+          "ncbi_scientific_name": "Homo sapiens",
+          "scientific_name": "HOMO SAPIENS",
+          "ncbi_taxonomy_id": 9606,
+          "gene_names": null
+        }
+      ],
+      "rcsb_polymer_uniprot_ids": [
+        "Q6JP77"
+      ],
+      "rcsb_reference_sequence_identifiers": [
+        {
+          "database_accession": "Q6JP77",
+          "database_name": "UniProt",
+          "entity_sequence_coverage": 1.0,
+          "provenance_source": "SIFTS",
+          "reference_sequence_coverage": 0.5807365439093485
+        }
+      ],
+      "seqres_canonical_len": 205,
+      "seqres_canonical": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGEKD",
+      "atom_chainA_len": 205,
+      "atom_chainA_resnum_range": [
+        88,
+        292
+      ],
+      "atom_chainA_seq": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGEKD",
+      "atom_matches_seqres_substring": true,
+      "mmcif_parsed_tags": {
+        "_entity_poly.pdbx_seq_one_letter_code_can": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGEKD",
+        "_entity_src_gen.pdbx_gene_src_scientific_name": "HOMO SAPIENS",
+        "_entity_src_gen.pdbx_gene_src_ncbi_taxonomy_id": "9606",
+        "_entity_src_gen.pdbx_gene_src_gene": "?",
+        "_entity_src_gen.pdbx_host_org_scientific_name": "ESCHERICHIA COLI",
+        "_struct_ref.db_name": "PDB",
+        "_struct_ref.db_code": "2VFK",
+        "_struct_ref.pdbx_db_accession": "2VFK",
+        "_struct_ref.pdbx_seq_one_letter_code": "?",
+        "_citation.pdbx_database_id_PubMed": "18082768",
+        "_citation.pdbx_database_id_DOI": "10.1016/J.JMB.2007.11.037",
+        "_citation.title": "Akap18 Contains a Phosphoesterase Domain that Binds AMP",
+        "_pdbx_database_status.recvd_initial_deposition_date": "2007-11-05",
+        "revision_dates_found": []
+      },
+      "pdbe_sifts_uniprot_mapping": {
+        "2vfk": {
+          "UniProt": {
+            "Q6JP77": {
+              "name": "AKA7G_RAT",
+              "mappings": [
+                {
+                  "entity_id": 1,
+                  "chain_id": "A",
+                  "struct_asym_id": "A",
+                  "unp_start": 88,
+                  "unp_end": 292,
+                  "start": {
+                    "author_residue_number": 88,
+                    "author_insertion_code": "",
+                    "residue_number": 1
+                  },
+                  "end": {
+                    "author_residue_number": 292,
+                    "author_insertion_code": "",
+                    "residue_number": 205
+                  },
+                  "identity": 1.0,
+                  "coverage": 0.581
+                }
+              ],
+              "identifier": "AKA7G_RAT"
+            }
+          }
+        }
+      }
+    },
+    "2VFY": {
+      "rcsb_title": "AKAP18 delta central domain",
+      "rcsb_deposition_date": "2007-11-06T00:00:00.000+00:00",
+      "rcsb_revision_date": "2024-05-08T00:00:00.000+00:00",
+      "rcsb_primary_citation": {
+        "country": "UK",
+        "id": "primary",
+        "journal_abbrev": "J.Mol.Biol.",
+        "journal_id_ASTM": "JMOBAK",
+        "journal_id_CSD": "0070",
+        "journal_id_ISSN": "0022-2836",
+        "journal_volume": "375",
+        "page_first": "1329",
+        "pdbx_database_id_DOI": "10.1016/J.JMB.2007.11.037",
+        "pdbx_database_id_PubMed": 18082768,
+        "rcsb_ORCID_identifiers": [
+          "?",
+          "?",
+          "?",
+          "?"
+        ],
+        "rcsb_authors": [
+          "Gold, M.G.",
+          "Smith, F.D.",
+          "Scott, J.D.",
+          "Barford, D."
+        ],
+        "rcsb_journal_abbrev": "J Mol Biol",
+        "title": "Akap18 Contains a Phosphoesterase Domain that Binds AMP",
+        "year": 2008
+      },
+      "rcsb_entity_source_organism": [
+        {
+          "ncbi_scientific_name": "Homo sapiens",
+          "scientific_name": "HOMO SAPIENS",
+          "ncbi_taxonomy_id": 9606,
+          "gene_names": null
+        }
+      ],
+      "rcsb_polymer_uniprot_ids": [
+        "Q6JP77"
+      ],
+      "rcsb_reference_sequence_identifiers": [
+        {
+          "database_accession": "Q6JP77",
+          "database_name": "UniProt",
+          "entity_sequence_coverage": 1.0,
+          "provenance_source": "SIFTS",
+          "reference_sequence_coverage": 0.5807365439093485
+        }
+      ],
+      "seqres_canonical_len": 205,
+      "seqres_canonical": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGEKD",
+      "atom_chainA_len": 203,
+      "atom_chainA_resnum_range": [
+        88,
+        290
+      ],
+      "atom_chainA_seq": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGE",
+      "atom_matches_seqres_substring": true,
+      "mmcif_parsed_tags": {
+        "_entity_poly.pdbx_seq_one_letter_code_can": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGEKD",
+        "_entity_src_gen.pdbx_gene_src_scientific_name": "HOMO SAPIENS",
+        "_entity_src_gen.pdbx_gene_src_ncbi_taxonomy_id": "9606",
+        "_entity_src_gen.pdbx_gene_src_gene": "?",
+        "_entity_src_gen.pdbx_host_org_scientific_name": "ESCHERICHIA COLI",
+        "_struct_ref.db_name": "PDB",
+        "_struct_ref.db_code": "2VFY",
+        "_struct_ref.pdbx_db_accession": "2VFY",
+        "_struct_ref.pdbx_seq_one_letter_code": "?",
+        "_citation.pdbx_database_id_PubMed": "18082768",
+        "_citation.pdbx_database_id_DOI": "10.1016/J.JMB.2007.11.037",
+        "_citation.title": "Akap18 Contains a Phosphoesterase Domain that Binds AMP",
+        "_pdbx_database_status.recvd_initial_deposition_date": "2007-11-06",
+        "revision_dates_found": []
+      },
+      "pdbe_sifts_uniprot_mapping": {
+        "2vfy": {
+          "UniProt": {
+            "Q6JP77": {
+              "name": "AKA7G_RAT",
+              "mappings": [
+                {
+                  "entity_id": 1,
+                  "chain_id": "A",
+                  "struct_asym_id": "A",
+                  "unp_start": 88,
+                  "unp_end": 292,
+                  "start": {
+                    "author_residue_number": 88,
+                    "author_insertion_code": "",
+                    "residue_number": 1
+                  },
+                  "end": {
+                    "author_residue_number": null,
+                    "author_insertion_code": "",
+                    "residue_number": 205
+                  },
+                  "identity": 1.0,
+                  "coverage": 0.581
+                }
+              ],
+              "identifier": "AKA7G_RAT"
+            }
+          }
+        }
+      }
+    },
+    "2VFL": {
+      "rcsb_title": "AKAP18 delta central domain - CMP",
+      "rcsb_deposition_date": "2007-11-05T00:00:00.000+00:00",
+      "rcsb_revision_date": "2024-05-01T00:00:00.000+00:00",
+      "rcsb_primary_citation": {
+        "country": "UK",
+        "id": "primary",
+        "journal_abbrev": "J.Mol.Biol.",
+        "journal_id_ASTM": "JMOBAK",
+        "journal_id_CSD": "0070",
+        "journal_id_ISSN": "0022-2836",
+        "journal_volume": "375",
+        "page_first": "1329",
+        "pdbx_database_id_DOI": "10.1016/J.JMB.2007.11.037",
+        "pdbx_database_id_PubMed": 18082768,
+        "rcsb_ORCID_identifiers": [
+          "?",
+          "?",
+          "?",
+          "?"
+        ],
+        "rcsb_authors": [
+          "Gold, M.G.",
+          "Smith, F.D.",
+          "Scott, J.D.",
+          "Barford, D."
+        ],
+        "rcsb_journal_abbrev": "J Mol Biol",
+        "title": "Akap18 Contains a Phosphoesterase Domain that Binds AMP",
+        "year": 2008
+      },
+      "rcsb_entity_source_organism": [
+        {
+          "ncbi_scientific_name": "Homo sapiens",
+          "scientific_name": "HOMO SAPIENS",
+          "ncbi_taxonomy_id": 9606,
+          "gene_names": null
+        }
+      ],
+      "rcsb_polymer_uniprot_ids": [
+        "Q6JP77"
+      ],
+      "rcsb_reference_sequence_identifiers": [
+        {
+          "database_accession": "Q6JP77",
+          "database_name": "UniProt",
+          "entity_sequence_coverage": 1.0,
+          "provenance_source": "SIFTS",
+          "reference_sequence_coverage": 0.5807365439093485
+        }
+      ],
+      "seqres_canonical_len": 205,
+      "seqres_canonical": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGEKD",
+      "atom_chainA_len": 205,
+      "atom_chainA_resnum_range": [
+        88,
+        292
+      ],
+      "atom_chainA_seq": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGEKD",
+      "atom_matches_seqres_substring": true,
+      "mmcif_parsed_tags": {
+        "_entity_poly.pdbx_seq_one_letter_code_can": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGEKD",
+        "_entity_src_gen.pdbx_gene_src_scientific_name": "HOMO SAPIENS",
+        "_entity_src_gen.pdbx_gene_src_ncbi_taxonomy_id": "9606",
+        "_entity_src_gen.pdbx_gene_src_gene": "?",
+        "_entity_src_gen.pdbx_host_org_scientific_name": "ESCHERICHIA COLI",
+        "_struct_ref.db_name": "PDB",
+        "_struct_ref.db_code": "2VFL",
+        "_struct_ref.pdbx_db_accession": "2VFL",
+        "_struct_ref.pdbx_seq_one_letter_code": "?",
+        "_citation.pdbx_database_id_PubMed": "18082768",
+        "_citation.pdbx_database_id_DOI": "10.1016/J.JMB.2007.11.037",
+        "_citation.title": "Akap18 Contains a Phosphoesterase Domain that Binds AMP",
+        "_pdbx_database_status.recvd_initial_deposition_date": "2007-11-05",
+        "revision_dates_found": []
+      },
+      "pdbe_sifts_uniprot_mapping": {
+        "2vfl": {
+          "UniProt": {
+            "Q6JP77": {
+              "name": "AKA7G_RAT",
+              "mappings": [
+                {
+                  "entity_id": 1,
+                  "chain_id": "A",
+                  "struct_asym_id": "A",
+                  "unp_start": 88,
+                  "unp_end": 292,
+                  "start": {
+                    "author_residue_number": 88,
+                    "author_insertion_code": "",
+                    "residue_number": 1
+                  },
+                  "end": {
+                    "author_residue_number": 292,
+                    "author_insertion_code": "",
+                    "residue_number": 205
+                  },
+                  "identity": 1.0,
+                  "coverage": 0.581
+                }
+              ],
+              "identifier": "AKA7G_RAT"
+            }
+          }
+        }
+      }
+    }
+  },
+  "nm_018747_live_cds": {
+    "nuccore_accession": "NM_018747.5",
+    "description": "Mus musculus A kinase anchor protein 7 (Akap7), transcript variant 1, mRNA",
+    "organism": "Mus musculus",
+    "protein_id": "NP_061217.3",
+    "translation_len": 314,
+    "translation": "MPFAAVDIQDDCGSPDVPQANPKRSKEEEEDRGDKNDHVKKRKKAKKDYQPNYFLSIPITNKKITTGIKVLQNSILQQDKRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLALPFQGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFREKGILAGESRTFKPHLTFMKLSKAPMLRKKGVRKIEPGLYEQFIDHRFGEELLYQIDLCSMLKKKQSNGYYHCESSIVIGEKDRREPEDAELVRLSKRLVENAVLKAVQQYLEETQNKKQPGEGNSTKAEEGDRNGDGSDNNRK"
+  },
+  "isoform_counts_by_species": {
+    "Rattus_norvegicus": {
+      "total_isoforms_checked": 14,
+      "ncbi_refseq_count": 8,
+      "uniprot_count": 6,
+      "n_exact_205_of_205_matches_to_2VFK_ATOM": 5,
+      "max_matches_to_2VFK_ATOM": 205,
+      "min_mismatches_to_2VFK_ATOM": 0
+    },
+    "Mus_musculus": {
+      "total_isoforms_checked": 26,
+      "ncbi_refseq_count": 16,
+      "uniprot_count": 10,
+      "n_exact_205_of_205_matches_to_2VFK_ATOM": 0,
+      "max_matches_to_2VFK_ATOM": 197,
+      "min_mismatches_to_2VFK_ATOM": 8
+    },
+    "Homo_sapiens": {
+      "total_isoforms_checked": 58,
+      "ncbi_refseq_count": 33,
+      "uniprot_count": 25,
+      "n_exact_205_of_205_matches_to_2VFK_ATOM": 0,
+      "max_matches_to_2VFK_ATOM": 171,
+      "min_mismatches_to_2VFK_ATOM": 34
+    }
+  },
+  "best_match_per_species": {
+    "Homo_sapiens": {
+      "source": "NCBI_RefSeq",
+      "species": "Homo_sapiens",
+      "accession": "NP_001374789.1",
+      "length_aa": 304,
+      "vs_2VFK_ATOM_matches": 171,
+      "vs_2VFK_ATOM_mismatches": 34,
+      "vs_2VFK_ATOM_overlap": 205,
+      "vs_2VFK_ATOM_pct_id": 83.41,
+      "vs_2VFK_ATOM_span": "39-243",
+      "vs_2VFK_SEQRES_matches": 171,
+      "vs_2VFK_SEQRES_mismatches": 34,
+      "vs_2VFK_SEQRES_pct_id": 83.41,
+      "vs_2VFY_ATOM_matches": 170,
+      "vs_2VFY_ATOM_mismatches": 33,
+      "vs_2VFY_ATOM_pct_id": 83.74,
+      "description": "NP_001374789.1 A-kinase anchoring protein 7 isoform 5 [Homo sapiens]",
+      "diffs_2VFK_ATOM": [
+        {
+          "pos_query": 15,
+          "query_aa": "K",
+          "target_aa": "E"
+        },
+        {
+          "pos_query": 17,
+          "query_aa": "T",
+          "target_aa": "I"
+        },
+        {
+          "pos_query": 18,
+          "query_aa": "A",
+          "target_aa": "K"
+        },
+        {
+          "pos_query": 22,
+          "query_aa": "V",
+          "target_aa": "I"
+        },
+        {
+          "pos_query": 26,
+          "query_aa": "S",
+          "target_aa": "A"
+        },
+        {
+          "pos_query": 28,
+          "query_aa": "L",
+          "target_aa": "I"
+        },
+        {
+          "pos_query": 29,
+          "query_aa": "R",
+          "target_aa": "Q"
+        },
+        {
+          "pos_query": 32,
+          "query_aa": "N",
+          "target_aa": "E"
+        },
+        {
+          "pos_query": 35,
+          "query_aa": "T",
+          "target_aa": "A"
+        },
+        {
+          "pos_query": 40,
+          "query_aa": "G",
+          "target_aa": "S"
+        },
+        {
+          "pos_query": 63,
+          "query_aa": "T",
+          "target_aa": "I"
+        },
+        {
+          "pos_query": 73,
+          "query_aa": "V",
+          "target_aa": "I"
+        },
+        {
+          "pos_query": 76,
+          "query_aa": "I",
+          "target_aa": "L"
+        },
+        {
+          "pos_query": 78,
+          "query_aa": "E",
+          "target_aa": "Q"
+        },
+        {
+          "pos_query": 87,
+          "query_aa": "H",
+          "target_aa": "Q"
+        },
+        {
+          "pos_query": 93,
+          "query_aa": "Q",
+          "target_aa": "G"
+        },
+        {
+          "pos_query": 94,
+          "query_aa": "G",
+          "target_aa": "N"
+        },
+        {
+          "pos_query": 103,
+          "query_aa": "D",
+          "target_aa": "E"
+        },
+        {
+          "pos_query": 108,
+          "query_aa": "S",
+          "target_aa": "N"
+        },
+        {
+          "pos_query": 109,
+          "query_aa": "A",
+          "target_aa": "S"
+        },
+        {
+          "pos_query": 118,
+          "query_aa": "K",
+          "target_aa": "N"
+        },
+        {
+          "pos_query": 128,
+          "query_aa": "A",
+          "target_aa": "V"
+        },
+        {
+          "pos_query": 133,
+          "query_aa": "T",
+          "target_aa": "S"
+        },
+        {
+          "pos_query": 146,
+          "query_aa": "A",
+          "target_aa": "S"
+        },
+        {
+          "pos_query": 148,
+          "query_aa": "M",
+          "target_aa": "W"
+        },
+        {
+          "pos_query": 150,
+          "query_aa": "W",
+          "target_aa": "R"
+        },
+        {
+          "pos_query": 152,
+          "query_aa": "K",
+          "target_aa": "N"
+        },
+        {
+          "pos_query": 155,
+          "query_aa": "R",
+          "target_aa": "K"
+        },
+        {
+          "pos_query": 158,
+          "query_aa": "E",
+          "target_aa": "D"
+        },
+        {
+          "pos_query": 160,
+          "query_aa": "G",
+          "target_aa": "D"
+        },
+        {
+          "pos_query": 164,
+          "query_aa": "Q",
+          "target_aa": "K"
+        },
+        {
+          "pos_query": 167,
+          "query_aa": "D",
+          "target_aa": "S"
+        },
+        {
+          "pos_query": 177,
+          "query_aa": "Q",
+          "target_aa": "R"
+        },
+        {
+          "pos_query": 205,
+          "query_aa": "D",
+          "target_aa": "N"
+        }
+      ],
+      "diffs_2VFK_SEQRES": [
+        {
+          "pos_query": 15,
+          "query_aa": "K",
+          "target_aa": "E"
+        },
+        {
+          "pos_query": 17,
+          "query_aa": "T",
+          "target_aa": "I"
+        },
+        {
+          "pos_query": 18,
+          "query_aa": "A",
+          "target_aa": "K"
+        },
+        {
+          "pos_query": 22,
+          "query_aa": "V",
+          "target_aa": "I"
+        },
+        {
+          "pos_query": 26,
+          "query_aa": "S",
+          "target_aa": "A"
+        },
+        {
+          "pos_query": 28,
+          "query_aa": "L",
+          "target_aa": "I"
+        },
+        {
+          "pos_query": 29,
+          "query_aa": "R",
+          "target_aa": "Q"
+        },
+        {
+          "pos_query": 32,
+          "query_aa": "N",
+          "target_aa": "E"
+        },
+        {
+          "pos_query": 35,
+          "query_aa": "T",
+          "target_aa": "A"
+        },
+        {
+          "pos_query": 40,
+          "query_aa": "G",
+          "target_aa": "S"
+        },
+        {
+          "pos_query": 63,
+          "query_aa": "T",
+          "target_aa": "I"
+        },
+        {
+          "pos_query": 73,
+          "query_aa": "V",
+          "target_aa": "I"
+        },
+        {
+          "pos_query": 76,
+          "query_aa": "I",
+          "target_aa": "L"
+        },
+        {
+          "pos_query": 78,
+          "query_aa": "E",
+          "target_aa": "Q"
+        },
+        {
+          "pos_query": 87,
+          "query_aa": "H",
+          "target_aa": "Q"
+        },
+        {
+          "pos_query": 93,
+          "query_aa": "Q",
+          "target_aa": "G"
+        },
+        {
+          "pos_query": 94,
+          "query_aa": "G",
+          "target_aa": "N"
+        },
+        {
+          "pos_query": 103,
+          "query_aa": "D",
+          "target_aa": "E"
+        },
+        {
+          "pos_query": 108,
+          "query_aa": "S",
+          "target_aa": "N"
+        },
+        {
+          "pos_query": 109,
+          "query_aa": "A",
+          "target_aa": "S"
+        },
+        {
+          "pos_query": 118,
+          "query_aa": "K",
+          "target_aa": "N"
+        },
+        {
+          "pos_query": 128,
+          "query_aa": "A",
+          "target_aa": "V"
+        },
+        {
+          "pos_query": 133,
+          "query_aa": "T",
+          "target_aa": "S"
+        },
+        {
+          "pos_query": 146,
+          "query_aa": "A",
+          "target_aa": "S"
+        },
+        {
+          "pos_query": 148,
+          "query_aa": "M",
+          "target_aa": "W"
+        },
+        {
+          "pos_query": 150,
+          "query_aa": "W",
+          "target_aa": "R"
+        },
+        {
+          "pos_query": 152,
+          "query_aa": "K",
+          "target_aa": "N"
+        },
+        {
+          "pos_query": 155,
+          "query_aa": "R",
+          "target_aa": "K"
+        },
+        {
+          "pos_query": 158,
+          "query_aa": "E",
+          "target_aa": "D"
+        },
+        {
+          "pos_query": 160,
+          "query_aa": "G",
+          "target_aa": "D"
+        },
+        {
+          "pos_query": 164,
+          "query_aa": "Q",
+          "target_aa": "K"
+        },
+        {
+          "pos_query": 167,
+          "query_aa": "D",
+          "target_aa": "S"
+        },
+        {
+          "pos_query": 177,
+          "query_aa": "Q",
+          "target_aa": "R"
+        },
+        {
+          "pos_query": 205,
+          "query_aa": "D",
+          "target_aa": "N"
+        }
+      ]
+    },
+    "Rattus_norvegicus": {
+      "source": "NCBI_RefSeq",
+      "species": "Rattus_norvegicus",
+      "accession": "NP_001001801.1",
+      "length_aa": 353,
+      "vs_2VFK_ATOM_matches": 205,
+      "vs_2VFK_ATOM_mismatches": 0,
+      "vs_2VFK_ATOM_overlap": 205,
+      "vs_2VFK_ATOM_pct_id": 100.0,
+      "vs_2VFK_ATOM_span": "88-292",
+      "vs_2VFK_SEQRES_matches": 205,
+      "vs_2VFK_SEQRES_mismatches": 0,
+      "vs_2VFK_SEQRES_pct_id": 100.0,
+      "vs_2VFY_ATOM_matches": 203,
+      "vs_2VFY_ATOM_mismatches": 0,
+      "vs_2VFY_ATOM_pct_id": 100.0,
+      "description": "NP_001001801.1 A-kinase anchor protein 7 isoforms delta and gamma [Rattus norvegicus]",
+      "diffs_2VFK_ATOM": [],
+      "diffs_2VFK_SEQRES": []
+    },
+    "Mus_musculus": {
+      "source": "NCBI_RefSeq",
+      "species": "Mus_musculus",
+      "accession": "NP_061217.3",
+      "length_aa": 314,
+      "vs_2VFK_ATOM_matches": 197,
+      "vs_2VFK_ATOM_mismatches": 8,
+      "vs_2VFK_ATOM_overlap": 205,
+      "vs_2VFK_ATOM_pct_id": 96.1,
+      "vs_2VFK_ATOM_span": "49-253",
+      "vs_2VFK_SEQRES_matches": 197,
+      "vs_2VFK_SEQRES_mismatches": 8,
+      "vs_2VFK_SEQRES_pct_id": 96.1,
+      "vs_2VFY_ATOM_matches": 195,
+      "vs_2VFY_ATOM_mismatches": 8,
+      "vs_2VFY_ATOM_pct_id": 96.06,
+      "description": "NP_061217.3 A-kinase anchor protein 7 isoform 1 [Mus musculus]",
+      "diffs_2VFK_ATOM": [
+        {
+          "pos_query": 18,
+          "query_aa": "A",
+          "target_aa": "T"
+        },
+        {
+          "pos_query": 29,
+          "query_aa": "R",
+          "target_aa": "Q"
+        },
+        {
+          "pos_query": 32,
+          "query_aa": "N",
+          "target_aa": "K"
+        },
+        {
+          "pos_query": 83,
+          "query_aa": "T",
+          "target_aa": "A"
+        },
+        {
+          "pos_query": 87,
+          "query_aa": "H",
+          "target_aa": "Q"
+        },
+        {
+          "pos_query": 122,
+          "query_aa": "Q",
+          "target_aa": "R"
+        },
+        {
+          "pos_query": 150,
+          "query_aa": "W",
+          "target_aa": "R"
+        },
+        {
+          "pos_query": 174,
+          "query_aa": "I",
+          "target_aa": "L"
+        }
+      ],
+      "diffs_2VFK_SEQRES": [
+        {
+          "pos_query": 18,
+          "query_aa": "A",
+          "target_aa": "T"
+        },
+        {
+          "pos_query": 29,
+          "query_aa": "R",
+          "target_aa": "Q"
+        },
+        {
+          "pos_query": 32,
+          "query_aa": "N",
+          "target_aa": "K"
+        },
+        {
+          "pos_query": 83,
+          "query_aa": "T",
+          "target_aa": "A"
+        },
+        {
+          "pos_query": 87,
+          "query_aa": "H",
+          "target_aa": "Q"
+        },
+        {
+          "pos_query": 122,
+          "query_aa": "Q",
+          "target_aa": "R"
+        },
+        {
+          "pos_query": 150,
+          "query_aa": "W",
+          "target_aa": "R"
+        },
+        {
+          "pos_query": 174,
+          "query_aa": "I",
+          "target_aa": "L"
+        }
+      ]
+    }
+  },
+  "gold_et_al_2008_literature_check": {
+    "PMID_18082768": {
+      "title": "AKAP18 contains a phosphoesterase domain that binds AMP.",
+      "journal": "Journal of molecular biology",
+      "pubdate": "2008 Feb 1",
+      "pages": "1329-43",
+      "pmcid": "PMC3188456",
+      "doi": "10.1016/j.jmb.2007.11.037",
+      "abstract_text": "1. J Mol Biol. 2008 Feb 1;375(5):1329-43. doi: 10.1016/j.jmb.2007.11.037. Epub\n2007  Nov 22.\n\nAKAP18 contains a phosphoesterase domain that binds AMP.\n\nGold MG(1), Smith FD, Scott JD, Barford D.\n\nAuthor information:\n(1)Section of Structural Biology, Institute of Cancer Research, Chester Beatty \nLaboratories, 237 Fulham Road, London SW3 6JB, UK.\n\nProtein kinase A anchoring proteins (AKAPs), defined by their capacity to target \nthe cAMP-dependent protein kinase to distinct subcellular locations, function as \nmolecular scaffolds mediating the assembly of multicomponent complexes to \nintegrate and organise multiple signalling events. Despite their central \nimportance in regulating cellular processes, little is known regarding their \ndiverse structures and molecular mechanisms. Here, using bioinformatics and \nX-ray crystallography, we define a central domain of AKAP18 delta (AKAP18(CD)) \nas a member of the 2H phosphoesterase family. The domain features two conserved \nHis-x-Thr motifs positioned at the base of a groove located between two lobes \nrelated by pseudo 2-fold symmetry. Nucleotide co-crystallisation screening \nrevealed that this groove binds specifically to adenosine 5'-monophosphate \n(5'AMP) and cytosine 5'-monophosphate (5'CMP), with the affinity constant for \nAMP in the physiological concentration range. This is the first example of an \nAKAP capable of binding a small molecule. Our data generate two functional \nhypotheses for the AKAP18 central domain. It may act as a phosphoesterase, \nalthough we did not identify a substrate, or as an AMP sensor with the potential \nto couple intracellular AMP levels to PKA signalling events.\n\nDOI: 10.1016/j.jmb.2007.11.037\nPMCID: PMC3188456\nPMID: 18082768 [Indexed for MEDLINE]",
+      "fulltext_species_cloning_excerpts": [
+        "To address the structural and functional properties of AKAP18\u03b4 three constructs for bacterial expression of rat AKAP18\u03b4 were designed corresponding to full-length protein, an N-terminal truncation (residues 76\u2013357) and the limited central domain (76\u2013292), termed AKAP18 CD ( Supplementary Figure S1 ).",
+        "MATERIALS AND METHODS Protein expression and purification Three constructs of rat AKAP18\u03b4 (IMAGE I.D.",
+        "7315112) spanning the full-length protein (1\u2013353), central domain (76\u2013292, AKAP18 CD ) and an N-terminal truncate (76\u2013353) were cloned into pGEX6P1 and expressed as PreScission\u2122-cleavable GST-fusion protein (GE healthcare) from E.",
+        "Mouse PDE4D6 (90\u2013518) (IMAGE I.D.",
+        "PDB accession codes: 2VFY (APO), 2VFK (5\u2019AMP complex), 2VFL (5\u2019CMP complex) REFERENCES 1."
+      ]
+    },
+    "PMID_18155726": {
+      "title": "Trapping of an acyl-enzyme intermediate in a penicillin-binding protein (PBP)-catalyzed reaction.",
+      "journal": "Journal of molecular biology",
+      "pubdate": "2008 Feb 15",
+      "pages": "405-13",
+      "pmcid": null,
+      "doi": "10.1016/j.jmb.2007.10.066",
+      "abstract_text": "1. J Mol Biol. 2008 Feb 15;376(2):405-13. doi: 10.1016/j.jmb.2007.10.066. Epub\n2007  Nov 1.\n\nTrapping of an acyl-enzyme intermediate in a penicillin-binding protein \n(PBP)-catalyzed reaction.\n\nMacheboeuf P(1), Lemaire D, Teller N, Martins Ados S, Luxen A, Dideberg O, Jamin \nM, Dessen A.\n\nAuthor information:\n(1)Institut de Biologie Structurale Jean-Pierre Ebel, UMR 5075 (CEA, CNRS, UJF, \nPSB), 41 rue Jules Horowitz, F-38027 Grenoble, France.\n\nErratum in\n    J Mol Biol. 2008 Aug 1;381(1):248. Teller, Nathalie [added]; Luxen, Andr\u00e9 \n[added].\n\nClass A penicillin-binding proteins (PBPs) catalyze the last two steps in the \nbiosynthesis of peptidoglycan, a key component of the bacterial cell wall. Both \nreactions, glycosyl transfer (polymerization of glycan chains) and \ntranspeptidation (cross-linking of stem peptides), are essential for \npeptidoglycan stability and for the cell division process, but remain poorly \nunderstood. The PBP-catalyzed transpeptidation reaction is the target of \nbeta-lactam antibiotics, but their vast employment worldwide has prompted the \nappearance of highly resistant strains, thus requiring concerted efforts towards \nan understanding of the transpeptidation reaction with the goal of developing \nbetter antibacterials. This goal, however, has been elusive, since PBP \nsubstrates are rapidly deacylated. In this work, we provide a structural \nsnapshot of a \"trapped\" covalent intermediate of the reaction between a class A \nPBP with a pseudo-substrate, N-benzoyl-D-alanylmercaptoacetic acid thioester, \nwhich partly mimics the stem peptides contained within the natural, \nmembrane-associated substrate, lipid II. The structure reveals that the D-alanyl \nmoiety of the covalent intermediate (N-benzoyl-d-alanine) is stabilized in the \ncleft by a network of hydrogen bonds that place the carbonyl group in close \nproximity to the oxyanion hole, thus mimicking the spatial arrangement of \nbeta-lactam antibiotics within the PBP active site. This arrangement allows the \ntarget bond to be in optimal position for attack by the acceptor peptide and is \nsimilar to the structural disposition of beta-lactam antibiotics with PBP \nclefts. This information yields a better understanding of PBP catalysis and \ncould provide key insights into the design of novel PBP inhibitors.\n\nDOI: 10.1016/j.jmb.2007.10.066\nPMID: 18155726 [Indexed for MEDLINE]",
+      "fulltext_species_cloning_excerpts": []
+    }
+  }
+}

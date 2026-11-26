@@ -1,0 +1,542 @@
+BLASTP 2.16.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: uniprotkb_viruses
+           1,110,431 sequences; 328,725,390 total letters
+
+
+
+Query= EMBOSS_001
+
+Length=249
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+TR:O41129 O41129_PBCV1 Uncharacterized protein OS=Paramecium bursa...  35.0    0.53
+TR:A0A0A7UXA7 A0A0A7UXA7_9BETC Non-structural protein NS2a OS=Beta...  31.6    9.8
+TR:A0A0U5ASZ0 A0A0U5ASZ0_9NIDO Replicase polyprotein 1a OS=Bovine ...  32.0    11
+TR:A0A0U5ASH7 A0A0U5ASH7_9NIDO Replicase polyprotein 1ab OS=Bovine...  32.0    11
+TR:A0A0A7UXD3 A0A0A7UXD3_9BETC Non-structural protein NS2a OS=Beta...  30.8    17
+TR:A0A5K0U964 A0A5K0U964_9VIRU Uncharacterized protein OS=Yasminev...  30.4    24
+TR:A0A0U5BSV2 A0A0U5BSV2_9NIDO Replicase polyprotein 1a OS=Bovine ...  30.8    25
+SP:P0C6F3 R1A_BEV Replicase polyprotein 1a OS=Berne virus OX=11156...  30.8    25
+TR:A0A0U5AH45 A0A0U5AH45_9NIDO Replicase polyprotein 1ab OS=Bovine...  30.8    25
+SP:P0C6V7 R1AB_BEV Replicase polyprotein 1ab OS=Berne virus OX=111...  30.8    25
+TR:A0A0A0RSJ3 A0A0A0RSJ3_9CAUD Baseplate protein OS=Bacillus phage...  30.4    28
+TR:A0A481S0C1 A0A481S0C1_9ALPC NS2 OS=Alphacoronavirus UKRn3 OX=25...  30.0    31
+TR:U5IJ73 U5IJ73_9NIDO Replicase polyprotein 1a OS=Porcine torovir...  30.4    33
+TR:U5IJ65 U5IJ65_9NIDO Replicase polyprotein 1ab OS=Porcine torovi...  30.4    34
+TR:S4UAC1 S4UAC1_9CAUD Uncharacterized protein OS=Listeria phage L...  28.1    35
+TR:A0A059T6A7 A0A059T6A7_9CAUD Uncharacterized protein OS=Listeria...  28.1    35
+TR:A0A481W6C4 A0A481W6C4_9CAUD DNA (cytosine-5-)-methyltransferase...  30.0    41
+TR:A0AAE9TJ80 A0AAE9TJ80_9CAUD Uncharacterized protein OS=Septuagi...  27.3    48
+TR:A0AAE9VYR2 A0AAE9VYR2_9CAUD Uncharacterized protein OS=Escheric...  27.3    48
+TR:A0A0Y0AA87 A0A0Y0AA87_9CAUD Baseplate protein OS=Bacillus phage...  29.6    50
+TR:A0A7M1S207 A0A7M1S207_9CAUD Uncharacterized protein OS=uncultur...  29.3    51
+TR:A0A1X9I9L9 A0A1X9I9L9_9CAUD PcfJ domain-containing protein OS=S...  29.6    52
+TR:A0A191URA9 A0A191URA9_9BETC Non-structural protein 2a OS=Betaco...  29.3    55
+TR:L7RC61 L7RC61_9VIRU Uncharacterized protein OS=Acanthamoeba pol...  29.3    62
+TR:A0A4P8D7V5 A0A4P8D7V5_9VIRU Envelopment polyprotein OS=Icoaraci...  29.3    74
+TR:Q5L4G0 Q5L4G0_9VIRU RNA dependent RNA polymerase OS=Sweet potat...  29.3    76
+TR:M4HP95 M4HP95_9CAUD Uncharacterized protein OS=Bacillus phage v...  28.9    81
+TR:Q9YLY0 Q9YLY0_9VIRU Capsid protein (Fragment) OS=Torque teno vi...  26.9    87
+TR:Q9WT82 Q9WT82_9VIRU Capsid protein (Fragment) OS=Torque teno vi...  26.9    87
+
+
+>TR:O41129 O41129_PBCV1 Uncharacterized protein OS=Paramecium bursaria Chlorella
+virus 1 OX=10506 GN=A647R PE=4 SV=1
+Length=189
+
+ Score = 35.0 bits (79),  Expect = 0.53
+ Identities = 22/92 (24%), Positives = 41/92 (45%), Gaps = 2/92 (2%)
+
+Query  111  RCESRDKFIAHLKINNNPYNGPDEKIMEVDTKIVEPLMFFEFQPSKIDFYTKGAPSRDYV  170
+            R +  +K +  L++    Y   +   +E+D ++  P + +       D  T+    R
+Sbjct  62   RIKQLEKRLKLLRMKLEQYELEEINDIEIDDELSHPGLVYYIVDK--DLPTRAKFGRTTN  119
+
+Query  171  TRFGNVRDRITIVTVPLISCLYCDDFENEQQE  202
+            T    ++ R +I   PLI C YCDD  N +++
+Sbjct  120  TDIRKLKTRYSIFGDPLIFCFYCDDIRNAERK  151
+
+
+>TR:A0A0A7UXA7 A0A0A7UXA7_9BETC Non-structural protein NS2a OS=Betacoronavirus
+HKU24 OX=1590370 GN=NS2a PE=4 SV=1
+Length=276
+
+ Score = 31.6 bits (70),  Expect = 9.8
+ Identities = 39/173 (23%), Positives = 74/173 (43%), Gaps = 17/173 (10%)
+
+Query  7    THYITIGL---NSGTLKVVRDAADIL--GIGNQFNRNMHVTLLALDLDPCDVITVEKSLP  61
+            TH+I   L   N   +K  +  A IL  G+  +     H+++  LD+ P D+ +V+ ++
+Sbjct  10   THFINFPLSHFNEFVVKFNKLQATILERGVECKLQNCPHISVTMLDIKPSDINSVDIAIQ  69
+
+Query  62   YL--QSLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQRFQQFLCSWGIRCESRDKFI  119
+             +      +++ L F      G     + L V G   +H+   +++   G   +   K+I
+Sbjct  70   EVIDDFCFDDAALTFCNPHILGRC---IVLDVKGCAELHEDVVEYIREKGCVADQSRKWI  126
+
+Query  120  AHLKI----NNNPYNGPDEKIMEVDTKIVEPLMFFEFQPSKIDFYTKGAPSRD  168
+            AH  I    N  P + PD  I ++      P+   +  P+ ++    GA  +D
+Sbjct  127  AHCTIAQFTNITPKHLPD-GIKDLQFNCTIPIN--QSAPAYLELVELGADKKD  176
+
+
+>TR:A0A0U5ASZ0 A0A0U5ASZ0_9NIDO Replicase polyprotein 1a OS=Bovine torovirus
+OX=74501 GN=ORF1a PE=4 SV=1
+Length=4416
+
+ Score = 32.0 bits (71),  Expect = 11
+ Identities = 35/128 (27%), Positives = 50/128 (39%), Gaps = 18/128 (14%)
+
+Query  40    HVTLLALDLDPCDVITVEKSLPYLQSLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQ  99
+             HV+L  L L   +VI VE  L  L+  L  + +  T     G   +H    V GL+ +H
+Sbjct  4286  HVSLTMLSLTDEEVIKVENILDELE--LPTTYVTITNPRMMG---KHYVCEVDGLQSLHD  4340
+
+Query  100   RFQQFLCSWGIRCESRDKFIAHLKINN--NPYNGPDEKIMEVDTKIVEPLMFFEFQPSKI  157
+                  L   GI C+    +  HL I    +  N  D K   +  K+ +           +
+Sbjct  4341  EVVSVLRQHGIACDQSRLWKPHLTIGEIIDGSNFSDFKEFAITCKLED-----------L  4389
+
+Query  158   DFYTKGAP  165
+             DF   GAP
+Sbjct  4390  DFVKLGAP  4397
+
+
+>TR:A0A0U5ASH7 A0A0U5ASH7_9NIDO Replicase polyprotein 1ab OS=Bovine torovirus
+OX=74501 GN=ORF1ab PE=4 SV=1
+Length=6704
+
+ Score = 32.0 bits (71),  Expect = 11
+ Identities = 35/128 (27%), Positives = 50/128 (39%), Gaps = 18/128 (14%)
+
+Query  40    HVTLLALDLDPCDVITVEKSLPYLQSLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQ  99
+             HV+L  L L   +VI VE  L  L+  L  + +  T     G   +H    V GL+ +H
+Sbjct  4286  HVSLTMLSLTDEEVIKVENILDELE--LPTTYVTITNPRMMG---KHYVCEVDGLQSLHD  4340
+
+Query  100   RFQQFLCSWGIRCESRDKFIAHLKINN--NPYNGPDEKIMEVDTKIVEPLMFFEFQPSKI  157
+                  L   GI C+    +  HL I    +  N  D K   +  K+ +           +
+Sbjct  4341  EVVSVLRQHGIACDQSRLWKPHLTIGEIIDGSNFSDFKEFAITCKLED-----------L  4389
+
+Query  158   DFYTKGAP  165
+             DF   GAP
+Sbjct  4390  DFVKLGAP  4397
+
+
+>TR:A0A0A7UXD3 A0A0A7UXD3_9BETC Non-structural protein NS2a OS=Betacoronavirus
+HKU24 OX=1590370 GN=NS2a PE=4 SV=1
+Length=276
+
+ Score = 30.8 bits (68),  Expect = 17
+ Identities = 39/173 (23%), Positives = 73/173 (42%), Gaps = 17/173 (10%)
+
+Query  7    THYITIGL---NSGTLKVVRDAADIL--GIGNQFNRNMHVTLLALDLDPCDVITVEKSLP  61
+            TH+I   L   N   +K  +  A IL  G+  +     H+++  LD+ P D+ +V+ ++
+Sbjct  10   THFINFPLSHFNEFVVKFNKLQATILERGVECKLQNCPHISVTMLDIKPSDINSVDIAIQ  69
+
+Query  62   YL--QSLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQRFQQFLCSWGIRCESRDKFI  119
+             +      +++ L F      G     + L V G   +H+    ++   G   +   K+I
+Sbjct  70   EVIDDFCFDDAALTFCNPHILGRC---IVLDVKGCAELHEDVVDYIREKGCVADQSRKWI  126
+
+Query  120  AHLKI----NNNPYNGPDEKIMEVDTKIVEPLMFFEFQPSKIDFYTKGAPSRD  168
+            AH  I    N  P + PD  I ++      P+   +  P+ ++    GA  +D
+Sbjct  127  AHCTIAQFTNITPKHLPD-GIKDLQFNCTIPIN--QSAPAYLELVELGADKKD  176
+
+
+>TR:A0A5K0U964 A0A5K0U964_9VIRU Uncharacterized protein OS=Yasminevirus sp.
+GU-2018 OX=2420051 GN=YASMINEVIRUS_950 PE=4 SV=1
+Length=284
+
+ Score = 30.4 bits (67),  Expect = 24
+ Identities = 19/77 (25%), Positives = 37/77 (48%), Gaps = 7/77 (9%)
+
+Query  95   KHVHQRFQQFLCSWGIRCESRDKFIA----HLKINNNP---YNGPDEKIMEVDTKIVEPL  147
+            K  H+  ++ +CS  +  +S +  +     H KI +     +NG D  I+ +D  +  P+
+Sbjct  9    KGAHKLDKELICSRILTDDSYEAIVKDTYKHFKITDKVVCFFNGRDWNIVLLDDMLAYPV  68
+
+Query  148  MFFEFQPSKIDFYTKGA  164
+            ++F+F   K D   K +
+Sbjct  69   LYFDFWSKKDDITYKNS  85
+
+
+>TR:A0A0U5BSV2 A0A0U5BSV2_9NIDO Replicase polyprotein 1a OS=Bovine torovirus
+OX=74501 GN=ORF1a PE=4 SV=1
+Length=4413
+
+ Score = 30.8 bits (68),  Expect = 25
+ Identities = 34/128 (27%), Positives = 48/128 (38%), Gaps = 18/128 (14%)
+
+Query  40    HVTLLALDLDPCDVITVEKSLPYLQSLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQ  99
+             HV+L  L L   +V+ VE  L  L+  L  + +  T     G    H    V GL  +H
+Sbjct  4283  HVSLTMLSLTDEEVVKVENILDELE--LPTTYVTITNPHMMGR---HYVCEVDGLHSLHD  4337
+
+Query  100   RFQQFLCSWGIRCESRDKFIAHLKINN--NPYNGPDEKIMEVDTKIVEPLMFFEFQPSKI  157
+                  L   GI C+    +  HL I    +  N  D K   +  K+ +           +
+Sbjct  4338  EVVSILRQHGIACDQSRLWKPHLTIGEIIDGSNFSDFKEFAITCKLED-----------L  4386
+
+Query  158   DFYTKGAP  165
+             DF   GAP
+Sbjct  4387  DFVKLGAP  4394
+
+
+>SP:P0C6F3 R1A_BEV Replicase polyprotein 1a OS=Berne virus OX=11156 GN=1a
+PE=1 SV=1
+Length=4569
+
+ Score = 30.8 bits (68),  Expect = 25
+ Identities = 25/85 (29%), Positives = 36/85 (42%), Gaps = 5/85 (6%)
+
+Query  40    HVTLLALDLDPCDVITVEKSLPYLQSLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQ  99
+             H++L  L L   D+  VE  L   + +L NS +  T     G   +H    V GL  +H
+Sbjct  4440  HISLTMLKLSDEDIEKVEDILD--EMVLPNSWVTITNPHMMG---KHYVCDVEGLDSLHD  4494
+
+Query  100   RFQQFLCSWGIRCESRDKFIAHLKI  124
+                  L   GI C+ +  +  HL I
+Sbjct  4495  EVVSVLREHGIACDQKRLWKPHLTI  4519
+
+
+>TR:A0A0U5AH45 A0A0U5AH45_9NIDO Replicase polyprotein 1ab OS=Bovine torovirus
+OX=74501 GN=ORF1ab PE=4 SV=1
+Length=6701
+
+ Score = 30.8 bits (68),  Expect = 25
+ Identities = 34/128 (27%), Positives = 48/128 (38%), Gaps = 18/128 (14%)
+
+Query  40    HVTLLALDLDPCDVITVEKSLPYLQSLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQ  99
+             HV+L  L L   +V+ VE  L  L+  L  + +  T     G    H    V GL  +H
+Sbjct  4283  HVSLTMLSLTDEEVVKVENILDELE--LPTTYVTITNPHMMGR---HYVCEVDGLHSLHD  4337
+
+Query  100   RFQQFLCSWGIRCESRDKFIAHLKINN--NPYNGPDEKIMEVDTKIVEPLMFFEFQPSKI  157
+                  L   GI C+    +  HL I    +  N  D K   +  K+ +           +
+Sbjct  4338  EVVSILRQHGIACDQSRLWKPHLTIGEIIDGSNFSDFKEFAITCKLED-----------L  4386
+
+Query  158   DFYTKGAP  165
+             DF   GAP
+Sbjct  4387  DFVKLGAP  4394
+
+
+>SP:P0C6V7 R1AB_BEV Replicase polyprotein 1ab OS=Berne virus OX=11156 GN=rep
+PE=1 SV=1
+Length=6857
+
+ Score = 30.8 bits (68),  Expect = 25
+ Identities = 25/85 (29%), Positives = 36/85 (42%), Gaps = 5/85 (6%)
+
+Query  40    HVTLLALDLDPCDVITVEKSLPYLQSLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQ  99
+             H++L  L L   D+  VE  L   + +L NS +  T     G   +H    V GL  +H
+Sbjct  4440  HISLTMLKLSDEDIEKVEDILD--EMVLPNSWVTITNPHMMG---KHYVCDVEGLDSLHD  4494
+
+Query  100   RFQQFLCSWGIRCESRDKFIAHLKI  124
+                  L   GI C+ +  +  HL I
+Sbjct  4495  EVVSVLREHGIACDQKRLWKPHLTI  4519
+
+
+>TR:A0A0A0RSJ3 A0A0A0RSJ3_9CAUD Baseplate protein OS=Bacillus phage Moonbeam
+OX=1540091 GN=CPT_Moonbeam83 PE=4 SV=1
+Length=503
+
+ Score = 30.4 bits (67),  Expect = 28
+ Identities = 25/115 (22%), Positives = 45/115 (39%), Gaps = 20/115 (17%)
+
+Query  84   LEHVALTVGGLKHVHQRFQQFLCSWGIRCESRDKFIAHLKINNNPYNGPDE------KIM  137
+            + ++ L  G +  +    Q+FL  +G   E  + +     +N +  NGPD       ++
+Sbjct  82   IAYILLKRGTIPAIKAAIQEFLGDYGDYIEIYEPYKNVFTLNKSKLNGPDHFLGEYYRVA  141
+
+Query  138  EVDTKIVEPL------MFFEFQPSKIDFYTKGAPSRDYVTRFGNVRDRITIVTVP  186
+             +D KI  P       +  EF+P+ + F     P+           D   +V VP
+Sbjct  142  VIDIKISRPFPIGIIDVINEFKPAGVTFRLTYQPN--------TYNDNAEVVKVP  188
+
+
+>TR:A0A481S0C1 A0A481S0C1_9ALPC NS2 OS=Alphacoronavirus UKRn3 OX=2520504 PE=4
+SV=1
+Length=274
+
+ Score = 30.0 bits (66),  Expect = 31
+ Identities = 37/162 (23%), Positives = 61/162 (38%), Gaps = 26/162 (16%)
+
+Query  85   EHVALTVGGLKHVHQRFQQFLCSWGIRCESRDKFIAHLKINNNPYNGPDEKIMEVDTKIV  144
+            +H+   V GL+  H   + ++   G  C     ++ HL I +      D   +   T +
+Sbjct  89   KHIVADVTGLQEWHDVVESYIKDAGYVCGQSRAWLPHLTIASLECVDGD-NFVRSKTILE  147
+
+Query  145  EPLMFFEFQ-------PSKIDFYTKGAPSRD--YVTRFGN-VRDRITI----VTVPLISC  190
+            E    FEF+       P  ++    GAP  D  Y   F   V  R ++      +  I C
+Sbjct  148  ESNFSFEFELVIRKGAPFYLEIVKIGAPKHDGYYEQEFSAWVYSRCSVEPPTCKLSAIMC  207
+
+Query  191  LYC----------DDFENEQQETDTMTRLCAIYLGYQW-YCI  221
+              C          DDF N++++     +    Y G+ W YC+
+Sbjct  208  YGCLHHVISEMEPDDFPNDERDAWYKLQYSYEYNGWFWRYCL  249
+
+
+>TR:U5IJ73 U5IJ73_9NIDO Replicase polyprotein 1a OS=Porcine torovirus OX=237020
+GN=ORF1a PE=4 SV=1
+Length=4417
+
+ Score = 30.4 bits (67),  Expect = 33
+ Identities = 26/85 (31%), Positives = 35/85 (41%), Gaps = 5/85 (6%)
+
+Query  40    HVTLLALDLDPCDVITVEKSLPYLQSLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQ  99
+             HV+L  L L   +VI VE  L  L+  L  + +  T     G    H    V GL+ +H
+Sbjct  4287  HVSLTMLSLTDEEVIKVENILDELE--LPTTYITITNPHMMGR---HYVCEVEGLQSLHD  4341
+
+Query  100   RFQQFLCSWGIRCESRDKFIAHLKI  124
+                  L   GI C+    +  HL I
+Sbjct  4342  EVVSVLRQHGIACDQSRLWKPHLTI  4366
+
+
+>TR:U5IJ65 U5IJ65_9NIDO Replicase polyprotein 1ab OS=Porcine torovirus OX=237020
+GN=pol1ab PE=4 SV=1
+Length=6705
+
+ Score = 30.4 bits (67),  Expect = 34
+ Identities = 26/85 (31%), Positives = 35/85 (41%), Gaps = 5/85 (6%)
+
+Query  40    HVTLLALDLDPCDVITVEKSLPYLQSLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQ  99
+             HV+L  L L   +VI VE  L  L+  L  + +  T     G    H    V GL+ +H
+Sbjct  4287  HVSLTMLSLTDEEVIKVENILDELE--LPTTYITITNPHMMGR---HYVCEVEGLQSLHD  4341
+
+Query  100   RFQQFLCSWGIRCESRDKFIAHLKI  124
+                  L   GI C+    +  HL I
+Sbjct  4342  EVVSVLRQHGIACDQSRLWKPHLTI  4366
+
+
+>TR:S4UAC1 S4UAC1_9CAUD Uncharacterized protein OS=Listeria phage LP-037
+OX=1173747 GN=LP037_063 PE=4 SV=1
+Length=76
+
+ Score = 28.1 bits (61),  Expect = 35
+ Identities = 15/47 (32%), Positives = 24/47 (51%), Gaps = 5/47 (11%)
+
+Query  174  GNVRDRITIVTVPLISCLYCDDFENEQQETDTMTRLCAIYLGYQWYC  220
+            GN++  I  + V  +  LY D++ NE     + T +  I +GY  YC
+Sbjct  2    GNLKPAIPDMYVSAVKDLYMDNYFNE-----SSTAITKIIIGYSEYC  43
+
+
+>TR:A0A059T6A7 A0A059T6A7_9CAUD Uncharacterized protein OS=Listeria phage LP-114
+OX=1458857 GN=LP114_074 PE=4 SV=1
+Length=76
+
+ Score = 28.1 bits (61),  Expect = 35
+ Identities = 15/47 (32%), Positives = 24/47 (51%), Gaps = 5/47 (11%)
+
+Query  174  GNVRDRITIVTVPLISCLYCDDFENEQQETDTMTRLCAIYLGYQWYC  220
+            GN++  I  + V  +  LY D++ NE     + T +  I +GY  YC
+Sbjct  2    GNLKPAIPDMYVSAVKDLYMDNYFNE-----SSTAITKIIIGYSEYC  43
+
+
+>TR:A0A481W6C4 A0A481W6C4_9CAUD DNA (cytosine-5-)-methyltransferase OS=Pseudomonas
+phage Lana OX=2530172 PE=4 SV=1
+Length=1047
+
+ Score = 30.0 bits (66),  Expect = 41
+ Identities = 20/101 (20%), Positives = 45/101 (45%), Gaps = 6/101 (6%)
+
+Query  65   SLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQRFQQFLCSW-----GIRC-ESRDKF  118
+            +L+ +S +   G C+ G +L+    T+G   + +   Q FL  +      + C E  D
+Sbjct  898  ALVASSLVKLKGTCQHGQSLDRPLDTIGAQGNHYAAVQAFLIKFYGTGGAVSCDEPLDTI  957
+
+Query  119  IAHLKINNNPYNGPDEKIMEVDTKIVEPLMFFEFQPSKIDF  159
+             +  +     + G + +I+++  +++EP   +  Q    D+
+Sbjct  958  TSKARFGLVTFKGQEYQIVDIGMRMLEPHELYRCQGFPADY  998
+
+
+>TR:A0AAE9TJ80 A0AAE9TJ80_9CAUD Uncharacterized protein OS=Septuagintavirus
+sv54 OX=3432369 GN=A54_262 PE=4 SV=1
+Length=60
+
+ Score = 27.3 bits (59),  Expect = 48
+ Identities = 14/40 (35%), Positives = 21/40 (53%), Gaps = 0/40 (0%)
+
+Query  135  KIMEVDTKIVEPLMFFEFQPSKIDFYTKGAPSRDYVTRFG  174
+            KI+E  TK++E L ++  Q   I F TK + S   +   G
+Sbjct  4    KILESKTKLLEQLKYYGVQKDSILFVTKESASGTIIANKG  43
+
+
+>TR:A0AAE9VYR2 A0AAE9VYR2_9CAUD Uncharacterized protein OS=Escherichia phage
+A73 OX=3003819 GN=A73_107 PE=4 SV=1
+Length=60
+
+ Score = 27.3 bits (59),  Expect = 48
+ Identities = 14/40 (35%), Positives = 21/40 (53%), Gaps = 0/40 (0%)
+
+Query  135  KIMEVDTKIVEPLMFFEFQPSKIDFYTKGAPSRDYVTRFG  174
+            KI+E  TK++E L ++  Q   I F TK + S   +   G
+Sbjct  4    KILESKTKLLEQLKYYGVQKDSILFVTKESASGTIIANKG  43
+
+
+>TR:A0A0Y0AA87 A0A0Y0AA87_9CAUD Baseplate protein OS=Bacillus phage Eldridge
+OX=1776293 GN=Eldridge_084 PE=4 SV=1
+Length=545
+
+ Score = 29.6 bits (65),  Expect = 50
+ Identities = 25/98 (26%), Positives = 42/98 (43%), Gaps = 13/98 (13%)
+
+Query  84   LEHVALTVGGLKHVHQRFQQFLCSWGIRCESRDKFIAHLKINNNPYNGPDEKIME-----  138
+            + +V L  G +  + +  Q FL  +G   E  + +     +N +  NGPD  + E
+Sbjct  82   IAYVLLKRGTIPAIKEAIQAFLGDYGDYIEIYEPYKNVFTLNKSKLNGPDHFLGEYYTVA  141
+
+Query  139  -VDTKIVEPL------MFFEFQPSKIDFYTKGAP-SRD  168
+             +D +I  P       +  EF+P+ + F     P SRD
+Sbjct  142  VIDIRISRPFPAGIIDIINEFKPAGVTFRLTYRPNSRD  179
+
+
+>TR:A0A7M1S207 A0A7M1S207_9CAUD Uncharacterized protein OS=uncultured phage
+cr116_1 OX=2772073 PE=4 SV=1
+Length=233
+
+ Score = 29.3 bits (64),  Expect = 51
+ Identities = 15/45 (33%), Positives = 26/45 (58%), Gaps = 3/45 (7%)
+
+Query  124  INNNPYNGP-DEKIMEVDT--KIVEPLMFFEFQPSKIDFYTKGAP  165
+            I NNP+ GP D++++ +DT   IVE +  +  +   I + +K  P
+Sbjct  140  IKNNPFRGPSDKRVLRIDTGSSIVELISKYNIESYFIKYLSKPKP  184
+
+
+>TR:A0A1X9I9L9 A0A1X9I9L9_9CAUD PcfJ domain-containing protein OS=Staphylococcus
+phage vB_SscM-1 OX=1868844 GN=vB_SscM-1_058 PE=4 SV=1
+Length=700
+
+ Score = 29.6 bits (65),  Expect = 52
+ Identities = 20/67 (30%), Positives = 40/67 (60%), Gaps = 6/67 (9%)
+
+Query  6    VTHYITIGLNSGTLKVVRDAADILGIGNQFNRNMHVTLLALDLDPCDVITVEKSLPYLQS  65
+            +T+Y   GL++     + D A ++G G +  R++++T  +L L+  D++T EK    +QS
+Sbjct  518  ITYY---GLSNIYKDYINDLASLVGAGYRTERSVNLTPFSLKLEH-DIVTDEKQA--IQS  571
+
+Query  66   LLENSKL  72
+             L++ +L
+Sbjct  572  ELDDKEL  578
+
+
+>TR:A0A191URA9 A0A191URA9_9BETC Non-structural protein 2a OS=Betacoronavirus
+1 OX=694003 GN=32kDa PE=3 SV=1
+Length=278
+
+ Score = 29.3 bits (64),  Expect = 55
+ Identities = 23/99 (23%), Positives = 46/99 (46%), Gaps = 8/99 (8%)
+
+Query  30   GIGNQFNRNMHVTLLALDLDPCDVITVEKSLPYLQSLLENSKLWFTGC-CRFGNNL---E  85
+            G+  +     H++L  LD+ P D ++V+ +   +Q ++++   W  G   +FGN
+Sbjct  38   GVDCKIQTAPHISLAMLDIQPEDYMSVDVA---IQEVIDDMH-WGEGFQIKFGNPHILGR  93
+
+Query  86   HVALTVGGLKHVHQRFQQFLCSWGIRCESRDKFIAHLKI  124
+             + L V G++ +H     ++   G   +   K+I H  I
+Sbjct  94   CIVLDVKGVEELHDDLVNYIRDKGCVADQSRKWIGHCTI  132
+
+
+>TR:L7RC61 L7RC61_9VIRU Uncharacterized protein OS=Acanthamoeba polyphaga
+moumouvirus OX=1269028 GN=Moumou_00317 PE=4 SV=1
+Length=388
+
+ Score = 29.3 bits (64),  Expect = 62
+ Identities = 25/86 (29%), Positives = 41/86 (48%), Gaps = 6/86 (7%)
+
+Query  117  KFIAHLK-INNNPYNGPDEKIMEVDTKIVEPLMFFEFQP---SKIDFYTKGAPSRDYVTR  172
+            ++I HLK I +N  N   ++I+ + +K    +MFFE +      ID+Y        YV
+Sbjct  125  RYINHLKNILDNIQNINHQEILLLSSKT--SIMFFEIEKLIDEIIDYYDVEIDCEYYVII  182
+
+Query  173  FGNVRDRITIVTVPLISCLYCDDFEN  198
+               + + IT V +  I  + C+D  N
+Sbjct  183  SDKIENPITPVAIKNIDYINCNDAIN  208
+
+
+>TR:A0A4P8D7V5 A0A4P8D7V5_9VIRU Envelopment polyprotein OS=Icoaraci virus OX=426790
+PE=3 SV=1
+Length=1354
+
+ Score = 29.3 bits (64),  Expect = 74
+ Identities = 19/63 (30%), Positives = 30/63 (48%), Gaps = 3/63 (5%)
+
+Query  178  DRITIVTVPLISCLYCDDFENEQQETDTMTR-LCAIYLGYQWYCIKYTDRNLGIISTKLK  236
+            +RI  +T+P+   +Y D  E +  E D     LC  ++G        TD   G+  ++LK
+Sbjct  488  ERIPFITMPVAGKIYLDTLEMKNTEEDNRGNFLCYSHIGQHQTSGSITDTESGV--SQLK  545
+
+Query  237  IVN  239
+             VN
+Sbjct  546  KVN  548
+
+
+>TR:Q5L4G0 Q5L4G0_9VIRU RNA dependent RNA polymerase OS=Sweet potato chlorotic
+fleck virus OX=263004 PE=3 SV=1
+Length=2090
+
+ Score = 29.3 bits (64),  Expect = 76
+ Identities = 13/33 (39%), Positives = 20/33 (61%), Gaps = 0/33 (0%)
+
+Query  69    NSKLWFTGCCRFGNNLEHVALTVGGLKHVHQRF  101
+             N K W T   RF +NL  + LT  G+++V Q++
+Sbjct  1526  NEKRWVTALSRFSHNLAFLNLTGYGIENVCQQY  1558
+
+
+>TR:M4HP95 M4HP95_9CAUD Uncharacterized protein OS=Bacillus phage vB_BceM_Bc431v3
+OX=1195072 GN=orf082 PE=4 SV=1
+Length=362
+
+ Score = 28.9 bits (63),  Expect = 81
+ Identities = 20/88 (23%), Positives = 35/88 (40%), Gaps = 8/88 (9%)
+
+Query  36   NRNMHVTLLALDLD-PCD-------VITVEKSLPYLQSLLENSKLWFTGCCRFGNNLEHV  87
+            NR + + L   DLD  CD       +I   K L     L +N   W  GC    + L++
+Sbjct  238  NRTLALLLAKYDLDIECDWEDLLQAIIEENKYLYLAHRLEQNRGDWNDGCSYAESGLDNF  297
+
+Query  88   ALTVGGLKHVHQRFQQFLCSWGIRCESR  115
+             +     + +H+    ++ +W    + R
+Sbjct  298  TIETDEDRKIHEDIYYYISTWDQHMDGR  325
+
+
+>TR:Q9YLY0 Q9YLY0_9VIRU Capsid protein (Fragment) OS=Torque teno virus OX=68887
+PE=3 SV=1
+Length=74
+
+ Score = 26.9 bits (58),  Expect = 87
+ Identities = 18/53 (34%), Positives = 23/53 (43%), Gaps = 22/53 (42%)
+
+Query  171  TRFGNVRDRITIVTVPLISCLYCDDFENEQQETDTMTRLCAIYLGYQWYCIKY  223
+            T+F +V  R+TI  VPL + L                      LGY+ YCIKY
+Sbjct  6    TQFRDVPGRLTIQDVPLYAAL----------------------LGYEDYCIKY  36
+
+
+>TR:Q9WT82 Q9WT82_9VIRU Capsid protein (Fragment) OS=Torque teno virus OX=68887
+GN=ORF1 PE=3 SV=1
+Length=74
+
+ Score = 26.9 bits (58),  Expect = 87
+ Identities = 18/53 (34%), Positives = 23/53 (43%), Gaps = 22/53 (42%)
+
+Query  171  TRFGNVRDRITIVTVPLISCLYCDDFENEQQETDTMTRLCAIYLGYQWYCIKY  223
+            T+F +V  R+TI  VPL + L                      LGY+ YCIKY
+Sbjct  6    TQFRDVPGRLTISDVPLYAAL----------------------LGYEDYCIKY  36
+
+
+
+Lambda      K        H
+   0.324    0.141    0.438
+
+Gapped
+Lambda      K        H
+   0.267   0.0410    0.140
+
+Effective search space used: 26242255116
+
+
+  Database: uniprotkb_viruses
+    Posted date:  Nov 2, 2026  1:47 PM
+  Number of letters in database: 328,725,390
+  Number of sequences in database:  1,110,431
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40

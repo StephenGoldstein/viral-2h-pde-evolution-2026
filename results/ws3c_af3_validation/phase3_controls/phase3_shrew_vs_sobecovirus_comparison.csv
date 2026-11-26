@@ -1,0 +1,9 @@
+construct,taxon_subgenus,engine_ligand,len_aa,motifs,mean_ptm,mean_iptm,prot_plddt,frac_ge70_pct,RMSD_5JJ2_A,TMq_5JJ2,TMt_5JJ2,TMt_4YE2
+ShrewOrf4_KY370053 (AF2 v2.1.2 FL),Soracovirus (AlphaCoV),AF2 apo,249,HVTL / HLKI (broken),,,65.38,50.2,4.05,0.4923,0.5636,
+ShrewOrf4_KY370053 (AF2 res 1-125),Soracovirus (AlphaCoV),AF2 apo core,125,HVTL / HLKI (broken),,,82.27,86.4,3.24,0.6992,0.4562,0.6584
+ShrewOrf4_KY370053_FL_AMP (AF3),Soracovirus (AlphaCoV),AF3 + AMP,249,HVTL / HLKI (broken),0.202,0.22,32.49,0.0,5.69,0.249,0.281,0.2931
+ShrewOrf4_KY370053_FL_apo,Soracovirus (AlphaCoV),AF3 apo,249,HVTL / HLKI (broken),0.206,,32.926,0.0,6.14,0.231,0.259,0.282
+ShrewOrf4_KY370053_core160_apo,Soracovirus (AlphaCoV),AF3 apo core160,160,HVTL / HLKI (broken),0.206,,34.794,0.0,5.52,0.272,0.22,0.252
+PX207553_Sobecovirus_ORF3a_FL_apo,Sobecovirus (BetaCoV),AF3 apo,250,HLTF / HITL (intact),0.636,,70.666,60.64,2.79,0.809,0.608,0.771
+PX207553_Sobecovirus_ORF3a_FL_AMP,Sobecovirus (BetaCoV),AF3 + AMP,250,HLTF / HITL (intact),0.664,0.842,70.456,60.0,2.76,0.809,0.601,0.757
+PX207553_Sobecovirus_ORF3a_core79_232_AMP,Sobecovirus (BetaCoV),AF3 + AMP core,154,HLTF / HITL (intact),0.832,0.798,89.2,93.28,2.56,0.814,0.583,0.755

@@ -1,0 +1,59 @@
+{
+  "pdb_4ye2_provenance": {
+    "pdb_id": "4YE2",
+    "citation": "Ogden KM, Hu L, Jha BK, Sankaran B, Weiss SR, Silverman RH, Patton JT, Prasad BV (2015), J. Virol. 89:6633-6645",
+    "pmid": 25878106,
+    "doi": "10.1128/JVI.00701-15",
+    "resolution_A": 3.098,
+    "uniprot": "B3F2X4 (RVA VP3 CTD residues 694-835, wild-type H718-L719-T720 / H797-I798-T799)",
+    "chainA_ligand": "A2P:A901 (adenosine-2',5'-diphosphate, C10H15N5O10P2, 27 heavy atoms; 2-5A cleavage product/analog)",
+    "chainB_ligand": "SO4:B901 (surface sulfate 16.2-18.8 A from active site -> internal apo control in same crystal)"
+  },
+  "apo_to_holo_pincer_closure_in_4ye2": {
+    "chainB_apo_pincer_A": 7.373,
+    "chainA_A2P_pincer_A": 6.277,
+    "delta_pincer_A": -1.096,
+    "chainA_tetrad_to_5P_O_A": {
+      "H718_NE2": 3.309,
+      "T720_OG1": 2.973,
+      "H797_NE2": 2.643,
+      "T799_OG1": 2.999
+    }
+  },
+  "cross_crystal_ligand_congruence_vs_4ye2": {
+    "2VFK_AMP_vs_4YE2_A2P_global": {
+      "symRMSD_A": 1.361,
+      "P_to_5P_A": 1.168,
+      "rib_A": 1.271,
+      "ade_A": 1.206
+    },
+    "2VFK_AMP_vs_4YE2_A2P_loc15": {
+      "symRMSD_A": 1.282,
+      "P_to_5P_A": 0.657,
+      "rib_A": 1.056,
+      "ade_A": 1.263
+    },
+    "5JJ2_MLI301_to_4YE2_5P_global_A": 1.259,
+    "5JJ2_MLI301_to_4YE2_5P_loc15_A": 0.986,
+    "AncEmbeco_viralOnly_AMP_vs_4YE2_A2P_global": {
+      "symRMSD_A": 2.285,
+      "P_to_5P_A": 0.7,
+      "rib_A": 1.047,
+      "ade_A": 1.699
+    }
+  },
+  "mut4_catalytic_models_vs_4ye2": {
+    "model_2": {
+      "pincer_A": 5.233,
+      "T90_to_AMP_OP_A": 2.255,
+      "P_to_4YE2_5P_global_A": 1.608,
+      "P_to_4YE2_5P_loc15_A": 1.562
+    },
+    "model_4": {
+      "pincer_A": 4.859,
+      "T90_to_AMP_OP_A": 2.382,
+      "P_to_4YE2_5P_global_A": 1.424,
+      "P_to_4YE2_5P_loc15_A": 1.29
+    }
+  }
+}

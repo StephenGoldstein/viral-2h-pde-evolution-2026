@@ -1,0 +1,76 @@
+{
+  "msta_total_cols": 237,
+  "clade_projection_stats": {
+    "Embeco": {
+      "n_taxa": 55,
+      "struct_rep": "4Z5V",
+      "struct_len": 161,
+      "mean_projected_residues": 157.96,
+      "min_projected_residues": 154,
+      "max_projected_residues": 161
+    },
+    "RVA": {
+      "n_taxa": 35,
+      "struct_rep": "4RPT",
+      "struct_len": 144,
+      "mean_projected_residues": 141.77,
+      "min_projected_residues": 134,
+      "max_projected_residues": 142
+    },
+    "Merbeco": {
+      "n_taxa": 27,
+      "struct_rep": "AncMERS_Core",
+      "struct_len": 207,
+      "mean_projected_residues": 200.04,
+      "min_projected_residues": 195,
+      "max_projected_residues": 207
+    },
+    "ToV": {
+      "n_taxa": 18,
+      "struct_rep": "AncToV",
+      "struct_len": 141,
+      "mean_projected_residues": 140.89,
+      "min_projected_residues": 140,
+      "max_projected_residues": 141
+    },
+    "RVBG": {
+      "n_taxa": 28,
+      "struct_rep": "AncRVB",
+      "struct_len": 115,
+      "mean_projected_residues": 114.93,
+      "min_projected_residues": 114,
+      "max_projected_residues": 115
+    },
+    "AlphaCoV": {
+      "n_taxa": 10,
+      "struct_rep": "AncAlphaCoV_Core",
+      "struct_len": 182,
+      "mean_projected_residues": 181.9,
+      "min_projected_residues": 181,
+      "max_projected_residues": 182
+    }
+  },
+  "alignments": {
+    "3D_core_ge2clades": {
+      "fasta_path": "/Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f2c_3d_anchored_core/alignments/ViralPDEs_3D_core_ge2clades.fasta",
+      "n_taxa": 173,
+      "n_cols": 187,
+      "pct_gap": 21.12,
+      "total_X": 3
+    },
+    "3D_core_ge4clades": {
+      "fasta_path": "/Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f2c_3d_anchored_core/alignments/ViralPDEs_3D_core_ge4clades.fasta",
+      "n_taxa": 173,
+      "n_cols": 150,
+      "pct_gap": 10.02,
+      "total_X": 2
+    },
+    "3D_core_strict6of6": {
+      "fasta_path": "/Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f2c_3d_anchored_core/alignments/ViralPDEs_3D_core_strict6of6.fasta",
+      "n_taxa": 173,
+      "n_cols": 87,
+      "pct_gap": 0.01,
+      "total_X": 2
+    }
+  }
+}

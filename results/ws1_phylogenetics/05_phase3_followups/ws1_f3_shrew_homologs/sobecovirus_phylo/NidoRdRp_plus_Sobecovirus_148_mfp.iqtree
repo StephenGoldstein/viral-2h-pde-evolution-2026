@@ -1,0 +1,702 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/sobecovirus_phylo/NidoRdRp_plus_Sobecovirus_148_mafft_addfrag.fasta
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 2024
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 148 sequences with 1171 amino-acid sites
+Number of constant sites: 231 (= 19.7267% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 231 (= 19.7267% of all sites)
+Number of parsimony informative sites: 847
+Number of distinct site patterns: 1034
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.INSECT+R4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 4 categories
+Site proportion and rates:  (0.4256,0.1566) (0.2743,0.7436) (0.2175,1.7523) (0.0826,4.2142)
+
+ Category  Relative_rate  Proportion
+  1         0.1566         0.4256
+  2         0.7436         0.2743
+  3         1.7523         0.2175
+  4         4.2142         0.0826
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -36307.3735 (s.e. 1014.7399)
+Unconstrained log-likelihood (without tree): -8012.7172
+Number of free parameters (#branches + #model parameters): 297
+Akaike information criterion (AIC) score: 73208.7469
+Corrected Akaike information criterion (AICc) score: 73411.5098
+Bayesian information criterion (BIC) score: 74713.2341
+
+Total tree length (sum of branch lengths): 14.7303
+Sum of internal branch lengths: 11.4005 (77.3946% of tree length)
+
+WARNING: 19 near-zero internal branches (<0.0009) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'AY567487_-_replicase_polyprotein_1ab_translation' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--AY567487_-_replicase_polyprotein_1ab_translation
+|
++--KY073746_-_ORF1ab_protein_translation
+|
+|        +--MN611517_-_orf1ab_polyprotein_translation
+|     +--| (67.3/52)
+|     |  +--AF304460_-_replicase_polyprotein_1ab_translation
+|  +--| (100/100)
+|  |  +--JQ410000_-_replicase_polyprotein_1ab_translation
++--| (98.2/97)
+   |           +--MF094685_-_orf1ab_polyprotein_translation
+   |        +**| (0/80)
+   |        |  |  +**MF094688_-_orf1ab_polyprotein_translation
+   |        |  +**| (0/99)
+   |        |     +**NC_009988_-_orf1ab_polyprotein_translation
+   |     +--| (100/100)
+   |     |  +--KJ473808_-_ORF1ab_polyprotein_translation
+   |  +--| (99.2/96)
+   |  |  |        +--MN535737_-_polyprotein_translation
+   |  |  |     +--| (100/100)
+   |  |  |     |  |  +--JQ404409_-_1ab_translation
+   |  |  |     |  +--| (100/100)
+   |  |  |     |     +--KY566211_-_polyprotein_orf1ab_translation
+   |  |  |  +--| (31.5/64)
+   |  |  |  |  |           +**KF793826_-_replicase_polyprotein_translation
+   |  |  |  |  |        +--| (100/100)
+   |  |  |  |  |        |  +--NC_010646_-_ORF_1ab_polyprotein_translation
+   |  |  |  |  |     +--| (100/100)
+   |  |  |  |  |     |  |  +--NC_046965_-_ORF1ab_polyprotein_translation
+   |  |  |  |  |     |  +--| (100/100)
+   |  |  |  |  |     |     |  +--NC_048214_-_ORF1ab_polyprotein_translation
+   |  |  |  |  |     |     +--| (78.9/89)
+   |  |  |  |  |     |        +--NC_001451_-_ORF1ab_polyprotein_translation
+   |  |  |  |  |  +--| (98.8/98)
+   |  |  |  |  |  |  |         +--NC_011547_-_orf1ab_polyprotein_translation
+   |  |  |  |  |  |  |      +--| (95.8/94)
+   |  |  |  |  |  |  |      |  +--MK625640_-_ORF1ab_translation
+   |  |  |  |  |  |  |   +--| (100/100)
+   |  |  |  |  |  |  |   |  +--NC_016996_-_ORF1ab_polyprotein_translation
+   |  |  |  |  |  |  +---| (100/100)
+   |  |  |  |  |  |      +--NC_016994_-_replicase_polyprotein_translation
+   |  |  |  |  +--| (100/98)
+   |  |  |  |     |                       +--AY700211_-_replicative_polyprotein_1ab_CDS
+   |  |  |  |     |                    +--| (99.3/100)
+   |  |  |  |     |                    |  +--NC_012936_-_ORF1ab_CDS
+   |  |  |  |     |                 +--| (99.3/100)
+   |  |  |  |     |                 |  +--MW773844_-_ORF1ab_CDS
+   |  |  |  |     |              +--| (88.5/90)
+   |  |  |  |     |              |  |     +--KY370049_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |  |  +--| (63.1/73)
+   |  |  |  |     |              |  |  |  +--MT085170_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |  +--| (94.8/89)
+   |  |  |  |     |              |     |        +--MT085168_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |     |     +--| (97/97)
+   |  |  |  |     |              |     |     |  +--MT085172_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |     |  +--| (60.8/61)
+   |  |  |  |     |              |     |  |  +--MH687968_-_replicase_polyprotein_CDS
+   |  |  |  |     |              |     +--| (74.4/53)
+   |  |  |  |     |              |        |           +**KF294372_-_orf1ab_polyprotein_CDS
+   |  |  |  |     |              |        |        +--| (98.2/100)
+   |  |  |  |     |              |        |        |  +--MZ328295_-_ORF1ab_CDS
+   |  |  |  |     |              |        |     +--| (73.8/61)
+   |  |  |  |     |              |        |     |  +--KY370048_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |        |  +--| (95.3/86)
+   |  |  |  |     |              |        |  |  |     +--MW855473_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |        |  |  |  +--| (77.9/54)
+   |  |  |  |     |              |        |  |  |  |  |  +--OM480511_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |        |  |  |  |  +--| (25.3/32)
+   |  |  |  |     |              |        |  |  |  |     |     +--KF294371_-_orf1ab_polyprotein_CDS
+   |  |  |  |     |              |        |  |  |  |     |  +--| (99.4/100)
+   |  |  |  |     |              |        |  |  |  |     |  |  +**KF294370_-_orf1ab_polyprotein_CDS
+   |  |  |  |     |              |        |  |  |  |     +--| (75.7/64)
+   |  |  |  |     |              |        |  |  |  |        +--MT820632_-_orf1ab_CDS
+   |  |  |  |     |              |        |  |  +--| (74.3/56)
+   |  |  |  |     |              |        |  |     +--KY370051_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |        +--| (98.9/94)
+   |  |  |  |     |              |           +--KY370043_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |           +--| (98/98)
+   |  |  |  |     |           |  +--MZ293743_-_orf1ab_polyprotein_CDS
+   |  |  |  |     |        +--| (86.4/75)
+   |  |  |  |     |        |  |     +--MH687970_-_replicase_polyprotein_CDS
+   |  |  |  |     |        |  |  +--| (100/100)
+   |  |  |  |     |        |  |  |  |              +--KY370047_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |  |  |  |           +--| (85.9/65)
+   |  |  |  |     |        |  |  |  |           |  +**MW802581_-_ORF1ab_CDS
+   |  |  |  |     |        |  |  |  |        +**| (0/16)
+   |  |  |  |     |        |  |  |  |        |  +--NC_026011_-_ORF1ab_CDS
+   |  |  |  |     |        |  |  |  |     +**| (0/7)
+   |  |  |  |     |        |  |  |  |     |  |  +--MT820629_-_orf1ab_CDS
+   |  |  |  |     |        |  |  |  |     |  +**| (0/31)
+   |  |  |  |     |        |  |  |  |     |     |  +--MT820628_-_orf1ab_CDS
+   |  |  |  |     |        |  |  |  |     |     +--| (85.6/86)
+   |  |  |  |     |        |  |  |  |     |        +--MT820630_-_orf1ab_CDS
+   |  |  |  |     |        |  |  |  |  +--| (80.5/76)
+   |  |  |  |     |        |  |  |  |  |  +--KF294357_-_orf1ab_polyprotein_CDS
+   |  |  |  |     |        |  |  |  +--| (99.2/100)
+   |  |  |  |     |        |  |  |     +--MH687976_-_replicase_polyprotein_CDS
+   |  |  |  |     |        |  +--| (65.8/71)
+   |  |  |  |     |        |     |     +--KY370052_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  +--| (62.3/62)
+   |  |  |  |     |        |     |  |  |                          +--KU558922_-_orf1ab_CDS
+   |  |  |  |     |        |     |  |  |                       +**| (0/45)
+   |  |  |  |     |        |     |  |  |                       |  +--MN514967_-_polyprotein_ORF1ab_CDS
+   |  |  |  |     |        |     |  |  |                    +**| (0/34)
+   |  |  |  |     |        |     |  |  |                    |  |     +**EF424623_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |                    |  |  +--| (85/95)
+   |  |  |  |     |        |     |  |  |                    |  |  |  +**EF424621_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |                    |  +--| (85.5/75)
+   |  |  |  |     |        |     |  |  |                    |     |  +**FJ425189_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |                    |     +**| (0/89)
+   |  |  |  |     |        |     |  |  |                    |        +**FJ425184_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |                 +**| (0/46)
+   |  |  |  |     |        |     |  |  |                 |  +**AB354579_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |              +--| (76.4/78)
+   |  |  |  |     |        |     |  |  |              |  +--JX860640_-_orf1ab_CDS
+   |  |  |  |     |        |     |  |  |           +--| (73.3/87)
+   |  |  |  |     |        |     |  |  |           |  |     +**KY994645_-_1ab_CDS
+   |  |  |  |     |        |     |  |  |           |  |  +--| (89.1/100)
+   |  |  |  |     |        |     |  |  |           |  |  |  +**MF083115_-_1ab_CDS
+   |  |  |  |     |        |     |  |  |           |  +--| (97.7/100)
+   |  |  |  |     |        |     |  |  |           |     +--DQ011855_-_replicase_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |        +--| (96.8/99)
+   |  |  |  |     |        |     |  |  |        |  +--AY391777_-_replicase_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |     +--| (91.9/92)
+   |  |  |  |     |        |     |  |  |     |  |     +**EF446615_-_ORF1ab_CDS
+   |  |  |  |     |        |     |  |  |     |  |  +**| (0/98)
+   |  |  |  |     |        |     |  |  |     |  |  |  +**LC061274_-_ORF1ab_CDS
+   |  |  |  |     |        |     |  |  |     |  +--| (73.5/90)
+   |  |  |  |     |        |     |  |  |     |     +--LC061272_-_ORF1ab_CDS
+   |  |  |  |     |        |     |  |  |  +--| (73.7/71)
+   |  |  |  |     |        |     |  |  |  |  |     +**MZ562881_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |  |  |  +--| (84.7/76)
+   |  |  |  |     |        |     |  |  |  |  |  |  +--ON453891_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |  |  +**| (0/62)
+   |  |  |  |     |        |     |  |  |  |     +**ON453890_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  +--| (99.9/100)
+   |  |  |  |     |        |     |  |     |  +**OM937885_-_ORF1ab_CDS
+   |  |  |  |     |        |     |  |     +--| (92.5/100)
+   |  |  |  |     |        |     |  |        +**OL770366_-_ORF1ab_CDS
+   |  |  |  |     |        |     +--| (86.4/82)
+   |  |  |  |     |        |        +--KY370044_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |     +--| (20.1/67)
+   |  |  |  |     |     |  +--NC_046954_-_ORF1ab_CDS
+   |  |  |  |     |  +--| (100/100)
+   |  |  |  |     |  |  +--OM373090_-_replicative_polyprotein_1ab_CDS
+   |  |  |  |     +--| (100/91)
+   |  |  |  |        |                 +--ON378807_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |              +--| (76/70)
+   |  |  |  |        |              |  |  +**MG596803_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |              |  +--| (99.3/100)
+   |  |  |  |        |              |     +--MG596802_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           +--| (100/100)
+   |  |  |  |        |           |  |  +--ON325306_MOW-BatCoV_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |  +--| (88.2/64)
+   |  |  |  |        |           |     |              +--LC469308_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |     |           +**| (0/71)
+   |  |  |  |        |           |     |           |  |  +**KJ473821_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |     |           |  +**| (0/86)
+   |  |  |  |        |           |     |           |     +**LC706863_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |     |        +--| (99.8/100)
+   |  |  |  |        |           |     |        |  +--LC706864_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |     |     +--| (83.7/77)
+   |  |  |  |        |           |     |     |  |     +--MG021452_-_ORF1ab_translation
+   |  |  |  |        |           |     |     |  |  +--| (73.5/71)
+   |  |  |  |        |           |     |     |  |  |  +--MG021451_-_ORF1ab_translation
+   |  |  |  |        |           |     |     |  +--| (96.8/98)
+   |  |  |  |        |           |     |     |     +--LC706865_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |     |  +--| (98.3/98)
+   |  |  |  |        |           |     |  |  |     +--KX442564_-_replicase_polyprotein_1ab_translation
+   |  |  |  |        |           |     |  |  |  +--| (51.6/74)
+   |  |  |  |        |           |     |  |  |  |  +--MG987420_-_ORF1ab_translation
+   |  |  |  |        |           |     |  |  +--| (97/100)
+   |  |  |  |        |           |     |  |     +**MG987421_-_ORF1ab_translation
+   |  |  |  |        |           |     +--| (20.2/34)
+   |  |  |  |        |           |        |     +--NC_034440_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |        |  +--| (82.4/83)
+   |  |  |  |        |           |        |  |  |  +**MF593268_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |        |  |  +--| (84.9/100)
+   |  |  |  |        |           |        |  |     +**KC869678_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |        +--| (100/100)
+   |  |  |  |        |           |           |  +**JX869059_-_ORF1ab_translation
+   |  |  |  |        |           |           +--| (97.3/100)
+   |  |  |  |        |           |              +**KJ477102_-_ORF1ab_translation
+   |  |  |  |        |        +--| (92.1/74)
+   |  |  |  |        |        |  |     +**MH002342_-_ORF1ab_translation
+   |  |  |  |        |        |  |  +--| (47.8/71)
+   |  |  |  |        |        |  |  |  |                                                   +--Berne_ToV
+   |  |  |  |        |        |  |  |  |                                                +--| (68.8/80)
+   |  |  |  |        |        |  |  |  |                                                |  |     +--PToV_Tasmania
+   |  |  |  |        |        |  |  |  |                                                |  |  +--| (90.2/93)
+   |  |  |  |        |        |  |  |  |                                                |  |  |  +--BreV
+   |  |  |  |        |        |  |  |  |                                                |  +--| (98.1/97)
+   |  |  |  |        |        |  |  |  |                                                |     +--Goat_ToV
+   |  |  |  |        |        |  |  |  +------------------------------------------------| (100/100)
+   |  |  |  |        |        |  |  |                                                   |        +--PToV_NPL2014
+   |  |  |  |        |        |  |  |                                                   |     +--| (26.1/42)
+   |  |  |  |        |        |  |  |                                                   |     |  |  +--PToV_SH1
+   |  |  |  |        |        |  |  |                                                   |     |  +--| (98.8/87)
+   |  |  |  |        |        |  |  |                                                   |     |     |        +--PToV_HB1
+   |  |  |  |        |        |  |  |                                                   |     |     |     +--| (86.4/87)
+   |  |  |  |        |        |  |  |                                                   |     |     |     |  +--Hubei_ToV
+   |  |  |  |        |        |  |  |                                                   |     |     |  +--| (72.6/87)
+   |  |  |  |        |        |  |  |                                                   |     |     |  |  +--PToV_ZJU39
+   |  |  |  |        |        |  |  |                                                   |     |     +--| (100/99)
+   |  |  |  |        |        |  |  |                                                   |     |        +--Guangxi_ToV
+   |  |  |  |        |        |  |  |                                                   |  +--| (97.8/77)
+   |  |  |  |        |        |  |  |                                                   |  |  |           +--PToV_15211
+   |  |  |  |        |        |  |  |                                                   |  |  |        +--| (74.1/75)
+   |  |  |  |        |        |  |  |                                                   |  |  |        |  +--PToV_Ibaraki
+   |  |  |  |        |        |  |  |                                                   |  |  |     +--| (93.2/90)
+   |  |  |  |        |        |  |  |                                                   |  |  |     |  +--PToV_15215
+   |  |  |  |        |        |  |  |                                                   |  |  |  +--| (94.8/82)
+   |  |  |  |        |        |  |  |                                                   |  |  |  |  +--PToV_Ger
+   |  |  |  |        |        |  |  |                                                   |  |  +--| (74.1/67)
+   |  |  |  |        |        |  |  |                                                   |  |     |     +**BToV_Kagoshima
+   |  |  |  |        |        |  |  |                                                   |  |     |  +--| (97.5/80)
+   |  |  |  |        |        |  |  |                                                   |  |     |  |  +--Bangali_ToV
+   |  |  |  |        |        |  |  |                                                   |  |     +--| (94.3/79)
+   |  |  |  |        |        |  |  |                                                   |  |        +--BToV_Yak
+   |  |  |  |        |        |  |  |                                                   +--| (85.4/96)
+   |  |  |  |        |        |  |  |                                                      +--Antelope_ToV
+   |  |  |  |        |        |  +--| (98.8/79)
+   |  |  |  |        |        |     +**MN611520_-_orf1ab_polyprotein_translation
+   |  |  |  |        |     +--| (100/82)
+   |  |  |  |        |     |  |     +--EF065505_-_orf1ab_polyprotein_translation
+   |  |  |  |        |     |  |  +--| (94.9/97)
+   |  |  |  |        |     |  |  |  +--MH002339_-_ORF1ab_translation
+   |  |  |  |        |     |  +--| (99.4/98)
+   |  |  |  |        |     |     +--OM009282_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |  +--| (91.2/73)
+   |  |  |  |        |  |  |     +**PX207553_Sobecovirus_RdRp
+   |  |  |  |        |  |  |  +**| (0/8)
+   |  |  |  |        |  |  |  |  +**OR640966_Sobecovirus_Cs711_RUS_RdRp
+   |  |  |  |        |  |  +--| (100/100)
+   |  |  |  |        |  |     +**OR640967_Sobecovirus_Cs764_RUS_RdRp
+   |  |  |  |        +--| (87.3/76)
+   |  |  |  |           |              +--AY278741_-RdRp
+   |  |  |  |           |           +--| (74.2/83)
+   |  |  |  |           |           |  |     +--KF367457_-_non-structural_polyprotein_1ab_translation
+   |  |  |  |           |           |  |  +**| (0/75)
+   |  |  |  |           |           |  |  |  +--MG772933_-_non-structural_polyprotein_1ab_translation
+   |  |  |  |           |           |  +**| (0/45)
+   |  |  |  |           |           |     +**KY417145_-_non-structural_polyprotein_1ab_translation
+   |  |  |  |           |        +--| (30.1/62)
+   |  |  |  |           |        |  |  +--MN908947_-_orf1ab_polyprotein_translation
+   |  |  |  |           |        |  +--| (100/100)
+   |  |  |  |           |        |     +--MN996532_-_orf1ab_polyprotein_translation
+   |  |  |  |           |     +--| (100/100)
+   |  |  |  |           |     |  |  +--NC_014470_-_ORF1ab_polyprotein_translation
+   |  |  |  |           |     |  +--| (80.2/82)
+   |  |  |  |           |     |     +--KY352407_-_ORF1ab_protein_translation
+   |  |  |  |           |  +--| (99.5/99)
+   |  |  |  |           |  |  +--Nobeco_-_NC_025217_-_FL_RdRp
+   |  |  |  |           +--| (98.4/90)
+   |  |  |  |              |  +--MT350598_-_ORF1ab_CDS_-_ORF1ab_protein_translation
+   |  |  |  |              +--| (100/100)
+   |  |  |  |                 +--MG762674_-_orf1ab_polyprotein_CDS_-_orf1ab_polyprotein_translation
+   |  |  +--| (99.9/99)
+   |  |     |           +--MT820625_-_orf1ab_CDS_translation
+   |  |     |        +--| (100/100)
+   |  |     |        |  +**KX964649_-_ORF1ab_polyprotein_CDS_-_ORF1ab_polyprotein_translation
+   |  |     |     +--| (98.2/99)
+   |  |     |     |  |                    +--KY370050_-_ORF1ab_polyprotein_CDS_translation
+   |  |     |     |  |                 +**| (0/22)
+   |  |     |     |  |                 |  +--Lucheng_RdRp_-_FL_RdRp
+   |  |     |     |  |              +**| (0/34)
+   |  |     |     |  |              |  |  +**MT549854_-_orf1ab_polyprotein_translation
+   |  |     |     |  |              |  +--| (83.7/66)
+   |  |     |     |  |              |     +--MW802582_-_ORF1ab_polyprotein_translation
+   |  |     |     |  |           +--| (93.8/94)
+   |  |     |     |  |           |  +--MT820626_-_orf1ab_polyprotein_translation
+   |  |     |     |  |        +--| (76.2/89)
+   |  |     |     |  |        |  +--MK163627_Copy_-_orf1ab_polyprotein_translation
+   |  |     |     |  |     +**| (0/55)
+   |  |     |     |  |     |  |  +--KY370054_-_ORF1ab_polyprotein_translation
+   |  |     |     |  |     |  +--| (75.8/90)
+   |  |     |     |  |     |     +--RnCoV/Lijiang-71_-_orf1ab_polyprotein_translation
+   |  |     |     |  |  +--| (85.3/98)
+   |  |     |     |  |  |  +--MZ328301_-_orf1ab_polyprotein_translation
+   |  |     |     |  +--| (97.8/100)
+   |  |     |     |     +--KY370045_-_ORF1ab_polyprotein_translation
+   |  |     |  +--| (50.4/65)
+   |  |     |  |  +--MZ577265_-_ORF1ab_polyprotein_translation
+   |  |     +--| (100/100)
+   |  |        +--OK655840_-_orf1ab_CDS_-_orf1ab_polyprotein_translation
+   +--| (93.6/87)
+      |     +--EU420138_-_ORF1ab_polyprotein_translation
+      |  +--| (3.3/47)
+      |  |  +--MK720944_-_orf1ab_polyprotein_translation
+      +--| (93.7/79)
+         |  +--MN611525_-_orf1ab_polyprotein_translation
+         +--| (100/100)
+            +--NC_018871_-_ORF1ab_polyprotein_translation
+
+Tree in newick format:
+
+(AY567487_-_replicase_polyprotein_1ab_translation:0.1070784435,KY073746_-_ORF1ab_protein_translation:0.0505984349,(((MN611517_-_orf1ab_polyprotein_translation:0.0056705021,AF304460_-_replicase_polyprotein_1ab_translation:0.0218741890)67.3/52:0.0010977603,JQ410000_-_replicase_polyprotein_1ab_translation:0.0064620946)100/100:0.1257658835,((((MF094685_-_orf1ab_polyprotein_translation:0.0022873345,(MF094688_-_orf1ab_polyprotein_translation:0.0000010061,NC_009988_-_orf1ab_polyprotein_translation:0.0000010061)0/99:0.0000010062)0/80:0.0000022772,KJ473808_-_ORF1ab_polyprotein_translation:0.0022861757)100/100:0.1212758863,(((MN535737_-_polyprotein_translation:0.0740513743,(JQ404409_-_1ab_translation:0.0232358659,KY566211_-_polyprotein_orf1ab_translation:0.0197464110)100/100:0.0861767338)100/100:0.0810939543,((((KF793826_-_replicase_polyprotein_translation:0.0000020748,NC_010646_-_ORF_1ab_polyprotein_translation:0.0084286392)100/100:0.2762967261,(NC_046965_-_ORF1ab_polyprotein_translation:0.1204546798,(NC_048214_-_ORF1ab_polyprotein_translation:0.0581272014,NC_001451_-_ORF1ab_polyprotein_translation:0.1117918660)78.9/89:0.0493772823)100/100:0.1365504048)100/100:0.1935546154,(((NC_011547_-_orf1ab_polyprotein_translation:0.0667583438,MK625640_-_ORF1ab_translation:0.0839215893)95.8/94:0.0386250080,NC_016996_-_ORF1ab_polyprotein_translation:0.1103919309)100/100:0.1708800978,NC_016994_-_replicase_polyprotein_translation:0.1806739680)100/100:0.6174453412)98.8/98:0.0912101021,((((((((AY700211_-_replicative_polyprotein_1ab_CDS:0.0039148999,NC_012936_-_ORF1ab_CDS:0.0045522947)99.3/100:0.0187288255,MW773844_-_ORF1ab_CDS:0.0177333927)99.3/100:0.0253840818,((KY370049_-_ORF1ab_polyprotein_CDS:0.0106135266,MT085170_-_ORF1ab_polyprotein_CDS:0.0090965054)63.1/73:0.0053515512,(((MT085168_-_ORF1ab_polyprotein_CDS:0.0464605163,MT085172_-_ORF1ab_polyprotein_CDS:0.0056726345)97/97:0.0105025303,MH687968_-_replicase_polyprotein_CDS:0.0210298299)60.8/61:0.0033825709,((((KF294372_-_orf1ab_polyprotein_CDS:0.0000010061,MZ328295_-_ORF1ab_CDS:0.0046057017)98.2/100:0.0057405160,KY370048_-_ORF1ab_polyprotein_CDS:0.0045920448)73.8/61:0.0011658436,((MW855473_-_ORF1ab_polyprotein_CDS:0.0023494420,(OM480511_-_ORF1ab_polyprotein_CDS:0.0049055628,((KF294371_-_orf1ab_polyprotein_CDS:0.0011377613,KF294370_-_orf1ab_polyprotein_CDS:0.0000027552)99.4/100:0.0104528339,MT820632_-_orf1ab_CDS:0.0057514453)75.7/64:0.0019763014)25.3/32:0.0011509126)77.9/54:0.0022201008,KY370051_-_ORF1ab_polyprotein_CDS:0.0081148885)74.3/56:0.0011351578)95.3/86:0.0056247847,KY370043_-_ORF1ab_polyprotein_CDS:0.0048930947)98.9/94:0.0098780527)74.4/53:0.0021684219)94.8/89:0.0117839655)88.5/90:0.0139375865,MZ293743_-_orf1ab_polyprotein_CDS:0.0507813898)98/98:0.0235407210,((MH687970_-_replicase_polyprotein_CDS:0.0137771266,(((((KY370047_-_ORF1ab_polyprotein_CDS:0.0034680979,MW802581_-_ORF1ab_CDS:0.0000020436)85.9/65:0.0011527600,NC_026011_-_ORF1ab_CDS:0.0057792272)0/16:0.0000027597,(MT820629_-_orf1ab_CDS:0.0093087064,(MT820628_-_orf1ab_CDS:0.0069418127,MT820630_-_orf1ab_CDS:0.0023180856)85.6/86:0.0023144501)0/31:0.0000022768)0/7:0.0000030034,KF294357_-_orf1ab_polyprotein_CDS:0.0034669992)80.5/76:0.0020742002,MH687976_-_replicase_polyprotein_CDS:0.0025442790)99.2/100:0.0203444173)100/100:0.0359602162,((KY370052_-_ORF1ab_polyprotein_CDS:0.0433838039,(((((((((KU558922_-_orf1ab_CDS:0.0033957802,MN514967_-_polyprotein_ORF1ab_CDS:0.0022598902)0/45:0.0000029782,((EF424623_-_ORF1ab_polyprotein_CDS:0.0000010061,EF424621_-_ORF1ab_polyprotein_CDS:0.0000020489)85/95:0.0011277113,(FJ425189_-_ORF1ab_polyprotein_CDS:0.0000022894,FJ425184_-_ORF1ab_polyprotein_CDS:0.0000010061)0/89:0.0000021505)85.5/75:0.0011275976)0/34:0.0000021050,AB354579_-_ORF1ab_polyprotein_CDS:0.0000010061)0/46:0.0000021259,JX860640_-_orf1ab_CDS:0.0022587289)76.4/78:0.0011257854,((KY994645_-_1ab_CDS:0.0000010061,MF083115_-_1ab_CDS:0.0000010061)89.1/100:0.0022614274,DQ011855_-_replicase_polyprotein_CDS:0.0011317120)97.7/100:0.0056816144)73.3/87:0.0011242800,AY391777_-_replicase_polyprotein_CDS:0.0126385447)96.8/99:0.0056862359,((EF446615_-_ORF1ab_CDS:0.0000010061,LC061274_-_ORF1ab_CDS:0.0000010061)0/98:0.0000010062,LC061272_-_ORF1ab_CDS:0.0011273959)73.5/90:0.0011328147)91.9/92:0.0034056246,((MZ562881_-_ORF1ab_polyprotein_CDS:0.0000027142,ON453891_-_ORF1ab_polyprotein_CDS:0.0011269662)84.7/76:0.0011306109,ON453890_-_ORF1ab_polyprotein_CDS:0.0000021158)0/62:0.0000021102)73.7/71:0.0011552013,(OM937885_-_ORF1ab_CDS:0.0000010061,OL770366_-_ORF1ab_CDS:0.0000010061)92.5/100:0.0033691493)99.9/100:0.0252672834)62.3/62:0.0146276337,KY370044_-_ORF1ab_polyprotein_CDS:0.0445119838)86.4/82:0.0149616379)65.8/71:0.0124880761)86.4/75:0.0158266383,NC_046954_-_ORF1ab_CDS:0.0613879445)20.1/67:0.0264366375,OM373090_-_replicative_polyprotein_1ab_CDS:0.1098062075)100/100:0.2694332662,((((((ON378807_-_ORF1ab_polyprotein_translation:0.0211472417,(MG596803_-_ORF1ab_polyprotein_translation:0.0000010061,MG596802_-_ORF1ab_polyprotein_translation:0.0011374626)99.3/100:0.0160795018)76/70:0.0108140847,(ON325306_MOW-BatCoV_-_ORF1ab_polyprotein_translation:0.0118372619,(((((LC469308_-_ORF1ab_polyprotein_translation:0.0011494924,(KJ473821_-_ORF1ab_polyprotein_translation:0.0000010061,LC706863_-_ORF1ab_polyprotein_translation:0.0000010061)0/86:0.0000010062)0/71:0.0000020562,LC706864_-_ORF1ab_polyprotein_translation:0.0011434630)99.8/100:0.0171899042,((MG021452_-_ORF1ab_translation:0.0093963219,MG021451_-_ORF1ab_translation:0.0066603699)73.5/71:0.0036156866,LC706865_-_ORF1ab_polyprotein_translation:0.0029726632)96.8/98:0.0102796756)83.7/77:0.0055244955,((KX442564_-_replicase_polyprotein_1ab_translation:0.0079001385,MG987420_-_ORF1ab_translation:0.0027977928)51.6/74:0.0019190021,MG987421_-_ORF1ab_translation:0.0000021550)97/100:0.0126055447)98.3/98:0.0154002758,((NC_034440_-_ORF1ab_polyprotein_translation:0.0145879553,(MF593268_-_ORF1ab_polyprotein_translation:0.0000010061,KC869678_-_ORF1ab_polyprotein_translation:0.0000010061)84.9/100:0.0027027158)82.4/83:0.0029507951,(JX869059_-_ORF1ab_translation:0.0000010061,KJ477102_-_ORF1ab_translation:0.0000010061)97.3/100:0.0081450275)100/100:0.0264469884)20.2/34:0.0037599064)88.2/64:0.0066448872)100/100:0.0470114996,((MH002342_-_ORF1ab_translation:0.0000026816,((Berne_ToV:0.1014082727,((PToV_Tasmania:0.0124717750,BreV:0.0114105909)90.2/93:0.0062268565,Goat_ToV:0.0130434483)98.1/97:0.0348071523)68.8/80:0.0340106382,(((PToV_NPL2014:0.0057525449,(PToV_SH1:0.0108645776,(((PToV_HB1:0.0114539552,Hubei_ToV:0.0051735086)86.4/87:0.0020185856,PToV_ZJU39:0.0061893726)72.6/87:0.0012875948,Guangxi_ToV:0.0070540690)100/99:0.0221065694)98.8/87:0.0137979918)26.1/42:0.0103293483,((((PToV_15211:0.0030913221,PToV_Ibaraki:0.0053281785)74.1/75:0.0012819764,PToV_15215:0.0068265291)93.2/90:0.0070676738,PToV_Ger:0.0112074409)94.8/82:0.0053840101,((BToV_Kagoshima:0.0000029860,Bangali_ToV:0.1620564628)97.5/80:0.0100815792,BToV_Yak:0.0144164675)94.3/79:0.0062311892)74.1/67:0.0018469780)97.8/77:0.0241150593,Antelope_ToV:0.0860750129)85.4/96:0.0422582927)100/100:6.2902560010)47.8/71:0.0034078499,MN611520_-_orf1ab_polyprotein_translation:0.0000029103)98.8/79:0.0210363876)92.1/74:0.0242272747,((EF065505_-_orf1ab_polyprotein_translation:0.0052962354,MH002339_-_ORF1ab_translation:0.0357386383)94.9/97:0.0118619778,OM009282_-_ORF1ab_polyprotein_translation:0.0191221587)99.4/98:0.0369710096)100/82:0.1780172000,((PX207553_Sobecovirus_RdRp:0.0000021672,OR640966_Sobecovirus_Cs711_RUS_RdRp:0.0000023964)0/8:0.0000023123,OR640967_Sobecovirus_Cs764_RUS_RdRp:0.0000010061)100/100:0.2864366682)91.2/73:0.0579029746,(((((AY278741_-RdRp:0.0022735215,((KF367457_-_non-structural_polyprotein_1ab_translation:0.0022699213,MG772933_-_non-structural_polyprotein_1ab_translation:0.0080126465)0/75:0.0000023666,KY417145_-_non-structural_polyprotein_1ab_translation:0.0000024339)0/45:0.0000010062)74.2/83:0.0014957966,(MN908947_-_orf1ab_polyprotein_translation:0.0022450548,MN996532_-_orf1ab_polyprotein_translation:0.0023054040)100/100:0.0341063589)30.1/62:0.0055699020,(NC_014470_-_ORF1ab_polyprotein_translation:0.0073434929,KY352407_-_ORF1ab_protein_translation:0.0233834067)80.2/82:0.0061017249)100/100:0.1667224012,Nobeco_-_NC_025217_-_FL_RdRp:0.1623515604)99.5/99:0.0780427395,(MT350598_-_ORF1ab_CDS_-_ORF1ab_protein_translation:0.0748087841,MG762674_-_orf1ab_polyprotein_CDS_-_orf1ab_polyprotein_translation:0.0664927842)100/100:0.2071716886)98.4/90:0.0674805384)87.3/76:0.0702273075)100/91:0.1374262793)100/98:0.3850118907)31.5/64:0.0346715911,((((MT820625_-_orf1ab_CDS_translation:0.0137805911,KX964649_-_ORF1ab_polyprotein_CDS_-_ORF1ab_polyprotein_translation:0.0000020457)100/100:0.0315084517,(((((((KY370050_-_ORF1ab_polyprotein_CDS_translation:0.0011442053,Lucheng_RdRp_-_FL_RdRp:0.0011443192)0/22:0.0000010062,(MT549854_-_orf1ab_polyprotein_translation:0.0000021603,MW802582_-_ORF1ab_polyprotein_translation:0.0046044886)83.7/66:0.0011454788)0/34:0.0000021244,MT820626_-_orf1ab_polyprotein_translation:0.0011445666)93.8/94:0.0034702170,MK163627_Copy_-_orf1ab_polyprotein_translation:0.0046230945)76.2/89:0.0011161092,(KY370054_-_ORF1ab_polyprotein_translation:0.0091136393,RnCoV/Lijiang-71_-_orf1ab_polyprotein_translation:0.0046179772)75.8/90:0.0012673426)0/55:0.0000020957,MZ328301_-_orf1ab_polyprotein_translation:0.0045877965)85.3/98:0.0031041211,KY370045_-_ORF1ab_polyprotein_translation:0.0026233113)97.8/100:0.0141748600)98.2/99:0.0171207678,MZ577265_-_ORF1ab_polyprotein_translation:0.0393219713)50.4/65:0.0088079901,OK655840_-_orf1ab_CDS_-_orf1ab_polyprotein_translation:0.0409223718)100/100:0.1683520124)99.9/99:0.0710444631)99.2/96:0.0434458416,((EU420138_-_ORF1ab_polyprotein_translation:0.0997623476,MK720944_-_orf1ab_polyprotein_translation:0.1427453699)3.3/47:0.0155000211,(MN611525_-_orf1ab_polyprotein_translation:0.0380075834,NC_018871_-_ORF1ab_polyprotein_translation:0.0607198701)100/100:0.0897869835)93.7/79:0.0219391282)93.6/87:0.0445832760)98.2/97:0.0373462509);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -36308.142981
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--AY567487_-_replicase_polyprotein_1ab_translation
+|
++--KY073746_-_ORF1ab_protein_translation
+|
+|        +--MN611517_-_orf1ab_polyprotein_translation
+|     +--| (52)
+|     |  +--AF304460_-_replicase_polyprotein_1ab_translation
+|  +--| (100)
+|  |  +--JQ410000_-_replicase_polyprotein_1ab_translation
++--| (97)
+   |           +--MF094685_-_orf1ab_polyprotein_translation
+   |        +--| (80)
+   |        |  |  +--MF094688_-_orf1ab_polyprotein_translation
+   |        |  +--| (99)
+   |        |     +--NC_009988_-_orf1ab_polyprotein_translation
+   |     +--| (100)
+   |     |  +--KJ473808_-_ORF1ab_polyprotein_translation
+   |  +--| (96)
+   |  |  |        +--MN535737_-_polyprotein_translation
+   |  |  |     +--| (100)
+   |  |  |     |  |  +--JQ404409_-_1ab_translation
+   |  |  |     |  +--| (100)
+   |  |  |     |     +--KY566211_-_polyprotein_orf1ab_translation
+   |  |  |  +--| (64)
+   |  |  |  |  |           +--KF793826_-_replicase_polyprotein_translation
+   |  |  |  |  |        +--| (100)
+   |  |  |  |  |        |  +--NC_010646_-_ORF_1ab_polyprotein_translation
+   |  |  |  |  |     +--| (100)
+   |  |  |  |  |     |  |  +--NC_046965_-_ORF1ab_polyprotein_translation
+   |  |  |  |  |     |  +--| (100)
+   |  |  |  |  |     |     |  +--NC_048214_-_ORF1ab_polyprotein_translation
+   |  |  |  |  |     |     +--| (89)
+   |  |  |  |  |     |        +--NC_001451_-_ORF1ab_polyprotein_translation
+   |  |  |  |  |  +--| (98)
+   |  |  |  |  |  |  |         +--NC_011547_-_orf1ab_polyprotein_translation
+   |  |  |  |  |  |  |      +--| (94)
+   |  |  |  |  |  |  |      |  +--MK625640_-_ORF1ab_translation
+   |  |  |  |  |  |  |   +--| (100)
+   |  |  |  |  |  |  |   |  +--NC_016996_-_ORF1ab_polyprotein_translation
+   |  |  |  |  |  |  +---| (100)
+   |  |  |  |  |  |      +--NC_016994_-_replicase_polyprotein_translation
+   |  |  |  |  +--| (98)
+   |  |  |  |     |                       +--AY700211_-_replicative_polyprotein_1ab_CDS
+   |  |  |  |     |                    +--| (100)
+   |  |  |  |     |                    |  +--NC_012936_-_ORF1ab_CDS
+   |  |  |  |     |                 +--| (100)
+   |  |  |  |     |                 |  +--MW773844_-_ORF1ab_CDS
+   |  |  |  |     |              +--| (90)
+   |  |  |  |     |              |  |     +--KY370049_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |  |  +--| (73)
+   |  |  |  |     |              |  |  |  +--MT085170_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |  +--| (89)
+   |  |  |  |     |              |     |        +--MT085168_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |     |     +--| (97)
+   |  |  |  |     |              |     |     |  +--MT085172_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |     |  +--| (61)
+   |  |  |  |     |              |     |  |  +--MH687968_-_replicase_polyprotein_CDS
+   |  |  |  |     |              |     +--| (53)
+   |  |  |  |     |              |        |           +--KF294372_-_orf1ab_polyprotein_CDS
+   |  |  |  |     |              |        |        +--| (100)
+   |  |  |  |     |              |        |        |  +--MZ328295_-_ORF1ab_CDS
+   |  |  |  |     |              |        |     +--| (61)
+   |  |  |  |     |              |        |     |  +--KY370048_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |        |  +--| (86)
+   |  |  |  |     |              |        |  |  |        +--MW855473_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |        |  |  |     +--| (35)
+   |  |  |  |     |              |        |  |  |     |  +--OM480511_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |        |  |  |  +--| (54)
+   |  |  |  |     |              |        |  |  |  |  |     +--KF294371_-_orf1ab_polyprotein_CDS
+   |  |  |  |     |              |        |  |  |  |  |  +--| (100)
+   |  |  |  |     |              |        |  |  |  |  |  |  +--KF294370_-_orf1ab_polyprotein_CDS
+   |  |  |  |     |              |        |  |  |  |  +--| (64)
+   |  |  |  |     |              |        |  |  |  |     +--MT820632_-_orf1ab_CDS
+   |  |  |  |     |              |        |  |  +--| (56)
+   |  |  |  |     |              |        |  |     +--KY370051_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |              |        +--| (94)
+   |  |  |  |     |              |           +--KY370043_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |           +--| (98)
+   |  |  |  |     |           |  +--MZ293743_-_orf1ab_polyprotein_CDS
+   |  |  |  |     |        +--| (75)
+   |  |  |  |     |        |  |     +--MH687970_-_replicase_polyprotein_CDS
+   |  |  |  |     |        |  |  +--| (100)
+   |  |  |  |     |        |  |  |  |           +--KY370047_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |  |  |  |        +--| (65)
+   |  |  |  |     |        |  |  |  |        |  +--MW802581_-_ORF1ab_CDS
+   |  |  |  |     |        |  |  |  |     +--| (8)
+   |  |  |  |     |        |  |  |  |     |  |  +--KF294357_-_orf1ab_polyprotein_CDS
+   |  |  |  |     |        |  |  |  |     |  +--| (22)
+   |  |  |  |     |        |  |  |  |     |     +--NC_026011_-_ORF1ab_CDS
+   |  |  |  |     |        |  |  |  |  +--| (76)
+   |  |  |  |     |        |  |  |  |  |  |  +--MT820629_-_orf1ab_CDS
+   |  |  |  |     |        |  |  |  |  |  +--| (31)
+   |  |  |  |     |        |  |  |  |  |     |  +--MT820628_-_orf1ab_CDS
+   |  |  |  |     |        |  |  |  |  |     +--| (86)
+   |  |  |  |     |        |  |  |  |  |        +--MT820630_-_orf1ab_CDS
+   |  |  |  |     |        |  |  |  +--| (100)
+   |  |  |  |     |        |  |  |     +--MH687976_-_replicase_polyprotein_CDS
+   |  |  |  |     |        |  +--| (71)
+   |  |  |  |     |        |     |     +--KY370052_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  +--| (62)
+   |  |  |  |     |        |     |  |  |                          +--KU558922_-_orf1ab_CDS
+   |  |  |  |     |        |     |  |  |                       +--| (45)
+   |  |  |  |     |        |     |  |  |                       |  +--MN514967_-_polyprotein_ORF1ab_CDS
+   |  |  |  |     |        |     |  |  |                    +--| (34)
+   |  |  |  |     |        |     |  |  |                    |  |     +--EF424623_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |                    |  |  +--| (95)
+   |  |  |  |     |        |     |  |  |                    |  |  |  +--EF424621_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |                    |  +--| (75)
+   |  |  |  |     |        |     |  |  |                    |     |  +--FJ425189_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |                    |     +--| (89)
+   |  |  |  |     |        |     |  |  |                    |        +--FJ425184_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |                 +--| (46)
+   |  |  |  |     |        |     |  |  |                 |  +--AB354579_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |              +--| (78)
+   |  |  |  |     |        |     |  |  |              |  +--JX860640_-_orf1ab_CDS
+   |  |  |  |     |        |     |  |  |           +--| (87)
+   |  |  |  |     |        |     |  |  |           |  |     +--KY994645_-_1ab_CDS
+   |  |  |  |     |        |     |  |  |           |  |  +--| (100)
+   |  |  |  |     |        |     |  |  |           |  |  |  +--MF083115_-_1ab_CDS
+   |  |  |  |     |        |     |  |  |           |  +--| (100)
+   |  |  |  |     |        |     |  |  |           |     +--DQ011855_-_replicase_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |        +--| (99)
+   |  |  |  |     |        |     |  |  |        |  +--AY391777_-_replicase_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |     +--| (92)
+   |  |  |  |     |        |     |  |  |     |  |        +**EF446615_-_ORF1ab_CDS
+   |  |  |  |     |        |     |  |  |     |  |     +--|
+   |  |  |  |     |        |     |  |  |     |  |     |  +**LC061273_-_ORF1ab_CDS
+   |  |  |  |     |        |     |  |  |     |  |  +--| (98)
+   |  |  |  |     |        |     |  |  |     |  |  |  +--LC061274_-_ORF1ab_CDS
+   |  |  |  |     |        |     |  |  |     |  +--| (90)
+   |  |  |  |     |        |     |  |  |     |     +--LC061272_-_ORF1ab_CDS
+   |  |  |  |     |        |     |  |  |  +--| (71)
+   |  |  |  |     |        |     |  |  |  |  |     +--MZ562881_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |  |  |  +--| (76)
+   |  |  |  |     |        |     |  |  |  |  |  |  +--ON453891_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  |  |  +--| (62)
+   |  |  |  |     |        |     |  |  |  |     +--ON453890_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |        |     |  |  +--| (100)
+   |  |  |  |     |        |     |  |     |  +--OM937885_-_ORF1ab_CDS
+   |  |  |  |     |        |     |  |     +--| (100)
+   |  |  |  |     |        |     |  |        +--OL770366_-_ORF1ab_CDS
+   |  |  |  |     |        |     +--| (82)
+   |  |  |  |     |        |        +--KY370044_-_ORF1ab_polyprotein_CDS
+   |  |  |  |     |     +--| (67)
+   |  |  |  |     |     |  +--NC_046954_-_ORF1ab_CDS
+   |  |  |  |     |  +--| (100)
+   |  |  |  |     |  |  +--OM373090_-_replicative_polyprotein_1ab_CDS
+   |  |  |  |     +--| (91)
+   |  |  |  |        |                 +--ON378807_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |              +--| (70)
+   |  |  |  |        |              |  |  +--MG596803_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |              |  +--| (100)
+   |  |  |  |        |              |     +--MG596802_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           +--| (100)
+   |  |  |  |        |           |  |  +--ON325306_MOW-BatCoV_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |  +--| (64)
+   |  |  |  |        |           |     |              +--LC469308_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |     |           +--| (71)
+   |  |  |  |        |           |     |           |  |  +--KJ473821_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |     |           |  +--| (86)
+   |  |  |  |        |           |     |           |     +--LC706863_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |     |        +--| (100)
+   |  |  |  |        |           |     |        |  +--LC706864_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |     |     +--| (77)
+   |  |  |  |        |           |     |     |  |     +--MG021452_-_ORF1ab_translation
+   |  |  |  |        |           |     |     |  |  +--| (71)
+   |  |  |  |        |           |     |     |  |  |  +--MG021451_-_ORF1ab_translation
+   |  |  |  |        |           |     |     |  +--| (98)
+   |  |  |  |        |           |     |     |     +--LC706865_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |     |  +--| (98)
+   |  |  |  |        |           |     |  |  |     +--KX442564_-_replicase_polyprotein_1ab_translation
+   |  |  |  |        |           |     |  |  |  +--| (74)
+   |  |  |  |        |           |     |  |  |  |  +--MG987420_-_ORF1ab_translation
+   |  |  |  |        |           |     |  |  +--| (100)
+   |  |  |  |        |           |     |  |     +--MG987421_-_ORF1ab_translation
+   |  |  |  |        |           |     +--| (34)
+   |  |  |  |        |           |        |     +--NC_034440_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |        |  +--| (83)
+   |  |  |  |        |           |        |  |  |  +--MF593268_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |        |  |  +--| (100)
+   |  |  |  |        |           |        |  |     +--KC869678_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |           |        +--| (100)
+   |  |  |  |        |           |           |  +--JX869059_-_ORF1ab_translation
+   |  |  |  |        |           |           +--| (100)
+   |  |  |  |        |           |              +--KJ477102_-_ORF1ab_translation
+   |  |  |  |        |        +--| (74)
+   |  |  |  |        |        |  |     +--MH002342_-_ORF1ab_translation
+   |  |  |  |        |        |  |  +--| (71)
+   |  |  |  |        |        |  |  |  |                                                   +--Berne_ToV
+   |  |  |  |        |        |  |  |  |                                                +--| (80)
+   |  |  |  |        |        |  |  |  |                                                |  |     +--PToV_Tasmania
+   |  |  |  |        |        |  |  |  |                                                |  |  +--| (93)
+   |  |  |  |        |        |  |  |  |                                                |  |  |  +--BreV
+   |  |  |  |        |        |  |  |  |                                                |  +--| (97)
+   |  |  |  |        |        |  |  |  |                                                |     +--Goat_ToV
+   |  |  |  |        |        |  |  |  +------------------------------------------------| (100)
+   |  |  |  |        |        |  |  |                                                   |        +--PToV_NPL2014
+   |  |  |  |        |        |  |  |                                                   |     +--| (51)
+   |  |  |  |        |        |  |  |                                                   |     |  |           +--PToV_15211
+   |  |  |  |        |        |  |  |                                                   |     |  |        +--| (75)
+   |  |  |  |        |        |  |  |                                                   |     |  |        |  +--PToV_Ibaraki
+   |  |  |  |        |        |  |  |                                                   |     |  |     +--| (90)
+   |  |  |  |        |        |  |  |                                                   |     |  |     |  +--PToV_15215
+   |  |  |  |        |        |  |  |                                                   |     |  |  +--| (82)
+   |  |  |  |        |        |  |  |                                                   |     |  |  |  +--PToV_Ger
+   |  |  |  |        |        |  |  |                                                   |     |  +--| (67)
+   |  |  |  |        |        |  |  |                                                   |     |     |     +--BToV_Kagoshima
+   |  |  |  |        |        |  |  |                                                   |     |     |  +--| (80)
+   |  |  |  |        |        |  |  |                                                   |     |     |  |  +--Bangali_ToV
+   |  |  |  |        |        |  |  |                                                   |     |     +--| (79)
+   |  |  |  |        |        |  |  |                                                   |     |        +--BToV_Yak
+   |  |  |  |        |        |  |  |                                                   |  +--| (77)
+   |  |  |  |        |        |  |  |                                                   |  |  |  +--PToV_SH1
+   |  |  |  |        |        |  |  |                                                   |  |  +--| (87)
+   |  |  |  |        |        |  |  |                                                   |  |     |        +--PToV_HB1
+   |  |  |  |        |        |  |  |                                                   |  |     |     +--| (87)
+   |  |  |  |        |        |  |  |                                                   |  |     |     |  +--Hubei_ToV
+   |  |  |  |        |        |  |  |                                                   |  |     |  +--| (87)
+   |  |  |  |        |        |  |  |                                                   |  |     |  |  +--PToV_ZJU39
+   |  |  |  |        |        |  |  |                                                   |  |     +--| (99)
+   |  |  |  |        |        |  |  |                                                   |  |        +--Guangxi_ToV
+   |  |  |  |        |        |  |  |                                                   +--| (96)
+   |  |  |  |        |        |  |  |                                                      +--Antelope_ToV
+   |  |  |  |        |        |  +--| (79)
+   |  |  |  |        |        |     +--MN611520_-_orf1ab_polyprotein_translation
+   |  |  |  |        |     +--| (82)
+   |  |  |  |        |     |  |     +--EF065505_-_orf1ab_polyprotein_translation
+   |  |  |  |        |     |  |  +--| (97)
+   |  |  |  |        |     |  |  |  +--MH002339_-_ORF1ab_translation
+   |  |  |  |        |     |  +--| (98)
+   |  |  |  |        |     |     +--OM009282_-_ORF1ab_polyprotein_translation
+   |  |  |  |        |  +--| (73)
+   |  |  |  |        |  |  |     +--PX207553_Sobecovirus_RdRp
+   |  |  |  |        |  |  |  +--| (76)
+   |  |  |  |        |  |  |  |  +--OR640967_Sobecovirus_Cs764_RUS_RdRp
+   |  |  |  |        |  |  +--| (100)
+   |  |  |  |        |  |     +--OR640966_Sobecovirus_Cs711_RUS_RdRp
+   |  |  |  |        +--| (76)
+   |  |  |  |           |              +--AY278741_-RdRp
+   |  |  |  |           |           +--| (83)
+   |  |  |  |           |           |  |     +--KF367457_-_non-structural_polyprotein_1ab_translation
+   |  |  |  |           |           |  |  +--| (75)
+   |  |  |  |           |           |  |  |  +--MG772933_-_non-structural_polyprotein_1ab_translation
+   |  |  |  |           |           |  +--| (45)
+   |  |  |  |           |           |     +--KY417145_-_non-structural_polyprotein_1ab_translation
+   |  |  |  |           |        +--| (62)
+   |  |  |  |           |        |  |  +--MN908947_-_orf1ab_polyprotein_translation
+   |  |  |  |           |        |  +--| (100)
+   |  |  |  |           |        |     +--MN996532_-_orf1ab_polyprotein_translation
+   |  |  |  |           |     +--| (100)
+   |  |  |  |           |     |  |  +--NC_014470_-_ORF1ab_polyprotein_translation
+   |  |  |  |           |     |  +--| (82)
+   |  |  |  |           |     |     +--KY352407_-_ORF1ab_protein_translation
+   |  |  |  |           |  +--| (99)
+   |  |  |  |           |  |  +--Nobeco_-_NC_025217_-_FL_RdRp
+   |  |  |  |           +--| (90)
+   |  |  |  |              |  +--MT350598_-_ORF1ab_CDS_-_ORF1ab_protein_translation
+   |  |  |  |              +--| (100)
+   |  |  |  |                 +--MG762674_-_orf1ab_polyprotein_CDS_-_orf1ab_polyprotein_translation
+   |  |  +--| (99)
+   |  |     |           +--MT820625_-_orf1ab_CDS_translation
+   |  |     |        +--| (100)
+   |  |     |        |  +--KX964649_-_ORF1ab_polyprotein_CDS_-_ORF1ab_polyprotein_translation
+   |  |     |     +--| (99)
+   |  |     |     |  |                    +--KY370050_-_ORF1ab_polyprotein_CDS_translation
+   |  |     |     |  |                 +--| (22)
+   |  |     |     |  |                 |  +--Lucheng_RdRp_-_FL_RdRp
+   |  |     |     |  |              +--| (34)
+   |  |     |     |  |              |  |  +--MT549854_-_orf1ab_polyprotein_translation
+   |  |     |     |  |              |  +--| (66)
+   |  |     |     |  |              |     +--MW802582_-_ORF1ab_polyprotein_translation
+   |  |     |     |  |           +--| (94)
+   |  |     |     |  |           |  +--MT820626_-_orf1ab_polyprotein_translation
+   |  |     |     |  |        +--| (89)
+   |  |     |     |  |        |  +--MK163627_Copy_-_orf1ab_polyprotein_translation
+   |  |     |     |  |     +--| (55)
+   |  |     |     |  |     |  |  +--KY370054_-_ORF1ab_polyprotein_translation
+   |  |     |     |  |     |  +--| (90)
+   |  |     |     |  |     |     +--RnCoV/Lijiang-71_-_orf1ab_polyprotein_translation
+   |  |     |     |  |  +--| (98)
+   |  |     |     |  |  |  +--MZ328301_-_orf1ab_polyprotein_translation
+   |  |     |     |  +--| (100)
+   |  |     |     |     +--KY370045_-_ORF1ab_polyprotein_translation
+   |  |     |  +--| (65)
+   |  |     |  |  +--MZ577265_-_ORF1ab_polyprotein_translation
+   |  |     +--| (100)
+   |  |        +--OK655840_-_orf1ab_CDS_-_orf1ab_polyprotein_translation
+   +--| (87)
+      |     +--EU420138_-_ORF1ab_polyprotein_translation
+      |  +--| (47)
+      |  |  +--MK720944_-_orf1ab_polyprotein_translation
+      +--| (79)
+         |  +--MN611525_-_orf1ab_polyprotein_translation
+         +--| (100)
+            +--NC_018871_-_ORF1ab_polyprotein_translation
+
+
+Consensus tree in newick format: 
+
+(AY567487_-_replicase_polyprotein_1ab_translation:0.1072437594,KY073746_-_ORF1ab_protein_translation:0.0506629079,(((MN611517_-_orf1ab_polyprotein_translation:0.0056786590,AF304460_-_replicase_polyprotein_1ab_translation:0.0219060499)52:0.0010992285,JQ410000_-_replicase_polyprotein_1ab_translation:0.0064720704)100:0.1259636266,((((MF094685_-_orf1ab_polyprotein_translation:0.0022904252,(MF094688_-_orf1ab_polyprotein_translation:0.0000026675,NC_009988_-_orf1ab_polyprotein_translation:0.0000026675)99:0.0000026675)80:0.0000026700,KJ473808_-_ORF1ab_polyprotein_translation:0.0022890699)100:0.1214568869,(((MN535737_-_polyprotein_translation:0.0741633463,(JQ404409_-_1ab_translation:0.0232664350,KY566211_-_polyprotein_orf1ab_translation:0.0197719848)100:0.0862883911)100:0.0812961131,((((KF793826_-_replicase_polyprotein_translation:0.0000022539,NC_010646_-_ORF_1ab_polyprotein_translation:0.0084379511)100:0.2767679820,(NC_046965_-_ORF1ab_polyprotein_translation:0.1205593839,(NC_048214_-_ORF1ab_polyprotein_translation:0.0581926997,NC_001451_-_ORF1ab_polyprotein_translation:0.1119570059)89:0.0494962379)100:0.1366584859)100:0.1938378783,(((NC_011547_-_orf1ab_polyprotein_translation:0.0668106334,MK625640_-_ORF1ab_translation:0.0840727234)94:0.0386513642,NC_016996_-_ORF1ab_polyprotein_translation:0.1104610993)100:0.1707865257,NC_016994_-_replicase_polyprotein_translation:0.1811115741)100:0.6178379015)98:0.0913476416,((((((((AY700211_-_replicative_polyprotein_1ab_CDS:0.0039190087,NC_012936_-_ORF1ab_CDS:0.0045568084)100:0.0187502334,MW773844_-_ORF1ab_CDS:0.0177529109)100:0.0253866999,((KY370049_-_ORF1ab_polyprotein_CDS:0.0106463701,MT085170_-_ORF1ab_polyprotein_CDS:0.0090842212)73:0.0053572409,(((MT085168_-_ORF1ab_polyprotein_CDS:0.0465064643,MT085172_-_ORF1ab_polyprotein_CDS:0.0056786353)97:0.0104885380,MH687968_-_replicase_polyprotein_CDS:0.0210713118)61:0.0033862384,((((KF294372_-_orf1ab_polyprotein_CDS:0.0000026675,MZ328295_-_ORF1ab_CDS:0.0046102633)100:0.0057240387,KY370048_-_ORF1ab_polyprotein_CDS:0.0046188814)61:0.0011671062,(((MW855473_-_ORF1ab_polyprotein_CDS:0.0019573999,OM480511_-_ORF1ab_polyprotein_CDS:0.0049490024)35:0.0011916262,((KF294371_-_orf1ab_polyprotein_CDS:0.0011386369,KF294370_-_orf1ab_polyprotein_CDS:0.0000026675)100:0.0104750092,MT820632_-_orf1ab_CDS:0.0057579439)64:0.0024199443)54:0.0021250475,KY370051_-_ORF1ab_polyprotein_CDS:0.0081608892)56:0.0011207752)86:0.0056324058,KY370043_-_ORF1ab_polyprotein_CDS:0.0049189837)94:0.0098869012)53:0.0021701211)89:0.0117925630)90:0.0139811136,MZ293743_-_orf1ab_polyprotein_CDS:0.0508029459)98:0.0235757666,((MH687970_-_replicase_polyprotein_CDS:0.0137978458,((((KY370047_-_ORF1ab_polyprotein_CDS:0.0034716977,MW802581_-_ORF1ab_CDS:0.0000026675)65:0.0011536232,(KF294357_-_orf1ab_polyprotein_CDS:0.0034705742,NC_026011_-_ORF1ab_CDS:0.0057849542)22:0.0000026675)8:0.0000026675,(MT820629_-_orf1ab_CDS:0.0093183943,(MT820628_-_orf1ab_CDS:0.0069492288,MT820630_-_orf1ab_CDS:0.0023202275)86:0.0023165567)31:0.0000026700)76:0.0020759053,MH687976_-_replicase_polyprotein_CDS:0.0025472465)100:0.0203630327)100:0.0360138574,((KY370052_-_ORF1ab_polyprotein_CDS:0.0434313550,(((((((((KU558922_-_orf1ab_CDS:0.0033992042,MN514967_-_polyprotein_ORF1ab_CDS:0.0022617988)45:0.0000026675,((EF424623_-_ORF1ab_polyprotein_CDS:0.0000026675,EF424621_-_ORF1ab_polyprotein_CDS:0.0000026675)95:0.0011284770,(FJ425189_-_ORF1ab_polyprotein_CDS:0.0000026675,FJ425184_-_ORF1ab_polyprotein_CDS:0.0000026675)89:0.0000026675)75:0.0011283656)34:0.0000026675,AB354579_-_ORF1ab_polyprotein_CDS:0.0000026675)46:0.0000026675,JX860640_-_orf1ab_CDS:0.0022606367)78:0.0011265611,((KY994645_-_1ab_CDS:0.0000026675,MF083115_-_1ab_CDS:0.0000026675)100:0.0022633405,DQ011855_-_replicase_polyprotein_CDS:0.0011324942)100:0.0056868948)87:0.0011250561,AY391777_-_replicase_polyprotein_CDS:0.0126504890)99:0.0056915198,(((EF446615_-_ORF1ab_CDS:0.0000000000,LC061273_-_ORF1ab_CDS:0.0000000000):0.0000026675,LC061274_-_ORF1ab_CDS:0.0000026675)98:0.0000026675,LC061272_-_ORF1ab_CDS:0.0011281664)90:0.0011335982)92:0.0034090550,((MZ562881_-_ORF1ab_polyprotein_CDS:0.0000026675,ON453891_-_ORF1ab_polyprotein_CDS:0.0011277381)76:0.0011313866,ON453890_-_ORF1ab_polyprotein_CDS:0.0000026675)62:0.0000026675)71:0.0011560385,(OM937885_-_ORF1ab_CDS:0.0000026675,OL770366_-_ORF1ab_CDS:0.0000026675)100:0.0033725559)100:0.0252965637)62:0.0146339467,KY370044_-_ORF1ab_polyprotein_CDS:0.0445703541)82:0.0149692347)71:0.0125060500)75:0.0158448371,NC_046954_-_ORF1ab_CDS:0.0614673322)67:0.0265236036,OM373090_-_replicative_polyprotein_1ab_CDS:0.1098822474)100:0.2698133979,((((((ON378807_-_ORF1ab_polyprotein_translation:0.0211811199,(MG596803_-_ORF1ab_polyprotein_translation:0.0000026675,MG596802_-_ORF1ab_polyprotein_translation:0.0011387365)100:0.0161025667)70:0.0108340673,(ON325306_MOW-BatCoV_-_ORF1ab_polyprotein_translation:0.0118553288,(((((LC469308_-_ORF1ab_polyprotein_translation:0.0011508168,(KJ473821_-_ORF1ab_polyprotein_translation:0.0000026675,LC706863_-_ORF1ab_polyprotein_translation:0.0000026675)86:0.0000026675)71:0.0000026675,LC706864_-_ORF1ab_polyprotein_translation:0.0011447668)100:0.0172161981,((MG021452_-_ORF1ab_translation:0.0094107478,MG021451_-_ORF1ab_translation:0.0066702512)71:0.0036211503,LC706865_-_ORF1ab_polyprotein_translation:0.0029767599)98:0.0102958527)77:0.0055324764,((KX442564_-_replicase_polyprotein_1ab_translation:0.0079116905,MG987420_-_ORF1ab_translation:0.0028020318)74:0.0019219095,MG987421_-_ORF1ab_translation:0.0000026675)100:0.0126256665)98:0.0154245949,((NC_034440_-_ORF1ab_polyprotein_translation:0.0146083893,(MF593268_-_ORF1ab_polyprotein_translation:0.0000026675,KC869678_-_ORF1ab_polyprotein_translation:0.0000026675)100:0.0027061082)83:0.0029546416,(JX869059_-_ORF1ab_translation:0.0000026675,KJ477102_-_ORF1ab_translation:0.0000026675)100:0.0081575073)100:0.0264886143)34:0.0037650704)64:0.0066538313)100:0.0470895037,((MH002342_-_ORF1ab_translation:0.0000022208,((Berne_ToV:0.1027505363,((PToV_Tasmania:0.0124753728,BreV:0.0113947907)93:0.0062476489,Goat_ToV:0.0130388184)97:0.0337420077)80:0.0323063224,(((PToV_NPL2014:0.0066588415,((((PToV_15211:0.0030861248,PToV_Ibaraki:0.0053249411)75:0.0012413936,PToV_15215:0.0068468345)90:0.0062222135,PToV_Ger:0.0120817188)82:0.0048349345,((BToV_Kagoshima:0.0000024307,Bangali_ToV:0.1621332845)80:0.0100392932,BToV_Yak:0.0144333210)79:0.0077486214)67:0.0094152454)51:0.0073765733,(PToV_SH1:0.0123165320,(((PToV_HB1:0.0114455277,Hubei_ToV:0.0051693605)87:0.0020172265,PToV_ZJU39:0.0061844194)87:0.0012915027,Guangxi_ToV:0.0070498722)99:0.0205755850)87:0.0075138652)77:0.0241333313,Antelope_ToV:0.0854880154)96:0.0445391804)100:6.2973191414)71:0.0034132074,MN611520_-_orf1ab_polyprotein_translation:0.0000026700)79:0.0210683743)74:0.0242672131,((EF065505_-_orf1ab_polyprotein_translation:0.0053035924,MH002339_-_ORF1ab_translation:0.0357938948)97:0.0118799606,OM009282_-_ORF1ab_polyprotein_translation:0.0191524999)98:0.0370362383)82:0.1782939211,((PX207553_Sobecovirus_RdRp:0.0000022594,OR640967_Sobecovirus_Cs764_RUS_RdRp:0.0000026675)76:0.0000022560,OR640966_Sobecovirus_Cs711_RUS_RdRp:0.0000026675)100:0.2869712908)73:0.0580114275,(((((AY278741_-RdRp:0.0022763541,((KF367457_-_non-structural_polyprotein_1ab_translation:0.0022725541,MG772933_-_non-structural_polyprotein_1ab_translation:0.0080238982)75:0.0000026261,KY417145_-_non-structural_polyprotein_1ab_translation:0.0000026675)45:0.0000026675)83:0.0014973736,(MN908947_-_orf1ab_polyprotein_translation:0.0022480817,MN996532_-_orf1ab_polyprotein_translation:0.0023084356)100:0.0341581548)62:0.0055802344,(NC_014470_-_ORF1ab_polyprotein_translation:0.0073516872,KY352407_-_ORF1ab_protein_translation:0.0234198330)82:0.0061103824)100:0.1669593928,Nobeco_-_NC_025217_-_FL_RdRp:0.1626498238)99:0.0781781033,(MT350598_-_ORF1ab_CDS_-_ORF1ab_protein_translation:0.0749391720,MG762674_-_orf1ab_polyprotein_CDS_-_orf1ab_polyprotein_translation:0.0665917373)100:0.2075178695)90:0.0676093847)76:0.0703226913)91:0.1376293928)98:0.3855456027)64:0.0346644116,((((MT820625_-_orf1ab_CDS_translation:0.0137996112,KX964649_-_ORF1ab_polyprotein_CDS_-_ORF1ab_polyprotein_translation:0.0000026700)100:0.0315560885,(((((((KY370050_-_ORF1ab_polyprotein_CDS_translation:0.0011442991,Lucheng_RdRp_-_FL_RdRp:0.0011444252)22:0.0000026675,(MT549854_-_orf1ab_polyprotein_translation:0.0000026675,MW802582_-_ORF1ab_polyprotein_translation:0.0046105675)66:0.0011455823)34:0.0000026675,MT820626_-_orf1ab_polyprotein_translation:0.0011446646)94:0.0034748349,MK163627_Copy_-_orf1ab_polyprotein_translation:0.0046292162)89:0.0011172608,(KY370054_-_ORF1ab_polyprotein_translation:0.0091262640,RnCoV/Lijiang-71_-_orf1ab_polyprotein_translation:0.0046241549)90:0.0012692460)55:0.0000026675,MZ328301_-_orf1ab_polyprotein_translation:0.0045937863)98:0.0031082650,KY370045_-_ORF1ab_polyprotein_translation:0.0026270532)100:0.0141947038)99:0.0171468810,MZ577265_-_ORF1ab_polyprotein_translation:0.0393801416)65:0.0088200589,OK655840_-_orf1ab_CDS_-_orf1ab_polyprotein_translation:0.0409881664)100:0.1686412995)99:0.0711333659)96:0.0435074407,((EU420138_-_ORF1ab_polyprotein_translation:0.0998736440,MK720944_-_orf1ab_polyprotein_translation:0.1429269004)47:0.0155863309,(MN611525_-_orf1ab_polyprotein_translation:0.0380739123,NC_018871_-_ORF1ab_polyprotein_translation:0.0608040743)100:0.0899045840)79:0.0219610173)87:0.0446556220)97:0.0374079431);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/sobecovirus_phylo/NidoRdRp_plus_Sobecovirus_148_mfp.treefile -m "Q.INSECT+R4{0.425597,0.156649,0.274261,0.743586,0.217505,1.75233,0.0826376,4.21422}" --length 1171
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/sobecovirus_phylo/NidoRdRp_plus_Sobecovirus_148_mafft_addfrag.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/sobecovirus_phylo/NidoRdRp_plus_Sobecovirus_148_mafft_addfrag.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Nov 24 03:05:33 2026
+Total CPU time used: 5099.51552 seconds (1h:24m:59s)
+Total wall-clock time used: 3592.60157 seconds (0h:59m:52s)
+

@@ -1,0 +1,15 @@
+2VFK_res,5JJ2_res,4RPT_res,5AF2_res,RVBG_aln_col,primary_AMP_moiety,2VFK_dist_AMP_A,2VFK_dist_phos_A,2VFK_dist_ribose_A,2VFK_dist_adenine_A,2VFK_dist_5JJ2_MLI301_A,2VFK_dist_5JJ2_MLI302_A,aa_AncRVBG,aa_AncRVB,aa_RVBactive_GU_391303,aa_AncRVG,aa_AncRVG_waterbird,aa_AncRVG_chicken,aa_RVGinactive_NC_021589,RVBact_dist_AMP_A,RVGinact_dist_AMP_A,mutated_AncRVBG_to_RVGinact,mutated_AncRVGchk_to_RVGinact,dist_RVB,dist_Waterbird_RVG,dist_BasalChk_RVG,dist_HMR_RVG,dist_HMN_RVG
+T226,T221,T799,T799,90.0,phosphate,2.7,2.7,3.4,6.78,2.96,6.56,T,T,T,T,T,S,N,2.05,4.31,True,True,T:20,T:2,S:1,R:2,N:3
+T134,T129,T720,T720,18.0,phosphate,2.71,2.71,5.05,6.9,2.67,2.84,T,T,T,T,T,T,T,3.11,3.2,False,False,T:20,T:2,T:1,T:2,T:3
+H224,H219,H797,H797,88.0,ribose,2.81,3.33,2.81,3.47,2.93,6.91,H,H,H,H,H,H,H,2.35,2.27,False,False,H:20,H:2,H:1,H:2,H:3
+F179,F174,L758,L758,50.0,adenine,3.4,6.77,3.71,3.4,5.18,10.26,F,F,F,F,L,F,F,3.66,3.88,False,False,F:20,L:2,F:1,F:2,F:3
+T220,S215,M793,M793,84.0,adenine,3.49,10.64,9.08,3.49,11.15,13.66,P,P,P,P,P,P,P,2.74,2.55,False,False,P:19/Q:1,P:2,P:1,P:2,P:3
+R219,R214,R792,R792,83.0,adenine,3.51,7.49,3.59,3.51,6.65,8.88,R,R,R,R,R,R,R,2.01,1.96,False,False,R:20,R:2,R:1,R:2,R:3
+K222,K217,I795,I795,86.0,adenine,3.6,6.86,7.23,3.6,7.52,10.41,I,I,I,I,I,I,I,3.01,2.85,False,False,I:20,I:2,V:1,I:2,I:3
+V183,V178,I762,I762,53.0,ribose,3.83,5.91,3.83,5.51,4.2,9.53,I,I,I,M,N,M,L,4.44,4.78,True,True,I:13/M:5/L:2,N:2,R:1,M:2,L:3
+H132,H127,H718,H718,16.0,phosphate,4.02,4.02,5.99,9.38,3.25,2.33,H,H,H,H,H,H,H,4.77,4.54,False,False,H:20,H:2,H:1,H:2,H:3
+K229,K224,F802,F802,,ribose,4.46,4.48,4.46,8.52,4.15,3.97,-,-,-,-,-,-,-,,,False,False,-,-,-,-,-
+E217,E212,Q790,Q790,81.0,adenine,4.85,8.15,5.72,4.85,8.48,8.6,Q,Q,Q,Q,Q,Q,Q,5.46,5.24,False,False,Q:20,Q:2,Q:1,Q:2,Q:3
+F221,F216,F794,F794,85.0,adenine,5.12,7.39,9.01,5.12,8.01,9.75,Y,Y,Y,Y,Y,Y,Y,4.21,3.91,False,False,Y:20,Y:2,Y:1,Y:2,Y:3
+I133,I128,L719,L719,17.0,phosphate,5.47,5.47,7.75,9.54,5.4,6.05,I,I,I,I,I,I,I,5.37,5.34,False,False,I:20,I:2,I:1,I:2,I:3
+S231,S226,-,-,,ribose,5.48,8.41,5.48,9.18,6.24,7.92,-,-,-,-,-,-,-,,,False,False,-,-,-,-,-

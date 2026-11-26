@@ -1,0 +1,210 @@
+{
+  "2VFK": {
+    "label": "2VFK_HsAKAP7_AMP",
+    "clade": "Host_AKAP7",
+    "domain_type": "crystal",
+    "description": "Human AKAP7 (AKAP18 delta) central PDE domain + AMP (Gold et al. 2008)",
+    "preferred_chain": "A",
+    "status": "copied_from_local_2VFK",
+    "resolution_A": 1.5,
+    "rcsb_title": "AKAP18 delta central domain - AMP",
+    "selected_chain": "A",
+    "all_chains": {
+      "A": {
+        "n_std_ca": 205,
+        "n_mse_ca": 0,
+        "n_total_ca": 205,
+        "res_min": 88,
+        "res_max": 292,
+        "ligands": [
+          "AMP:A1293"
+        ]
+      }
+    },
+    "ligands": [
+      "AMP:A1293"
+    ],
+    "raw_pdb": "results/ws3_structures/pdb_refs/2VFK_raw.pdb",
+    "clean_pdb": "results/ws3_structures/pdb_refs/2VFK_HsAKAP7_AMP.pdb",
+    "length_aa": 205,
+    "res_start": 88,
+    "res_end": 292,
+    "mean_bfactor": 17.37,
+    "sequence": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGEKD"
+  },
+  "2VFY": {
+    "label": "2VFY_HsAKAP7_apo",
+    "clade": "Host_AKAP7",
+    "domain_type": "crystal",
+    "description": "Human AKAP7 (AKAP18 delta) central PDE domain apo (Gold et al. 2008)",
+    "preferred_chain": "A",
+    "status": "downloaded",
+    "resolution_A": 1.8,
+    "rcsb_title": "AKAP18 delta central domain",
+    "selected_chain": "A",
+    "all_chains": {
+      "A": {
+        "n_std_ca": 203,
+        "n_mse_ca": 0,
+        "n_total_ca": 203,
+        "res_min": 88,
+        "res_max": 290,
+        "ligands": []
+      }
+    },
+    "ligands": [],
+    "raw_pdb": "results/ws3_structures/pdb_refs/2VFY_raw.pdb",
+    "clean_pdb": "results/ws3_structures/pdb_refs/2VFY_HsAKAP7_apo.pdb",
+    "length_aa": 203,
+    "res_start": 88,
+    "res_end": 290,
+    "mean_bfactor": 30.21,
+    "sequence": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGE"
+  },
+  "4Z5V": {
+    "label": "4Z5V_MHV_NS2",
+    "clade": "Embeco",
+    "domain_type": "crystal",
+    "description": "MHV NS2 PDE domain X-ray crystal (Sui et al. 2016)",
+    "preferred_chain": "A",
+    "status": "downloaded",
+    "resolution_A": 3.049,
+    "rcsb_title": "Crystal Structure of MHV ns2 PDE Domain",
+    "selected_chain": "A",
+    "all_chains": {
+      "A": {
+        "n_std_ca": 157,
+        "n_mse_ca": 4,
+        "n_total_ca": 161,
+        "res_min": 7,
+        "res_max": 167,
+        "ligands": []
+      },
+      "B": {
+        "n_std_ca": 144,
+        "n_mse_ca": 4,
+        "n_total_ca": 148,
+        "res_min": 6,
+        "res_max": 168,
+        "ligands": []
+      }
+    },
+    "ligands": [],
+    "raw_pdb": "results/ws3_structures/pdb_refs/4Z5V_raw.pdb",
+    "clean_pdb": "results/ws3_structures/pdb_refs/4Z5V_MHV_NS2.pdb",
+    "length_aa": 161,
+    "res_start": 7,
+    "res_end": 167,
+    "mean_bfactor": 64.23,
+    "sequence": "PNHFINFPLAQFSGFMGKYLKLQSQLVEMGLDCKLQKAPHVSITLLDIKADQYKQVEFAIQEIIDDLAAYEGDIVFDNPHMLGRCLVLDVRGFEELHEDIVEILRRRGCTADQSRHWIPHCTVAQFDEERETKGMQFYHKEPFYLKHNNLLTDAGLELVKI"
+  },
+  "4RPT": {
+    "label": "4RPT_RVA_VP3",
+    "clade": "RVA",
+    "domain_type": "crystal",
+    "description": "Rotavirus A VP3 PDE domain X-ray crystal 1.35A (Ogden et al. 2015)",
+    "preferred_chain": "A",
+    "status": "downloaded",
+    "resolution_A": 1.35,
+    "rcsb_title": "The 1.35A structure of a viral RNase L antagonist reveals basis for the 2'-5'-oligoadenylate binding and enzyme activity.",
+    "selected_chain": "A",
+    "all_chains": {
+      "A": {
+        "n_std_ca": 144,
+        "n_mse_ca": 0,
+        "n_total_ca": 144,
+        "res_min": 692,
+        "res_max": 835,
+        "ligands": [
+          "MLI:A1001",
+          "EDO:A1002"
+        ]
+      },
+      "B": {
+        "n_std_ca": 140,
+        "n_mse_ca": 0,
+        "n_total_ca": 140,
+        "res_min": 696,
+        "res_max": 835,
+        "ligands": [
+          "MLI:B1001",
+          "EDO:B1002"
+        ]
+      }
+    },
+    "ligands": [
+      "MLI:A1001",
+      "EDO:A1002",
+      "MLI:B1001",
+      "EDO:B1002"
+    ],
+    "raw_pdb": "results/ws3_structures/pdb_refs/4RPT_raw.pdb",
+    "clean_pdb": "results/ws3_structures/pdb_refs/4RPT_RVA_VP3.pdb",
+    "length_aa": 144,
+    "res_start": 692,
+    "res_end": 835,
+    "mean_bfactor": 16.82,
+    "sequence": "SGADDPNYFIGIKFRHIPYEYDVKIPHLTFGVLFISDNMIPDVVEIMKIMKKELFEMDITTSYTYMLSDGIYVANVSGVLATYFKMYNLFYKSQITFGQSRMFIPHITLSFSNNKTVRIESTRLKISSIYLRKIKGDTVFDMSE"
+  },
+  "5AF2": {
+    "label": "5AF2_RVA_VP3",
+    "clade": "RVA",
+    "domain_type": "crystal",
+    "description": "Rotavirus A VP3 PDE domain X-ray crystal 1.39A (Brandmann & Jinek 2015)",
+    "preferred_chain": "A",
+    "status": "downloaded",
+    "resolution_A": 1.39,
+    "rcsb_title": "Crystal structure of the C-terminal 2',5'-phosphodiesterase domain of group A rotavirus protein VP3",
+    "selected_chain": "A",
+    "all_chains": {
+      "A": {
+        "n_std_ca": 141,
+        "n_mse_ca": 0,
+        "n_total_ca": 141,
+        "res_min": 695,
+        "res_max": 835,
+        "ligands": [
+          "15P:A1836",
+          "K:A1837",
+          "K:A1838"
+        ]
+      },
+      "B": {
+        "n_std_ca": 141,
+        "n_mse_ca": 0,
+        "n_total_ca": 141,
+        "res_min": 695,
+        "res_max": 835,
+        "ligands": []
+      },
+      "C": {
+        "n_std_ca": 141,
+        "n_mse_ca": 0,
+        "n_total_ca": 141,
+        "res_min": 695,
+        "res_max": 835,
+        "ligands": []
+      },
+      "D": {
+        "n_std_ca": 141,
+        "n_mse_ca": 0,
+        "n_total_ca": 141,
+        "res_min": 695,
+        "res_max": 835,
+        "ligands": []
+      }
+    },
+    "ligands": [
+      "15P:A1836",
+      "K:A1837",
+      "K:A1838"
+    ],
+    "raw_pdb": "results/ws3_structures/pdb_refs/5AF2_raw.pdb",
+    "clean_pdb": "results/ws3_structures/pdb_refs/5AF2_RVA_VP3.pdb",
+    "length_aa": 141,
+    "res_start": 695,
+    "res_end": 835,
+    "mean_bfactor": 15.61,
+    "sequence": "ADPNYFIGIQFRNIPYKYDVKIPHLTFGVLHISDNMVPDVIDILKIMKNELFKMDITTSYTYMLSDGIYVANVSGVLSTYFKIYNVFYKNQITFGQSRMFIPHITLSFNNMRTVRIETTKLQIKSIYLRKIKGDTVFDMVE"
+  }
+}

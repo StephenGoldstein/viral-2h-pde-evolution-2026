@@ -1,0 +1,242 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f1_embeco_alpha_65taxon/alignments/Embeco_AlphaCoV_65_mafft_linsi.fasta
+Type of analysis: tree reconstruction
+Random seed number: 2024
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 65 sequences with 305 amino-acid sites
+Number of constant sites: 57 (= 18.6885% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 57 (= 18.6885% of all sites)
+Number of parsimony informative sites: 217
+Number of distinct site patterns: 289
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTTDCMUT+F+I+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0519
+  pi(R) = 0.0394
+  pi(N) = 0.0418
+  pi(D) = 0.0821
+  pi(C) = 0.0412
+  pi(Q) = 0.0361
+  pi(E) = 0.0655
+  pi(G) = 0.0519
+  pi(H) = 0.0353
+  pi(I) = 0.0704
+  pi(L) = 0.0930
+  pi(K) = 0.0621
+  pi(M) = 0.0237
+  pi(F) = 0.0621
+  pi(P) = 0.0379
+  pi(S) = 0.0557
+  pi(T) = 0.0291
+  pi(W) = 0.0170
+  pi(Y) = 0.0478
+  pi(V) = 0.0562
+
+Model of rate heterogeneity: Invar+Gamma with 4 categories
+Proportion of invariable sites: 0.1034
+Gamma shape alpha: 1.6069
+
+ Category  Relative_rate  Proportion
+  0         0              0.1034
+  1         0.2692         0.2241
+  2         0.6753         0.2241
+  3         1.1780         0.2241
+  4         2.3390         0.2241
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -8064.2501 (s.e. 319.9988)
+Unconstrained log-likelihood (without tree): -1719.8981
+Number of free parameters (#branches + #model parameters): 148
+Akaike information criterion (AIC) score: 16424.5002
+Corrected Akaike information criterion (AICc) score: 16707.2181
+Bayesian information criterion (BIC) score: 16975.1063
+
+Total tree length (sum of branch lengths): 7.8918
+Sum of internal branch lengths: 4.5268 (57.3609% of tree length)
+
+WARNING: 9 near-zero internal branches (<0.0033) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'AB354579_-_32_kDa_protein_CDS' is drawn at root
+
++**AB354579_-_32_kDa_protein_CDS
+|
+|        +--AY391777_-_NS2a_CDS
+|     +--|
+|     |  |                                 +--AY700211_-_nonstructural_protein_2a_CDS
+|     |  |                          +------|
+|     |  |                          |      +--NC_012936_-_32_kD_non-structural_protein_CDS
+|     |  |                   +------|
+|     |  |                   |      |                             +--KF294370_-_Orf2
+|     |  |                   |      |                          +--|
+|     |  |                   |      |                          |  +--KF294371_-_Orf2
+|     |  |                   |      |                       +--|
+|     |  |                   |      |                       |  +--KY370051_-_Orf2
+|     |  |                   |      |                    +**|
+|     |  |                   |      |                    |  +--KF294372_-_Orf2
+|     |  |                   |      |                 +--|
+|     |  |                   |      |                 |  |  +--MW773844_-_Orf2
+|     |  |                   |      |                 |  +--|
+|     |  |                   |      |                 |     +--MZ328295_-_NS2a_CDS
+|     |  |                   |      |              +--|
+|     |  |                   |      |              |  +--MT820632_-_Orf2
+|     |  |                   |      |           +--|
+|     |  |                   |      |           |  |  +--MW855473_-_Orf2
+|     |  |                   |      |           |  +--|
+|     |  |                   |      |           |     +--OM480511_-_Orf2
+|     |  |                   |      |        +--|
+|     |  |                   |      |        |  +--KY370043_-_Orf2
+|     |  |                   |      |     +--|
+|     |  |                   |      |     |  +--KY370048_-_Orf2
+|     |  |                   |      |  +--|
+|     |  |                   |      |  |  |           +--MH687968_-_nonstructural_protein_NS2a_CDS
+|     |  |                   |      |  |  |        +--|
+|     |  |                   |      |  |  |        |  +--MH687970_-_nonstructural_protein_NS2a_CDS
+|     |  |                   |      |  |  |     +--|
+|     |  |                   |      |  |  |     |  +--MT085171_-_Orf2
+|     |  |                   |      |  |  |  +--|
+|     |  |                   |      |  |  |  |  |  +--MT085168_-_Orf2
+|     |  |                   |      |  |  |  |  +**|
+|     |  |                   |      |  |  |  |     +--MT085172_-_Orf2
+|     |  |                   |      |  |  +--|
+|     |  |                   |      |  |     |  +--MT085170_-_Orf2
+|     |  |                   |      |  |     +--|
+|     |  |                   |      |  |        +--MT085174_-_Orf2
+|     |  |                   |      +--|
+|     |  |                   |         |  +--KY370049_-_Orf2
+|     |  |                   |         +--|
+|     |  |                   |            +--MT085173_-_Orf2
+|     |  |             +-----|
+|     |  |             |     +----------MZ293743_-_NS2_protein_CDS
+|     |  |          +--|
+|     |  |          |  +-------KY370052_-_Orf2
+|     |  |      +---|
+|     |  |      |   |                  +--KF294357_-_Orf2
+|     |  |      |   |               +--|
+|     |  |      |   |               |  +--MH687976_-_nonstructural_protein_NS2a_CDS
+|     |  |      |   |            +**|
+|     |  |      |   |            |  |  +--MT820630_-_NS2a_CDS
+|     |  |      |   |            |  +--|
+|     |  |      |   |            |     +--NC_026011_-_non-structural_protein_NS2a_CDS
+|     |  |      |   |         +--|
+|     |  |      |   |         |  +--MW802581_-_Orf2
+|     |  |      |   |  +------|
+|     |  |      |   |  |      |  +--KY370047_-_Orf2
+|     |  |      |   |  |      +--|
+|     |  |      |   |  |         |  +**MT820628_-_NS2a_CDS
+|     |  |      |   |  |         +--|
+|     |  |      |   |  |            +--MT820629_-_NS2a_CDS
+|     |  |      |   +--|
+|     |  |      |      |      +---------NC_046954_-_Orf2
+|     |  |      |      |   +--|
+|     |  |      |      |   |  +------------OM373090_-_Orf2
+|     |  |      |      +---|
+|     |  |      |          |                                         +--KY370045_-_Orf2
+|     |  |      |          |                                      +--|
+|     |  |      |          |                                      |  |        +--MK163627_-_NS2_CDS
+|     |  |      |          |                                      |  |     +--|
+|     |  |      |          |                                      |  |     |  |  +--MW802582_-_Orf2
+|     |  |      |          |                                      |  |     |  +--|
+|     |  |      |          |                                      |  |     |     +--NC_032730_-_Orf2
+|     |  |      |          |                                      |  |  +--|
+|     |  |      |          |                                      |  |  |  +--MT549854_-_NS2_CDS
+|     |  |      |          |                                      |  +--|
+|     |  |      |          |                                      |     |  +--MT820626_-_ORF2_CDS
+|     |  |      |          |                                      |     +**|
+|     |  |      |          |                                      |        +--MZ328301_-_NS2_CDS
+|     |  |      |          |                                   +--|
+|     |  |      |          |                                   |  +--MT820627_-_ORF2_CDS
+|     |  |      |          |                        +----------|
+|     |  |      |          |                        |          +--KY370054_-_Orf2a
+|     |  |      |          +------------------------|
+|     |  |      |                                   +-------------MZ577265_-_NS2_CDS
+|     |  |  +---|
+|     |  |  |   |       +**EF446615_-_NS2_CDS
+|     |  |  |   +-------|
+|     |  |  |           |  +--LC061272_-_NS2_CDS
+|     |  |  |           +--|
+|     |  |  |              |  +**LC061273_-_NS2_CDS
+|     |  |  |              +--|
+|     |  |  |                 |  +**LC061274_-_NS2_CDS
+|     |  |  |                 +**|
+|     |  |  |                    |  +--MZ562881_-_NS2_accessory_protein_CDS
+|     |  |  |                    +**|
+|     |  |  |                       |  +**ON453890_-_NS2_acessory_protein_CDS
+|     |  |  |                       +**|
+|     |  |  |                          +**ON453891_-_NS2_acessory_protein_CDS
+|     |  +**|
+|     |     |  +**OL770366_-_NS2_CDS
+|     |     +--|
+|     |        +**OM937885_-_NS2_CDS
+|  +--|
+|  |  |  +--DQ011855_-_NS2_CDS
+|  |  +--|
+|  |     |  +**KY994645_-_NS2_CDS
+|  |     +--|
+|  |        +--MF083115_-_NS2_CDS
++--|
+|  |           +**EF424621_-_32_kDa_non-structural_protein_CDS
+|  |        +--|
+|  |        |  +**EF424623_-_32_kDa_non-structural_protein_CDS
+|  |     +**|
+|  |     |  |  +**FJ425184_-_32_kDa_non-structural_protein_CDS
+|  |     |  +--|
+|  |     |     +**FJ425189_-_32_kDa_non-structural_protein_CDS
+|  |  +--|
+|  |  |  +--MN514967_-_NS2_protein_CDS
+|  +--|
+|     +--KU558922_-_32kDa_CDS
+|
++--JX860640_-_32_kDa_protein_CDS
+
+Tree in newick format:
+
+(AB354579_-_32_kDa_protein_CDS:0.0000010012,(((AY391777_-_NS2a_CDS:0.0360761120,(((((((AY700211_-_nonstructural_protein_2a_CDS:0.0476125429,NC_012936_-_32_kD_non-structural_protein_CDS:0.0502799258):0.2541512788,((((((((((KF294370_-_Orf2:0.0081496825,KF294371_-_Orf2:0.0047461223):0.0128882799,KY370051_-_Orf2:0.0041533368):0.0223798316,KF294372_-_Orf2:0.0279019619):0.0000022156,(MW773844_-_Orf2:0.0082494632,MZ328295_-_NS2a_CDS:0.0305917817):0.0216243204):0.0194465076,MT820632_-_Orf2:0.0338406272):0.0123433694,(MW855473_-_Orf2:0.0054742725,OM480511_-_Orf2:0.0043243379):0.0322973689):0.0061024691,KY370043_-_Orf2:0.0359487656):0.0130395107,KY370048_-_Orf2:0.0091215065):0.0131932273,((((MH687968_-_nonstructural_protein_NS2a_CDS:0.0251431608,MH687970_-_nonstructural_protein_NS2a_CDS:0.0088416419):0.0739269213,MT085171_-_Orf2:0.0305716904):0.0272956475,(MT085168_-_Orf2:0.0475178993,MT085172_-_Orf2:0.0388877799):0.0000026126):0.0095061693,(MT085170_-_Orf2:0.0151590884,MT085174_-_Orf2:0.0991782119):0.0155213371):0.0490285553):0.0101666522,(KY370049_-_Orf2:0.0638784450,MT085173_-_Orf2:0.0267781050):0.0033927770):0.1404238017):0.2548052458,MZ293743_-_NS2_protein_CDS:0.4047602385):0.2448079460,KY370052_-_Orf2:0.3070575739):0.1241550708,(((((KF294357_-_Orf2:0.0114424235,MH687976_-_nonstructural_protein_NS2a_CDS:0.0551641678):0.0037075576,(MT820630_-_NS2a_CDS:0.0116232611,NC_026011_-_non-structural_protein_NS2a_CDS:0.0348723615):0.0073601329):0.0000023144,MW802581_-_Orf2:0.0114377992):0.0176924809,(KY370047_-_Orf2:0.0180651665,(MT820628_-_NS2a_CDS:0.0000010012,MT820629_-_NS2a_CDS:0.0038811372):0.1263219949):0.0522607682):0.2880885755,((NC_046954_-_Orf2:0.3882782395,OM373090_-_Orf2:0.4739093603):0.1258625320,((((KY370045_-_Orf2:0.0102874651,(((MK163627_-_NS2_CDS:0.0314889684,(MW802582_-_Orf2:0.0146327859,NC_032730_-_Orf2:0.0072348352):0.0092355142):0.0073035449,MT549854_-_NS2_CDS:0.0354373423):0.0092170357,(MT820626_-_ORF2_CDS:0.0450499459,MZ328301_-_NS2_CDS:0.0295848811):0.0000010011):0.0591024845):0.0958031861,MT820627_-_ORF2_CDS:0.0944783165):0.0222548286,KY370054_-_Orf2a:0.0206522908):0.4112609539,MZ577265_-_NS2_CDS:0.5119711047):0.9422865679):0.1461267034):0.1173801867):0.1543986990,(EF446615_-_NS2_CDS:0.0000026089,(LC061272_-_NS2_CDS:0.0073256686,(LC061273_-_NS2_CDS:0.0000010012,(LC061274_-_NS2_CDS:0.0000010012,(MZ562881_-_NS2_accessory_protein_CDS:0.0036602780,(ON453890_-_NS2_acessory_protein_CDS:0.0000010012,ON453891_-_NS2_acessory_protein_CDS:0.0000010012):0.0000010011):0.0000010011):0.0000010011):0.0073540862):0.0150342843):0.3027438546):0.1527815631,(OL770366_-_NS2_CDS:0.0000010012,OM937885_-_NS2_CDS:0.0000010012):0.1032996770):0.0000027007):0.0069051527,(DQ011855_-_NS2_CDS:0.0154916245,(KY994645_-_NS2_CDS:0.0000010012,MF083115_-_NS2_CDS:0.0042797964):0.0118818108):0.0459046336):0.0099970315,((((EF424621_-_32_kDa_non-structural_protein_CDS:0.0000010012,EF424623_-_32_kDa_non-structural_protein_CDS:0.0000010012):0.0071766789,(FJ425184_-_32_kDa_non-structural_protein_CDS:0.0000010012,FJ425189_-_32_kDa_non-structural_protein_CDS:0.0000010012):0.0072029809):0.0000010011,MN514967_-_NS2_protein_CDS:0.0183770536):0.0049915374,KU558922_-_32kDa_CDS:0.0108641428):0.0047743287):0.0082941992,JX860640_-_32_kDa_protein_CDS:0.0035807991);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f1_embeco_alpha_65taxon/au_tests/Unrooted65_FullNS2/H_Alpha_with_2Voles.treefile -m "JTTDCMUT+F+I{0.10342}+G4{1.60688}" --length 305
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f1_embeco_alpha_65taxon/alignments/Embeco_AlphaCoV_65_mafft_linsi.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f1_embeco_alpha_65taxon/alignments/Embeco_AlphaCoV_65_mafft_linsi.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Nov 24 02:58:38 2026
+Total CPU time used: 185.147 seconds (0h:3m:5s)
+Total wall-clock time used: 125.765 seconds (0h:2m:5s)
+

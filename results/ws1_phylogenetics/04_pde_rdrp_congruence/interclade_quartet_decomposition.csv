@@ -1,0 +1,6 @@
+gene_dataset,n_ufboot,ML_Embeco_mono,ML_AlphaCoV_mono,ML_Merbeco_mono,ML_ToV_mono,ML_Q1_HGT_EmbecoAlpha,ML_Q2_Host_BetaCoV,ML_Q3_Alt_EmbecoToV,UFBoot_pct_Embeco_mono,UFBoot_pct_AlphaCoV_mono,UFBoot_pct_Merbeco_mono,UFBoot_pct_ToV_mono,UFBoot_pct_Q1_HGT_EmbecoAlpha,UFBoot_pct_Q2_Host_BetaCoV,UFBoot_pct_Q3_Alt_EmbecoToV
+ViralPDEs_173_MFP_pruned89,1000,True,True,True,True,True,False,False,88.4,100.0,100.0,99.8,89.1,6.9,0.4
+PDE_89_subset_noRotavirus,1000,False,True,True,True,False,True,False,40.3,98.0,100.0,99.9,17.5,63.1,13.8
+NidoRdRp_145_MFP_unconstrained_pruned89,1000,True,True,True,True,True,False,False,100.0,100.0,98.4,100.0,75.7,20.6,3.7
+NidoRdRp_145_ICTV_BetaCoV_rooted_pruned89,0,True,True,True,True,False,True,False,,,,,,,
+NidoRdRp_145_deposited_GTR20FO_pruned89,0,True,True,True,True,False,True,False,,,,,,,

@@ -1,0 +1,45 @@
+{
+  "4RPT_MLI_to_2VFK_AMP_P_dist_A": 11.278,
+  "n_cols_cleft_le6A": 30,
+  "n_cols_cleft_le8A": 46,
+  "n_cols_cleft_le10A": 66,
+  "n_subs_AncRVBG_to_RVGinact_le6A": 6,
+  "n_subs_AncRVBG_to_RVGinact_le8A": 11,
+  "n_subs_AncRVBG_to_RVGinact_le10A": 21,
+  "n_subs_AncRVBG_to_RVBact_le6A": 9,
+  "n_subs_AncRVBG_to_RVBact_le8A": 14,
+  "n_subs_AncRVBG_to_RVBact_le10A": 23,
+  "n_subs_AncRVGchk_to_RVGinact_le10A": 6,
+  "clade_mean_cleft_charges": {
+    "RVB_clade": {
+      "amp6A_netQ": 1.0,
+      "amp8A_netQ": 2.15,
+      "amp10A_netQ": 3.4,
+      "cleft10A_netQ": 3.6
+    },
+    "RVG_chicken_HMN_inactive": {
+      "amp6A_netQ": 1.0,
+      "amp8A_netQ": 2.33,
+      "amp10A_netQ": 3.0,
+      "cleft10A_netQ": 4.0
+    },
+    "RVG_chicken_HMR_sister": {
+      "amp6A_netQ": 2.0,
+      "amp8A_netQ": 4.0,
+      "amp10A_netQ": 5.0,
+      "cleft10A_netQ": 5.5
+    },
+    "RVG_chicken_basal_HMS": {
+      "amp6A_netQ": 2.0,
+      "amp8A_netQ": 4.0,
+      "amp10A_netQ": 5.0,
+      "cleft10A_netQ": 7.0
+    },
+    "RVG_waterbird": {
+      "amp6A_netQ": 1.0,
+      "amp8A_netQ": 3.0,
+      "amp10A_netQ": 3.0,
+      "cleft10A_netQ": 2.5
+    }
+  }
+}

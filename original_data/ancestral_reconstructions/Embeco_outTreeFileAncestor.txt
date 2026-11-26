@@ -1,0 +1,112 @@
+name	parent  child
+NM_018747_-_Akap7_FL                         N1     
+EF446615_-_NS2_CDS                           N2     
+LC061272_-_NS2_CDS                           N3     
+MZ562881_-_NS2_accessory_protein_CDS         N6     
+ON453891_-_NS2_acessory_protein_CDS          N7     
+ON453890_-_NS2_acessory_protein_CDS          N7     
+LC061273_-_NS2_CDS                           N5     
+LC061274_-_NS2_CDS                           N4     
+OM937885_-_NS2_CDS                           N10    
+OL770366_-_NS2_CDS                           N10    
+AY391777_-_NS2a_CDS                          N11    
+FJ425184_-_32_kDa_non-structural_protein_CDS N17    
+FJ425189_-_32_kDa_non-structural_protein_CDS N17    
+EF424621_-_32_kDa_non-structural_protein_CDS N18    
+EF424623_-_32_kDa_non-structural_protein_CDS N18    
+MN514967_-_NS2_protein_CDS                   N15    
+KU558922_-_32kDa_CDS                         N14    
+AB354579_-_32_kDa_protein_CDS                N19    
+JX860640_-_32_kDa_protein_CDS                N19    
+DQ011855_-_NS2_CDS                           N20    
+KY994645_-_NS2_CDS                           N21    
+MF083115_-_NS2_CDS                           N21    
+OM373090_-_Orf2                              N24    
+NC_046954_-_Orf2                             N24    
+KY370047_-_Orf2                              N26    
+MT820629_-_NS2a_CDS                          N27    
+MT820628_-_NS2a_CDS                          N27    
+KF294357_-_Orf2                              N29    
+MH687976_-_nonstructural_protein_NS2a_CDS    N29    
+MT820630_-_NS2a_CDS                          N31    
+NC_026011_-_non-structural_protein_NS2a_CDS  N31    
+MW802581_-_Orf2                              N30    
+KY370052_-_Orf2                              N32    
+MZ293743_-_NS2_protein_CDS                   N33    
+AY700211_-_nonstructural_protein_2a_CDS      N35    
+NC_012936_-_32_kD_non-structural_protein_CDS N35    
+KY370043_-_Orf2                              N39    
+MT820632_-_Orf2                              N41    
+MW773844_-_Orf2                              N44    
+MZ328295_-_NS2a_CDS                          N44    
+KY370051_-_Orf2                              N45    
+KF294371_-_Orf2                              N46    
+KF294370_-_Orf2                              N46    
+KF294372_-_Orf2                              N42    
+MW855473_-_Orf2                              N47    
+OM480511_-_Orf2                              N47    
+KY370048_-_Orf2                              N38    
+MT085168_-_Orf2                              N50    
+MT085172_-_Orf2                              N50    
+MT085171_-_Orf2                              N51    
+MH687968_-_nonstructural_protein_NS2a_CDS    N52    
+MH687970_-_nonstructural_protein_NS2a_CDS    N52    
+MT085170_-_Orf2                              N53    
+MT085174_-_Orf2                              N53    
+MT085173_-_Orf2                              N54    
+KY370049_-_Orf2                              N54    
+N1                                           root!                                         NM_018747_-_Akap7_FL N2 N8
+N2                                           N1      EF446615_-_NS2_CDS N3
+N3                                           N2      LC061272_-_NS2_CDS N4
+N4                                           N3      N5 LC061274_-_NS2_CDS
+N5                                           N4      N6 LC061273_-_NS2_CDS
+N6                                           N5      MZ562881_-_NS2_accessory_protein_CDS N7
+N7                                           N6      ON453891_-_NS2_acessory_protein_CDS ON453890_-_NS2_acessory_protein_CDS
+N8                                           N1      N9 N22
+N9                                           N8      N10 N11
+N10                                          N9      OM937885_-_NS2_CDS OL770366_-_NS2_CDS
+N11                                          N9      AY391777_-_NS2a_CDS N12
+N12                                          N11     N13 N20
+N13                                          N12     N14 N19
+N14                                          N13     N15 KU558922_-_32kDa_CDS
+N15                                          N14     N16 MN514967_-_NS2_protein_CDS
+N16                                          N15     N17 N18
+N17                                          N16     FJ425184_-_32_kDa_non-structural_protein_CDS FJ425189_-_32_kDa_non-structural_protein_CDS
+N18                                          N16     EF424621_-_32_kDa_non-structural_protein_CDS EF424623_-_32_kDa_non-structural_protein_CDS
+N19                                          N13     AB354579_-_32_kDa_protein_CDS JX860640_-_32_kDa_protein_CDS
+N20                                          N12     DQ011855_-_NS2_CDS N21
+N21                                          N20     KY994645_-_NS2_CDS MF083115_-_NS2_CDS
+N22                                          N8      N23 N32
+N23                                          N22     N24 N25
+N24                                          N23     OM373090_-_Orf2 NC_046954_-_Orf2
+N25                                          N23     N26 N28
+N26                                          N25     KY370047_-_Orf2 N27
+N27                                          N26     MT820629_-_NS2a_CDS MT820628_-_NS2a_CDS
+N28                                          N25     N29 N30
+N29                                          N28     KF294357_-_Orf2 MH687976_-_nonstructural_protein_NS2a_CDS
+N30                                          N28     N31 MW802581_-_Orf2
+N31                                          N30     MT820630_-_NS2a_CDS NC_026011_-_non-structural_protein_NS2a_CDS
+N32                                          N22     KY370052_-_Orf2 N33
+N33                                          N32     MZ293743_-_NS2_protein_CDS N34
+N34                                          N33     N35 N36
+N35                                          N34     AY700211_-_nonstructural_protein_2a_CDS NC_012936_-_32_kD_non-structural_protein_CDS
+N36                                          N34     N37 N54
+N37                                          N36     N38 N48
+N38                                          N37     N39 KY370048_-_Orf2
+N39                                          N38     KY370043_-_Orf2 N40
+N40                                          N39     N41 N47
+N41                                          N40     MT820632_-_Orf2 N42
+N42                                          N41     N43 KF294372_-_Orf2
+N43                                          N42     N44 N45
+N44                                          N43     MW773844_-_Orf2 MZ328295_-_NS2a_CDS
+N45                                          N43     KY370051_-_Orf2 N46
+N46                                          N45     KF294371_-_Orf2 KF294370_-_Orf2
+N47                                          N40     MW855473_-_Orf2 OM480511_-_Orf2
+N48                                          N37     N49 N53
+N49                                          N48     N50 N51
+N50                                          N49     MT085168_-_Orf2 MT085172_-_Orf2
+N51                                          N49     MT085171_-_Orf2 N52
+N52                                          N51     MH687968_-_nonstructural_protein_NS2a_CDS MH687970_-_nonstructural_protein_NS2a_CDS
+N53                                          N48     MT085170_-_Orf2 MT085174_-_Orf2
+N54                                          N36     MT085173_-_Orf2 KY370049_-_Orf2
+

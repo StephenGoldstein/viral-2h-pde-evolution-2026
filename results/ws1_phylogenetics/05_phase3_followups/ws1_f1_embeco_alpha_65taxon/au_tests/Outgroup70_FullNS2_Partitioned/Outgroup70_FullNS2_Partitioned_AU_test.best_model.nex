@@ -1,0 +1,8 @@
+#nexus
+begin sets;
+  charset Core_PDE_3D = AA, 1-188;
+  charset Cterm_extension = AA, 189-289;
+  charpartition mymodels =
+    Q.INSECT+G4{0.838205}: Core_PDE_3D{19.5795},
+    JTTDCMUT+I{0.0550077}+G4{2.21896}: Cterm_extension{7.87352};
+end;

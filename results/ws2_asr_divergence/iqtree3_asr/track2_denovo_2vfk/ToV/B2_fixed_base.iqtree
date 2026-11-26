@@ -1,0 +1,126 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track2_denovo_2vfk/ToV/B2_viral_only.fa
+User tree file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track2_denovo_2vfk/ToV/B2_fixed_viral_topo.nwk
+Type of analysis: tree reconstruction
+Random seed number: 343132
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 18 sequences with 216 amino-acid sites
+Number of constant sites: 149 (= 68.9815% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 149 (= 68.9815% of all sites)
+Number of parsimony informative sites: 41
+Number of distinct site patterns: 87
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8153
+
+ Category  Relative_rate  Proportion
+  1         0.0988         0.2500
+  2         0.4132         0.2500
+  3         0.9611         0.2500
+  4         2.5269         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -1087.2998 (s.e. 84.3930)
+Unconstrained log-likelihood (without tree): -728.0329
+Number of free parameters (#branches + #model parameters): 34
+Akaike information criterion (AIC) score: 2242.5997
+Corrected Akaike information criterion (AICc) score: 2255.7488
+Bayesian information criterion (BIC) score: 2357.3591
+
+Total tree length (sum of branch lengths): 0.9831
+Sum of internal branch lengths: 0.4511 (45.8843% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0046) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Berne_ToV' is drawn at root
+
++----------------------Berne_ToV
+| (Node1)
+|              +--BreV
+|           +--| (Node3)
+|           |  +**PToV_Tasmania
++-----------| (Node2)
+|           +--Goat_ToV
+|
+|                                                +**BToV_Kagoshima
+|                                             +--| (Node11)
+|                                             |  +--------Bangali_ToV
+|                                          +--| (Node10)
+|                                          |  +--BToV_Yak
+|                                       +--| (Node9)
+|                                       |  +--PToV_Ger
+|                                    +--| (Node8)
+|                                    |  |     +--PToV_15211
+|                                    |  |  +**| (Node13)
+|                                    |  |  |  +**PToV_15215
+|                                    |  +--| (Node12)
+|                                    |     +--PToV_Ibaraki
+|                                 +--| (Node7)
+|                                 |  +**PToV_NPL2014
+|                              +--| (Node6)
+|                              |  +--PToV_SH1
+|                     +--------| (Node5)
+|                     |        |        +--Hubei_ToV
+|                     |        |     +**| (Node16)
+|                     |        |     |  +--PToV_ZJU39
+|                     |        |  +--| (Node15)
+|                     |        |  |  +--PToV_HB1
+|                     |        +--| (Node14)
+|                     |           +**Guangxi_ToV
++---------------------| (Node4)
+                      +----------------------------Antelope_ToV
+
+Tree in newick format:
+
+(Berne_ToV:0.1544581181,((BreV:0.0071888973,PToV_Tasmania:0.0000010000)Node3:0.0189342373,Goat_ToV:0.0254994027)Node2:0.0808294247,((((((((BToV_Kagoshima:0.0000010000,Bangali_ToV:0.0627982546)Node11:0.0210839744,BToV_Yak:0.0143968267)Node10:0.0258612158,PToV_Ger:0.0212075808)Node9:0.0101641448,((PToV_15211:0.0069330155,PToV_15215:0.0000010000)Node13:0.0000025489,PToV_Ibaraki:0.0069083352)Node12:0.0071039688)Node8:0.0218701734,PToV_NPL2014:0.0000010000)Node7:0.0217868353,PToV_SH1:0.0061702081)Node6:0.0221128316,(((Hubei_ToV:0.0068725556,PToV_ZJU39:0.0068495307)Node16:0.0000010000,PToV_HB1:0.0209216714)Node15:0.0068715344,Guangxi_ToV:0.0000027338)Node14:0.0090944738)Node5:0.0603116030,Antelope_ToV:0.1918051267)Node4:0.1450651774)Node1;
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track2_denovo_2vfk/ToV/B2_fixed_base.treefile -m "LG+G4{0.815291}" --length 216
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track2_denovo_2vfk/ToV/B2_viral_only.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track2_denovo_2vfk/ToV/B2_viral_only.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Nov 21 14:21:29 2026
+Total CPU time used: 0.050121 seconds (0h:0m:0s)
+Total wall-clock time used: 0.063688 seconds (0h:0m:0s)
+

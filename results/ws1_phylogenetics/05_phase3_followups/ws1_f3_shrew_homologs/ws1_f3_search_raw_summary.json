@@ -1,0 +1,56 @@
+{
+  "timestamp_utc": "2026-11-24T06:54:02Z",
+  "elapsed_sec": 606.31,
+  "query": {
+    "accession": "KY370053",
+    "organism": "Common shrew coronavirus Tibet-2014",
+    "taxonomy": [
+      "Viruses",
+      "Riboviria",
+      "Orthornavirae",
+      "Pisuviricota",
+      "Pisoniviricetes",
+      "Nidovirales",
+      "Cornidovirineae",
+      "Coronaviridae",
+      "Orthocoronavirinae",
+      "Alphacoronavirus",
+      "Soracovirus",
+      "Alphacoronavirus soricis"
+    ],
+    "protein_id": null,
+    "cds_location": null,
+    "length_aa": 249,
+    "motifs": {
+      "length": 249,
+      "canonical_hxst_hits": [
+        [
+          40,
+          "HVTL"
+        ]
+      ],
+      "canonical_motif_pairs_65_115aa": [],
+      "canon_M1_plus_broad_M2_pairs": [
+        [
+          40,
+          "HVTL",
+          121,
+          "HLKI",
+          81
+        ]
+      ]
+    }
+  },
+  "blast_errors": {
+    "blastp_nr_viruses_sensitive": "Timed out after 540s (RID=GACJ6DVE014)",
+    "tblastn_nt_coronaviridae": "Timed out after 540s (RID=GACJB22H014)",
+    "tblastn_nt_viruses": "Timed out after 540s (RID=GACJG3VN014)",
+    "blastp_nr_all": "Timed out after 540s (RID=GACJNT41016)"
+  },
+  "blast_hit_counts_by_search": {},
+  "eulipotyphla_nuccore_total": 460,
+  "eulipotyphla_ge2kb_fetched": 86,
+  "total_cds_and_6frame_orfs_scanned": 3172,
+  "local_hmm_hits_E10": 226,
+  "local_sw_hits_score55": 2
+}

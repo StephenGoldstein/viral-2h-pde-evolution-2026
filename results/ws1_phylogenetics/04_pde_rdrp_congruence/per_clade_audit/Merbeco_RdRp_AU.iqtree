@@ -1,0 +1,132 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/Merbeco_RdRp.fasta
+Type of analysis: tree reconstruction
+Random seed number: 2024
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 11 sequences with 930 amino-acid sites
+Number of constant sites: 762 (= 81.9355% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 762 (= 81.9355% of all sites)
+Number of parsimony informative sites: 113
+Number of distinct site patterns: 180
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.INSECT+R4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 4 categories
+Site proportion and rates:  (0.3187,0.1324) (0.2470,0.2927) (0.2767,0.3055) (0.1576,5.0838)
+
+ Category  Relative_rate  Proportion
+  1         0.1324         0.3187
+  2         0.2927         0.2470
+  3         0.3055         0.2767
+  4         5.0838         0.1576
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -4410.2567 (s.e. 114.3800)
+Unconstrained log-likelihood (without tree): -3518.3256
+Number of free parameters (#branches + #model parameters): 25
+Akaike information criterion (AIC) score: 8870.5133
+Corrected Akaike information criterion (AICc) score: 8871.9514
+Bayesian information criterion (BIC) score: 8991.3929
+
+Total tree length (sum of branch lengths): 0.3161
+Sum of internal branch lengths: 0.1775 (56.1350% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'EF065505' is drawn at root
+
++--EF065505
+|
+|                                        +---------KJ477102
+|                        +---------------|
+|                        |               |                 +**LC706863
+|                        |               |           +-----|
+|                        |               |           |     +--LC706864
+|                        |               |        +--|
+|                        |               |        |  |  +--LC706865
+|                        |               |        |  +--|
+|                        |               |        |     +--MG021451
+|                        |               |   +----|
+|                        |               |   |    |   +--MG987420
+|                        |               |   |    +---|
+|                        |               |   |        +**MG987421
+|                        |               +---|
+|                        |                   +--------ON378807
++------------------------|
+|                        +--------MN611520
+|
++--------------MH002339
+
+Tree in newick format:
+
+(EF065505:0.0019331674,((KJ477102:0.0282802170,((((LC706863:0.0000010347,LC706864:0.0010796276):0.0172261557,(LC706865:0.0031811025,MG021451:0.0090009932):0.0095158231):0.0029691869,(MG987420:0.0043777565,MG987421:0.0000010347):0.0122404233):0.0140183567,ON378807:0.0254444379):0.0113647132):0.0433052413,MN611520:0.0238327178):0.0668216250,MH002339:0.0415400260);
+
+
+USER TREES
+----------
+
+See results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/Merbeco_RdRp_AU.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH    p-WKH    p-WSH       c-ELW       p-AU
+-------------------------------------------------------------------------------------------
+  1 -4410.921138 0.66264   0.434 +  0.463 +  0.463 +  0.463 +  0.463 +      0.41 +     0.47 + 
+  2 -4410.258499 9.0949e-13   0.277 + 0.0855 +  0.537 + 0.0855 +  0.323 +     0.295 +        1 + 
+  3 -4410.258499       0   0.289 +  0.817 +      1 +  0.537 +  0.916 +     0.295 +        1 + 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+p-WKH   : p-value of weighted KH test.
+p-WSH   : p-value of weighted SH test.
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/Merbeco_RdRp_AU.treefile -m "Q.INSECT+R4{0.318696,0.132356,0.247044,0.292663,0.276701,0.30545,0.157559,5.0838}" --length 930
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/Merbeco_RdRp.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/Merbeco_RdRp.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Nov 25 00:32:46 2026
+Total CPU time used: 0.284 seconds (0h:0m:0s)
+Total wall-clock time used: 0.559 seconds (0h:0m:0s)
+

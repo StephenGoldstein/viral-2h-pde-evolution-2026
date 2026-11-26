@@ -1,0 +1,5 @@
+#nexus
+begin sets;
+    charset Core_PDE_3D = 1-188;
+    charset Cterm_extension = 189-289;
+end;

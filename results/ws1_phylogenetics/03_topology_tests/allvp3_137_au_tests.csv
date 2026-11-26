@@ -1,0 +1,3 @@
+tree_idx,logL,deltaL,bp_RELL,bp_RELL_sign,p_KH,p_KH_sign,p_SH,p_SH_sign,p_WKH,p_WKH_sign,p_WSH,p_WSH_sign,c_ELW,c_ELW_sign,p_AU,p_AU_sign,hypothesis,description,model,rejected_AU_0.05
+1,-37017.14226,0.0,1.0,+,1.0,+,1.0,+,1.0,+,1.0,+,1.0,+,1.0,+,VP3_H0_Unconstrained,Unconstrained VP3 ML tree (RVA & RVBG separated by 71 PDE- rotaviruses),Q.YEAST+F+I+R5,False
+2,-37348.16301,331.02,0.0,-,0.0,-,0.0,-,0.0,-,0.0,-,7.09e-93,-,3.2e-06,-,VP3_H1_RVA_RVBG_Monophyletic,Constrained single Rotavirus PDE origin (RVA+RVBG n=66 monophyletic),Q.YEAST+F+I+R5,True

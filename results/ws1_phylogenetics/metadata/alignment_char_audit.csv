@@ -1,0 +1,11 @@
+file,n_taxa,n_cols,total_X,pct_X,pct_gap,seqs_with_internal_X,total_internal_X,seqs_with_stop_star
+AllVP3_2.fasta,137,824,3025,2.68,14.64,6,30,0
+Embeco_AKAP.fasta,56,306,1157,6.75,8.82,1,3,0
+Merbeco_AKAP.fasta,28,314,706,8.03,11.16,0,0,4
+NidoRdRp.fasta,145,1176,10442,6.12,14.54,4,24,0
+RVA_AKAP.fasta,35,142,19,0.38,0.99,0,0,0
+RVBG_AKAP.fasta,29,116,22,0.65,0.18,0,0,0
+ToV_AKAP.fasta,19,141,4,0.15,1.34,0,0,0
+ViralPDE21.2.fasta,173,432,25329,33.89,19.62,1,3,0
+ViralPDEs.fasta,173,433,25477,34.01,19.61,1,3,0
+ViralPDEs_Shrew.fasta,174,440,25903,33.83,20.46,1,3,0

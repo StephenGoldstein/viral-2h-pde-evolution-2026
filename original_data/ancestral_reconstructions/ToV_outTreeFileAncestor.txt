@@ -1,0 +1,38 @@
+name	parent  child
+NM_018747_-_Akap7_FL N1     
+Antelope_ToV         N1     
+Berne_ToV            N3     
+BreV                 N5     
+PToV_Tasmania        N5     
+Goat_ToV             N4     
+Hubei_ToV            N9     
+PToV_HB1             N9     
+PToV_ZJU39           N8     
+Guangxi_ToV          N7     
+PToV_SH1             N10    
+PToV_NPL2014         N11    
+PToV_15211           N14    
+PToV_15215           N14    
+PToV_Ibaraki         N13    
+PToV_Ger             N15    
+BToV_Kagoshima       N17    
+Bangali_ToV          N17    
+BToV_Yak             N16    
+N1                   root!                 NM_018747_-_Akap7_FL Antelope_ToV N2
+N2                   N1      N3 N6
+N3                   N2      Berne_ToV N4
+N4                   N3      N5 Goat_ToV
+N5                   N4      BreV PToV_Tasmania
+N6                   N2      N7 N10
+N7                   N6      N8 Guangxi_ToV
+N8                   N7      N9 PToV_ZJU39
+N9                   N8      Hubei_ToV PToV_HB1
+N10                  N6      PToV_SH1 N11
+N11                  N10     PToV_NPL2014 N12
+N12                  N11     N13 N15
+N13                  N12     N14 PToV_Ibaraki
+N14                  N13     PToV_15211 PToV_15215
+N15                  N12     PToV_Ger N16
+N16                  N15     N17 BToV_Yak
+N17                  N16     BToV_Kagoshima Bangali_ToV
+

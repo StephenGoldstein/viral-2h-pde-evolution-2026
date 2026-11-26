@@ -1,0 +1,160 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/RVA/B1_fixed_probed.fa
+User tree file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/RVA/B1_fixed_probed.nwk
+Type of analysis: tree reconstruction
+Random seed number: 346988
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 35 sequences with 143 amino-acid sites
+Number of constant sites: 56 (= 39.1608% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 56 (= 39.1608% of all sites)
+Number of parsimony informative sites: 54
+Number of distinct site patterns: 109
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: FLU+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.5688
+
+ Category  Relative_rate  Proportion
+  1         0.0467         0.2500
+  2         0.2945         0.2500
+  3         0.8645         0.2500
+  4         2.7943         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -1783.5773 (s.e. 119.5868)
+Unconstrained log-likelihood (without tree): -646.2459
+Number of free parameters (#branches + #model parameters): 0
+Akaike information criterion (AIC) score: 3567.1546
+Corrected Akaike information criterion (AICc) score: 3567.1546
+Bayesian information criterion (BIC) score: 3567.1546
+
+Total tree length (sum of branch lengths): 2.2348
+Sum of internal branch lengths: 0.8670 (38.7941% of tree length)
+
+WARNING: 11 near-zero internal branches (<0.0070) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'MT276819' is drawn at root
+
++---------------------------------------------------------MT276819
+| (Node1)
+|  +--------------------NC_040408
++--| (Node2)
+|  +--__ROOT_PROBE__
+|
+|                                +--MK292705
+|                           +----| (Node7)
+|                           |    +**MT815944
+|                 +---------| (Node6)
+|                 |         +---AB792646
+|            +----| (Node5)
+|            |    |  +-------JN903523
+|            |    +--| (Node8)
+|            |       |                         +--MT025866
+|            |       |                      +**| (Node12)
+|            |       |                      |  +-----KX988277
+|            |       |                   +--| (Node11)
+|            |       |                   |  |           +**FJ947375
+|            |       |                   |  |        +--| (Node16)
+|            |       |                   |  |        |  +**KX778614
+|            |       |                   |  |     +**| (Node15)
+|            |       |                   |  |     |  +------------KY055418
+|            |       |                   |  |  +**| (Node14)
+|            |       |                   |  |  |  +**HM534674
+|            |       |                   |  +--| (Node13)
+|            |       |                   |     +**KX655530
+|            |       |                +--| (Node10)
+|            |       |                |  |     +**JX290177
+|            |       |                |  |  +--| (Node18)
+|            |       |                |  |  |  +**KC113251
+|            |       |                |  +**| (Node17)
+|            |       |                |     +**MH624175
+|            |       +----------------| (Node9)
+|            |                        +--MK227400
+|         +--| (Node4)
+|         |  +----------MH285828
++---------| (Node3)
+          |                            +--MF997037
+          |                         +--| (Node22)
+          |                         |  |  +--KC178783
+          |                         |  +--| (Node23)
+          |                         |     |     +**KC178784
+          |                         |     |  +**| (Node25)
+          |                         |     |  |  +--KX655464
+          |                         |     +**| (Node24)
+          |                         |        |        +**KX655508
+          |                         |        |     +**| (Node28)
+          |                         |        |     |  +--KC178786
+          |                         |        |  +**| (Node27)
+          |                         |        |  |  +--KX655453
+          |                         |        +**| (Node26)
+          |                         |           |  +**KC178788
+          |                         |           +**| (Node29)
+          |                         |              |  +**KX655475
+          |                         |              +**| (Node30)
+          |                         |                 +**KX655440
+          |                     +---| (Node21)
+          |                     |   +--KC178782
+          |            +--------| (Node20)
+          |            |        |     +--KC178781
+          |            |        |  +--| (Node32)
+          |            |        |  |  +----KY055429
+          |            |        +--| (Node31)
+          |            |           +--KC178789
+          +------------| (Node19)
+                       |       +--LC074700
+                       +-------| (Node33)
+                               +--KU956008
+
+Tree in newick format:
+
+(MT276819:0.4713456778,(NC_040408:0.1701722147,__ROOT_PROBE__:0.0100000000)Node2:0.0088388995,(((((MK292705:0.0225396617,MT815944:0.0045153887)Node7:0.0458635912,AB792646:0.0344186455)Node6:0.0844574805,(JN903523:0.0723369033,((((MT025866:0.0229961073,KX988277:0.0497514372)Node12:0.0037946906,((((FJ947375:0.0067027895,KX778614:0.0000010000)Node16:0.0134037296,KY055418:0.1085979300)Node15:0.0000020433,HM534674:0.0000010000)Node14:0.0066422287,KX655530:0.0000010000)Node13:0.0205289340)Node11:0.0276198386,((JX290177:0.0000010000,KC113251:0.0000010000)Node18:0.0129916137,MH624175:0.0065241691)Node17:0.0000010000)Node10:0.0102010639,MK227400:0.0207901297)Node9:0.1436616869)Node8:0.0225395971)Node5:0.0436924680,MH285828:0.0966917443)Node4:0.0162682702,((((MF997037:0.0210052413,(KC178783:0.0140099000,((KC178784:0.0069239620,KX655464:0.0138284933)Node25:0.0000010000,(((KX655508:0.0000010000,KC178786:0.0140008789)Node28:0.0000010000,KX655453:0.0283019736)Node27:0.0069482749,(KC178788:0.0000010000,(KX655475:0.0000010000,KX655440:0.0000010000)Node30:0.0068644812)Node29:0.0069004352)Node26:0.0000010000)Node24:0.0000010000)Node23:0.0070725628)Node22:0.0133917047,KC178782:0.0089050381)Node21:0.0351723649,((KC178781:0.0208188019,KY055429:0.0436952237)Node32:0.0208195183,KC178789:0.0297251015)Node31:0.0072415532)Node20:0.0766228957,(LC074700:0.0076508622,KU956008:0.0214156469)Node33:0.0679793653)Node19:0.1116117633)Node3:0.0859973907)Node1;
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/RVA/B1_fixed_probed.treefile -m "FLU+G4{0.5688}" --length 143
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/RVA/B1_fixed_probed.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/RVA/B1_fixed_probed.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Nov 21 14:25:21 2026
+Total CPU time used: 0.051204 seconds (0h:0m:0s)
+Total wall-clock time used: 0.0788779 seconds (0h:0m:0s)
+

@@ -1,0 +1,121 @@
+BLASTP 2.16.0+
+
+
+Reference: Stephen F. Altschul, Thomas L. Madden, Alejandro A.
+Schaffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J.
+Lipman (1997), "Gapped BLAST and PSI-BLAST: a new generation of
+protein database search programs", Nucleic Acids Res. 25:3389-3402.
+
+
+Reference for composition-based statistics: Alejandro A. Schaffer,
+L. Aravind, Thomas L. Madden, Sergei Shavirin, John L. Spouge, Yuri
+I. Wolf, Eugene V. Koonin, and Stephen F. Altschul (2001),
+"Improving the accuracy of PSI-BLAST protein database searches with
+composition-based statistics and other refinements", Nucleic Acids
+Res. 29:2994-3005.
+
+
+
+Database: uniprotkb
+           154,263,579 sequences; 60,059,520,377 total letters
+
+
+
+Query= EMBOSS_001
+
+Length=249
+                                                                      Score     E
+Sequences producing significant alignments:                          (Bits)  Value
+
+TR:A0ABR3ZZH2 A0ABR3ZZH2_9LECA L-ornithine N(5)-monooxygenase [NAD...  38.1    6.2
+TR:A0A914H4R2 A0A914H4R2_GLORO Uncharacterized protein OS=Globoder...  37.7    8.5
+TR:A0ABR7BXY6 A0ABR7BXY6_9BACE DUF3298 domain-containing protein O...  38.5    8.5
+TR:A0AAN9NJ55 A0AAN9NJ55_PHACN C2H2-type domain-containing protein...  38.5    9.1
+
+
+>TR:A0ABR3ZZH2 A0ABR3ZZH2_9LECA L-ornithine N(5)-monooxygenase [NAD(P)H] OS=Stereocaulon
+virgatum OX=373712 GN=N7G274_008138 PE=3 SV=1
+Length=149
+
+ Score = 38.1 bits (87),  Expect = 6.2
+ Identities = 22/70 (31%), Positives = 38/70 (54%), Gaps = 5/70 (7%)
+
+Query  27   DILGIGNQFNRNMHVTLLA--LDLDPCDVITVEKS--LPYLQ-SLLENSKLWFTGCCRFG  81
+            D++ +G  + RN H TLLA   DL P D   V ++  + Y + ++ ++S +W  GCC
+Sbjct  59   DLVVVGTGYERNAHETLLAPTRDLLPSDRFVVGRNYKIQYREGAVADDSGIWLQGCCEDS  118
+
+Query  82   NNLEHVALTV  91
+            + L    L++
+Sbjct  119  HGLSDTLLSI  128
+
+
+>TR:A0A914H4R2 A0A914H4R2_GLORO Uncharacterized protein OS=Globodera rostochiensis
+OX=31243 PE=4 SV=1
+Length=150
+
+ Score = 37.7 bits (86),  Expect = 8.5
+ Identities = 20/63 (32%), Positives = 37/63 (59%), Gaps = 3/63 (5%)
+
+Query  143  IVEPLMFFEFQPSKIDFYTKGAPSRDYVTRFGNVR--DRITIVTVPLISCLYCDDFENEQ  200
+            ++ PL+F E+   +ID  TK  P R    +F N+R  +R T  ++ +++C+ CD F+
+Sbjct  40   LISPLLFLEWMRLRIDQLTKRVPWRGVGEKFKNLRKTERKT-KSLHILNCISCDAFDPST  98
+
+Query  201  QET  203
+            ++T
+Sbjct  99   EDT  101
+
+
+>TR:A0ABR7BXY6 A0ABR7BXY6_9BACE DUF3298 domain-containing protein OS=Bacteroides
+parvus OX=2763025 GN=H8S53_02825 PE=4 SV=1
+Length=234
+
+ Score = 38.5 bits (88),  Expect = 8.5
+ Identities = 21/66 (32%), Positives = 36/66 (55%), Gaps = 2/66 (3%)
+
+Query  116  DKFIAHLKINNNPYNGPDEKIMEVDTKIVEPLMFFEFQPSKIDFYTKGAPSRDYVTRFGN  175
+            D+ + +L++NN  YN  +  + E D  I +  +FF + P +I  Y  GAPS  +V
+Sbjct  162  DELMNNLQLNNELYNINNLPLPETDPWITKDGVFFSYAPYEIASYAAGAPS--FVIPISK  219
+
+Query  176  VRDRIT  181
+            V++ +T
+Sbjct  220  VKNHVT  225
+
+
+>TR:A0AAN9NJ55 A0AAN9NJ55_PHACN C2H2-type domain-containing protein OS=Phaseolus
+coccineus OX=3886 GN=VNO80_07107 PE=4 SV=1
+Length=251
+
+ Score = 38.5 bits (88),  Expect = 9.1
+ Identities = 31/97 (32%), Positives = 44/97 (45%), Gaps = 8/97 (8%)
+
+Query  48   LDPCDVITVEKS-LPYLQSLLENSKLWFTGCCRFGNNLEHVALTVGGLKHVHQRFQQFLC  106
+            L+P  +IT   + LPYLQS   + +    G  RFGN     AL  GG   +H   + +
+Sbjct  160  LNPSMLITAHAAELPYLQSHQISVQFGSNGAPRFGN-----ALFYGGTNRLHDDGKSYSI  214
+
+Query  107  SWGIRCESRDKFIAHLKINNNPYNGPDEKIMEVDTKI  143
+            SWG    SR K +     N   +N   EK  ++D  +
+Sbjct  215  SWG--DTSRPKSLTSNDQNLGLWNNGTEKDQKIDLSL  249
+
+
+
+Lambda      K        H
+   0.324    0.141    0.438
+
+Gapped
+Lambda      K        H
+   0.267   0.0410    0.140
+
+Effective search space used: 3551311267793
+
+
+  Database: uniprotkb
+    Posted date:  Nov 2, 2026  10:56 AM
+  Number of letters in database: 60,059,520,377
+  Number of sequences in database:  154,263,579
+
+
+
+Matrix: BLOSUM62
+Gap Penalties: Existence: 11, Extension: 1
+Neighboring words threshold: 11
+Window for multiple hits: 40

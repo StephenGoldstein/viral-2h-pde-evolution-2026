@@ -1,0 +1,99 @@
+source,species,accession,length_aa,vs_2VFK_ATOM_matches,vs_2VFK_ATOM_mismatches,vs_2VFK_ATOM_overlap,vs_2VFK_ATOM_pct_id,vs_2VFK_ATOM_span,vs_2VFK_SEQRES_matches,vs_2VFK_SEQRES_mismatches,vs_2VFK_SEQRES_pct_id,vs_2VFY_ATOM_matches,vs_2VFY_ATOM_mismatches,vs_2VFY_ATOM_pct_id,description
+NCBI_RefSeq,Rattus_norvegicus,NP_001001801.1,353,205,0,205,100.0,88-292,205,0,100.0,203,0,100.0,NP_001001801.1 A-kinase anchor protein 7 isoforms delta and gamma [Rattus norvegicus]
+UniProtKB_incl_isoforms,Rattus_norvegicus,sp|Q6JP77-2|AKA7G_RAT,348,205,0,205,100.0,83-287,205,0,100.0,203,0,100.0,sp|Q6JP77-2|AKA7G_RAT Isoform Gamma of A-kinase anchor protein 7 isoforms delta and gamma OS=Rattus norvegicus OX=10116 GN=Akap7
+UniProtKB_incl_isoforms,Rattus_norvegicus,sp|Q6JP77|AKA7G_RAT,353,205,0,205,100.0,88-292,205,0,100.0,203,0,100.0,sp|Q6JP77|AKA7G_RAT A-kinase anchor protein 7 isoforms delta and gamma OS=Rattus norvegicus OX=10116 GN=Akap7 PE=1 SV=1
+UniProtKB_incl_isoforms,Rattus_norvegicus,tr|A0A0A0MXX1|A0A0A0MXX1_RAT,348,205,0,205,100.0,83-287,205,0,100.0,203,0,100.0,tr|A0A0A0MXX1|A0A0A0MXX1_RAT A-kinase anchor protein 18 OS=Rattus norvegicus OX=10116 GN=Akap7 PE=4 SV=2
+UniProtKB_incl_isoforms,Rattus_norvegicus,tr|A0A8I5ZX86|A0A8I5ZX86_RAT,389,205,0,205,100.0,124-328,205,0,100.0,203,0,100.0,tr|A0A8I5ZX86|A0A8I5ZX86_RAT A-kinase anchor protein 18 OS=Rattus norvegicus OX=10116 GN=Akap7 PE=4 SV=1
+NCBI_RefSeq,Rattus_norvegicus,XP_038937049.1,389,203,2,205,99.02,124-328,203,2,99.02,202,1,99.51,XP_038937049.1 A-kinase anchor protein 7 isoforms delta and gamma isoform X1 [Rattus norvegicus]
+NCBI_RefSeq,Rattus_norvegicus,XP_087423443.1,389,203,2,205,99.02,124-328,203,2,99.02,202,1,99.51,XP_087423443.1 A-kinase anchor protein 7 isoforms delta and gamma isoform X1 [Rattus norvegicus]
+NCBI_RefSeq,Rattus_norvegicus,XP_087423452.1,339,202,3,205,98.54,124-328,202,3,98.54,202,1,99.51,XP_087423452.1 A-kinase anchor protein 7 isoforms delta and gamma isoform X2 [Rattus norvegicus]
+NCBI_RefSeq,Mus_musculus,NP_001366167.1,314,197,8,205,96.1,49-253,197,8,96.1,195,8,96.06,NP_001366167.1 A-kinase anchor protein 7 isoform 1 [Mus musculus]
+NCBI_RefSeq,Mus_musculus,NP_061217.3,314,197,8,205,96.1,49-253,197,8,96.1,195,8,96.06,NP_061217.3 A-kinase anchor protein 7 isoform 1 [Mus musculus]
+NCBI_RefSeq,Mus_musculus,XP_030101017.1,314,197,8,205,96.1,49-253,197,8,96.1,195,8,96.06,XP_030101017.1 A-kinase anchor protein 7 isoform X3 [Mus musculus]
+UniProtKB_incl_isoforms,Mus_musculus,sp|Q7TN79|AKA7G_MOUSE,314,197,8,205,96.1,49-253,197,8,96.1,195,8,96.06,sp|Q7TN79|AKA7G_MOUSE A-kinase anchor protein 7 isoform gamma OS=Mus musculus OX=10090 GN=Akap7 PE=1 SV=2
+NCBI_RefSeq,Mus_musculus,NP_001366168.1,317,195,10,205,95.12,49-253,195,10,95.12,194,9,95.57,NP_001366168.1 A-kinase anchor protein 7 isoform 3 [Mus musculus]
+NCBI_RefSeq,Mus_musculus,XP_006512851.1,317,195,10,205,95.12,49-253,195,10,95.12,194,9,95.57,XP_006512851.1 A-kinase anchor protein 7 isoform X2 [Mus musculus]
+NCBI_RefSeq,Mus_musculus,XP_006512852.1,317,195,10,205,95.12,49-253,195,10,95.12,194,9,95.57,XP_006512852.1 A-kinase anchor protein 7 isoform X2 [Mus musculus]
+NCBI_RefSeq,Mus_musculus,XP_006512853.1,317,195,10,205,95.12,49-253,195,10,95.12,194,9,95.57,XP_006512853.1 A-kinase anchor protein 7 isoform X2 [Mus musculus]
+NCBI_RefSeq,Mus_musculus,XP_006512854.1,317,195,10,205,95.12,49-253,195,10,95.12,194,9,95.57,XP_006512854.1 A-kinase anchor protein 7 isoform X2 [Mus musculus]
+NCBI_RefSeq,Mus_musculus,XP_030101016.1,317,195,10,205,95.12,49-253,195,10,95.12,194,9,95.57,XP_030101016.1 A-kinase anchor protein 7 isoform X2 [Mus musculus]
+NCBI_RefSeq,Mus_musculus,XP_036011780.1,317,195,10,205,95.12,49-253,195,10,95.12,194,9,95.57,XP_036011780.1 A-kinase anchor protein 7 isoform X2 [Mus musculus]
+NCBI_RefSeq,Mus_musculus,XP_036011779.1,415,194,11,205,94.63,185-389,194,11,94.63,194,9,95.57,XP_036011779.1 A-kinase anchor protein 7 isoform X1 [Mus musculus]
+UniProtKB_incl_isoforms,Mus_musculus,tr|A0ACP0DUI3|A0ACP0DUI3_MOUSE,292,193,12,205,94.15,49-253,193,12,94.15,193,10,95.07,tr|A0ACP0DUI3|A0ACP0DUI3_MOUSE A kinase anchor protein 7 OS=Mus musculus OX=10090 GN=Akap7 PE=4 SV=1
+NCBI_RefSeq,Homo_sapiens,NP_001374789.1,304,171,34,205,83.41,39-243,171,34,83.41,170,33,83.74,NP_001374789.1 A-kinase anchoring protein 7 isoform 5 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,NP_057461.2,348,171,34,205,83.41,83-287,171,34,83.41,170,33,83.74,NP_057461.2 A-kinase anchoring protein 7 isoform gamma [Homo sapiens]
+UniProtKB_incl_isoforms,Homo_sapiens,sp|Q9P0M2|AKA7G_HUMAN,348,171,34,205,83.41,83-287,171,34,83.41,170,33,83.74,sp|Q9P0M2|AKA7G_HUMAN A-kinase anchor protein 7 isoform gamma OS=Homo sapiens OX=9606 GN=AKAP7 PE=1 SV=2
+NCBI_RefSeq,Homo_sapiens,NP_001363499.1,351,170,35,205,82.93,83-287,170,35,82.93,169,34,83.25,NP_001363499.1 A-kinase anchoring protein 7 isoform 4 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,NP_001374792.1,329,170,35,205,82.93,61-265,170,35,82.93,169,34,83.25,NP_001374792.1 A-kinase anchoring protein 7 isoform 8 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_005267286.1,329,170,35,205,82.93,61-265,170,35,82.93,169,34,83.25,XP_005267286.1 A-kinase anchoring protein 7 isoform X7 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_016866998.1,355,170,35,205,82.93,87-291,170,35,82.93,169,34,83.25,XP_016866998.1 A-kinase anchoring protein 7 isoform X6 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_047275527.1,361,170,35,205,82.93,93-297,170,35,82.93,169,34,83.25,XP_047275527.1 A-kinase anchoring protein 7 isoform X5 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212818.1,361,170,35,205,82.93,93-297,170,35,82.93,169,34,83.25,XP_054212818.1 A-kinase anchoring protein 7 isoform X5 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212819.1,329,170,35,205,82.93,61-265,170,35,82.93,169,34,83.25,XP_054212819.1 A-kinase anchoring protein 7 isoform X7 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212820.1,329,170,35,205,82.93,61-265,170,35,82.93,169,34,83.25,XP_054212820.1 A-kinase anchoring protein 7 isoform X7 [Homo sapiens]
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0A804HI88|A0A804HI88_HUMAN,351,170,35,205,82.93,83-287,170,35,82.93,169,34,83.25,tr|A0A804HI88|A0A804HI88_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACI8QA17|A0ACI8QA17_HUMAN,371,170,35,205,82.93,83-287,170,35,82.93,170,33,83.74,tr|A0ACI8QA17|A0ACI8QA17_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2EDF1|A0ACP2EDF1_HUMAN,360,170,35,205,82.93,92-296,170,35,82.93,169,34,83.25,tr|A0ACP2EDF1|A0ACP2EDF1_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+NCBI_RefSeq,Homo_sapiens,NP_001374790.1,297,169,36,205,82.44,83-287,169,36,82.44,169,34,83.25,NP_001374790.1 A-kinase anchoring protein 7 isoform 6 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,NP_001374791.1,289,169,36,205,82.44,83-287,169,36,82.44,169,34,83.25,NP_001374791.1 A-kinase anchoring protein 7 isoform 7 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_016866995.2,383,169,36,205,82.44,173-377,169,36,82.44,169,34,83.25,XP_016866995.2 A-kinase anchoring protein 7 isoform X1 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212812.1,383,169,36,205,82.44,173-377,169,36,82.44,169,34,83.25,XP_054212812.1 A-kinase anchoring protein 7 isoform X1 [Homo sapiens]
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2IXT8|A0ACP2IXT8_HUMAN,292,168,37,205,81.95,83-287,168,37,81.95,168,35,82.76,tr|A0ACP2IXT8|A0ACP2IXT8_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2EDF3|A0ACP2EDF3_HUMAN,361,97,108,205,47.32,83-287,97,108,47.32,97,106,47.78,tr|A0ACP2EDF3|A0ACP2EDF3_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+NCBI_RefSeq,Homo_sapiens,XP_024302357.2,375,24,181,205,11.71,131-335,24,181,11.71,131,72,64.53,XP_024302357.2 A-kinase anchoring protein 7 isoform X3 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212814.1,375,24,181,205,11.71,131-335,24,181,11.71,131,72,64.53,XP_054212814.1 A-kinase anchoring protein 7 isoform X3 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_047275524.1,376,23,182,205,11.22,131-335,23,182,11.22,169,34,83.25,XP_047275524.1 A-kinase anchoring protein 7 isoform X2 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212813.1,376,23,182,205,11.22,131-335,23,182,11.22,169,34,83.25,XP_054212813.1 A-kinase anchoring protein 7 isoform X2 [Homo sapiens]
+NCBI_RefSeq,Rattus_norvegicus,XP_038937082.1,229,23,182,205,11.22,6-210,23,182,11.22,23,180,11.33,XP_038937082.1 A-kinase anchor protein 7 isoforms delta and gamma isoform X3 [Rattus norvegicus]
+NCBI_RefSeq,Rattus_norvegicus,XP_087423466.1,229,23,182,205,11.22,6-210,23,182,11.22,23,180,11.33,XP_087423466.1 A-kinase anchor protein 7 isoforms delta and gamma isoform X3 [Rattus norvegicus]
+NCBI_RefSeq,Homo_sapiens,XP_016866996.2,364,22,183,205,10.73,131-335,22,183,10.73,22,181,10.84,XP_016866996.2 A-kinase anchoring protein 7 isoform X4 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_016866999.1,232,22,183,205,10.73,6-210,22,183,10.73,22,181,10.84,XP_016866999.1 A-kinase anchoring protein 7 isoform X9 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_016867000.1,232,22,183,205,10.73,6-210,22,183,10.73,22,181,10.84,XP_016867000.1 A-kinase anchoring protein 7 isoform X9 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_047275525.1,364,22,183,205,10.73,131-335,22,183,10.73,22,181,10.84,XP_047275525.1 A-kinase anchoring protein 7 isoform X4 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_047275526.1,364,22,183,205,10.73,131-335,22,183,10.73,22,181,10.84,XP_047275526.1 A-kinase anchoring protein 7 isoform X4 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212815.1,364,22,183,205,10.73,131-335,22,183,10.73,22,181,10.84,XP_054212815.1 A-kinase anchoring protein 7 isoform X4 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212816.1,364,22,183,205,10.73,131-335,22,183,10.73,22,181,10.84,XP_054212816.1 A-kinase anchoring protein 7 isoform X4 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212817.1,364,22,183,205,10.73,131-335,22,183,10.73,22,181,10.84,XP_054212817.1 A-kinase anchoring protein 7 isoform X4 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212822.1,232,22,183,205,10.73,6-210,22,183,10.73,22,181,10.84,XP_054212822.1 A-kinase anchoring protein 7 isoform X9 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212823.1,232,22,183,205,10.73,6-210,22,183,10.73,22,181,10.84,XP_054212823.1 A-kinase anchoring protein 7 isoform X9 [Homo sapiens]
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2EDH1|A0ACP2EDH1_HUMAN,274,22,183,205,10.73,41-245,22,183,10.73,22,181,10.84,tr|A0ACP2EDH1|A0ACP2EDH1_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2EDH9|A0ACP2EDH9_HUMAN,274,22,183,205,10.73,41-245,22,183,10.73,22,181,10.84,tr|A0ACP2EDH9|A0ACP2EDH9_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2EDJ4|A0ACP2EDJ4_HUMAN,258,22,183,205,10.73,41-245,22,183,10.73,22,181,10.84,tr|A0ACP2EDJ4|A0ACP2EDJ4_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2IXT9|A0ACP2IXT9_HUMAN,246,22,183,205,10.73,41-245,22,183,10.73,22,181,10.84,tr|A0ACP2IXT9|A0ACP2IXT9_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+NCBI_RefSeq,Mus_musculus,XP_006512856.1,232,22,183,205,10.73,6-210,22,183,10.73,22,181,10.84,XP_006512856.1 A-kinase anchor protein 7 isoform X4 [Mus musculus]
+NCBI_RefSeq,Mus_musculus,XP_006512857.1,232,22,183,205,10.73,6-210,22,183,10.73,22,181,10.84,XP_006512857.1 A-kinase anchor protein 7 isoform X4 [Mus musculus]
+NCBI_RefSeq,Homo_sapiens,XP_047275528.1,293,21,184,205,10.24,42-246,21,184,10.24,21,182,10.34,XP_047275528.1 A-kinase anchoring protein 7 isoform X8 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,XP_054212821.1,293,21,184,205,10.24,42-246,21,184,10.24,21,182,10.34,XP_054212821.1 A-kinase anchoring protein 7 isoform X8 [Homo sapiens]
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2EDD7|A0ACP2EDD7_HUMAN,253,20,185,205,9.76,27-231,20,185,9.76,20,183,9.85,tr|A0ACP2EDD7|A0ACP2EDD7_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2IXM8|A0ACP2IXM8_HUMAN,243,19,186,205,9.27,35-239,19,186,9.27,22,181,10.84,tr|A0ACP2IXM8|A0ACP2IXM8_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2F913|A0ACP2F913_HUMAN,215,18,187,205,8.78,9-213,18,187,8.78,18,185,8.87,tr|A0ACP2F913|A0ACP2F913_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2EDH6|A0ACP2EDH6_HUMAN,161,16,145,161,7.8,35-195,16,145,7.8,16,145,7.88,tr|A0ACP2EDH6|A0ACP2EDH6_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Mus_musculus,tr|H3BJL8|H3BJL8_MOUSE,141,16,125,141,7.8,1-141,16,125,7.8,16,125,7.88,tr|H3BJL8|H3BJL8_MOUSE A kinase anchor protein 7 (Fragment) OS=Mus musculus OX=10090 GN=Akap7 PE=1 SV=8
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2EDE6|A0ACP2EDE6_HUMAN,158,15,143,158,7.32,35-192,15,143,7.32,15,143,7.39,tr|A0ACP2EDE6|A0ACP2EDE6_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2EDP9|A0ACP2EDP9_HUMAN,146,15,131,146,7.32,50-195,15,131,7.32,15,131,7.39,tr|A0ACP2EDP9|A0ACP2EDP9_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+NCBI_RefSeq,Homo_sapiens,NP_619539.1,104,13,91,104,6.34,13-116,13,91,6.34,13,91,6.4,NP_619539.1 A-kinase anchoring protein 7 isoform beta [Homo sapiens]
+UniProtKB_incl_isoforms,Homo_sapiens,sp|O43687|AKA7A_HUMAN,104,13,91,104,6.34,13-116,13,91,6.34,13,91,6.4,sp|O43687|AKA7A_HUMAN A-kinase anchor protein 7 isoforms alpha and beta OS=Homo sapiens OX=9606 GN=AKAP7 PE=1 SV=4
+UniProtKB_incl_isoforms,Homo_sapiens,tr|F5H4P9|F5H4P9_HUMAN,87,13,74,87,6.34,110-196,13,74,6.34,13,74,6.4,tr|F5H4P9|F5H4P9_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|J3KN37|J3KN37_HUMAN,84,13,71,84,6.34,33-116,13,71,6.34,13,71,6.4,tr|J3KN37|J3KN37_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Mus_musculus,tr|A0A1W2P7B3|A0A1W2P7B3_MOUSE,95,13,82,95,6.34,19-113,13,82,6.34,13,82,6.4,tr|A0A1W2P7B3|A0A1W2P7B3_MOUSE A kinase anchor protein 7 (Fragment) OS=Mus musculus OX=10090 GN=Akap7 PE=4 SV=3
+UniProtKB_incl_isoforms,Mus_musculus,tr|H3BJV2|H3BJV2_MOUSE,126,13,113,126,6.34,22-147,13,113,6.34,13,113,6.4,tr|H3BJV2|H3BJV2_MOUSE A kinase anchor protein 7 (Fragment) OS=Mus musculus OX=10090 GN=Akap7 PE=1 SV=1
+NCBI_RefSeq,Mus_musculus,NP_001366169.1,122,12,110,122,5.85,73-194,12,110,5.85,12,110,5.91,NP_001366169.1 A-kinase anchor protein 7 isoform 4 [Mus musculus]
+NCBI_RefSeq,Mus_musculus,XP_017169512.1,104,12,92,104,5.85,40-143,12,92,5.85,12,92,5.91,XP_017169512.1 A-kinase anchor protein 7 isoform X5 [Mus musculus]
+UniProtKB_incl_isoforms,Mus_musculus,tr|F7CQ62|F7CQ62_MOUSE,122,12,110,122,5.85,73-194,12,110,5.85,12,110,5.91,tr|F7CQ62|F7CQ62_MOUSE A kinase anchor protein 7 OS=Mus musculus OX=10090 GN=Akap7 PE=4 SV=1
+UniProtKB_incl_isoforms,Mus_musculus,tr|Q4KL21|Q4KL21_MOUSE,122,12,110,122,5.85,73-194,12,110,5.85,12,110,5.91,tr|Q4KL21|Q4KL21_MOUSE Akap7 protein OS=Mus musculus OX=10090 GN=Akap7 PE=2 SV=1
+UniProtKB_incl_isoforms,Rattus_norvegicus,tr|A0A8I6A8D9|A0A8I6A8D9_RAT,104,12,92,104,5.85,13-116,12,92,5.85,12,92,5.91,tr|A0A8I6A8D9|A0A8I6A8D9_RAT A-kinase anchoring protein 7 OS=Rattus norvegicus OX=10116 GN=Akap7 PE=4 SV=1
+NCBI_RefSeq,Homo_sapiens,NP_001374793.1,84,11,73,84,5.37,52-135,11,73,5.37,11,73,5.42,NP_001374793.1 A-kinase anchoring protein 7 isoform 9 [Homo sapiens]
+NCBI_RefSeq,Homo_sapiens,NP_004833.1,81,11,70,81,5.37,36-116,11,70,5.37,11,70,5.42,NP_004833.1 A-kinase anchoring protein 7 isoform alpha [Homo sapiens]
+UniProtKB_incl_isoforms,Homo_sapiens,sp|O43687-2|AKA7A_HUMAN,81,11,70,81,5.37,36-116,11,70,5.37,11,70,5.42,sp|O43687-2|AKA7A_HUMAN Isoform Alpha of A-kinase anchor protein 7 isoforms alpha and beta OS=Homo sapiens OX=9606 GN=AKAP7
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0A9L9PYJ6|A0A9L9PYJ6_HUMAN,84,11,73,84,5.37,52-135,11,73,5.37,11,73,5.42,tr|A0A9L9PYJ6|A0A9L9PYJ6_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|Q2TAJ5|Q2TAJ5_HUMAN,81,11,70,81,5.37,36-116,11,70,5.37,11,70,5.42,tr|Q2TAJ5|Q2TAJ5_HUMAN A kinase (PRKA) anchor protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=2 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|Q6P4D3|Q6P4D3_HUMAN,81,11,70,81,5.37,36-116,11,70,5.37,11,70,5.42,tr|Q6P4D3|Q6P4D3_HUMAN A kinase (PRKA) anchor protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=2 SV=1
+NCBI_RefSeq,Rattus_norvegicus,XP_038937088.1,81,11,70,81,5.37,63-143,11,70,5.37,11,70,5.42,XP_038937088.1 A-kinase anchor protein 7 isoforms delta and gamma isoform X4 [Rattus norvegicus]
+NCBI_RefSeq,Rattus_norvegicus,XP_087423477.1,81,11,70,81,5.37,63-143,11,70,5.37,11,70,5.42,XP_087423477.1 A-kinase anchor protein 7 isoforms delta and gamma isoform X4 [Rattus norvegicus]
+UniProtKB_incl_isoforms,Rattus_norvegicus,tr|A0ABK0LH41|A0ABK0LH41_RAT,81,11,70,81,5.37,63-143,11,70,5.37,11,70,5.42,tr|A0ABK0LH41|A0ABK0LH41_RAT A-kinase anchoring protein 7 OS=Rattus norvegicus OX=10116 GN=Akap7 PE=4 SV=1
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2EDF2|A0ACP2EDF2_HUMAN,70,10,60,70,4.88,98-167,10,60,4.88,10,60,4.93,tr|A0ACP2EDF2|A0ACP2EDF2_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+NCBI_RefSeq,Mus_musculus,NP_001334389.1,81,10,71,81,4.88,46-126,10,71,4.88,10,71,4.93,NP_001334389.1 A-kinase anchor protein 7 isoform 2 [Mus musculus]
+UniProtKB_incl_isoforms,Mus_musculus,sp|O55074|AKA7A_MOUSE,81,10,71,81,4.88,46-126,10,71,4.88,10,71,4.93,sp|O55074|AKA7A_MOUSE A-kinase anchor protein 7 isoform alpha OS=Mus musculus OX=10090 GN=Akap7 PE=1 SV=4
+UniProtKB_incl_isoforms,Homo_sapiens,tr|A0ACP2BXJ1|A0ACP2BXJ1_HUMAN,55,8,47,55,3.9,98-152,8,47,3.9,8,47,3.94,tr|A0ACP2BXJ1|A0ACP2BXJ1_HUMAN A-kinase anchoring protein 7 OS=Homo sapiens OX=9606 GN=AKAP7 PE=4 SV=1
+UniProtKB_incl_isoforms,Mus_musculus,tr|Q8BVR3|Q8BVR3_MOUSE,60,8,52,60,3.9,57-116,8,52,3.9,8,52,3.94,tr|Q8BVR3|Q8BVR3_MOUSE A-kinase anchor protein 7 RI-RII subunit-binding domain-containing protein (Fragment) OS=Mus musculus OX=10090 GN=Akap7 PE=2 SV=1
+UniProtKB_incl_isoforms,Mus_musculus,tr|H3BKK9|H3BKK9_MOUSE,19,4,15,19,1.95,34-52,4,15,1.95,4,15,1.97,tr|H3BKK9|H3BKK9_MOUSE A kinase anchor protein 7 (Fragment) OS=Mus musculus OX=10090 GN=Akap7 PE=4 SV=1

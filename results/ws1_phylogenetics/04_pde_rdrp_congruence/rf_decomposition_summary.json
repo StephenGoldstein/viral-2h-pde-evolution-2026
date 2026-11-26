@@ -1,0 +1,21 @@
+{
+  "n_shared_taxa": 89,
+  "max_rf_89": 172,
+  "NidoRdRp_127CoV_BetaCoV88_UFBoot_pct": 100.0,
+  "ML_total_raw_rf_PDE173_vs_RdRp_ICTV": 106,
+  "ML_total_norm_rf_PDE173_vs_RdRp_ICTV": 0.6163,
+  "ML_total_raw_rf_PDE173_vs_RdRp_new": 106,
+  "ML_total_norm_rf_PDE173_vs_RdRp_new": 0.6163,
+  "ML_total_raw_rf_PDE173_vs_RdRp_orig": 100,
+  "ML_total_norm_rf_PDE173_vs_RdRp_orig": 0.5814,
+  "ML_total_raw_rf_PDE89sub_vs_RdRp_new": 120,
+  "ML_total_norm_rf_PDE89sub_vs_RdRp_new": 0.6977,
+  "ML_sum_intraclade_raw_rf_vs_ICTV": 88,
+  "ML_interclade_and_stem_raw_rf_vs_ICTV": 18,
+  "pct_of_total_RF_from_intraclade_tips": 83.02,
+  "pct_of_total_RF_from_interclade_and_stems": 16.98,
+  "ML_raw_rf_RdRp_new_vs_RdRp_orig": 22,
+  "ML_norm_rf_RdRp_new_vs_RdRp_orig": 0.1279,
+  "ML_raw_rf_RdRp_new_vs_RdRp_ICTV": 14,
+  "ML_norm_rf_RdRp_new_vs_RdRp_ICTV": 0.0814
+}

@@ -1,0 +1,8 @@
+tree_idx,logL,deltaL,bp_RELL,bp_RELL_sign,p_KH,p_KH_sign,p_SH,p_SH_sign,p_WKH,p_WKH_sign,p_WSH,p_WSH_sign,c_ELW,c_ELW_sign,p_AU,p_AU_sign,hypothesis,description,model,rejected_AU_0.05
+1,-19627.05077,1.0597,0.303,+,0.455,+,0.787,+,0.455,+,0.777,+,0.301,+,0.594,+,S0_unconstrained_ML,Unconstrained 175-taxon ML tree,JTT+F+I+G4,False
+2,-19635.40276,9.4116,0.0941,+,0.203,+,0.493,+,0.203,+,0.475,+,0.0949,+,0.249,+,S1_Sobeco_with_ToV,PX207553 Sobecovirus ORF3a sister to Torovirus (ToV),JTT+F+I+G4,False
+3,-19633.53806,7.5469,0.0184,-,0.0821,+,0.615,+,0.0821,+,0.339,+,0.0206,-,0.14,+,S2_Sobeco_with_Merbeco,PX207553 Sobecovirus ORF3a sister to Merbecovirus NS4b,JTT+F+I+G4,False
+4,-19642.3599,16.369,0.0017,-,0.0252,-,0.239,+,0.0252,-,0.0957,+,0.00234,-,0.0171,-,S3_Sobeco_with_EmbecoAlpha,PX207553 Sobecovirus ORF3a sister to Embeco+AlphaCoV NS2,JTT+F+I+G4,True
+5,-19625.99111,0.0,0.299,+,0.545,+,1.0,+,0.545,+,0.941,+,0.298,+,1.0,+,S4_Sobeco_with_RVA,PX207553 Sobecovirus ORF3a sister to Rotavirus A VP3,JTT+F+I+G4,False
+6,-19633.96561,7.9745,0.068,+,0.209,+,0.586,+,0.209,+,0.536,+,0.0682,+,0.271,+,S5_Sobeco_with_RVBG,PX207553 Sobecovirus ORF3a sister to Rotavirus B/G VP3,JTT+F+I+G4,False
+7,-19632.48802,6.4969,0.216,+,0.318,+,0.561,+,0.318,+,0.564,+,0.215,+,0.38,+,S6_Sobeco_with_KY370053,PX207553 Sobecovirus ORF3a sister to Soracovirus KY370053 ORF4,JTT+F+I+G4,False

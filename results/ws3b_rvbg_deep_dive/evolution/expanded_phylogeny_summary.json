@@ -1,0 +1,172 @@
+{
+  "total_verified_rvg_records": 18,
+  "deposited_rvg_records": 8,
+  "newly_harvested_ncbi_rvg_records": 10,
+  "unique_dedup_rvg_vp3_proteins": 17,
+  "total_deposited_rvb_records": 20,
+  "n_taxa_matched_trees": 34,
+  "n_extra_partial_pde_only": 2,
+  "vp3_backbone_aln_cols": 660,
+  "pde_aln_cols": 129,
+  "vp3_backbone_bic_model": "Q.YEAST+I+G4",
+  "pde_bic_model": "LG+G4",
+  "rvg_monophyletic_in_vp3_backbone": true,
+  "rvg_stem_support_vp3_backbone": "Node10/100/100",
+  "rf_vp3_vs_pde": 20,
+  "max_rf": 62,
+  "norm_rf": 0.3226,
+  "rvg_motif2_counts_all_records": {
+    "HMNV": 6,
+    "HMRV": 5,
+    "HMSV": 1,
+    "----": 1,
+    "HMTI": 4,
+    "HMKT": 1
+  },
+  "rvg_motif2_counts_unique_reps": {
+    "HMRV": 5,
+    "HMNV": 5,
+    "HMSV": 1,
+    "----": 1,
+    "HMTI": 4,
+    "HMKT": 1
+  },
+  "rvg_col90_codon_counts_unique_reps": {
+    "R:AGA": 5,
+    "N:AAT": 4,
+    "S:AGT": 1,
+    "-:": 1,
+    "T:ACG": 2,
+    "N:AAC": 1,
+    "T:ACT": 1,
+    "T:ACA": 1,
+    "K:AAA": 1
+  },
+  "rvg_truncated_pde_count": 1,
+  "rvg_assembly_ngap_count": 2,
+  "rvg_internal_stop_count": 0,
+  "rvg_vp3_backbone_ascii_tree": "                 /-- KC876012_Pigeon/Dove_HMRV(AGA)_loopEDGDDK_105E            \n              /--Node16/100/100                                                \n           /--Node15/89/85298_Pigeon/Dove_HMRV(AGA)_loopEDGDDK_105E            \n           |  |                                                                \n        /--Node14/97.6/959433_Pigeon/Dove_HMRV(AGA)_loopDDGDDK_105E            \n        |  |                                                                   \n        |  |     /-- MF768266_Pigeon/Dove_HMRV(AGA)_loopEDGDDK_105E            \n        |  \\-----Node17/86.8/82                                                \n        |        \\-- PQ465875_Goose/Anseriform_HMRV(AGA)_loopEDGDDK_105E       \n     /--Node13/73.5/72                                                         \n     |  |        /-- KJ752086_Chicken_HMNV(AAT)_loopEDGDDK_105E                \n     |  |     /--Node20/93.9/92                                                \n     |  |  /--Node19/88.9/7789_Chicken_HMNV(AAT)_loopEDGDDK_105E               \n     |  |  |  |                                                                \n  /--Node12/100/10000/8828908_Chicken_HMNV(AAC)_loopEDGDDK_105E                \n  |  |     |                                                                   \n  |  |     |     /-- KY689678_Turkey_HMNV(AAT)_loopEDGDDK_105E                 \n  |  |     \\-----Node21/99.6/100                                               \n/-Node11/61/69   \\-- MF120216_Turkey_HMNV(AAT)_loopEDGDDK_105E                 \n| |  |                                                                         \n| |  \\-------------- MH453852_Shorebird/Charadriiform_HMSV(AGT)_loopEDGDDK_105R\n| |                                                                            \nNode10/100/100------ PP239051_Shorebird/Charadriiform_HMTI(ACT)_loopEGVKPI_105K\n|                                                                              \n|                /-- MT894415_Duck/Anseriform_HMTI(ACG)_loopDD-DIP_105R        \n|             /--Node23/56.2/77                                                \n\\-------------Node22/100/1005_Duck/Anseriform_HMTI(ACG)_loopDD-DMP_105R        \n              |                                                                \n              \\----- PP558644_Duck/Anseriform_HMTI(ACA)_loopDD-DVP_105K        \n                                                                               \n                                                                               ",
+  "rejected_candidate_count": 56,
+  "top_rejected_candidates": [
+    {
+      "acc": "AB009631",
+      "org": "Avian rotavirus PO-13",
+      "desc": "Avian rotavirus PO-13 gene for VP3, complete cds",
+      "len": 829,
+      "rvg_4mer": 0.056,
+      "rvb_4mer": 0.044
+    },
+    {
+      "acc": "MN295463",
+      "org": "Rotavirus sp.",
+      "desc": "Rotavirus sp. strain EcWt-O RNA capping enzyme (VP3) gene, complete cds",
+      "len": 835,
+      "rvg_4mer": 0.052,
+      "rvb_4mer": 0.039
+    },
+    {
+      "acc": "MH453853",
+      "org": "Rotavirus G",
+      "desc": "MAG: Rotavirus G isolate MW07 segment 4 genomic sequence",
+      "len": 296,
+      "rvg_4mer": 0.051,
+      "rvb_4mer": 0.034
+    },
+    {
+      "acc": "OM469188",
+      "org": "Rotavirus sp.",
+      "desc": "MAG: Rotavirus sp. isolate RVA/PB41-SI14/Switzerland/2019 VP3 gene, complete cds",
+      "len": 829,
+      "rvg_4mer": 0.051,
+      "rvb_4mer": 0.047
+    },
+    {
+      "acc": "PZ135705",
+      "org": "Rotavirus sp.",
+      "desc": "Rotavirus sp. isolate RVA/human-wt/CHN/Xinxiang2506/2024/G9P[8] VP3 (VP3) gene, complete c",
+      "len": 835,
+      "rvg_4mer": 0.051,
+      "rvb_4mer": 0.035
+    },
+    {
+      "acc": "OM469187",
+      "org": "Rotavirus sp.",
+      "desc": "MAG: Rotavirus sp. isolate RVA/PB32-SII33/Switzerland/2019 VP3 gene, complete cds",
+      "len": 829,
+      "rvg_4mer": 0.05,
+      "rvb_4mer": 0.046
+    },
+    {
+      "acc": "PQ521830",
+      "org": "Rotavirus sp.",
+      "desc": "MAG: Rotavirus sp. isolate Teltow Canal rotavirus 8 MR233-17E/17468 segment 3 genomic sequ",
+      "len": 844,
+      "rvg_4mer": 0.048,
+      "rvb_4mer": 0.041
+    },
+    {
+      "acc": "PX930126",
+      "org": "Rotavirus sp.",
+      "desc": "Rotavirus sp. strain RVA/Human-wt/ETH/AA_H/K141_799/2023/VP3 VP3 protein gene, partial cds",
+      "len": 820,
+      "rvg_4mer": 0.048,
+      "rvb_4mer": 0.038
+    },
+    {
+      "acc": "OM450995",
+      "org": "Rotavirus sp.",
+      "desc": "MAG: Rotavirus sp. isolate HeB-F3 VP3 gene, partial cds",
+      "len": 526,
+      "rvg_4mer": 0.046,
+      "rvb_4mer": 0.054
+    },
+    {
+      "acc": "OM451006",
+      "org": "Rotavirus sp.",
+      "desc": "MAG: Rotavirus sp. isolate GX-A3 VP3 gene, partial cds",
+      "len": 838,
+      "rvg_4mer": 0.046,
+      "rvb_4mer": 0.047
+    },
+    {
+      "acc": "PP531432",
+      "org": "Rotavirus sp.",
+      "desc": "MAG: Rotavirus sp. isolate MCRVA/XJ4/CHN/2016 genomic sequence",
+      "len": 557,
+      "rvg_4mer": 0.046,
+      "rvb_4mer": 0.051
+    },
+    {
+      "acc": "PQ521832",
+      "org": "Rotavirus sp.",
+      "desc": "MAG: Rotavirus sp. isolate Teltow Canal rotavirus 10 MR233-17E/12663 segment 3 genomic seq",
+      "len": 712,
+      "rvg_4mer": 0.044,
+      "rvb_4mer": 0.046
+    },
+    {
+      "acc": "JQ920006",
+      "org": "Rotavirus G chicken/03V0567/DEU/2003",
+      "desc": "Rotavirus G chicken/03V0567/DEU/2003 segment 3, complete sequence",
+      "len": 772,
+      "rvg_4mer": 0.043,
+      "rvb_4mer": 0.054
+    },
+    {
+      "acc": "NC_021581",
+      "org": "Rotavirus G chicken/03V0567/DEU/2003",
+      "desc": "Rotavirus G chicken/03V0567/DEU/2003 segment 3, complete sequence",
+      "len": 772,
+      "rvg_4mer": 0.043,
+      "rvb_4mer": 0.054
+    },
+    {
+      "acc": "PQ468959",
+      "org": "Rotavirus G",
+      "desc": "Rotavirus G isolate PL_Pigeon_90/2023 outer capsid protein gene, complete cds",
+      "len": 777,
+      "rvg_4mer": 0.043,
+      "rvb_4mer": 0.039
+    }
+  ]
+}

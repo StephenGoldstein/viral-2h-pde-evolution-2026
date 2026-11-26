@@ -1,0 +1,1352 @@
+{
+  "canonical_205aa_references": {
+    "2VFK_chainA_res88_292": {
+      "pdb_header_source_organism": "HOMO SAPIENS (ANNOTATION ERROR IN PDB 2VFK)",
+      "actual_sequence_species": "Rattus norvegicus (UniProt Q6JP77 res 88-292, 205/205 = 100.0% match)",
+      "length": 205,
+      "sequence": "YQPNYFLSIPITNKKITAGIKVLQNSILRQDNRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLTLPFHGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFQEKGILAGESRTFKPHLTFMKLSKAPMLWKKGVRKIEPGLYEQFIDHRFGEEILYQIDLCSMLKKKQSNGYYHCESSIVIGEKD"
+    },
+    "Mouse_NM_018747_NP_061217_3": {
+      "species": "Mus musculus",
+      "full_length": 314,
+      "pde_domain_1idx": [
+        49,
+        253
+      ],
+      "sequence_205aa": "YQPNYFLSIPITNKKITTGIKVLQNSILQQDKRLTKAMVGDGSFHITLLVMQLLNEDEVNIGTDALLELKPFVEEILEGKHLALPFQGIGTFQGQVGFVKLADGDHVSALLEIAETAKRTFREKGILAGESRTFKPHLTFMKLSKAPMLRKKGVRKIEPGLYEQFIDHRFGEELLYQIDLCSMLKKKQSNGYYHCESSIVIGEKD"
+    },
+    "Human_NP_057461_2_Q9P0M2": {
+      "species": "Homo sapiens",
+      "full_length": 348,
+      "pde_domain_1idx": [
+        83,
+        287
+      ],
+      "sequence_205aa": "YQPNYFLSIPITNKEIIKGIKILQNAIIQQDERLAKAMVSDGSFHITLLVMQLLNEDEVNIGIDALLELKPFIEELLQGKHLTLPFQGIGTFGNQVGFVKLAEGDHVNSLLEIAETANRTFQEKGILVGESRSFKPHLTFMKLSKSPWLRKNGVKKIDPDLYEKFISHRFGEEILYRIDLCSMLKKKQSNGYYHCESSIVIGEKN"
+    }
+  },
+  "reference_pairwise_comparisons": {
+    "2VFK_vs_Rat_Q6JP77": {
+      "pair": "2VFK_vs_Rat_Q6JP77",
+      "identical": 205,
+      "differences": 0,
+      "pct_identity": 100.0,
+      "diff_sites": []
+    },
+    "2VFK_vs_Mouse_NP061217": {
+      "pair": "2VFK_vs_Mouse_NP061217",
+      "identical": 197,
+      "differences": 8,
+      "pct_identity": 96.1,
+      "diff_sites": [
+        {
+          "pos_205": 18,
+          "resnum_2vfk": 105,
+          "2VFK": "A",
+          "Mouse_NP061217": "T"
+        },
+        {
+          "pos_205": 29,
+          "resnum_2vfk": 116,
+          "2VFK": "R",
+          "Mouse_NP061217": "Q"
+        },
+        {
+          "pos_205": 32,
+          "resnum_2vfk": 119,
+          "2VFK": "N",
+          "Mouse_NP061217": "K"
+        },
+        {
+          "pos_205": 83,
+          "resnum_2vfk": 170,
+          "2VFK": "T",
+          "Mouse_NP061217": "A"
+        },
+        {
+          "pos_205": 87,
+          "resnum_2vfk": 174,
+          "2VFK": "H",
+          "Mouse_NP061217": "Q"
+        },
+        {
+          "pos_205": 122,
+          "resnum_2vfk": 209,
+          "2VFK": "Q",
+          "Mouse_NP061217": "R"
+        },
+        {
+          "pos_205": 150,
+          "resnum_2vfk": 237,
+          "2VFK": "W",
+          "Mouse_NP061217": "R"
+        },
+        {
+          "pos_205": 174,
+          "resnum_2vfk": 261,
+          "2VFK": "I",
+          "Mouse_NP061217": "L"
+        }
+      ]
+    },
+    "2VFK_vs_Human_NP057461": {
+      "pair": "2VFK_vs_Human_NP057461",
+      "identical": 171,
+      "differences": 34,
+      "pct_identity": 83.41,
+      "diff_sites": [
+        {
+          "pos_205": 15,
+          "resnum_2vfk": 102,
+          "2VFK": "K",
+          "Human_NP057461": "E"
+        },
+        {
+          "pos_205": 17,
+          "resnum_2vfk": 104,
+          "2VFK": "T",
+          "Human_NP057461": "I"
+        },
+        {
+          "pos_205": 18,
+          "resnum_2vfk": 105,
+          "2VFK": "A",
+          "Human_NP057461": "K"
+        },
+        {
+          "pos_205": 22,
+          "resnum_2vfk": 109,
+          "2VFK": "V",
+          "Human_NP057461": "I"
+        },
+        {
+          "pos_205": 26,
+          "resnum_2vfk": 113,
+          "2VFK": "S",
+          "Human_NP057461": "A"
+        },
+        {
+          "pos_205": 28,
+          "resnum_2vfk": 115,
+          "2VFK": "L",
+          "Human_NP057461": "I"
+        },
+        {
+          "pos_205": 29,
+          "resnum_2vfk": 116,
+          "2VFK": "R",
+          "Human_NP057461": "Q"
+        },
+        {
+          "pos_205": 32,
+          "resnum_2vfk": 119,
+          "2VFK": "N",
+          "Human_NP057461": "E"
+        },
+        {
+          "pos_205": 35,
+          "resnum_2vfk": 122,
+          "2VFK": "T",
+          "Human_NP057461": "A"
+        },
+        {
+          "pos_205": 40,
+          "resnum_2vfk": 127,
+          "2VFK": "G",
+          "Human_NP057461": "S"
+        },
+        {
+          "pos_205": 63,
+          "resnum_2vfk": 150,
+          "2VFK": "T",
+          "Human_NP057461": "I"
+        },
+        {
+          "pos_205": 73,
+          "resnum_2vfk": 160,
+          "2VFK": "V",
+          "Human_NP057461": "I"
+        },
+        {
+          "pos_205": 76,
+          "resnum_2vfk": 163,
+          "2VFK": "I",
+          "Human_NP057461": "L"
+        },
+        {
+          "pos_205": 78,
+          "resnum_2vfk": 165,
+          "2VFK": "E",
+          "Human_NP057461": "Q"
+        },
+        {
+          "pos_205": 87,
+          "resnum_2vfk": 174,
+          "2VFK": "H",
+          "Human_NP057461": "Q"
+        },
+        {
+          "pos_205": 93,
+          "resnum_2vfk": 180,
+          "2VFK": "Q",
+          "Human_NP057461": "G"
+        },
+        {
+          "pos_205": 94,
+          "resnum_2vfk": 181,
+          "2VFK": "G",
+          "Human_NP057461": "N"
+        },
+        {
+          "pos_205": 103,
+          "resnum_2vfk": 190,
+          "2VFK": "D",
+          "Human_NP057461": "E"
+        },
+        {
+          "pos_205": 108,
+          "resnum_2vfk": 195,
+          "2VFK": "S",
+          "Human_NP057461": "N"
+        },
+        {
+          "pos_205": 109,
+          "resnum_2vfk": 196,
+          "2VFK": "A",
+          "Human_NP057461": "S"
+        },
+        {
+          "pos_205": 118,
+          "resnum_2vfk": 205,
+          "2VFK": "K",
+          "Human_NP057461": "N"
+        },
+        {
+          "pos_205": 128,
+          "resnum_2vfk": 215,
+          "2VFK": "A",
+          "Human_NP057461": "V"
+        },
+        {
+          "pos_205": 133,
+          "resnum_2vfk": 220,
+          "2VFK": "T",
+          "Human_NP057461": "S"
+        },
+        {
+          "pos_205": 146,
+          "resnum_2vfk": 233,
+          "2VFK": "A",
+          "Human_NP057461": "S"
+        },
+        {
+          "pos_205": 148,
+          "resnum_2vfk": 235,
+          "2VFK": "M",
+          "Human_NP057461": "W"
+        },
+        {
+          "pos_205": 150,
+          "resnum_2vfk": 237,
+          "2VFK": "W",
+          "Human_NP057461": "R"
+        },
+        {
+          "pos_205": 152,
+          "resnum_2vfk": 239,
+          "2VFK": "K",
+          "Human_NP057461": "N"
+        },
+        {
+          "pos_205": 155,
+          "resnum_2vfk": 242,
+          "2VFK": "R",
+          "Human_NP057461": "K"
+        },
+        {
+          "pos_205": 158,
+          "resnum_2vfk": 245,
+          "2VFK": "E",
+          "Human_NP057461": "D"
+        },
+        {
+          "pos_205": 160,
+          "resnum_2vfk": 247,
+          "2VFK": "G",
+          "Human_NP057461": "D"
+        },
+        {
+          "pos_205": 164,
+          "resnum_2vfk": 251,
+          "2VFK": "Q",
+          "Human_NP057461": "K"
+        },
+        {
+          "pos_205": 167,
+          "resnum_2vfk": 254,
+          "2VFK": "D",
+          "Human_NP057461": "S"
+        },
+        {
+          "pos_205": 177,
+          "resnum_2vfk": 264,
+          "2VFK": "Q",
+          "Human_NP057461": "R"
+        },
+        {
+          "pos_205": 205,
+          "resnum_2vfk": 292,
+          "2VFK": "D",
+          "Human_NP057461": "N"
+        }
+      ]
+    },
+    "Mouse_NP061217_vs_Human_NP057461": {
+      "pair": "Mouse_NP061217_vs_Human_NP057461",
+      "identical": 171,
+      "differences": 34,
+      "pct_identity": 83.41,
+      "diff_sites": [
+        {
+          "pos_205": 15,
+          "resnum_2vfk": 102,
+          "Mouse_NP061217": "K",
+          "Human_NP057461": "E"
+        },
+        {
+          "pos_205": 17,
+          "resnum_2vfk": 104,
+          "Mouse_NP061217": "T",
+          "Human_NP057461": "I"
+        },
+        {
+          "pos_205": 18,
+          "resnum_2vfk": 105,
+          "Mouse_NP061217": "T",
+          "Human_NP057461": "K"
+        },
+        {
+          "pos_205": 22,
+          "resnum_2vfk": 109,
+          "Mouse_NP061217": "V",
+          "Human_NP057461": "I"
+        },
+        {
+          "pos_205": 26,
+          "resnum_2vfk": 113,
+          "Mouse_NP061217": "S",
+          "Human_NP057461": "A"
+        },
+        {
+          "pos_205": 28,
+          "resnum_2vfk": 115,
+          "Mouse_NP061217": "L",
+          "Human_NP057461": "I"
+        },
+        {
+          "pos_205": 32,
+          "resnum_2vfk": 119,
+          "Mouse_NP061217": "K",
+          "Human_NP057461": "E"
+        },
+        {
+          "pos_205": 35,
+          "resnum_2vfk": 122,
+          "Mouse_NP061217": "T",
+          "Human_NP057461": "A"
+        },
+        {
+          "pos_205": 40,
+          "resnum_2vfk": 127,
+          "Mouse_NP061217": "G",
+          "Human_NP057461": "S"
+        },
+        {
+          "pos_205": 63,
+          "resnum_2vfk": 150,
+          "Mouse_NP061217": "T",
+          "Human_NP057461": "I"
+        },
+        {
+          "pos_205": 73,
+          "resnum_2vfk": 160,
+          "Mouse_NP061217": "V",
+          "Human_NP057461": "I"
+        },
+        {
+          "pos_205": 76,
+          "resnum_2vfk": 163,
+          "Mouse_NP061217": "I",
+          "Human_NP057461": "L"
+        },
+        {
+          "pos_205": 78,
+          "resnum_2vfk": 165,
+          "Mouse_NP061217": "E",
+          "Human_NP057461": "Q"
+        },
+        {
+          "pos_205": 83,
+          "resnum_2vfk": 170,
+          "Mouse_NP061217": "A",
+          "Human_NP057461": "T"
+        },
+        {
+          "pos_205": 93,
+          "resnum_2vfk": 180,
+          "Mouse_NP061217": "Q",
+          "Human_NP057461": "G"
+        },
+        {
+          "pos_205": 94,
+          "resnum_2vfk": 181,
+          "Mouse_NP061217": "G",
+          "Human_NP057461": "N"
+        },
+        {
+          "pos_205": 103,
+          "resnum_2vfk": 190,
+          "Mouse_NP061217": "D",
+          "Human_NP057461": "E"
+        },
+        {
+          "pos_205": 108,
+          "resnum_2vfk": 195,
+          "Mouse_NP061217": "S",
+          "Human_NP057461": "N"
+        },
+        {
+          "pos_205": 109,
+          "resnum_2vfk": 196,
+          "Mouse_NP061217": "A",
+          "Human_NP057461": "S"
+        },
+        {
+          "pos_205": 118,
+          "resnum_2vfk": 205,
+          "Mouse_NP061217": "K",
+          "Human_NP057461": "N"
+        },
+        {
+          "pos_205": 122,
+          "resnum_2vfk": 209,
+          "Mouse_NP061217": "R",
+          "Human_NP057461": "Q"
+        },
+        {
+          "pos_205": 128,
+          "resnum_2vfk": 215,
+          "Mouse_NP061217": "A",
+          "Human_NP057461": "V"
+        },
+        {
+          "pos_205": 133,
+          "resnum_2vfk": 220,
+          "Mouse_NP061217": "T",
+          "Human_NP057461": "S"
+        },
+        {
+          "pos_205": 146,
+          "resnum_2vfk": 233,
+          "Mouse_NP061217": "A",
+          "Human_NP057461": "S"
+        },
+        {
+          "pos_205": 148,
+          "resnum_2vfk": 235,
+          "Mouse_NP061217": "M",
+          "Human_NP057461": "W"
+        },
+        {
+          "pos_205": 152,
+          "resnum_2vfk": 239,
+          "Mouse_NP061217": "K",
+          "Human_NP057461": "N"
+        },
+        {
+          "pos_205": 155,
+          "resnum_2vfk": 242,
+          "Mouse_NP061217": "R",
+          "Human_NP057461": "K"
+        },
+        {
+          "pos_205": 158,
+          "resnum_2vfk": 245,
+          "Mouse_NP061217": "E",
+          "Human_NP057461": "D"
+        },
+        {
+          "pos_205": 160,
+          "resnum_2vfk": 247,
+          "Mouse_NP061217": "G",
+          "Human_NP057461": "D"
+        },
+        {
+          "pos_205": 164,
+          "resnum_2vfk": 251,
+          "Mouse_NP061217": "Q",
+          "Human_NP057461": "K"
+        },
+        {
+          "pos_205": 167,
+          "resnum_2vfk": 254,
+          "Mouse_NP061217": "D",
+          "Human_NP057461": "S"
+        },
+        {
+          "pos_205": 174,
+          "resnum_2vfk": 261,
+          "Mouse_NP061217": "L",
+          "Human_NP057461": "I"
+        },
+        {
+          "pos_205": 177,
+          "resnum_2vfk": 264,
+          "Mouse_NP061217": "Q",
+          "Human_NP057461": "R"
+        },
+        {
+          "pos_205": 205,
+          "resnum_2vfk": 292,
+          "Mouse_NP061217": "D",
+          "Human_NP057461": "N"
+        }
+      ]
+    }
+  },
+  "universal_core_definitions": {
+    "five_capture_roots": [
+      "AncEmbeco",
+      "AncMerbeco",
+      "AncToV",
+      "AncRVA",
+      "AncRVBG"
+    ],
+    "n_core_5roots_aligned": 85,
+    "core_5roots_aligned_pos205": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      62,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      74,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      169,
+      171,
+      172,
+      173,
+      174,
+      175
+    ],
+    "n_core_5roots_5A": 79,
+    "core_5roots_5A_pos205": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      62,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      132,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      171,
+      172,
+      173,
+      174
+    ],
+    "n_core_6active_5A": 79,
+    "catalytic_motif_1_pos205": [
+      45,
+      48
+    ],
+    "catalytic_motif_2_pos205": [
+      137,
+      140
+    ]
+  },
+  "motif_and_slicing_audit": {
+    "native_mammalian_Nterm_before_YQPNYFL": {
+      "Mouse_NP_061217_res1_48": "MPFAAVDIQDDCGSPDVPQANPKRSKEEEEDRGDKNDHVKKRKKAKKD",
+      "Mouse_10aa_before_PNYFL": "KRKKAKKDYQPNYFL",
+      "Rat_Q6JP77_res1_87": "MERPAAGEIDANKCDHLSRGEEGTGDLETSPVGSLADLPFAAVDIQDDCGLPDVPQGNVPQGNPKRSKENRGDRNDHVKKRKKAKKD",
+      "Rat_10aa_before_PNYFL": "KRKKAKKDYQPNYFL",
+      "Human_NP_057461_res1_82": "MERPEAGGINSNECENVSRKKKMSEEFEANTMDSLVDMPFATVDIQDDCGITDEPQINLKRSQENEWVKSDQVKKRKKKRKD",
+      "Human_10aa_before_PNYFL": "KRKKKRKDYQPNYFL",
+      "occurrences_of_ADD_ADK_ADQ_in_full_length": {
+        "Mouse_NP_061217": [],
+        "Rat_Q6JP77": [],
+        "Human_NP_057461": [
+          {
+            "motif": "ADQ",
+            "pos_1idx": 336,
+            "context": "KTEAADQNGND"
+          }
+        ]
+      }
+    },
+    "deposited_AKAP_files": {
+      "Embeco": {
+        "filename": "Embeco_AKAP.fasta",
+        "n_viral_seqs": 55,
+        "alignment_cols": 306,
+        "akap_x_count": 174,
+        "akap_gap_count": 17,
+        "akap_real_aa": 115,
+        "akap_first20_real": "PNYFLSIPITNKKITTGIKV",
+        "akap_first25_aligned": "XXXXXXXXXXXXXPNYFLSIPITN-",
+        "viral_consensus_first25_aligned": "MAVAALKFIYADKPNHFINFPLAQF",
+        "mapping_to_mouse_NP061217": {
+          "mouse_span_1idx": [
+            51,
+            193
+          ],
+          "n_mapped_to_mouse": 115,
+          "n_exact_matches_to_mouse": 115,
+          "substitutions": [],
+          "insertions_in_deposited": [],
+          "n_internal_deleted_mouse_res": 28,
+          "internal_deletion_blocks": [
+            [
+              87,
+              92,
+              6
+            ],
+            [
+              118,
+              118,
+              1
+            ],
+            [
+              137,
+              157,
+              21
+            ]
+          ],
+          "extends_past_pde_domain_253": []
+        }
+      },
+      "Merbeco": {
+        "filename": "Merbeco_AKAP.fasta",
+        "n_viral_seqs": 27,
+        "alignment_cols": 314,
+        "akap_x_count": 119,
+        "akap_gap_count": 18,
+        "akap_real_aa": 177,
+        "akap_first20_real": "QPNYFLSIPITNKKITTGIK",
+        "akap_first25_aligned": "XXXXXXXXXXXXXXXXXXXXXXXXX",
+        "viral_consensus_first25_aligned": "MSIVLRLLSVLKHQQNKMQHDLSVS",
+        "mapping_to_mouse_NP061217": {
+          "mouse_span_1idx": [
+            50,
+            281
+          ],
+          "n_mapped_to_mouse": 177,
+          "n_exact_matches_to_mouse": 177,
+          "substitutions": [],
+          "insertions_in_deposited": [],
+          "n_internal_deleted_mouse_res": 55,
+          "internal_deletion_blocks": [
+            [
+              81,
+              85,
+              5
+            ],
+            [
+              122,
+              124,
+              3
+            ],
+            [
+              140,
+              146,
+              7
+            ],
+            [
+              181,
+              181,
+              1
+            ],
+            [
+              192,
+              215,
+              24
+            ],
+            [
+              242,
+              255,
+              14
+            ],
+            [
+              276,
+              276,
+              1
+            ]
+          ],
+          "extends_past_pde_domain_253": [
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262,
+            263,
+            264,
+            265,
+            266,
+            267,
+            268,
+            269,
+            270,
+            271,
+            272,
+            273,
+            274,
+            275,
+            277,
+            278,
+            279,
+            280,
+            281
+          ]
+        }
+      },
+      "RVA": {
+        "filename": "RVA_AKAP.fasta",
+        "n_viral_seqs": 34,
+        "alignment_cols": 142,
+        "akap_x_count": 11,
+        "akap_gap_count": 49,
+        "akap_real_aa": 82,
+        "akap_first20_real": "ADDPNYFLSIPIKVLHITLL",
+        "akap_first25_aligned": "ADDPNYFLSI---------PIKVLH",
+        "viral_consensus_first25_aligned": "ADDPNYFIGIKFKNIPYKYDVKVPH",
+        "mapping_to_mouse_NP061217": {
+          "mouse_span_1idx": [
+            1,
+            314
+          ],
+          "n_mapped_to_mouse": 82,
+          "n_exact_matches_to_mouse": 77,
+          "substitutions": [
+            {
+              "mouse_pos": 1,
+              "mouse_aa": "M",
+              "dep_pos": 1,
+              "dep_aa": "A"
+            },
+            {
+              "mouse_pos": 2,
+              "mouse_aa": "P",
+              "dep_pos": 2,
+              "dep_aa": "D"
+            },
+            {
+              "mouse_pos": 50,
+              "mouse_aa": "Q",
+              "dep_pos": 3,
+              "dep_aa": "D"
+            },
+            {
+              "mouse_pos": 188,
+              "mouse_aa": "F",
+              "dep_pos": 76,
+              "dep_aa": "L"
+            },
+            {
+              "mouse_pos": 310,
+              "mouse_aa": "D",
+              "dep_pos": 78,
+              "dep_aa": "F"
+            }
+          ],
+          "insertions_in_deposited": [],
+          "n_internal_deleted_mouse_res": 232,
+          "internal_deletion_blocks": [
+            [
+              3,
+              49,
+              47
+            ],
+            [
+              59,
+              67,
+              9
+            ],
+            [
+              72,
+              92,
+              21
+            ],
+            [
+              99,
+              100,
+              2
+            ],
+            [
+              106,
+              107,
+              2
+            ],
+            [
+              124,
+              124,
+              1
+            ],
+            [
+              128,
+              148,
+              21
+            ],
+            [
+              160,
+              168,
+              9
+            ],
+            [
+              189,
+              308,
+              120
+            ]
+          ],
+          "extends_past_pde_domain_253": [
+            309,
+            310,
+            311,
+            312,
+            313,
+            314
+          ]
+        }
+      },
+      "RVBG": {
+        "filename": "RVBG_AKAP.fasta",
+        "n_viral_seqs": 28,
+        "alignment_cols": 116,
+        "akap_x_count": 0,
+        "akap_gap_count": 4,
+        "akap_real_aa": 112,
+        "akap_first20_real": "ADDPKYFTGIKVLQNHITLQ",
+        "akap_first25_aligned": "ADDPKYFTGIKVLQNHITLQLLNED",
+        "viral_consensus_first25_aligned": "ADDPKFAITLSSGVNHITLQLTTKD",
+        "mapping_to_mouse_NP061217": {
+          "mouse_span_1idx": [
+            1,
+            262
+          ],
+          "n_mapped_to_mouse": 112,
+          "n_exact_matches_to_mouse": 106,
+          "substitutions": [
+            {
+              "mouse_pos": 1,
+              "mouse_aa": "M",
+              "dep_pos": 1,
+              "dep_aa": "A"
+            },
+            {
+              "mouse_pos": 60,
+              "mouse_aa": "T",
+              "dep_pos": 2,
+              "dep_aa": "D"
+            },
+            {
+              "mouse_pos": 61,
+              "mouse_aa": "N",
+              "dep_pos": 3,
+              "dep_aa": "D"
+            },
+            {
+              "mouse_pos": 62,
+              "mouse_aa": "K",
+              "dep_pos": 4,
+              "dep_aa": "P"
+            },
+            {
+              "mouse_pos": 64,
+              "mouse_aa": "I",
+              "dep_pos": 6,
+              "dep_aa": "Y"
+            },
+            {
+              "mouse_pos": 65,
+              "mouse_aa": "T",
+              "dep_pos": 7,
+              "dep_aa": "F"
+            }
+          ],
+          "insertions_in_deposited": [],
+          "n_internal_deleted_mouse_res": 150,
+          "internal_deletion_blocks": [
+            [
+              2,
+              59,
+              58
+            ],
+            [
+              74,
+              92,
+              19
+            ],
+            [
+              97,
+              99,
+              3
+            ],
+            [
+              107,
+              110,
+              4
+            ],
+            [
+              123,
+              128,
+              6
+            ],
+            [
+              141,
+              144,
+              4
+            ],
+            [
+              150,
+              156,
+              7
+            ],
+            [
+              196,
+              244,
+              49
+            ]
+          ],
+          "extends_past_pde_domain_253": [
+            254,
+            255,
+            256,
+            257,
+            258,
+            259,
+            260,
+            261,
+            262
+          ]
+        }
+      },
+      "ToV": {
+        "filename": "ToV_AKAP.fasta",
+        "n_viral_seqs": 18,
+        "alignment_cols": 141,
+        "akap_x_count": 4,
+        "akap_gap_count": 34,
+        "akap_real_aa": 103,
+        "akap_first20_real": "ADQPNYFLSIPITNKLQKKA",
+        "akap_first25_aligned": "XXXXADQPNYFLSIPITNK------",
+        "viral_consensus_first25_aligned": "SVRYADQPTHFFSMPVVHKNFLNAF",
+        "mapping_to_mouse_NP061217": {
+          "mouse_span_1idx": [
+            1,
+            231
+          ],
+          "n_mapped_to_mouse": 103,
+          "n_exact_matches_to_mouse": 91,
+          "substitutions": [
+            {
+              "mouse_pos": 1,
+              "mouse_aa": "M",
+              "dep_pos": 1,
+              "dep_aa": "A"
+            },
+            {
+              "mouse_pos": 2,
+              "mouse_aa": "P",
+              "dep_pos": 2,
+              "dep_aa": "D"
+            },
+            {
+              "mouse_pos": 83,
+              "mouse_aa": "T",
+              "dep_pos": 17,
+              "dep_aa": "Q"
+            },
+            {
+              "mouse_pos": 85,
+              "mouse_aa": "A",
+              "dep_pos": 19,
+              "dep_aa": "K"
+            },
+            {
+              "mouse_pos": 86,
+              "mouse_aa": "M",
+              "dep_pos": 20,
+              "dep_aa": "A"
+            },
+            {
+              "mouse_pos": 111,
+              "mouse_aa": "T",
+              "dep_pos": 41,
+              "dep_aa": "D"
+            },
+            {
+              "mouse_pos": 118,
+              "mouse_aa": "K",
+              "dep_pos": 46,
+              "dep_aa": "P"
+            },
+            {
+              "mouse_pos": 119,
+              "mouse_aa": "P",
+              "dep_pos": 47,
+              "dep_aa": "H"
+            },
+            {
+              "mouse_pos": 144,
+              "mouse_aa": "V",
+              "dep_pos": 50,
+              "dep_aa": "G"
+            },
+            {
+              "mouse_pos": 227,
+              "mouse_aa": "D",
+              "dep_pos": 99,
+              "dep_aa": "I"
+            },
+            {
+              "mouse_pos": 230,
+              "mouse_aa": "S",
+              "dep_pos": 102,
+              "dep_aa": "K"
+            },
+            {
+              "mouse_pos": 231,
+              "mouse_aa": "M",
+              "dep_pos": 103,
+              "dep_aa": "L"
+            }
+          ],
+          "insertions_in_deposited": [],
+          "n_internal_deleted_mouse_res": 128,
+          "internal_deletion_blocks": [
+            [
+              3,
+              49,
+              47
+            ],
+            [
+              63,
+              81,
+              19
+            ],
+            [
+              89,
+              91,
+              3
+            ],
+            [
+              98,
+              98,
+              1
+            ],
+            [
+              112,
+              113,
+              2
+            ],
+            [
+              121,
+              142,
+              22
+            ],
+            [
+              154,
+              154,
+              1
+            ],
+            [
+              159,
+              169,
+              11
+            ],
+            [
+              192,
+              198,
+              7
+            ],
+            [
+              207,
+              212,
+              6
+            ],
+            [
+              216,
+              217,
+              2
+            ],
+            [
+              220,
+              226,
+              7
+            ]
+          ],
+          "extends_past_pde_domain_253": []
+        }
+      }
+    },
+    "OM937885_smoking_gun": {
+      "id": "OM937885_-_NS2_CDS",
+      "x_count_seq": 96,
+      "x_count_akap": 174,
+      "naive_id_pct": 46.69,
+      "naive_matches": 127,
+      "naive_paired": 272,
+      "xx_false_matches": 96,
+      "clean_id_pct": 27.68,
+      "clean_matches": 31,
+      "clean_paired": 112
+    },
+    "claude_naive_formula_diagnostics": {
+      "Embeco": {
+        "naive_either_gap_mean_max": [
+          17.42,
+          46.69
+        ],
+        "naive_both_gap_mean_max": [
+          14.97,
+          41.5
+        ],
+        "naive_total_len_mean_max": [
+          14.97,
+          41.5
+        ]
+      },
+      "Merbeco": {
+        "naive_either_gap_mean_max": [
+          19.28,
+          26.55
+        ],
+        "naive_both_gap_mean_max": [
+          16.68,
+          23.62
+        ],
+        "naive_total_len_mean_max": [
+          16.35,
+          23.25
+        ]
+      },
+      "RVA": {
+        "naive_either_gap_mean_max": [
+          43.8,
+          52.69
+        ],
+        "naive_both_gap_mean_max": [
+          28.69,
+          34.51
+        ],
+        "naive_total_len_mean_max": [
+          28.69,
+          34.51
+        ]
+      },
+      "RVBG": {
+        "naive_either_gap_mean_max": [
+          26.29,
+          31.25
+        ],
+        "naive_both_gap_mean_max": [
+          25.37,
+          30.17
+        ],
+        "naive_total_len_mean_max": [
+          25.37,
+          30.17
+        ]
+      },
+      "ToV": {
+        "naive_either_gap_mean_max": [
+          47.51,
+          49.06
+        ],
+        "naive_both_gap_mean_max": [
+          36.01,
+          36.88
+        ],
+        "naive_total_len_mean_max": [
+          36.01,
+          36.88
+        ]
+      }
+    }
+  },
+  "extant_viral_AD_motif_prevalence": {
+    "Embeco": {
+      "ADK": 41,
+      "ADR": 8,
+      "ADN": 3,
+      "ADM": 2,
+      "ADS": 1
+    },
+    "Rodent_AlphaCoV": {
+      "ADK": 7,
+      "ADN": 2,
+      "ADR": 1
+    },
+    "Shrew_AlphaCoV_Orf4": {
+      "ABSENT": 1
+    },
+    "Merbeco": {
+      "ABSENT": 27
+    },
+    "ToV": {
+      "ADQ": 13,
+      "ADE": 3,
+      "ADD": 2
+    },
+    "RVA": {
+      "ADD": 34,
+      "ABSENT": 1
+    },
+    "RVBG": {
+      "ADD": 12,
+      "ADK": 7,
+      "ABSENT": 5,
+      "ADE": 3,
+      "ADN": 1
+    }
+  }
+}

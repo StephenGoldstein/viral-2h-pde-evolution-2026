@@ -1,0 +1,344 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/Embeco/A1_with_NM018747.fa
+Type of analysis: ModelFinder + tree reconstruction
+Random seed number: 296535
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+Since you used ModelFinder please also cite: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 56 sequences with 306 amino-acid sites
+Number of constant sites: 52 (= 16.9935% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 52 (= 16.9935% of all sites)
+Number of parsimony informative sites: 195
+Number of distinct site patterns: 299
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: Q.INSECT+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+Q.INSECT+G4       -6662.867   13545.733 - 2.54e-13   13670.964 +    0.763   13955.327 +    0.823
+Q.INSECT+I+G4     -6661.821   13545.642 - 2.66e-13   13673.807 +    0.184   13958.960 +    0.134
+JTT+G4            -6666.909   13553.817 - 4.47e-15   13679.048 -   0.0134   13963.412 -   0.0144
+JTTDCMUT+G4       -6666.935   13553.871 - 4.35e-15   13679.102 -    0.013   13963.465 -   0.0141
+JTTDCMUT+I+G4     -6664.788   13551.576 - 1.37e-14   13679.741 -  0.00947   13964.894 -  0.00689
+JTT+I+G4          -6664.813   13551.626 - 1.34e-14   13679.790 -  0.00924   13964.943 -  0.00672
+Q.YEAST+G4        -6670.113   13560.227 - 1.81e-16   13685.457 - 0.000543   13969.821 - 0.000586
+JTTDCMUT+F+G4     -6616.800   13491.601 +    0.145   13682.169 -  0.00281   13971.943 - 0.000203
+JTT+F+G4          -6616.899   13491.798 +    0.131   13682.366 -  0.00255   13972.140 - 0.000184
+Q.YEAST+I+G4      -6668.741   13559.482 - 2.63e-16   13687.647 - 0.000182   13972.800 - 0.000132
+JTTDCMUT+F+I+G4   -6614.821   13489.641 +    0.385   13684.270 - 0.000984   13973.707 -  8.4e-05
+JTT+F+I+G4        -6614.949   13489.897 +    0.339   13684.526 - 0.000866   13973.963 - 7.39e-05
+VT+G4             -6673.822   13567.644 - 4.44e-18   13692.874 - 1.33e-05   13977.238 - 1.44e-05
+Q.PLANT+G4        -6674.260   13568.519 - 2.87e-18   13693.750 -  8.6e-06   13978.113 - 9.28e-06
+Q.PLANT+I+G4      -6672.130   13566.260 - 8.88e-18   13694.425 - 6.14e-06   13979.578 - 4.46e-06
+VT+I+G4           -6672.580   13567.160 - 5.66e-18   13695.325 - 3.91e-06   13980.478 - 2.84e-06
+WAG+G4            -6681.882   13583.763 -  1.4e-21   13708.994 - 4.21e-09   13993.358 - 4.54e-09
+LG+G4             -6683.281   13586.562 - 3.46e-22   13711.793 - 1.04e-09   13996.157 - 1.12e-09
+WAG+I+G4          -6680.772   13583.543 - 1.57e-21   13711.708 - 1.08e-09   13996.861 - 7.88e-10
+CPREV+G4          -6684.780   13589.561 - 7.74e-23   13714.791 - 2.32e-10   13999.155 -  2.5e-10
+LG+I+G4           -6682.235   13586.470 - 3.63e-22   13714.635 - 2.51e-10   13999.788 - 1.82e-10
+CPREV+I+G4        -6683.731   13589.462 - 8.13e-23   13717.627 - 5.62e-11   14002.780 - 4.08e-11
+WAG+F+G4          -6632.521   13523.042 - 2.15e-08   13713.611 - 4.19e-10   14003.385 - 3.02e-11
+Q.PFAM+G4         -6687.015   13594.030 - 8.28e-24   13719.261 - 2.48e-11   14003.624 - 2.68e-11
+VT+F+G4           -6633.854   13525.707 - 5.68e-09   13716.275 -  1.1e-10   14006.050 - 7.96e-12
+Q.PFAM+I+G4       -6685.935   13593.871 - 8.97e-24   13722.036 -  6.2e-12   14007.189 - 4.51e-12
+WAG+F+I+G4        -6631.623   13523.247 - 1.94e-08   13717.875 - 4.96e-11   14007.313 - 4.23e-12
+LG+R3             -6681.088   13588.175 - 1.55e-22   13722.363 - 5.26e-12   14008.940 - 1.88e-12
+VT+F+I+G4         -6632.705   13525.410 - 6.59e-09   13720.039 - 1.68e-11   14009.476 - 1.44e-12
+LG+I+R3           -6679.081   13586.162 - 4.23e-22   13723.440 - 3.07e-12   14010.651 - 7.98e-13
+LG+I+R4           -6675.118   13582.236 - 3.01e-21   13725.855 - 9.18e-13   14014.172 - 1.37e-13
+LG+R4             -6680.728   13591.456 -    3e-23   13731.877 - 4.52e-14   14019.668 - 8.79e-15
+Q.YEAST+F+G4      -6645.074   13548.148 - 7.61e-14   13738.717 - 1.48e-15   14028.491 - 1.07e-16
+LG+I+R2           -6694.660   13613.319 - 5.36e-28   13744.469 - 8.33e-17   14030.361 - 4.19e-17
+Q.PFAM+F+G4       -6646.036   13550.072 - 2.91e-14   13740.640 - 5.66e-16   14030.414 - 4.08e-17
+Q.YEAST+F+I+G4    -6643.941   13547.882 - 8.69e-14   13742.511 - 2.22e-16   14031.948 - 1.89e-17
+CPREV+F+G4        -6647.362   13552.723 - 7.72e-15   13743.292 -  1.5e-16   14033.066 - 1.08e-17
+Q.PFAM+F+I+G4     -6645.206   13550.411 - 2.45e-14   13745.040 - 6.27e-17   14034.477 - 5.35e-18
+LG+F+G4           -6648.447   13554.893 - 2.61e-15   13745.461 - 5.07e-17   14035.236 - 3.66e-18
+CPREV+F+I+G4      -6646.404   13552.809 -  7.4e-15   13747.437 - 1.89e-17   14036.875 - 1.61e-18
+Q.INSECT+F+G4     -6650.373   13558.746 -  3.8e-16   13749.314 - 7.39e-18   14039.088 - 5.33e-19
+LG+F+I+G4         -6647.552   13555.104 - 2.35e-15   13749.733 -    6e-18   14039.170 - 5.12e-19
+MTINV+F+G4        -6651.332   13560.665 - 1.46e-16   13751.233 - 2.83e-18   14041.007 - 2.04e-19
+Q.PLANT+F+G4      -6652.188   13562.375 - 6.19e-17   13752.944 -  1.2e-18   14042.718 - 8.68e-20
+Q.INSECT+F+I+G4   -6649.492   13558.983 - 3.38e-16   13753.612 - 8.62e-19   14043.049 - 7.36e-20
+MTINV+F+I+G4      -6649.738   13559.477 - 2.64e-16   13754.105 - 6.74e-19   14043.543 - 5.75e-20
+Q.PLANT+F+I+G4    -6650.151   13560.303 - 1.75e-16   13754.931 - 4.46e-19   14044.369 -  3.8e-20
+PMB+G4            -6710.113   13640.227 -  7.7e-34   13765.457 - 2.31e-21   14049.821 - 2.49e-21
+LG+R2             -6709.177   13640.353 - 7.23e-34   13768.518 -    5e-22   14053.671 - 3.63e-22
+PMB+I+G4          -6709.468   13640.936 -  5.4e-34   13769.101 - 3.73e-22   14054.254 - 2.71e-22
+BLOSUM62+G4       -6715.801   13651.603 - 2.61e-36   13776.833 - 7.82e-24   14061.197 - 8.43e-24
+BLOSUM62+I+G4     -6715.041   13652.082 - 2.05e-36   13780.247 - 1.42e-24   14065.400 - 1.03e-24
+Q.MAMMAL+F+G4     -6667.183   13592.366 -  1.9e-23   13782.935 -  3.7e-25   14072.709 - 2.67e-26
+Q.MAMMAL+F+I+G4   -6665.116   13590.232 - 5.53e-23   13784.861 - 1.41e-25   14074.298 - 1.21e-26
+Q.MAMMAL+G4       -6723.209   13666.418 - 1.58e-39   13791.649 - 4.74e-27   14076.012 - 5.12e-27
+Q.MAMMAL+I+G4     -6721.019   13664.038 -  5.2e-39   13792.203 - 3.59e-27   14077.356 - 2.61e-27
+MTMET+F+G4        -6680.285   13618.570 - 3.88e-29   13809.138 - 7.55e-31   14098.912 - 5.45e-32
+MTMET+F+I+G4      -6678.387   13616.775 - 9.53e-29   13811.403 - 2.43e-31   14100.841 - 2.08e-32
+PMB+F+G4          -6681.919   13621.839 - 7.58e-30   13812.407 - 1.47e-31   14102.181 - 1.06e-32
+PMB+F+I+G4        -6681.323   13622.647 - 5.06e-30   13817.275 - 1.29e-32   14106.713 -  1.1e-33
+BLOSUM62+F+G4     -6689.901   13637.801 - 2.59e-33   13828.369 - 5.04e-35   14118.144 - 3.63e-36
+BLOSUM62+F+I+G4   -6689.187   13638.374 - 1.95e-33   13833.002 - 4.97e-36   14122.440 - 4.24e-37
+Q.BIRD+I+G4       -6746.294   13714.588 - 5.49e-50   13842.753 - 3.79e-38   14127.906 - 2.76e-38
+Q.BIRD+G4         -6749.546   13719.093 - 5.77e-51   13844.323 - 1.73e-38   14128.687 - 1.87e-38
+Q.BIRD+F+I+G4     -6695.246   13650.492 - 4.54e-36   13845.121 - 1.16e-38   14134.558 -  9.9e-40
+Q.BIRD+F+G4       -6698.576   13655.152 - 4.42e-37   13845.721 -  8.6e-39   14135.495 -  6.2e-40
+RTREV+F+G4        -6700.098   13658.196 - 9.65e-38   13848.764 - 1.88e-39   14138.539 - 1.35e-40
+RTREV+F+I+G4      -6699.259   13658.519 - 8.21e-38   13853.147 -  2.1e-40   14142.585 - 1.79e-41
+RTREV+G4          -6771.407   13762.814 - 1.85e-60   13888.044 - 5.55e-48   14172.408 - 5.98e-48
+MTREV+F+G4        -6717.807   13693.613 - 1.97e-45   13884.181 - 3.83e-47   14173.956 - 2.76e-48
+RTREV+I+G4        -6769.926   13761.852 - 2.99e-60   13890.017 - 2.07e-48   14175.170 -  1.5e-48
+MTREV+F+I+G4      -6716.171   13692.342 - 3.71e-45   13886.971 - 9.48e-48   14176.409 - 8.09e-49
+MTZOA+F+G4        -6725.171   13708.342 - 1.25e-48   13898.911 - 2.42e-50   14188.685 - 1.75e-51
+MTZOA+F+I+G4      -6723.290   13706.580 - 3.01e-48   13901.208 - 7.68e-51   14190.646 - 6.56e-52
+HIVB+F+G4         -6731.576   13721.152 - 2.06e-51   13911.720 - 4.01e-53   14201.495 - 2.89e-54
+HIVB+F+I+G4       -6728.939   13717.877 - 1.06e-50   13912.506 - 2.71e-53   14201.943 - 2.31e-54
+HIVB+I+G4         -6787.324   13796.647 - 8.32e-68   13924.812 - 5.75e-56   14209.965 - 4.18e-56
+HIVB+G4           -6790.354   13800.708 - 1.09e-68   13925.939 - 3.27e-56   14210.303 - 3.53e-56
+FLU+F+G4          -6738.096   13734.192 - 3.04e-54   13924.760 -  5.9e-56   14214.535 - 4.26e-57
+FLU+F+I+G4        -6736.414   13732.828 -    6e-54   13927.457 - 1.53e-56   14216.895 - 1.31e-57
+DCMUT+F+G4        -6751.725   13761.449 - 3.66e-60   13952.017 - 7.12e-62   14241.792 - 5.13e-63
+DAYHOFF+F+G4      -6751.730   13761.460 - 3.64e-60   13952.028 - 7.08e-62   14241.802 - 5.11e-63
+DAYHOFF+F+I+G4    -6750.524   13761.048 - 4.47e-60   13955.676 - 1.14e-62   14245.114 - 9.75e-64
+DCMUT+F+I+G4      -6750.551   13761.102 - 4.35e-60   13955.731 - 1.11e-62   14245.168 - 9.49e-64
+LG+I              -6810.525   13841.051 -  1.9e-77   13966.282 - 5.69e-65   14250.645 - 6.13e-65
+FLU+G4            -6813.410   13846.820 - 1.06e-78   13972.051 - 3.18e-66   14256.415 - 3.43e-66
+FLU+I+G4          -6812.197   13846.393 - 1.31e-78   13974.558 - 9.07e-67   14259.711 - 6.59e-67
+DAYHOFF+G4        -6823.778   13867.557 - 3.33e-83   13992.788 - 9.98e-71   14277.151 - 1.08e-70
+DCMUT+G4          -6823.855   13867.710 - 3.08e-83   13992.941 - 9.25e-71   14277.304 - 9.98e-71
+DAYHOFF+I+G4      -6821.958   13865.916 - 7.56e-83   13994.081 - 5.23e-71   14279.234 -  3.8e-71
+DCMUT+I+G4        -6821.982   13865.965 - 7.38e-83   13994.130 -  5.1e-71   14279.283 - 3.71e-71
+MTVER+F+G4        -6799.479   13856.958 - 6.67e-81   14047.526 -  1.3e-82   14337.301 - 9.35e-84
+MTVER+F+I+G4      -6797.516   13855.031 - 1.75e-80   14049.660 - 4.46e-83   14339.097 - 3.81e-84
+MTMET+G4          -6865.492   13950.983 - 2.55e-101   14076.214 - 7.65e-89   14360.578 - 8.25e-89
+MTMET+I+G4        -6863.314   13948.627 - 8.28e-101   14076.792 - 5.73e-89   14361.945 - 4.16e-89
+MTZOA+G4          -6867.909   13955.817 - 2.28e-102   14081.048 - 6.82e-90   14365.411 - 7.36e-90
+MTZOA+I+G4        -6865.449   13952.898 - 9.79e-102   14081.063 - 6.77e-90   14366.216 - 4.92e-90
+MTART+F+G4        -6820.298   13898.596 - 6.06e-90   14089.164 - 1.18e-91   14378.938 -  8.5e-93
+MTART+F+I+G4      -6818.344   13896.689 - 1.57e-89   14091.317 - 4.02e-92   14380.755 - 3.43e-93
+MTINV+G4          -6875.744   13971.487 -   9e-106   14096.718 -  2.7e-93   14381.082 - 2.91e-93
+FLAVI+F+I+G4      -6819.765   13899.531 -  3.8e-90   14094.159 -  9.7e-93   14383.597 - 8.28e-94
+MTINV+I+G4        -6874.333   13970.665 - 1.36e-105   14098.830 - 9.38e-94   14383.983 - 6.82e-94
+FLAVI+F+G4        -6823.454   13904.909 - 2.58e-91   14095.477 - 5.02e-93   14385.251 - 3.62e-94
+LG                -6884.871   13987.741 - 2.66e-109   14110.088 - 3.37e-96   14393.612 - 5.53e-96
+FLAVI+I+G4        -6919.699   14061.399 - 2.69e-125   14189.564 - 1.86e-113   14474.717 - 1.35e-113
+FLAVI+G4          -6923.617   14067.235 - 1.46e-126   14192.465 - 4.36e-114   14476.829 - 4.71e-114
+HIVW+F+I+G4       -6876.702   14013.405 - 7.11e-115   14208.033 - 1.82e-117   14497.471 - 1.55e-118
+HIVW+F+G4         -6880.465   14018.931 - 4.49e-116   14209.499 - 8.73e-118   14499.273 - 6.29e-119
+MTREV+G4          -6937.815   14095.630 - 9.93e-133   14220.860 - 2.98e-120   14505.224 - 3.21e-120
+MTREV+I+G4        -6935.414   14092.827 - 4.03e-132   14220.992 - 2.79e-120   14506.145 - 2.03e-120
+MTMAM+F+I+G4      -6904.080   14068.160 - 9.16e-127   14262.788 - 2.34e-129   14552.226 -   2e-130
+MTMAM+F+G4        -6907.597   14073.195 - 7.39e-128   14263.763 - 1.44e-129   14553.537 - 1.04e-130
+MTVER+I+G4        -6989.667   14201.334 - 1.11e-155   14329.499 - 7.64e-144   14614.652 - 5.56e-144
+MTVER+G4          -6993.065   14206.130 - 1.01e-156   14331.360 - 3.01e-144   14615.724 - 3.25e-144
+MTART+G4          -7001.099   14222.199 - 3.26e-160   14347.430 - 9.77e-148   14631.793 - 1.05e-147
+MTART+I+G4        -6998.561   14219.123 - 1.52e-159   14347.287 - 1.05e-147   14632.440 - 7.62e-148
+HIVW+I+G4         -7031.361   14284.721 - 8.64e-174   14412.886 - 5.97e-162   14698.039 - 4.34e-162
+HIVW+G4           -7034.692   14289.384 - 8.39e-175   14414.614 - 2.52e-162   14698.978 - 2.71e-162
+MTMAM+I+G4        -7102.064   14426.129 - 1.7e-204   14554.294 - 1.17e-192   14839.447 - 8.53e-193
+MTMAM+G4          -7106.917   14433.834 - 3.61e-206   14559.064 - 1.08e-193   14843.428 - 1.17e-193
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.INSECT+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.8778
+
+ Category  Relative_rate  Proportion
+  1         0.1120         0.2500
+  2         0.4367         0.2500
+  3         0.9764         0.2500
+  4         2.4750         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -6649.4990 (s.e. 262.7172)
+Unconstrained log-likelihood (without tree): -1741.1897
+Number of free parameters (#branches + #model parameters): 110
+Akaike information criterion (AIC) score: 13518.9979
+Corrected Akaike information criterion (AICc) score: 13644.2287
+Bayesian information criterion (BIC) score: 13928.5923
+
+Total tree length (sum of branch lengths): 10.8373
+Sum of internal branch lengths: 3.2724 (30.1960% of tree length)
+
+WARNING: 8 near-zero internal branches (<0.0033) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'NM_018747_-_Akap7_FL' is drawn at root
+
++-----------------------------------------------------------NM_018747_-_Akap7_FL
+| (Node1)
+|           +------OM373090_-_Orf2
+|        +--| (Node5)
+|        |  +-----NC_046954_-_Orf2
+|     +--| (Node4)
+|     |  |                  +--KY370047_-_Orf2
+|     |  |               +--| (Node11)
+|     |  |               |  |  +--MT820629_-_NS2a_CDS
+|     |  |               |  +--| (Node12)
+|     |  |               |     +**MT820628_-_NS2a_CDS
+|     |  |            +**| (Node10)
+|     |  |            |  +--MT820630_-_NS2a_CDS
+|     |  |         +--| (Node9)
+|     |  |         |  +--MW802581_-_Orf2
+|     |  |      +**| (Node8)
+|     |  |      |  +--KF294357_-_Orf2
+|     |  |   +--| (Node7)
+|     |  |   |  +--MH687976_-_nonstructural_protein_NS2a_CDS
+|     |  +---| (Node6)
+|     |      +--NC_026011_-_non-structural_protein_NS2a_CDS
+|  +--| (Node3)
+|  |  |  +----KY370052_-_Orf2
+|  |  +--| (Node13)
+|  |     |                  +--KY370043_-_Orf2
+|  |     |               +--| (Node19)
+|  |     |               |  |     +--MT820632_-_Orf2
+|  |     |               |  |  +--| (Node21)
+|  |     |               |  |  |  |        +--MW773844_-_Orf2
+|  |     |               |  |  |  |     +--| (Node24)
+|  |     |               |  |  |  |     |  +--MZ328295_-_NS2a_CDS
+|  |     |               |  |  |  |  +**| (Node23)
+|  |     |               |  |  |  |  |  |  +--KY370051_-_Orf2
+|  |     |               |  |  |  |  |  +--| (Node25)
+|  |     |               |  |  |  |  |     |  +--KF294371_-_Orf2
+|  |     |               |  |  |  |  |     +--| (Node26)
+|  |     |               |  |  |  |  |        +--KF294370_-_Orf2
+|  |     |               |  |  |  +--| (Node22)
+|  |     |               |  |  |     +--KF294372_-_Orf2
+|  |     |               |  +--| (Node20)
+|  |     |               |     |  +--MW855473_-_Orf2
+|  |     |               |     +--| (Node27)
+|  |     |               |        +--OM480511_-_Orf2
+|  |     |            +--| (Node18)
+|  |     |            |  +--KY370048_-_Orf2
+|  |     |         +--| (Node17)
+|  |     |         |  |        +--MT085168_-_Orf2
+|  |     |         |  |     +**| (Node30)
+|  |     |         |  |     |  +--MT085172_-_Orf2
+|  |     |         |  |  +--| (Node29)
+|  |     |         |  |  |  |  +--MT085171_-_Orf2
+|  |     |         |  |  |  +--| (Node31)
+|  |     |         |  |  |     |  +--MH687968_-_nonstructural_protein_NS2a_CDS
+|  |     |         |  |  |     +--| (Node32)
+|  |     |         |  |  |        +--MH687970_-_nonstructural_protein_NS2a_CDS
+|  |     |         |  +--| (Node28)
+|  |     |         |     |  +--MT085170_-_Orf2
+|  |     |         |     +--| (Node33)
+|  |     |         |        +--MT085174_-_Orf2
+|  |     |      +--| (Node16)
+|  |     |      |  |  +--MT085173_-_Orf2
+|  |     |      |  +--| (Node34)
+|  |     |      |     +--KY370049_-_Orf2
+|  |     |  +---| (Node15)
+|  |     |  |   |  +--AY700211_-_nonstructural_protein_2a_CDS
+|  |     |  |   +--| (Node35)
+|  |     |  |      +--NC_012936_-_32_kD_non-structural_protein_CDS
+|  |     +--| (Node14)
+|  |        +------MZ293743_-_NS2_protein_CDS
++--| (Node2)
+|  |                       +**FJ425184_-_32_kDa_non-structural_protein_CDS
+|  |                    +--| (Node43)
+|  |                    |  +**FJ425189_-_32_kDa_non-structural_protein_CDS
+|  |                 +**| (Node42)
+|  |                 |  |  +**EF424621_-_32_kDa_non-structural_protein_CDS
+|  |                 |  +--| (Node44)
+|  |                 |     +**EF424623_-_32_kDa_non-structural_protein_CDS
+|  |              +--| (Node41)
+|  |              |  +--MN514967_-_NS2_protein_CDS
+|  |           +--| (Node40)
+|  |           |  +--KU558922_-_32kDa_CDS
+|  |        +--| (Node39)
+|  |        |  |  +**AB354579_-_32_kDa_protein_CDS
+|  |        |  +--| (Node45)
+|  |        |     +--JX860640_-_32_kDa_protein_CDS
+|  |     +--| (Node38)
+|  |     |  |  +--DQ011855_-_NS2_CDS
+|  |     |  +--| (Node46)
+|  |     |     |  +**KY994645_-_NS2_CDS
+|  |     |     +--| (Node47)
+|  |     |        +--MF083115_-_NS2_CDS
+|  |  +--| (Node37)
+|  |  |  +--AY391777_-_NS2a_CDS
+|  +--| (Node36)
+|     |  +**OM937885_-_NS2_CDS
+|     +--| (Node48)
+|        +**OL770366_-_NS2_CDS
+|
+|              +--MZ562881_-_NS2_accessory_protein_CDS
+|           +**| (Node53)
+|           |  |  +**ON453891_-_NS2_acessory_protein_CDS
+|           |  +**| (Node54)
+|           |     +**ON453890_-_NS2_acessory_protein_CDS
+|        +**| (Node52)
+|        |  +**LC061274_-_NS2_CDS
+|     +--| (Node51)
+|     |  +**LC061273_-_NS2_CDS
+|  +--| (Node50)
+|  |  +--LC061272_-_NS2_CDS
++--| (Node49)
+   +--EF446615_-_NS2_CDS
+
+Tree in newick format:
+
+(NM_018747_-_Akap7_FL:4.4737114430,((((OM373090_-_Orf2:0.5327965431,NC_046954_-_Orf2:0.4853272824)Node5:0.2781884648,((((((KY370047_-_Orf2:0.0215817599,(MT820629_-_NS2a_CDS:0.0041075351,MT820628_-_NS2a_CDS:0.0000010000)Node12:0.1361213930)Node11:0.0755685879,MT820630_-_NS2a_CDS:0.0205665710)Node10:0.0000023548,MW802581_-_Orf2:0.0124396674)Node9:0.0041559678,KF294357_-_Orf2:0.0123543003)Node8:0.0027066525,MH687976_-_nonstructural_protein_NS2a_CDS:0.0571697243)Node7:0.0140332992,NC_026011_-_non-structural_protein_NS2a_CDS:0.0250311525)Node6:0.3177565127)Node4:0.1420499972,(KY370052_-_Orf2:0.3931243467,((((((KY370043_-_Orf2:0.0412163616,((MT820632_-_Orf2:0.0383767706,(((MW773844_-_Orf2:0.0092738651,MZ328295_-_NS2a_CDS:0.0340096525)Node24:0.0243155190,(KY370051_-_Orf2:0.0045932469,(KF294371_-_Orf2:0.0049989107,KF294370_-_Orf2:0.0092637681)Node26:0.0145928482)Node25:0.0248736194)Node23:0.0000022257,KF294372_-_Orf2:0.0315783697)Node22:0.0223281353)Node21:0.0132085423,(MW855473_-_Orf2:0.0061196703,OM480511_-_Orf2:0.0048348073)Node27:0.0365473841)Node20:0.0075111987)Node19:0.0146342725,KY370048_-_Orf2:0.0103813805)Node18:0.0157132091,(((MT085168_-_Orf2:0.0600790602,MT085172_-_Orf2:0.0435508541)Node30:0.0000022043,(MT085171_-_Orf2:0.0368508660,(MH687968_-_nonstructural_protein_NS2a_CDS:0.0271880913,MH687970_-_nonstructural_protein_NS2a_CDS:0.0109653578)Node32:0.0847189019)Node31:0.0293267817)Node29:0.0131682392,(MT085170_-_Orf2:0.0171028558,MT085174_-_Orf2:0.1255247852)Node33:0.0167235224)Node28:0.0560282106)Node17:0.0107511262,(MT085173_-_Orf2:0.0301542561,KY370049_-_Orf2:0.0730524255)Node34:0.0045402942)Node16:0.1371757032,(AY700211_-_nonstructural_protein_2a_CDS:0.0613352641,NC_012936_-_32_kD_non-structural_protein_CDS:0.0474038580)Node35:0.2631097471)Node15:0.3079881339,MZ293743_-_NS2_protein_CDS:0.5470405155)Node14:0.2617075084)Node13:0.1150851805)Node3:0.1545152536,((((((((FJ425184_-_32_kDa_non-structural_protein_CDS:0.0000010000,FJ425189_-_32_kDa_non-structural_protein_CDS:0.0000010000)Node43:0.0080912801,(EF424621_-_32_kDa_non-structural_protein_CDS:0.0000010000,EF424623_-_32_kDa_non-structural_protein_CDS:0.0000010000)Node44:0.0080714414)Node42:0.0000010000,MN514967_-_NS2_protein_CDS:0.0209347760)Node41:0.0067159639,KU558922_-_32kDa_CDS:0.0122425305)Node40:0.0049696516,(AB354579_-_32_kDa_protein_CDS:0.0000010000,JX860640_-_32_kDa_protein_CDS:0.0040290356)Node45:0.0086353335)Node39:0.0099402324,(DQ011855_-_NS2_CDS:0.0173091293,(KY994645_-_NS2_CDS:0.0000010000,MF083115_-_NS2_CDS:0.0048592692)Node47:0.0136058962)Node46:0.0515851775)Node38:0.0086535348,AY391777_-_NS2a_CDS:0.0420359683)Node37:0.0123972950,(OM937885_-_NS2_CDS:0.0000010000,OL770366_-_NS2_CDS:0.0000010000)Node48:0.1038703647)Node36:0.1581575116)Node2:0.1081907310,(((((MZ562881_-_NS2_accessory_protein_CDS:0.0039998560,(ON453891_-_NS2_acessory_protein_CDS:0.0000010000,ON453890_-_NS2_acessory_protein_CDS:0.0000010000)Node54:0.0000010000)Node53:0.0000010000,LC061274_-_NS2_CDS:0.0000010000)Node52:0.0000025097,LC061273_-_NS2_CDS:0.0000010000)Node51:0.0080471728,LC061272_-_NS2_CDS:0.0080117065)Node50:0.0206659917,EF446615_-_NS2_CDS:0.0183136046)Node49:0.2617215927)Node1;
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/Embeco/A1_with_NM018747.treefile -m "Q.INSECT+G4{0.877793}" --length 306
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/Embeco/A1_with_NM018747.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/Embeco/A1_with_NM018747.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Nov 21 13:58:40 2026
+Total CPU time used: 224.597 seconds (0h:3m:44s)
+Total wall-clock time used: 165.48 seconds (0h:2m:45s)
+

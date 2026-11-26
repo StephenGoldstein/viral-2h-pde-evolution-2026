@@ -1,0 +1,288 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/ws1_phylogenetics/04_pde_rdrp_congruence/pde_89_shared.fasta
+Type of analysis: tree reconstruction
+Random seed number: 2024
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 89 sequences with 414 amino-acid sites
+Number of constant sites: 49 (= 11.8357% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 49 (= 11.8357% of all sites)
+Number of parsimony informative sites: 324
+Number of distinct site patterns: 403
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+F+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0508
+  pi(R) = 0.0402
+  pi(N) = 0.0410
+  pi(D) = 0.0757
+  pi(C) = 0.0359
+  pi(Q) = 0.0370
+  pi(E) = 0.0623
+  pi(G) = 0.0509
+  pi(H) = 0.0402
+  pi(I) = 0.0654
+  pi(L) = 0.0968
+  pi(K) = 0.0599
+  pi(M) = 0.0248
+  pi(F) = 0.0579
+  pi(P) = 0.0435
+  pi(S) = 0.0589
+  pi(T) = 0.0357
+  pi(W) = 0.0156
+  pi(Y) = 0.0437
+  pi(V) = 0.0639
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.4405
+
+ Category  Relative_rate  Proportion
+  1         0.2160         0.2500
+  2         0.5783         0.2500
+  3         1.0467         0.2500
+  4         2.1589         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -12479.2530 (s.e. 453.3061)
+Unconstrained log-likelihood (without tree): -2476.4340
+Number of free parameters (#branches + #model parameters): 195
+Akaike information criterion (AIC) score: 25348.5060
+Corrected Akaike information criterion (AICc) score: 25699.1482
+Bayesian information criterion (BIC) score: 26133.5499
+
+Total tree length (sum of branch lengths): 17.4780
+Sum of internal branch lengths: 11.4529 (65.5272% of tree length)
+
+WARNING: 10 near-zero internal branches (<0.0024) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'AB354579' is drawn at root
+
++**AB354579
+|
+|        +--AY391777
+|     +--|
+|     |  |                    +--AY700211
+|     |  |                 +--|
+|     |  |                 |  +--NC_012936
+|     |  |              +--|
+|     |  |              |  |                             +--KF294370
+|     |  |              |  |                          +--|
+|     |  |              |  |                          |  +--KF294371
+|     |  |              |  |                       +--|
+|     |  |              |  |                       |  +--KY370051
+|     |  |              |  |                    +**|
+|     |  |              |  |                    |  +--KF294372
+|     |  |              |  |                 +--|
+|     |  |              |  |                 |  |  +--MW773844
+|     |  |              |  |                 |  +--|
+|     |  |              |  |                 |     +--MZ328295
+|     |  |              |  |              +--|
+|     |  |              |  |              |  |  +--MW855473
+|     |  |              |  |              |  +--|
+|     |  |              |  |              |     +--OM480511
+|     |  |              |  |           +--|
+|     |  |              |  |           |  |     +--KY370043
+|     |  |              |  |           |  |  +--|
+|     |  |              |  |           |  |  |  +--KY370049
+|     |  |              |  |           |  +--|
+|     |  |              |  |           |     +--MT820632
+|     |  |              |  |        +--|
+|     |  |              |  |        |  +--KY370048
+|     |  |              |  |     +**|
+|     |  |              |  |     |  |  +--MT085168
+|     |  |              |  |     |  +--|
+|     |  |              |  |     |     +--MT085172
+|     |  |              |  |  +--|
+|     |  |              |  |  |  +--MT085170
+|     |  |              |  +--|
+|     |  |              |     |  +--MH687968
+|     |  |              |     +--|
+|     |  |              |        +--MH687970
+|     |  |           +--|
+|     |  |           |  |                      +--Antelope_ToV
+|     |  |           |  |                   +--|
+|     |  |           |  |                   |  |                    +**BToV_Kagoshima
+|     |  |           |  |                   |  |                 +--|
+|     |  |           |  |                   |  |                 |  +--Bangali_ToV
+|     |  |           |  |                   |  |              +--|
+|     |  |           |  |                   |  |              |  +--BToV_Yak
+|     |  |           |  |                   |  |           +--|
+|     |  |           |  |                   |  |           |  +--PToV_Ger
+|     |  |           |  |                   |  |        +--|
+|     |  |           |  |                   |  |        |  |     +--PToV_15211
+|     |  |           |  |                   |  |        |  |  +**|
+|     |  |           |  |                   |  |        |  |  |  +**PToV_15215
+|     |  |           |  |                   |  |        |  +--|
+|     |  |           |  |                   |  |        |     +--PToV_Ibaraki
+|     |  |           |  |                   |  |     +--|
+|     |  |           |  |                   |  |     |  +**PToV_NPL2014
+|     |  |           |  |                   |  |  +--|
+|     |  |           |  |                   |  |  |  +--PToV_SH1
+|     |  |           |  |                   |  +--|
+|     |  |           |  |                   |     |  +**Guangxi_ToV
+|     |  |           |  |                   |     +--|
+|     |  |           |  |                   |        |  +--Hubei_ToV
+|     |  |           |  |                   |        +--|
+|     |  |           |  |                   |           |  +--PToV_HB1
+|     |  |           |  |                   |           +**|
+|     |  |           |  |                   |              +--PToV_ZJU39
+|     |  |           |  |        +----------|
+|     |  |           |  |        |          |  +--Berne_ToV
+|     |  |           |  |        |          +--|
+|     |  |           |  |        |             |     +--BreV
+|     |  |           |  |        |             |  +--|
+|     |  |           |  |        |             |  |  +**PToV_Tasmania
+|     |  |           |  |        |             +--|
+|     |  |           |  |        |                +--Goat_ToV
+|     |  |           |  |     +--|
+|     |  |           |  |     |  |                                          +--EF065505
+|     |  |           |  |     |  |                                   +------|
+|     |  |           |  |     |  |                                   |      +**MH002339
+|     |  |           |  |     |  |                               +---|
+|     |  |           |  |     |  |                               |   +------MN611520
+|     |  |           |  |     |  +-------------------------------|
+|     |  |           |  |     |                                  |     +-------KJ477102
+|     |  |           |  |     |                                  +-----|
+|     |  |           |  |     |                                        |           +--LC706863
+|     |  |           |  |     |                                        |        +--|
+|     |  |           |  |     |                                        |        |  +--LC706864
+|     |  |           |  |     |                                        |     +--|
+|     |  |           |  |     |                                        |     |  |  +--LC706865
+|     |  |           |  |     |                                        |     |  +--|
+|     |  |           |  |     |                                        |     |     +--MG021451
+|     |  |           |  |     |                                        |  +--|
+|     |  |           |  |     |                                        |  |  |  +--MG987420
+|     |  |           |  |     |                                        |  |  +--|
+|     |  |           |  |     |                                        |  |     +**MG987421
+|     |  |           |  |     |                                        +--|
+|     |  |           |  |     |                                           +-----ON378807
+|     |  |           |  |  +--|
+|     |  |           |  |  |  |            +--KY370045
+|     |  |           |  |  |  |         +--|
+|     |  |           |  |  |  |         |  |        +--MK163627
+|     |  |           |  |  |  |         |  |     +--|
+|     |  |           |  |  |  |         |  |     |  +--MW802582
+|     |  |           |  |  |  |         |  |  +--|
+|     |  |           |  |  |  |         |  |  |  +--MT549854
+|     |  |           |  |  |  |         |  +--|
+|     |  |           |  |  |  |         |     |  +--MT820626
+|     |  |           |  |  |  |         |     +**|
+|     |  |           |  |  |  |         |        +--MZ328301
+|     |  |           |  |  |  |     +---|
+|     |  |           |  |  |  |     |   +--KY370054
+|     |  |           |  |  |  +-----|
+|     |  |           |  |  |        +---MZ577265
+|     |  |           |  +--|
+|     |  |           |     +---MZ293743
+|     |  |        +--|
+|     |  |        |  +--KY370052
+|     |  |     +--|
+|     |  |     |  |              +--KF294357
+|     |  |     |  |           +--|
+|     |  |     |  |           |  |  +--MH687976
+|     |  |     |  |           |  +--|
+|     |  |     |  |           |     +--NC_026011
+|     |  |     |  |        +**|
+|     |  |     |  |        |  +--MW802581
+|     |  |     |  |     +--|
+|     |  |     |  |     |  +--MT820630
+|     |  |     |  |  +--|
+|     |  |     |  |  |  |  +--KY370047
+|     |  |     |  |  |  +--|
+|     |  |     |  |  |     |  +**MT820628
+|     |  |     |  |  |     +--|
+|     |  |     |  |  |        +--MT820629
+|     |  |     |  +--|
+|     |  |     |     |  +---NC_046954
+|     |  |     |     +--|
+|     |  |     |        +----OM373090
+|     |  |  +--|
+|     |  |  |  |  +**EF446615
+|     |  |  |  +--|
+|     |  |  |     |  +--LC061272
+|     |  |  |     +--|
+|     |  |  |        |  +**LC061273
+|     |  |  |        +--|
+|     |  |  |           |  +**LC061274
+|     |  |  |           +**|
+|     |  |  |              |  +--MZ562881
+|     |  |  |              +**|
+|     |  |  |                 |  +**ON453890
+|     |  |  |                 +**|
+|     |  |  |                    +**ON453891
+|     |  +--|
+|     |     |  +**OL770366
+|     |     +--|
+|     |        +**OM937885
+|  +--|
+|  |  |  +--DQ011855
+|  |  +--|
+|  |     |  +**KY994645
+|  |     +--|
+|  |        +--MF083115
++--|
+|  |           +**EF424621
+|  |        +--|
+|  |        |  +**EF424623
+|  |     +**|
+|  |     |  |  +**FJ425184
+|  |     |  +--|
+|  |     |     +**FJ425189
+|  |  +--|
+|  |  |  +--MN514967
+|  +--|
+|     +--KU558922
+|
++--JX860640
+
+Tree in newick format:
+
+(AB354579:0.0000010000,(((AY391777:0.0382150991,(((((((AY700211:0.0537572561,NC_012936:0.0424979281):0.2185373412,((((((((((KF294370:0.0081095197,KF294371:0.0047366010):0.0128152685,KY370051:0.0041341319):0.0221372098,KF294372:0.0310144849):0.0000024564,(MW773844:0.0081695725,MZ328295:0.0304786901):0.0214015637):0.0236347589,(MW855473:0.0054813435,OM480511:0.0043391561):0.0324859834):0.0066302057,((KY370043:0.0299739835,KY370049:0.0687420159):0.0053537474,MT820632:0.0346237119):0.0088523264):0.0190110614,KY370048:0.0076849123):0.0581662902,(MT085168:0.0462530458,MT085172:0.0394804154):0.0117723089):0.0000021073,MT085170:0.0321298112):0.0289485908,(MH687968:0.0232405009,MH687970:0.0107089607):0.0630595143):0.1078924587):0.2577306537,(((((Antelope_ToV:0.2055770162,(((((((BToV_Kagoshima:0.0000010000,Bangali_ToV:0.0656727730):0.0232463672,BToV_Yak:0.0160548075):0.0293329908,PToV_Ger:0.0230628703):0.0106445122,((PToV_15211:0.0077886895,PToV_15215:0.0000010000):0.0000026029,PToV_Ibaraki:0.0077068555):0.0077416207):0.0242030138,PToV_NPL2014:0.0000028255):0.0237675069,PToV_SH1:0.0071892610):0.0213539024,(Guangxi_ToV:0.0000028115,(Hubei_ToV:0.0076013964,(PToV_HB1:0.0228977281,PToV_ZJU39:0.0075650125):0.0000027504):0.0076002871):0.0116973671):0.0669077759):0.0797355144,(Berne_ToV:0.1615195982,((BreV:0.0076914979,PToV_Tasmania:0.0000010000):0.0171950597,Goat_ToV:0.0299885638):0.0848099550):0.0661800642):1.0023546565,(((EF065505:0.0303688225,MH002339:0.0000027825):0.6849090307,MN611520:0.6693709667):0.4018142477,(KJ477102:0.7666908651,((((LC706863:0.0164634878,LC706864:0.0044859845):0.1442902052,(LC706865:0.0670266332,MG021451:0.1678894748):0.1876591684):0.0539992794,(MG987420:0.0121811689,MG987421:0.0000023633):0.3084403515):0.2153095914,ON378807:0.6126626505):0.1723470738):0.5690655195):2.9347046984):0.1100831396,(((KY370045:0.0119983697,(((MK163627:0.0312021040,MW802582:0.0257123813):0.0074755026,MT549854:0.0374000408):0.0083760147,(MT820626:0.0460881892,MZ328301:0.0303392759):0.0000021852):0.0587800158):0.0604735967,KY370054:0.0788385242):0.4123887205,MZ577265:0.4332029245):0.5681103299):0.3340279078,MZ293743:0.3789757349):0.0895418749):0.1624510842,KY370052:0.3143343571):0.0887281456,(((((KF294357:0.0114486077,(MH687976:0.0515517835,NC_026011:0.0355475740):0.0032015647):0.0038077111,MW802581:0.0114535023):0.0000020958,MT820630:0.0191115934):0.0204635639,(KY370047:0.0182230206,(MT820628:0.0000010000,MT820629:0.0038818069):0.1257404897):0.0496397022):0.2725116614,(NC_046954:0.3849633328,OM373090:0.4784895179):0.2002925501):0.1118173406):0.1394363392,(EF446615:0.0000021819,(LC061272:0.0074504457,(LC061273:0.0000010000,(LC061274:0.0000010000,(MZ562881:0.0037167867,(ON453890:0.0000010000,ON453891:0.0000010000):0.0000010000):0.0000010000):0.0000010000):0.0074689650):0.0152353002):0.3051103213):0.1538010132,(OL770366:0.0000010000,OM937885:0.0000010000):0.1019267045):0.0031329478):0.0059465698,(DQ011855:0.0157348900,(KY994645:0.0000010000,MF083115:0.0043748469):0.0121347549):0.0468535118):0.0096579724,((((EF424621:0.0000010000,EF424623:0.0000010000):0.0073098415,(FJ425184:0.0000010000,FJ425189:0.0000010000):0.0073327066):0.0000020270,MN514967:0.0186052751):0.0050590228,KU558922:0.0110517361):0.0048986779):0.0084514356,JX860640:0.0036466292);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/ws1_phylogenetics/04_pde_rdrp_congruence/pde_89_constrained_4clade_hgt_backbone.treefile -m "JTT+F+G4{1.44051}" --length 414
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/ws1_phylogenetics/04_pde_rdrp_congruence/pde_89_shared.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/ws1_phylogenetics/04_pde_rdrp_congruence/pde_89_shared.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Nov 21 19:12:23 2026
+Total CPU time used: 432.852 seconds (0h:7m:12s)
+Total wall-clock time used: 269.683 seconds (0h:4m:29s)
+

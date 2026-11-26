@@ -1,0 +1,342 @@
+[
+  {
+    "file": "AllVP3_2.fasta",
+    "seq_id": "KC178783",
+    "aligned_len": 824,
+    "ungapped_len": 703,
+    "stripped_len": 690,
+    "total_X": 14,
+    "terminal_X": 13,
+    "internal_X_count": 1,
+    "internal_X_positions_in_stripped": [
+      81
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "LFTLIRCNFTXDYIDDVVYLHDYSY"
+  },
+  {
+    "file": "AllVP3_2.fasta",
+    "seq_id": "KY055429",
+    "aligned_len": 824,
+    "ungapped_len": 703,
+    "stripped_len": 690,
+    "total_X": 14,
+    "terminal_X": 13,
+    "internal_X_count": 1,
+    "internal_X_positions_in_stripped": [
+      349
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "DIRTDRGNMDXKEWRKVVEEQTIDN"
+  },
+  {
+    "file": "AllVP3_2.fasta",
+    "seq_id": "MT644991",
+    "aligned_len": 824,
+    "ungapped_len": 738,
+    "stripped_len": 719,
+    "total_X": 20,
+    "terminal_X": 19,
+    "internal_X_count": 1,
+    "internal_X_positions_in_stripped": [
+      238
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "ESIKDIITAIXKGVRFIFYTIDESK"
+  },
+  {
+    "file": "AllVP3_2.fasta",
+    "seq_id": "MT644992",
+    "aligned_len": 824,
+    "ungapped_len": 738,
+    "stripped_len": 719,
+    "total_X": 20,
+    "terminal_X": 19,
+    "internal_X_count": 1,
+    "internal_X_positions_in_stripped": [
+      238
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "ESIKDIITAIXKGVRFIFYTIDESK"
+  },
+  {
+    "file": "AllVP3_2.fasta",
+    "seq_id": "MH453852",
+    "aligned_len": 824,
+    "ungapped_len": 679,
+    "stripped_len": 630,
+    "total_X": 74,
+    "terminal_X": 49,
+    "internal_X_count": 25,
+    "internal_X_positions_in_stripped": [
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      485
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "ADWRQFEEYEXXXXXXXXXXXXXXX"
+  },
+  {
+    "file": "AllVP3_2.fasta",
+    "seq_id": "KY689689",
+    "aligned_len": 824,
+    "ungapped_len": 668,
+    "stripped_len": 634,
+    "total_X": 35,
+    "terminal_X": 34,
+    "internal_X_count": 1,
+    "internal_X_positions_in_stripped": [
+      629
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "SIQDFRNTYAXLGDS"
+  },
+  {
+    "file": "Embeco_AKAP.fasta",
+    "seq_id": "OM480511_-_Orf2",
+    "aligned_len": 306,
+    "ungapped_len": 277,
+    "stripped_len": 262,
+    "total_X": 18,
+    "terminal_X": 15,
+    "internal_X_count": 3,
+    "internal_X_positions_in_stripped": [
+      34,
+      52,
+      63
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "YLKLQQEIIEXGFDCKLQLVPHVSI"
+  },
+  {
+    "file": "Merbeco_AKAP.fasta",
+    "seq_id": "KJ473820_-_Orf4b_-_hypothetical_protein_ORF3c_translation",
+    "aligned_len": 314,
+    "ungapped_len": 275,
+    "stripped_len": 258,
+    "total_X": 17,
+    "terminal_X": 17,
+    "internal_X_count": 0,
+    "internal_X_positions_in_stripped": [],
+    "star_count": 1,
+    "star_positions_in_ungapped": [
+      274
+    ],
+    "context": "RHYRACFPGR*"
+  },
+  {
+    "file": "Merbeco_AKAP.fasta",
+    "seq_id": "DQ648794_-_Orf4b_-_Orf4b_translation",
+    "aligned_len": 314,
+    "ungapped_len": 286,
+    "stripped_len": 286,
+    "total_X": 0,
+    "terminal_X": 0,
+    "internal_X_count": 0,
+    "internal_X_positions_in_stripped": [],
+    "star_count": 1,
+    "star_positions_in_ungapped": [
+      285
+    ],
+    "context": "KFIPYLYQCA*"
+  },
+  {
+    "file": "Merbeco_AKAP.fasta",
+    "seq_id": "KJ473822_-_Orf4b_-_hypothetical_protein_ORF3c_translation",
+    "aligned_len": 314,
+    "ungapped_len": 286,
+    "stripped_len": 269,
+    "total_X": 17,
+    "terminal_X": 17,
+    "internal_X_count": 0,
+    "internal_X_positions_in_stripped": [],
+    "star_count": 1,
+    "star_positions_in_ungapped": [
+      285
+    ],
+    "context": "KFIPYLYQCA*"
+  },
+  {
+    "file": "Merbeco_AKAP.fasta",
+    "seq_id": "ON325307_-_ORF4b_CDS_-_ORF4b_translation",
+    "aligned_len": 314,
+    "ungapped_len": 276,
+    "stripped_len": 250,
+    "total_X": 26,
+    "terminal_X": 26,
+    "internal_X_count": 0,
+    "internal_X_positions_in_stripped": [],
+    "star_count": 1,
+    "star_positions_in_ungapped": [
+      266
+    ],
+    "context": "QSLPISSGFW*XXXXXXXXX"
+  },
+  {
+    "file": "NidoRdRp.fasta",
+    "seq_id": "OM480511_-_ORF1ab_polyprotein_CDS",
+    "aligned_len": 1176,
+    "ungapped_len": 1005,
+    "stripped_len": 923,
+    "total_X": 84,
+    "terminal_X": 82,
+    "internal_X_count": 2,
+    "internal_X_positions_in_stripped": [
+      27,
+      292
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "ASGLATDVQLXAFDICNANRAGIGL"
+  },
+  {
+    "file": "NidoRdRp.fasta",
+    "seq_id": "KC869678_-_ORF1ab_polyprotein_translation",
+    "aligned_len": 1176,
+    "ungapped_len": 1011,
+    "stripped_len": 929,
+    "total_X": 84,
+    "terminal_X": 82,
+    "internal_X_count": 2,
+    "internal_X_positions_in_stripped": [
+      543,
+      547
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "PTMTQMNLKYXISAXNRARTVAGVS"
+  },
+  {
+    "file": "NidoRdRp.fasta",
+    "seq_id": "MT350598_-_ORF1ab_CDS_-_ORF1ab_protein_translation",
+    "aligned_len": 1176,
+    "ungapped_len": 1009,
+    "stripped_len": 927,
+    "total_X": 101,
+    "terminal_X": 82,
+    "internal_X_count": 19,
+    "internal_X_positions_in_stripped": [
+      112,
+      479,
+      486,
+      487,
+      488,
+      489,
+      493,
+      503,
+      505,
+      507,
+      510,
+      511,
+      518,
+      520,
+      527,
+      542,
+      857,
+      858,
+      859
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "GVMTPHISRQXLTKYTMADLVYSLR"
+  },
+  {
+    "file": "NidoRdRp.fasta",
+    "seq_id": "PToV_15211",
+    "aligned_len": 1176,
+    "ungapped_len": 1012,
+    "stripped_len": 1012,
+    "total_X": 1,
+    "terminal_X": 0,
+    "internal_X_count": 1,
+    "internal_X_positions_in_stripped": [
+      98
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "GLQSLHDEVVXVLRQHGIACDQSRL"
+  },
+  {
+    "file": "ViralPDE21.2.fasta",
+    "seq_id": "OM480511_-_Orf2",
+    "aligned_len": 432,
+    "ungapped_len": 360,
+    "stripped_len": 262,
+    "total_X": 101,
+    "terminal_X": 98,
+    "internal_X_count": 3,
+    "internal_X_positions_in_stripped": [
+      34,
+      52,
+      63
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "YLKLQQEIIEXGFDCKLQLVPHVSI"
+  },
+  {
+    "file": "ViralPDEs.fasta",
+    "seq_id": "OM480511_-_Orf2",
+    "aligned_len": 433,
+    "ungapped_len": 361,
+    "stripped_len": 262,
+    "total_X": 102,
+    "terminal_X": 99,
+    "internal_X_count": 3,
+    "internal_X_positions_in_stripped": [
+      34,
+      52,
+      63
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "YLKLQQEIIEXGFDCKLQLVPHVSI"
+  },
+  {
+    "file": "ViralPDEs_Shrew.fasta",
+    "seq_id": "OM480511_-_Orf2",
+    "aligned_len": 440,
+    "ungapped_len": 361,
+    "stripped_len": 262,
+    "total_X": 102,
+    "terminal_X": 99,
+    "internal_X_count": 3,
+    "internal_X_positions_in_stripped": [
+      34,
+      52,
+      63
+    ],
+    "star_count": 0,
+    "star_positions_in_ungapped": [],
+    "context": "YLKLQQEIIEXGFDCKLQLVPHVSI"
+  }
+]

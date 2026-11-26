@@ -1,0 +1,145 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/Merbeco/B1_fixed_probed.fa
+User tree file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/Merbeco/B1_fixed_probed.nwk
+Type of analysis: tree reconstruction
+Random seed number: 10696
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 28 sequences with 315 amino-acid sites
+Number of constant sites: 66 (= 20.9524% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 66 (= 20.9524% of all sites)
+Number of parsimony informative sites: 238
+Number of distinct site patterns: 284
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+I+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Invar+Gamma with 4 categories
+Proportion of invariable sites: 0.0895
+Gamma shape alpha: 2.7296
+
+ Category  Relative_rate  Proportion
+  0         0              0.0895
+  1         0.4033         0.2276
+  2         0.7857         0.2276
+  3         1.1871         0.2276
+  4         2.0172         0.2276
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -6047.5996 (s.e. 208.7252)
+Unconstrained log-likelihood (without tree): -1752.0136
+Number of free parameters (#branches + #model parameters): 0
+Akaike information criterion (AIC) score: 12095.1993
+Corrected Akaike information criterion (AICc) score: 12095.1993
+Bayesian information criterion (BIC) score: 12095.1993
+
+Total tree length (sum of branch lengths): 6.3548
+Sum of internal branch lengths: 4.8245 (75.9182% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'HKU5' is drawn at root
+
++--HKU5
+| (Node1)
++--MN611520_-_nonstructural_protein_NS3c_translation
+|
+|  +--KJ473820_-_Orf4b_-_hypothetical_protein_ORF3c_translation
++--| (Node2)
+   |                    +--MERSr-CoV_Pangolin
+   |           +--------| (Node4)
+   |           |        |       +--EF065505_-_NS3c_CDS
+   |           |        |    +--| (Node6)
+   |           |        |    |  +--MH002339_-_orf4b_CDS
+   |           |        +----| (Node5)
+   |           |             |  +--DQ648794_-_Orf4b_-_Orf4b_translation
+   |           |             +--| (Node7)
+   |           |                +--KJ473822_-_Orf4b_-_hypothetical_protein_ORF3c_translation
+   +-----------| (Node3)
+               |                                    +--PDF_2180
+               |                       +------------| (Node12)
+               |                       |            |      +--KJ477102_-_ORF4b_CDS_translation
+               |                       |            |   +--| (Node14)
+               |                       |            |   |  +--MERS-CoV
+               |                       |            +---| (Node13)
+               |                       |                |  +--NeoCoV_5038
+               |                       |                +--| (Node15)
+               |                       |                   +--NeoCoV_RSA2011
+               |                    +--| (Node11)
+               |                    |  |         +**MG987421_-_ORF4b_translation
+               |                    |  |  +------| (Node17)
+               |                    |  |  |      |  +**MG987420_-_ORF4b_translation
+               |                    |  |  |      +--| (Node18)
+               |                    |  |  |         +--HKU25
+               |                    |  +--| (Node16)
+               |                    |     |     +--MG021451_-_ORF4b_translation
+               |                    |     |  +--| (Node20)
+               |                    |     |  |  +--LC706865_-_ORF4b_translation
+               |                    |     +--| (Node19)
+               |                    |        |     +--LC706864_-_ORF4b_translation
+               |                    |        |  +--| (Node22)
+               |                    |        |  |  |  +--SC2013
+               |                    |        |  |  +--| (Node23)
+               |                    |        |  |     |  +--VsCoV-1
+               |                    |        |  |     +--| (Node24)
+               |                    |        |  |        +--LC706863_-_ORF4b_translation
+               |                    |        +--| (Node21)
+               |                    |           +--ON325307_-_ORF4b_CDS_-_ORF4b_translation
+               |                 +--| (Node10)
+               |                 |  |   +-------ON378807_-_Orf4b_translation
+               |                 |  +---| (Node25)
+               |                 |      |  +--MERSr-CoV_Hsavii
+               |                 |      +--| (Node26)
+               |                 |         +--MERSr-CoV_Pkuhlii
+               |         +-------| (Node9)
+               |         |       +----MOW_BatCoV15-22
+               +---------| (Node8)
+                         +--__ROOT_PROBE__
+
+Tree in newick format:
+
+(HKU5:0.0159266292,MN611520_-_nonstructural_protein_NS3c_translation:0.0165807465,(KJ473820_-_Orf4b_-_hypothetical_protein_ORF3c_translation:0.0401567278,((MERSr-CoV_Pangolin:0.1490577650,((EF065505_-_NS3c_CDS:0.0245100278,MH002339_-_orf4b_CDS:0.0054763299)Node6:0.0694702827,(DQ648794_-_Orf4b_-_Orf4b_translation:0.0145594859,KJ473822_-_Orf4b_-_hypothetical_protein_ORF3c_translation:0.0183007532)Node7:0.0445949885)Node5:0.2427343527)Node4:0.4518340585,(((((PDF_2180:0.1804105796,((KJ477102_-_ORF4b_CDS_translation:0.0039173209,MERS-CoV:0.0044782763)Node14:0.1419137883,(NeoCoV_5038:0.0051044570,NeoCoV_RSA2011:0.0222404659)Node15:0.0300431917)Node13:0.2025298661)Node12:0.6270444537,((MG987421_-_ORF4b_translation:0.0000021000,(MG987420_-_ORF4b_translation:0.0000026841,HKU25:0.0203991095)Node18:0.0081997887)Node17:0.3305991349,((MG021451_-_ORF4b_translation:0.1764724472,LC706865_-_ORF4b_translation:0.0535238936)Node20:0.1782232843,((LC706864_-_ORF4b_translation:0.0038323803,(SC2013:0.0040795733,(VsCoV-1:0.0041157049,LC706863_-_ORF4b_translation:0.0041025312)Node24:0.0041365238)Node23:0.0085504914)Node22:0.0924915163,ON325307_-_ORF4b_CDS_-_ORF4b_translation:0.0559504641)Node21:0.0716800889)Node19:0.0443888929)Node16:0.0778728872)Node11:0.1000083477,(ON378807_-_Orf4b_translation:0.4067312650,(MERSr-CoV_Hsavii:0.0081588756,MERSr-CoV_Pkuhlii:0.0123588287)Node26:0.1349599940)Node25:0.2274935149)Node10:0.1845960806,MOW_BatCoV15-22:0.2699084925)Node9:0.3950335718,__ROOT_PROBE__:0.0100000000)Node8:0.4753932615)Node3:0.5976613869)Node2:0.0830203970)Node1;
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/Merbeco/B1_fixed_probed.treefile -m "JTT+I{0.0895}+G4{2.7296}" --length 315
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/Merbeco/B1_fixed_probed.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws2_asr_divergence/iqtree3_asr/track1_dep_aln/Merbeco/B1_fixed_probed.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Nov 21 14:25:03 2026
+Total CPU time used: 0.070474 seconds (0h:0m:0s)
+Total wall-clock time used: 0.106964 seconds (0h:0m:0s)
+

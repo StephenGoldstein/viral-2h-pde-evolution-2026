@@ -1,0 +1,107 @@
+#                                                                                  --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name                          accession  query name            accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#                  ------------------- ----------  -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+ORF6F|PZ260445.1|s1f2|20432_21274|k16  -          ViralPDEs_mafft_linsi -            1.8e-73  245.8   0.0   2.1e-73  245.6   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ260440.1|s1f1|21334_22176|k2   -          ViralPDEs_mafft_linsi -            2.7e-73  245.3   0.0   3.2e-73  245.0   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260445.1|YEL88903.1|c1           -          ViralPDEs_mafft_linsi -            5.5e-73  244.3   0.0   6.5e-73  244.0   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ260434.1|s1f2|21497_22339|k8   -          ViralPDEs_mafft_linsi -            6.1e-73  244.1   0.0   7.1e-73  243.9   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ260435.1|s1f1|21547_22389|k1   -          ViralPDEs_mafft_linsi -            6.1e-73  244.1   0.0   7.1e-73  243.9   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ260437.1|s1f3|21555_22397|k11  -          ViralPDEs_mafft_linsi -            6.1e-73  244.1   0.0   7.1e-73  243.9   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ260441.1|s1f2|21536_22378|k10  -          ViralPDEs_mafft_linsi -            6.2e-73  244.1   0.0   7.2e-73  243.9   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ260442.1|s1f1|20431_21273|k3   -          ViralPDEs_mafft_linsi -            6.2e-73  244.1   0.0   7.2e-73  243.9   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ260443.1|s1f1|21586_22428|k2   -          ViralPDEs_mafft_linsi -            6.2e-73  244.1   0.0   7.2e-73  243.9   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260439.1|YEL88840.1|c1           -          ViralPDEs_mafft_linsi -            7.7e-73  243.8   0.0   8.7e-73  243.6   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260440.1|YEL88852.1|c1           -          ViralPDEs_mafft_linsi -            8.2e-73  243.7   0.0   9.5e-73  243.5   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ260446.1|s1f2|21425_22267|k16  -          ViralPDEs_mafft_linsi -            8.3e-73  243.7   0.0   9.7e-73  243.5   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260434.1|YEL88790.1|c1           -          ViralPDEs_mafft_linsi -            1.8e-72  242.6   0.0   2.1e-72  242.3   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260435.1|YEL88801.1|c1           -          ViralPDEs_mafft_linsi -            1.8e-72  242.6   0.0   2.1e-72  242.3   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260437.1|YEL88823.1|c1           -          ViralPDEs_mafft_linsi -            1.8e-72  242.6   0.0   2.1e-72  242.3   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260441.1|YEL88863.1|c1           -          ViralPDEs_mafft_linsi -            1.9e-72  242.5   0.0   2.2e-72  242.3   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260442.1|YEL88872.1|c1           -          ViralPDEs_mafft_linsi -            1.9e-72  242.5   0.0   2.2e-72  242.3   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260443.1|YEL88885.1|c1           -          ViralPDEs_mafft_linsi -            1.9e-72  242.5   0.0   2.2e-72  242.3   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260446.1|YEL88914.1|c1           -          ViralPDEs_mafft_linsi -            2.5e-72  242.1   0.0   2.9e-72  241.9   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|KY370048.1|s1f3|21561_22358|k10  -          ViralPDEs_mafft_linsi -            3.9e-71  238.2   0.0   4.4e-71  238.0   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|KY370043.1|s1f3|21567_22364|k12  -          ViralPDEs_mafft_linsi -            1.2e-70  236.7   0.0   1.3e-70  236.5   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|MT085173.1|s1f3|20499_21296|k11  -          ViralPDEs_mafft_linsi -            1.8e-70  236.0   0.0   2.1e-70  235.8   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|MT085170.1|s1f3|21267_22064|k15  -          ViralPDEs_mafft_linsi -            2.2e-70  235.7   0.0   2.6e-70  235.5   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ438034.1|s1f1|21136_21933|k1   -          ViralPDEs_mafft_linsi -            2.6e-70  235.5   0.0     3e-70  235.3   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|KY370049.1|s1f3|21576_22373|k13  -          ViralPDEs_mafft_linsi -            4.6e-70  234.7   0.0   5.3e-70  234.5   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|KY370051.1|s1f3|21561_22358|k10  -          ViralPDEs_mafft_linsi -            4.9e-70  234.6   0.0   5.7e-70  234.4   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260436.1|YEL88810.1|c1           -          ViralPDEs_mafft_linsi -            7.8e-70  234.0   0.0   8.4e-70  233.9   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ438034.1|YEV57048.1|c1           -          ViralPDEs_mafft_linsi -            8.1e-70  233.9   0.0   9.4e-70  233.7   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ260436.1|s1f3|21015_22625|k15  -          ViralPDEs_mafft_linsi -            1.4e-69  233.1   0.0   1.7e-69  232.8   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ438032.1|s1f2|21527_22324|k8   -          ViralPDEs_mafft_linsi -            1.5e-69  233.1   0.0   1.7e-69  232.9   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ260438.1|YEL88832.1|c1           -          ViralPDEs_mafft_linsi -            1.9e-69  232.7   0.1   2.2e-69  232.5   0.1   1.0   1   0   0   1   1   1   1 -
+ORF6F|OP288967.1|s1f1|21535_22332|k1   -          ViralPDEs_mafft_linsi -            2.3e-69  232.4   0.0   2.7e-69  232.2   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|OP288968.1|s1f3|21546_22343|k10  -          ViralPDEs_mafft_linsi -            2.3e-69  232.4   0.0   2.7e-69  232.2   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|OQ297694.1|s1f3|21546_22343|k10  -          ViralPDEs_mafft_linsi -            2.3e-69  232.4   0.0   2.7e-69  232.2   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|OQ316388.1|s1f1|21535_22332|k1   -          ViralPDEs_mafft_linsi -            2.3e-69  232.4   0.0   2.7e-69  232.2   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|MW855473.1|s1f1|21523_22320|k1   -          ViralPDEs_mafft_linsi -            3.5e-69  231.9   0.0     4e-69  231.7   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ438035.1|s1f2|21548_22345|k7   -          ViralPDEs_mafft_linsi -            4.1e-69  231.6   0.0   4.7e-69  231.4   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ438032.1|YEV57026.1|c1           -          ViralPDEs_mafft_linsi -            4.6e-69  231.5   0.0   5.4e-69  231.2   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ438036.1|s1f2|21548_22345|k11  -          ViralPDEs_mafft_linsi -            6.5e-69  231.0   0.0   7.4e-69  230.8   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|OQ297694.1|WCZ55734.1|c1           -          ViralPDEs_mafft_linsi -            7.2e-69  230.8   0.0   8.4e-69  230.6   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|OQ316388.1|WEY18166.1|c1           -          ViralPDEs_mafft_linsi -            7.2e-69  230.8   0.0   8.4e-69  230.6   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|MT085168.1|s1f3|21168_21938|k8   -          ViralPDEs_mafft_linsi -            7.8e-69  230.7   0.0   8.9e-69  230.5   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|MT085172.1|s1f1|21217_22026|k2   -          ViralPDEs_mafft_linsi -            9.3e-69  230.5   0.0   1.1e-68  230.2   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|MT085175.1|s1f1|21217_22026|k2   -          ViralPDEs_mafft_linsi -            9.3e-69  230.5   0.0   1.1e-68  230.2   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PZ260438.1|s1f2|21488_23710|k10  -          ViralPDEs_mafft_linsi -            1.2e-68  230.1   0.1   1.5e-68  229.8   0.1   1.0   1   0   0   1   1   1   1 -
+CDS|PZ438035.1|YEV57059.1|c1           -          ViralPDEs_mafft_linsi -            1.3e-68  230.0   0.0   1.5e-68  229.8   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|PZ438036.1|YEV57070.1|c1           -          ViralPDEs_mafft_linsi -              2e-68  229.4   0.0   2.3e-68  229.2   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|MT085174.1|s1f1|19486_20196|k4   -          ViralPDEs_mafft_linsi -              2e-68  229.4   0.0   2.3e-68  229.2   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|MT085171.1|s1f3|21165_21962|k15  -          ViralPDEs_mafft_linsi -            2.1e-68  229.3   0.0   2.5e-68  229.1   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|ON932798.1|s1f3|21486_22319|k8   -          ViralPDEs_mafft_linsi -            2.2e-68  229.2   0.0   3.1e-68  228.8   0.0   1.2   1   0   0   1   1   1   1 -
+ORF6F|PZ438033.1|s1f3|21564_22361|k14  -          ViralPDEs_mafft_linsi -            4.6e-68  228.2   0.0   5.2e-68  228.0   0.0   1.0   1   0   0   1   1   1   1 -
+CDS|ON932798.1|WES10402.1|c1           -          ViralPDEs_mafft_linsi -            7.1e-68  227.6   0.0   9.9e-68  227.1   0.0   1.2   1   0   0   1   1   1   1 -
+ORF6F|KY370052.1|s1f2|21371_22222|k7   -          ViralPDEs_mafft_linsi -            9.3e-68  227.2   0.0   1.2e-67  226.9   0.0   1.1   1   0   0   1   1   1   1 -
+CDS|PZ438033.1|YEV57037.1|c1           -          ViralPDEs_mafft_linsi -            1.4e-67  226.6   0.0   1.6e-67  226.4   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|KY370047.1|s1f2|21674_22507|k2   -          ViralPDEs_mafft_linsi -            1.5e-67  226.5   0.0   2.1e-67  226.0   0.0   1.2   1   0   0   1   1   1   1 -
+ORF6F|OM480511.1|s1f3|21117_21914|k7   -          ViralPDEs_mafft_linsi -            1.1e-64  217.2   0.0   1.3e-64  217.0   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|NC_046954.1|s1f3|21597_22445|k9  -          ViralPDEs_mafft_linsi -            5.5e-61  205.1   0.0   6.8e-61  204.8   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|MZ293743.1|s1f2|21473_22252|k3   -          ViralPDEs_mafft_linsi -            8.4e-61  204.5   0.0   9.9e-61  204.3   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PQ684414.1|s1f2|20543_21367|k25  -          ViralPDEs_mafft_linsi -            1.1e-60  204.2   0.1   1.3e-60  203.9   0.1   1.1   1   0   0   1   1   1   1 -
+ORF6F|KF294380.2|s1f3|20577_21401|k23  -          ViralPDEs_mafft_linsi -            1.3e-60  203.9   0.1   1.6e-60  203.6   0.1   1.1   1   0   0   1   1   1   1 -
+ORF6F|NC_032730.1|s1f3|20577_21401|k23 -          ViralPDEs_mafft_linsi -            1.3e-60  203.9   0.1   1.6e-60  203.6   0.1   1.1   1   0   0   1   1   1   1 -
+CDS|MZ293743.1|URD31285.1|c1           -          ViralPDEs_mafft_linsi -            1.4e-60  203.8   0.0   1.6e-60  203.6   0.0   1.0   1   0   0   1   1   1   1 -
+ORF6F|PQ678001.1|s1f2|20501_21328|k11  -          ViralPDEs_mafft_linsi -            1.4e-60  203.8   0.1   1.8e-60  203.4   0.1   1.1   1   0   0   1   1   1   1 -
+CDS|PQ678001.1|XOB75813.1|c1           -          ViralPDEs_mafft_linsi -            1.8e-60  203.4   0.1   2.2e-60  203.2   0.1   1.1   1   0   0   1   1   1   1 -
+ORF6F|OQ715758.1|s1f1|20542_21366|k12  -          ViralPDEs_mafft_linsi -              2e-60  203.3   0.1   2.4e-60  203.0   0.1   1.1   1   0   0   1   1   1   1 -
+ORF6F|OQ715759.1|s1f2|20537_21361|k21  -          ViralPDEs_mafft_linsi -              2e-60  203.3   0.1   2.4e-60  203.0   0.1   1.1   1   0   0   1   1   1   1 -
+CDS|OQ715758.1|WPV62952.1|c1           -          ViralPDEs_mafft_linsi -            2.4e-60  203.0   0.1   2.9e-60  202.8   0.1   1.1   1   0   0   1   1   1   1 -
+CDS|OQ715759.1|WPV62961.1|c1           -          ViralPDEs_mafft_linsi -            2.4e-60  203.0   0.1   2.9e-60  202.8   0.1   1.1   1   0   0   1   1   1   1 -
+ORF6F|KY370050.1|s1f1|20542_21369|k5   -          ViralPDEs_mafft_linsi -            2.6e-60  202.9   0.1   3.3e-60  202.6   0.1   1.1   1   0   0   1   1   1   1 -
+ORF6F|PV605342.1|s1f2|20504_21328|k26  -          ViralPDEs_mafft_linsi -            3.4e-60  202.5   0.1   4.2e-60  202.3   0.1   1.1   1   0   0   1   1   1   1 -
+CDS|PV605342.1|XTJ93846.1|c2           -          ViralPDEs_mafft_linsi -            4.1e-60  202.3   0.1     5e-60  202.0   0.1   1.1   1   0   0   1   1   1   1 -
+ORF6F|MW802582.1|s1f1|20557_21381|k13  -          ViralPDEs_mafft_linsi -            4.2e-60  202.2   0.0   5.1e-60  202.0   0.0   1.1   1   0   0   1   1   1   1 -
+ORF6F|PV107114.2|s1f3|20553_21377|k26  -          ViralPDEs_mafft_linsi -            4.9e-60  202.0   0.1   5.9e-60  201.8   0.1   1.1   1   0   0   1   1   1   1 -
+ORF6F|MT549854.1|s1f2|20486_21328|k23  -          ViralPDEs_mafft_linsi -            1.1e-59  200.9   0.0   1.3e-59  200.6   0.0   1.1   1   0   0   1   1   1   1 -
+ORF6F|KY370054.1|s1f2|20186_21016|k27  -          ViralPDEs_mafft_linsi -            1.7e-59  200.3   0.0   2.2e-59  199.9   0.0   1.1   1   0   0   1   1   1   1 -
+ORF6F|KY370045.1|s1f3|20523_21353|k22  -          ViralPDEs_mafft_linsi -            3.3e-59  199.3   0.1   4.3e-59  199.0   0.1   1.1   1   0   0   1   1   1   1 -
+CDS|MT549854.1|QNT22132.1|c1           -          ViralPDEs_mafft_linsi -            3.6e-59  199.2   0.0   4.4e-59  198.9   0.0   1.1   1   0   0   1   1   1   1 -
+ORF6F|OQ715760.1|s1f3|20550_21377|k24  -          ViralPDEs_mafft_linsi -            3.6e-59  199.2   0.0   4.6e-59  198.9   0.0   1.1   1   0   0   1   1   1   1 -
+CDS|OQ715760.1|WPV62970.1|c1           -          ViralPDEs_mafft_linsi -            4.6e-59  198.9   0.0   5.5e-59  198.6   0.0   1.1   1   0   0   1   1   1   1 -
+ORF6F|MT820627.1|s1f2|20441_21280|k23  -          ViralPDEs_mafft_linsi -            1.4e-58  197.3   0.0   1.8e-58  196.9   0.0   1.1   1   0   0   1   1   1   1 -
+ORF6F|OQ297716.1|s1f3|20511_21341|k19  -          ViralPDEs_mafft_linsi -            1.8e-58  196.9   0.0   2.3e-58  196.6   0.0   1.1   1   0   0   1   1   1   1 -
+CDS|MT820627.1|QOE77285.1|c1           -          ViralPDEs_mafft_linsi -            2.2e-58  196.6   0.0   2.6e-58  196.4   0.0   1.1   1   0   0   1   1   1   1 -
+CDS|OQ297716.1|WCZ55902.1|c1           -          ViralPDEs_mafft_linsi -            2.3e-58  196.6   0.0   2.7e-58  196.3   0.0   1.1   1   0   0   1   1   1   1 -
+ORF6F|KY370044.1|s1f1|22552_23430|k8   -          ViralPDEs_mafft_linsi -            3.6e-58  196.0   0.0   4.6e-58  195.6   0.0   1.1   1   0   0   1   1   1   1 -
+ORF6F|MT820626.1|s1f3|20415_21257|k23  -          ViralPDEs_mafft_linsi -            1.4e-57  194.0   0.1   1.8e-57  193.7   0.1   1.1   1   0   0   1   1   1   1 -
+CDS|MT820626.1|QOE77276.1|c1           -          ViralPDEs_mafft_linsi -            2.4e-57  193.2   0.1     3e-57  193.0   0.1   1.1   1   0   0   1   1   1   1 -
+ORF6F|OQ756331.1|s1f3|4158_4985|k14    -          ViralPDEs_mafft_linsi -            3.8e-48  163.3   0.0   4.9e-48  162.9   0.0   1.1   1   0   0   1   1   1   1 -
+CDS|OQ756331.1|WIF20063.1|c1           -          ViralPDEs_mafft_linsi -            4.8e-48  162.9   0.0   5.8e-48  162.7   0.0   1.1   1   0   0   1   1   1   1 -
+ORF6F|PZ260444.1|s1f1|20431_21273|k3   -          ViralPDEs_mafft_linsi -            1.2e-47  161.7   0.1   3.8e-47  160.0   0.1   1.7   2   0   0   2   2   2   1 -
+CDS|PZ260444.1|YEL88901.1|c1           -          ViralPDEs_mafft_linsi -            3.5e-47  160.1   0.1   1.2e-46  158.4   0.1   1.7   2   0   0   2   2   2   1 -
+CDS|PX207553.1|XZP31214.1|c1           -          ViralPDEs_mafft_linsi -            2.6e-15   56.2   0.0   3.7e-15   55.7   0.0   1.2   1   0   0   1   1   1   1 -
+ORF6F|PX207553.1|s1f3|25350_26141|k12  -          ViralPDEs_mafft_linsi -            2.9e-15   56.0   0.0   4.3e-15   55.5   0.0   1.2   1   0   0   1   1   1   1 -
+ORF6F|KY370053.1|s1f3|23862_24614|k10  -          ViralPDEs_mafft_linsi -            9.7e-07   28.3   0.0   1.4e-06   27.7   0.0   1.2   1   0   0   1   1   1   1 -
+ORF6F|NC_046955.1|s1f3|23862_24614|k10 -          ViralPDEs_mafft_linsi -            9.7e-07   28.3   0.0   1.4e-06   27.7   0.0   1.2   1   0   0   1   1   1   1 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/panviral_173_pde.hmm
+# Target file:     /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/deep_2026_wild_cov_orfs.fasta
+# Option settings: hmmsearch --tblout /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/deep2026_panviral_173_hmm.tblout -E 1e-3 --cpu 1 /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/panviral_173_pde.hmm /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/deep_2026_wild_cov_orfs.fasta 
+# Current dir:     /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis
+# Date:            Mon Nov 23 23:00:10 2026
+# [ok]

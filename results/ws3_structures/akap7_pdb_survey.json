@@ -1,0 +1,204 @@
+{
+  "query_sequence": "Human_NP057461_Q9P0M2_205aa (res 83-287)",
+  "n_rcsb_hits_ge40pct_id": 6,
+  "n_true_human_experimental_structures": 1,
+  "n_misannotated_rat_entries": 5,
+  "entries": [
+    {
+      "entity_id": "5JJ2_1",
+      "pdb_id": "5JJ2",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.25,
+      "deposition_year": "2016",
+      "title": "Crystal structure of the central domain of human AKAP18 gamma/delta in complex with malonate",
+      "citation": "Bjerregaard-Andersen, K., stensen, E. (2016) Acta Crystallogr F Struct Biol Commun 72:591",
+      "pdb_header_organism": [
+        "Homo sapiens"
+      ],
+      "pdb_header_taxid": [
+        9606
+      ],
+      "rcsb_mapped_uniprot": [
+        "Q9P0M2"
+      ],
+      "entity_length_aa": 211,
+      "pct_id_true_human_Q9P0M2": 100.0,
+      "pct_id_rat_Q6JP77": 83.41,
+      "pct_id_mouse_NM018747": 83.41,
+      "true_species_verdict": "Homo sapiens (true human)",
+      "header_misannotated": false
+    },
+    {
+      "entity_id": "2VFK_1",
+      "pdb_id": "2VFK",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.5,
+      "deposition_year": "2007",
+      "title": "AKAP18 delta central domain - AMP",
+      "citation": "Gold, M.G., Smith, F.D. (2008) J Mol Biol 375:1329",
+      "pdb_header_organism": [
+        "Homo sapiens"
+      ],
+      "pdb_header_taxid": [
+        9606
+      ],
+      "rcsb_mapped_uniprot": [
+        "Q6JP77"
+      ],
+      "entity_length_aa": 205,
+      "pct_id_true_human_Q9P0M2": 83.41,
+      "pct_id_rat_Q6JP77": 100.0,
+      "pct_id_mouse_NM018747": 96.1,
+      "true_species_verdict": "Rattus norvegicus (RAT \u2014 header misannotated!)",
+      "header_misannotated": true
+    },
+    {
+      "entity_id": "2VFL_1",
+      "pdb_id": "2VFL",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.25,
+      "deposition_year": "2007",
+      "title": "AKAP18 delta central domain - CMP",
+      "citation": "Gold, M.G., Smith, F.D. (2008) J Mol Biol 375:1329",
+      "pdb_header_organism": [
+        "Homo sapiens"
+      ],
+      "pdb_header_taxid": [
+        9606
+      ],
+      "rcsb_mapped_uniprot": [
+        "Q6JP77"
+      ],
+      "entity_length_aa": 205,
+      "pct_id_true_human_Q9P0M2": 83.41,
+      "pct_id_rat_Q6JP77": 100.0,
+      "pct_id_mouse_NM018747": 96.1,
+      "true_species_verdict": "Rattus norvegicus (RAT \u2014 header misannotated!)",
+      "header_misannotated": true
+    },
+    {
+      "entity_id": "2VFY_1",
+      "pdb_id": "2VFY",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.8,
+      "deposition_year": "2007",
+      "title": "AKAP18 delta central domain",
+      "citation": "Gold, M.G., Smith, F.D. (2008) J Mol Biol 375:1329",
+      "pdb_header_organism": [
+        "Homo sapiens"
+      ],
+      "pdb_header_taxid": [
+        9606
+      ],
+      "rcsb_mapped_uniprot": [
+        "Q6JP77"
+      ],
+      "entity_length_aa": 205,
+      "pct_id_true_human_Q9P0M2": 83.41,
+      "pct_id_rat_Q6JP77": 100.0,
+      "pct_id_mouse_NM018747": 96.1,
+      "true_species_verdict": "Rattus norvegicus (RAT \u2014 header misannotated!)",
+      "header_misannotated": true
+    },
+    {
+      "entity_id": "3J4Q_1",
+      "pdb_id": "3J4Q",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 35.0,
+      "deposition_year": "2013",
+      "title": "Pseudo-atomic model of the AKAP18-PKA complex in a bent conformation derived from electron microscopy",
+      "citation": "Smith, F.D., Reichow, S.L. (2013) Elife 2:e01319",
+      "pdb_header_organism": [
+        "Homo sapiens"
+      ],
+      "pdb_header_taxid": [
+        9606
+      ],
+      "rcsb_mapped_uniprot": [
+        "Q6JP77"
+      ],
+      "entity_length_aa": 353,
+      "pct_id_true_human_Q9P0M2": 68.1,
+      "pct_id_rat_Q6JP77": 100.0,
+      "pct_id_mouse_NM018747": 87.26,
+      "true_species_verdict": "Rattus norvegicus (RAT \u2014 header misannotated!)",
+      "header_misannotated": true
+    },
+    {
+      "entity_id": "3J4R_1",
+      "pdb_id": "3J4R",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 35.0,
+      "deposition_year": "2013",
+      "title": "Pseudo-atomic model of the AKAP18-PKA Complex in a linear conformation derived from electron microscopy",
+      "citation": "Smith, F.D., Reichow, S.L. (2013) Elife 2:e01319",
+      "pdb_header_organism": [
+        "Homo sapiens"
+      ],
+      "pdb_header_taxid": [
+        9606
+      ],
+      "rcsb_mapped_uniprot": [
+        "Q6JP77"
+      ],
+      "entity_length_aa": 353,
+      "pct_id_true_human_Q9P0M2": 68.1,
+      "pct_id_rat_Q6JP77": 100.0,
+      "pct_id_mouse_NM018747": 87.26,
+      "true_species_verdict": "Rattus norvegicus (RAT \u2014 header misannotated!)",
+      "header_misannotated": true
+    }
+  ],
+  "downloaded_true_human_refs": {
+    "5JJ2_TrueHuman_AKAP7_MLI": {
+      "pdb_id": "5JJ2",
+      "resolution_A": 1.25,
+      "selected_chain": "A",
+      "all_chains": {
+        "A": {
+          "n_ca": 211,
+          "res_min": 76,
+          "res_max": 286,
+          "ligands": [
+            "MLI:A301",
+            "MLI:A302",
+            "MLI:A303",
+            "MLI:A304",
+            "MLI:A305",
+            "MLI:A306"
+          ]
+        }
+      },
+      "length_aa": 211,
+      "res_start": 76,
+      "res_end": 286,
+      "ligands": [
+        "MLI:A301",
+        "MLI:A302",
+        "MLI:A303",
+        "MLI:A304",
+        "MLI:A305",
+        "MLI:A306"
+      ],
+      "pct_id_human_Q9P0M2": 100.0,
+      "clean_pdb": "results/ws3_structures/pdb_refs/5JJ2_TrueHuman_AKAP7_MLI.pdb",
+      "sequence": "RKKKRKDYQPNYFLSIPITNKEIIKGIKILQNAIIQQDERLAKAMVSDGSFHITLLVMQLLNEDEVNIGIDALLELKPFIEELLQGKHLTLPFQGIGTFGNQVGFVKLAEGDHVNSLLEIAETANRTFQEKGILVGESRSFKPHLTFMKLSKSPWLRKNGVKKIDPDLYEKFISHRFGEEILYRIDLCSMLKKKQSNGYYHCESSIVIGEK"
+    },
+    "AF_Q9P0M2_Human_AKAP7_PDE205": {
+      "afdb_id": "AF-Q9P0M2-F1-model_v6",
+      "uniprot": "Q9P0M2",
+      "full_length_aa": 348,
+      "full_mean_plddt": 76.69,
+      "pde_length_aa": 205,
+      "res_start": 83,
+      "res_end": 287,
+      "pde_mean_plddt": 94.32,
+      "pde_median_plddt": 96.38,
+      "pde_min_plddt": 44.88,
+      "pde_pct_ge70": 98.54,
+      "pde_pct_ge90": 88.29,
+      "clean_pdb": "results/ws3_structures/pdb_refs/AF_Q9P0M2_Human_AKAP7_PDE205.pdb",
+      "sequence": "YQPNYFLSIPITNKEIIKGIKILQNAIIQQDERLAKAMVSDGSFHITLLVMQLLNEDEVNIGIDALLELKPFIEELLQGKHLTLPFQGIGTFGNQVGFVKLAEGDHVNSLLEIAETANRTFQEKGILVGESRSFKPHLTFMKLSKSPWLRKNGVKKIDPDLYEKFISHRFGEEILYRIDLCSMLKKKQSNGYYHCESSIVIGEKN"
+    }
+  }
+}

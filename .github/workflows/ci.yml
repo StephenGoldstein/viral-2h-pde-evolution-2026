@@ -1,0 +1,89 @@
+name: Repository Integrity & Style CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install lightweight YAML validator
+        run: python -m pip install --quiet pyyaml
+
+      - name: Compile-check all tracked Python scripts
+        run: |
+          python - <<'PY'
+          import glob, py_compile
+          files = sorted(glob.glob("scripts/*.py"))
+          assert files, "No scripts found in scripts/"
+          for f in files:
+              py_compile.compile(f, doraise=True)
+          print(f"OK: {len(files)} Python scripts compiled cleanly.")
+          PY
+
+      - name: Run publication figure AST style & empiricism linter
+        run: |
+          python scripts/pub_style_audit.py \
+            scripts/pub_01_main_figs_1_3.py \
+            scripts/pub_02_main_figs_4_6.py \
+            scripts/pub_03_supp_figs_s1_s5.py
+
+      - name: Verify original_data/ and publication PNG deliverables
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import yaml
+
+          # 1. Original 2024 FigShare archive integrity
+          orig_files = [p for p in Path("original_data").rglob("*") if p.is_file()]
+          assert len(orig_files) == 83, f"Expected 83 files in original_data/, got {len(orig_files)}"
+
+          # 2. All 12 publication PNGs + 3 PyMOL 3D panels
+          expected_pngs = [
+              "output/publication_figures/Fig1_PanViral_Phylogeny.png",
+              "output/publication_figures/Fig2_Sobecovirus_Discovery.png",
+              "output/publication_figures/Fig3_Nidovirus_Recombination.png",
+              "output/publication_figures/Fig4_ASR_WalkBack_Revision.png",
+              "output/publication_figures/Fig5_pLDDT_Structural_Refinement.png",
+              "output/publication_figures/Fig6_RVG_Cascade_Flagship.png",
+              "output/publication_figures/FigS1_ModelGains_and_AlignmentSensitivity.png",
+              "output/publication_figures/FigS2_Embeco_AlphaCoV_Transfer.png",
+              "output/publication_figures/FigS3_Sobecovirus_and_Soracovirus_Controls.png",
+              "output/publication_figures/FigS4_2VFK_Crystals_Mantel_AncMerbeco.png",
+              "output/publication_figures/FigS5_ASR_Confidence_and_RVG_Saturation_Audit.png",
+              "output/publication_figures/FigS6_FullUncollapsed_ViralPDE_Trees.png",
+              "output/publication_figures/pymol_panels/panel_fig2c_sobeco_3d.png",
+              "output/publication_figures/pymol_panels/panel_fig5b_merbeco_tail_3d.png",
+              "output/publication_figures/pymol_panels/panel_fig6b_rvg_loop_3d.png",
+          ]
+          PNG_SIG = b"\x89PNG\r\n\x1a\n"
+          for rel in expected_pngs:
+              p = Path(rel)
+              assert p.is_file(), f"Missing publication asset: {rel}"
+              assert p.read_bytes()[:8] == PNG_SIG, f"Invalid PNG signature: {rel}"
+
+          # 3. Validate CITATION.cff and environment.yml syntax
+          for yml in ("CITATION.cff", "environment.yml"):
+              data = yaml.safe_load(Path(yml).read_text())
+              assert isinstance(data, dict) and data, f"Invalid YAML in {yml}"
+
+          # 4. Hygiene: zero local machine paths or file:// URIs in tracked docs/configs
+          for doc in ("README.md", "docs/REPRODUCIBILITY.md", "CITATION.cff", "environment.yml"):
+              txt = Path(doc).read_text()
+              assert "/Users/" not in txt, f"Hardcoded local path in {doc}"
+              assert "file://" not in txt, f"Local file:// URI in {doc}"
+
+          print("OK: original_data (83 files), 15 PNGs, YAML metadata, and doc hygiene verified.")
+          PY

@@ -1,0 +1,5 @@
+clade,n_taxa,max_rf,ML_raw_rf_PDE173_vs_RdRp_ICTV,ML_norm_rf_PDE173_vs_RdRp_ICTV,ML_raw_rf_PDE173_vs_RdRp_new,ML_norm_rf_PDE173_vs_RdRp_new,ML_raw_rf_PDE173_vs_RdRp_orig,ML_norm_rf_PDE173_vs_RdRp_orig,ML_raw_rf_PDE89sub_vs_RdRp_new,PDE173_internal_mean_rf,PDE173_internal_sd_rf,RdRp_internal_mean_rf,RdRp_internal_sd_rf,PDE173_boot_vs_RdRp_ICTV_ML_mean_rf,PDE173_boot_vs_RdRp_ICTV_ML_sd_rf,PDE173_boot_vs_RdRp_boot_mean_rf,PDE173_boot_vs_RdRp_boot_sd_rf
+Embeco,52,98,64,0.6531,66,0.6735,68,0.6939,74,0.2629,0.0619,0.3263,0.0711,0.7072,0.0347,0.7188,0.0376
+ToV,18,30,12,0.4,12,0.4,12,0.4,16,0.3207,0.1282,0.2391,0.1292,0.4761,0.0912,0.5021,0.1355
+Merbeco,11,16,2,0.125,2,0.125,2,0.125,0,0.1293,0.0983,0.1155,0.0974,0.1842,0.0666,0.162,0.0906
+AlphaCoV,8,10,10,1.0,10,1.0,10,1.0,10,0.3216,0.2125,0.3412,0.2275,0.8902,0.1239,0.8974,0.1342

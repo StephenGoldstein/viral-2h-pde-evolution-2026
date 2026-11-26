@@ -1,0 +1,239 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/Embeco_PDE.fasta
+Type of analysis: tree reconstruction
+Random seed number: 2024
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 52 sequences with 308 amino-acid sites
+Number of constant sites: 70 (= 22.7273% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 70 (= 22.7273% of all sites)
+Number of parsimony informative sites: 194
+Number of distinct site patterns: 284
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+F+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0523
+  pi(R) = 0.0365
+  pi(N) = 0.0440
+  pi(D) = 0.0833
+  pi(C) = 0.0414
+  pi(Q) = 0.0386
+  pi(E) = 0.0637
+  pi(G) = 0.0539
+  pi(H) = 0.0343
+  pi(I) = 0.0722
+  pi(L) = 0.0943
+  pi(K) = 0.0642
+  pi(M) = 0.0244
+  pi(F) = 0.0612
+  pi(P) = 0.0384
+  pi(S) = 0.0524
+  pi(T) = 0.0274
+  pi(W) = 0.0163
+  pi(Y) = 0.0457
+  pi(V) = 0.0554
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9088
+
+ Category  Relative_rate  Proportion
+  1         0.1184         0.2500
+  2         0.4475         0.2500
+  3         0.9831         0.2500
+  4         2.4510         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -6043.9296 (s.e. 248.4169)
+Unconstrained log-likelihood (without tree): -1723.6217
+Number of free parameters (#branches + #model parameters): 121
+Akaike information criterion (AIC) score: 12329.8593
+Corrected Akaike information criterion (AICc) score: 12488.5904
+Bayesian information criterion (BIC) score: 12781.2013
+
+Total tree length (sum of branch lengths): 5.5015
+Sum of internal branch lengths: 2.8190 (51.2404% of tree length)
+
+WARNING: 8 near-zero internal branches (<0.0032) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'AB354579' is drawn at root
+
++**AB354579
+|
+|        +--AY391777
+|     +--|
+|     |  |                                                      +--AY700211
+|     |  |                                            +---------|
+|     |  |                                            |         +--NC_012936
+|     |  |                               +------------|
+|     |  |                               |            |                               +--KF294370
+|     |  |                               |            |                            +--|
+|     |  |                               |            |                            |  +--KF294371
+|     |  |                               |            |                         +--|
+|     |  |                               |            |                         |  +--KY370051
+|     |  |                               |            |                      +--|
+|     |  |                               |            |                      |  |  +--KF294372
+|     |  |                               |            |                      |  +**|
+|     |  |                               |            |                      |     |  +--MW773844
+|     |  |                               |            |                      |     +--|
+|     |  |                               |            |                      |        +--MZ328295
+|     |  |                               |            |                   +--|
+|     |  |                               |            |                   |  +--MT820632
+|     |  |                               |            |                +--|
+|     |  |                               |            |                |  |  +--MW855473
+|     |  |                               |            |                |  +--|
+|     |  |                               |            |                |     +--OM480511
+|     |  |                               |            |             +--|
+|     |  |                               |            |             |  +--KY370043
+|     |  |                               |            |          +--|
+|     |  |                               |            |          |  +--KY370048
+|     |  |                               |            |       +--|
+|     |  |                               |            |       |  +--KY370049
+|     |  |                               |            |    +--|
+|     |  |                               |            |    |  |     +--MT085168
+|     |  |                               |            |    |  |  +--|
+|     |  |                               |            |    |  |  |  +--MT085172
+|     |  |                               |            |    |  +**|
+|     |  |                               |            |    |     +--MT085170
+|     |  |                               |            +----|
+|     |  |                               |                 |  +--MH687968
+|     |  |                               |                 +--|
+|     |  |                               |                    +--MH687970
+|     |  |                     +---------|
+|     |  |                     |         +---------------------MZ293743
+|     |  |                  +--|
+|     |  |                  |  |         +-------------------NC_046954
+|     |  |                  |  +---------|
+|     |  |                  |            +----------------------OM373090
+|     |  |               +--|
+|     |  |               |  |                        +--KF294357
+|     |  |               |  |                     +**|
+|     |  |               |  |                     |  |  +--MT820630
+|     |  |               |  |                     |  +--|
+|     |  |               |  |                     |     +--MW802581
+|     |  |               |  |                  +**|
+|     |  |               |  |                  |  +--NC_026011
+|     |  |               |  |               +--|
+|     |  |               |  |               |  +--MH687976
+|     |  |               |  +---------------|
+|     |  |               |                  |  +--KY370047
+|     |  |               |                  +--|
+|     |  |               |                     |    +**MT820628
+|     |  |               |                     +----|
+|     |  |               |                          +--MT820629
+|     |  |         +-----|
+|     |  |         |     +------------------KY370052
+|     |  |  +------|
+|     |  |  |      |              +**EF446615
+|     |  |  |      +--------------|
+|     |  |  |                     |  +--LC061272
+|     |  |  |                     +--|
+|     |  |  |                        |     +**LC061273
+|     |  |  |                        |  +**|
+|     |  |  |                        |  |  |     +--MZ562881
+|     |  |  |                        |  |  |  +**|
+|     |  |  |                        |  |  |  |  +**ON453891
+|     |  |  |                        |  |  +**|
+|     |  |  |                        |  |     +**ON453890
+|     |  |  |                        +--|
+|     |  |  |                           +**LC061274
+|     |  +--|
+|     |     |   +**OL770366
+|     |     +---|
+|     |         +**OM937885
+|  +--|
+|  |  |  +--DQ011855
+|  |  +--|
+|  |     |  +**KY994645
+|  |     +--|
+|  |        +--MF083115
++--|
+|  |        +**EF424621
+|  |     +--|
+|  |     |  +**EF424623
+|  |  +--|
+|  |  |  |     +**FJ425184
+|  |  |  |  +--|
+|  |  |  |  |  +**FJ425189
+|  |  |  +**|
+|  |  |     +--MN514967
+|  +--|
+|     +--KU558922
+|
++--JX860640
+
+Tree in newick format:
+
+(AB354579:0.0000010000,(((AY391777:0.0375381316,((((((((AY700211:0.0548976578,NC_012936:0.0437440905):0.2297669889,((((((((((KF294370:0.0081839786,KF294371:0.0047834533):0.0129824075,KY370051:0.0041706689):0.0225070808,(KF294372:0.0283257661,(MW773844:0.0082820753,MZ328295:0.0308502103):0.0217604586):0.0000022012):0.0197513898,MT820632:0.0340690894):0.0119123145,(MW855473:0.0055012487,OM480511:0.0043477717):0.0326013084):0.0058441680,KY370043:0.0366860845):0.0113511293,KY370048:0.0105376046):0.0117715303,KY370049:0.0679485283):0.0527810136,((MT085168:0.0486219101,MT085172:0.0381710142):0.0118222405,MT085170:0.0309377642):0.0000010000):0.0249174211,(MH687968:0.0240176980,MH687970:0.0104011634):0.0690328327):0.1212368603):0.2869307514,MZ293743:0.4657723452):0.2191422824,(NC_046954:0.4351884331,OM373090:0.5058859038):0.2304474163):0.0660034686,((((KF294357:0.0115380487,(MT820630:0.0193179694,MW802581:0.0115425501):0.0038016074):0.0032240835,NC_026011:0.0358202370):0.0000025960,MH687976:0.0522885493):0.0198845888,(KY370047:0.0226462889,(MT820628:0.0000010000,MT820629:0.0039323650):0.1239889845):0.0512834340):0.3511682945):0.0608557905,KY370052:0.4111728584):0.1371224081,(EF446615:0.0000025903,(LC061272:0.0074823305,((LC061273:0.0000010000,((MZ562881:0.0037352784,ON453891:0.0000010000):0.0000010000,ON453890:0.0000010000):0.0000010000):0.0000010000,LC061274:0.0000010000):0.0075023729):0.0153820564):0.3270213940):0.1532154266,(OL770366:0.0000010000,OM937885:0.0000010000):0.0962566284):0.0087030293):0.0064857540,(DQ011855:0.0155846498,(KY994645:0.0000010000,MF083115:0.0043309305):0.0119703244):0.0468696564):0.0095968821,(((EF424621:0.0000010000,EF424623:0.0000010000):0.0072916161,((FJ425184:0.0000010000,FJ425189:0.0000010000):0.0073180404,MN514967:0.0186628035):0.0000010000):0.0049163897,KU558922:0.0110637714):0.0047707449):0.0086399859,JX860640:0.0036340242);
+
+
+USER TREES
+----------
+
+See results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/Embeco_PDE_AU.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH    p-WKH    p-WSH       c-ELW       p-AU
+-------------------------------------------------------------------------------------------
+  1  -6021.09837       0       1 +      1 +      1 +      1 +      1 +         1 +        1 + 
+  2  -6940.90375  919.81       0 -      0 -      0 -      0 -      0 - 1.96e-289 - 4.12e-89 - 
+  3 -6957.278069  936.18       0 -      0 -      0 -      0 -      0 - 2.23e-303 - 4.72e-06 - 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+p-WKH   : p-value of weighted KH test.
+p-WSH   : p-value of weighted SH test.
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/Embeco_PDE_AU.treefile -m "JTT+F+G4{0.908837}" --length 308
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/Embeco_PDE.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/Embeco_PDE.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Nov 25 00:32:38 2026
+Total CPU time used: 0.455 seconds (0h:0m:0s)
+Total wall-clock time used: 0.648 seconds (0h:0m:0s)
+

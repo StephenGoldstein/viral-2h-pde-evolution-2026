@@ -1,0 +1,31 @@
+akap7_key,common_name,taxon_group,accession,fl_len,include_track3,pde_ungapped_aa,id_vs_human5jj2_pct
+Human_5JJ2_Q9P0M2,Human (5JJ2),Primate,NP_057461.2,348,True,205,100.0
+Mouse_NM018747_NP061217,Mouse (Mus),Rodentia_Muridae,NP_061217.3,314,True,205,83.41
+Rat_2VFK_Q6JP77,Rat (2VFK),Rodentia_Muridae,NP_001001801.1,353,True,205,83.41
+Bat_Pipistrellus_kuhlii,Vesper Bat (P. kuhlii),Chiroptera,XP_036270412.1,438,True,204,87.25
+Bat_Myotis_lucifugus,Little Brown Bat (M. lucifugus),Chiroptera,XP_023606040.1,348,False,204,85.78
+Bat_Eptesicus_fuscus,Big Brown Bat (E. fuscus),Chiroptera,XP_054578259.1,356,False,204,87.25
+Bat_Rhinolophus_ferrumequinum,Horseshoe Bat (R. ferr.),Chiroptera,XP_032958387.1,448,True,205,83.9
+Avian_Gallus_gallus,Chicken (Gallus),Aves_Galliformes,XP_004940277.5,468,True,204,63.24
+Avian_Anas_platyrhynchos,Mallard Duck (Anas),Aves_Anseriformes,XP_027310312.3,405,True,204,64.22
+Myodes_glareolus_XP_048281213,Bank Vole,Rodentia_Cricetidae,XP_048281213.3,337,True,203,81.77
+Microtus_ochrogaster_XP_026642053,Prairie Vole,Rodentia_Cricetidae,XP_026642053.2,320,True,205,83.41
+Peromyscus_maniculatus_XP_076408733,Deer Mouse,Rodentia_Cricetidae,XP_076408733.1,346,True,205,82.44
+Apodemus_sylvaticus_XP_052025700,Wood Mouse,Rodentia_Muridae,XP_052025700.1,315,True,205,81.95
+Sorex_araneus_XP_054991281,Common Shrew,Eulipotyphla,XP_054991281.1,346,True,205,79.02
+Equus_caballus_XP_070079953,Horse,Perissodactyla,XP_070079953.1,326,True,205,84.39
+Bos_taurus_NP_001095736,Cow,Artiodactyla,NP_001095736.1,329,True,205,85.37
+Sus_scrofa_XP_020943652,Pig,Artiodactyla,XP_020943652.2,431,True,205,85.37
+Ovis_aries_XP_060275636,Sheep,Artiodactyla,XP_060275636.1,383,True,205,85.37
+Capra_hircus_XP_017908708,Goat,Artiodactyla,XP_017908708.1,423,True,205,86.34
+Anser_anser_XP_083686825,Greylag Goose,Aves_Anseriformes,XP_083686825.1,402,True,204,64.71
+Cygnus_olor_XP_040408322,Mute Swan,Aves_Anseriformes,XP_040408322.1,405,True,204,65.2
+Meleagris_gallopavo_XP_085073416,Turkey,Aves_Galliformes,XP_085073416.1,493,True,204,61.27
+Columba_livia_XP_064913061,Rock Pigeon,Aves_Columbiformes,XP_064913061.1,472,True,204,66.18
+Chroicocephalus_ridibundus_XP_063185667,Black-headed Gull,Aves_Charadriiformes,XP_063185667.1,333,True,204,66.67
+Calidris_pugnax_XP_014811139,Ruff (Shorebird),Aves_Charadriiformes,XP_014811139.1,335,True,204,64.22
+Struthio_camelus_XP_068794421,Ostrich,Aves_Palaeognathae,XP_068794421.1,317,True,204,65.69
+Dromaius_novaehollandiae_XP_064365055,Emu,Aves_Palaeognathae,XP_064365055.1,370,True,203,65.52
+Alligator_mississippiensis_XP_019335150,American Alligator,Reptilia_Crocodylia,XP_019335150.1,315,True,204,66.67
+Xenopus_tropicalis_NP_001363262,Western Clawed Frog,Amphibia,NP_001363262.2,537,False,205,48.29
+Danio_rerio_NP_001429815,Zebrafish,Actinopterygii,NP_001429815.1,403,False,205,46.83

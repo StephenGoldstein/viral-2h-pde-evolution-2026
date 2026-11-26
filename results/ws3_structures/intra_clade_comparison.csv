@@ -1,0 +1,45 @@
+model_A,model_B,len_A,len_B,L_ali,RMSD,seq_id_struct,TM_norm_A,TM_norm_B,TM_max,TM_min,regime,group,pnas_note
+AncEmbeco_Core,AncAlphaCoV_Core,181,182,179,1.57,0.425,0.91741,0.91268,0.91741,0.91268,A_full,Fig5_HGT_Core,PNAS Fig5B: FATCAT 1.59A (43.5% id)
+AncEmbeco_Core,AncAlphaCoV_Core,181,181,178,1.57,0.427,0.91248,0.91248,0.91248,0.91248,B_plddt70,Fig5_HGT_Core,PNAS Fig5B: FATCAT 1.59A (43.5% id)
+AncEmbeco,AncAlphaCoV,278,275,215,2.76,0.395,0.69742,0.70461,0.70461,0.69742,A_full,Fig5_HGT_Full,Full-length Embeco vs Rodent AlphaCoV
+AncEmbeco,AncAlphaCoV,244,191,174,1.18,0.46,0.68985,0.87516,0.87516,0.68985,B_plddt70,Fig5_HGT_Full,Full-length Embeco vs Rodent AlphaCoV
+AncEmbeco_Core,AncMERS_Core,181,207,163,2.89,0.166,0.74416,0.66144,0.74416,0.66144,A_full,Fig5_Control_Core,PNAS Fig5F: FATCAT 2.95A (14.3% id)
+AncEmbeco_Core,AncMERS_Core,181,182,159,2.71,0.17,0.73737,0.73381,0.73737,0.73381,B_plddt70,Fig5_Control_Core,PNAS Fig5F: FATCAT 2.95A (14.3% id)
+AncEmbeco_Core,AncHKU4_Core,181,200,166,2.59,0.151,0.76545,0.70162,0.76545,0.70162,A_full,Fig5_Control_Core,Embeco Core vs Merbeco HKU4 Core
+AncEmbeco_Core,AncHKU4_Core,181,180,163,2.54,0.153,0.75683,0.76047,0.76047,0.75683,B_plddt70,Fig5_Control_Core,Embeco Core vs Merbeco HKU4 Core
+AncEmbeco,ShrewOrf4,278,249,162,3.76,0.173,0.47611,0.52441,0.52441,0.47611,A_full,Fig5_Shrew_Control,Embeco vs Shrew alpha-CoV ORF4 (distinct!)
+AncEmbeco,ShrewOrf4,244,125,124,2.5,0.194,0.44903,0.81114,0.81114,0.44903,B_plddt70,Fig5_Shrew_Control,Embeco vs Shrew alpha-CoV ORF4 (distinct!)
+AncAlphaCoV,ShrewOrf4,275,249,156,3.61,0.179,0.47117,0.51471,0.51471,0.47117,A_full,Fig5_Shrew_Control,Rodent alpha-CoV vs Shrew alpha-CoV ORF4
+AncAlphaCoV,ShrewOrf4,191,125,120,2.18,0.192,0.55614,0.81122,0.81122,0.55614,B_plddt70,Fig5_Shrew_Control,Rodent alpha-CoV vs Shrew alpha-CoV ORF4
+AncEmbeco,AncGrimso,278,283,221,2.91,0.638,0.71755,0.70548,0.71755,0.70548,A_full,Fig6_Intra_Embeco,PNAS Fig6B: FATCAT 1.52A (69.3% id)
+AncEmbeco,AncGrimso,244,251,205,2.42,0.639,0.77496,0.75417,0.77496,0.75417,B_plddt70,Fig6_Intra_Embeco,PNAS Fig6B: FATCAT 1.52A (69.3% id)
+AncGrimso,AncMHV,283,262,214,3.29,0.556,0.67102,0.72203,0.72203,0.67102,A_full,Fig6_Intra_Embeco,PNAS Fig6C: FATCAT 1.83A (61.3% id)
+AncGrimso,AncMHV,251,213,191,2.66,0.607,0.70029,0.82029,0.82029,0.70029,B_plddt70,Fig6_Intra_Embeco,PNAS Fig6C: FATCAT 1.83A (61.3% id)
+AncEmbeco,AncMHV,278,262,254,1.61,0.646,0.86887,0.91984,0.91984,0.86887,A_full,Fig6_Intra_Embeco,Intra-Embeco AncEmbeco vs AncMHV
+AncEmbeco,AncMHV,244,213,213,1.06,0.667,0.84713,0.96682,0.96682,0.84713,B_plddt70,Fig6_Intra_Embeco,Intra-Embeco AncEmbeco vs AncMHV
+AncEmbeco,AncHKU24,278,276,265,1.95,0.687,0.89321,0.89939,0.89939,0.89321,A_full,Fig6_Intra_Embeco,Intra-Embeco AncEmbeco vs AncHKU24
+AncEmbeco,AncHKU24,244,236,232,1.38,0.716,0.9048,0.93418,0.93418,0.9048,B_plddt70,Fig6_Intra_Embeco,Intra-Embeco AncEmbeco vs AncHKU24
+AncMerbeco,AncHKU25,246,251,201,2.81,0.632,0.72608,0.7126,0.72608,0.7126,A_full,Fig6_Intra_Merbeco,PNAS Fig6E: FATCAT 2.71A 2 twists (69.4% id)
+AncMerbeco,AncHKU25,167,176,157,1.31,0.694,0.88662,0.84342,0.88662,0.84342,B_plddt70,Fig6_Intra_Merbeco,PNAS Fig6E: FATCAT 2.71A 2 twists (69.4% id)
+AncMERS,AncHKU4,258,265,196,3.43,0.27,0.64474,0.62919,0.64474,0.62919,A_full,Fig6_Intra_Merbeco,PNAS Fig6F: FATCAT 3.02A 2 twists (26.6% id)
+AncMERS,AncHKU4,178,185,164,2.21,0.293,0.82946,0.8002,0.82946,0.8002,B_plddt70,Fig6_Intra_Merbeco,PNAS Fig6F: FATCAT 3.02A 2 twists (26.6% id)
+AncMERS_Core,AncHKU4_Core,207,200,192,2.54,0.297,0.82151,0.84801,0.84801,0.82151,A_full,Fig6_Intra_Merbeco_Core,Core domain: AncMERS_Core vs AncHKU4_Core
+AncMERS_Core,AncHKU4_Core,182,180,169,1.97,0.314,0.84791,0.85674,0.85674,0.84791,B_plddt70,Fig6_Intra_Merbeco_Core,Core domain: AncMERS_Core vs AncHKU4_Core
+AncMerbeco,AncMERS,246,258,198,2.58,0.429,0.72474,0.69298,0.72474,0.69298,A_full,Fig6_Intra_Merbeco,Intra-Merbeco AncMerbeco vs AncMERS
+AncMerbeco,AncMERS,167,178,159,1.11,0.497,0.91052,0.8563,0.91052,0.8563,B_plddt70,Fig6_Intra_Merbeco,Intra-Merbeco AncMerbeco vs AncMERS
+AncMerbeco,AncHKU4,246,265,199,2.97,0.538,0.70914,0.66198,0.70914,0.66198,A_full,Fig6_Intra_Merbeco,Intra-Merbeco AncMerbeco vs AncHKU4
+AncMerbeco,AncHKU4,167,185,164,1.87,0.585,0.89525,0.81344,0.89525,0.81344,B_plddt70,Fig6_Intra_Merbeco,Intra-Merbeco AncMerbeco vs AncHKU4
+AncHKU25,AncMERS,251,258,225,3.18,0.449,0.78971,0.76954,0.78971,0.76954,A_full,Fig6_Intra_Merbeco,Intra-Merbeco AncHKU25 vs AncMERS
+AncHKU25,AncMERS,176,178,172,0.91,0.576,0.95172,0.94125,0.95172,0.94125,B_plddt70,Fig6_Intra_Merbeco,Intra-Merbeco AncHKU25 vs AncMERS
+AncHKU25,AncHKU4,251,265,198,3.35,0.348,0.67864,0.6455,0.67864,0.6455,A_full,Fig6_Intra_Merbeco,Intra-Merbeco AncHKU25 vs AncHKU4
+AncHKU25,AncHKU4,176,185,161,1.62,0.385,0.84744,0.80849,0.84744,0.80849,B_plddt70,Fig6_Intra_Merbeco,Intra-Merbeco AncHKU25 vs AncHKU4
+AncRVA,AncRVBG,142,115,108,2.23,0.222,0.66194,0.79871,0.79871,0.66194,A_full,Fig7_Rota_Inter,PNAS Fig7E: FATCAT 3.12A (20.5% id)
+AncRVA,AncRVBG,136,114,102,2.13,0.196,0.6558,0.7677,0.7677,0.6558,B_plddt70,Fig7_Rota_Inter,PNAS Fig7E: FATCAT 3.12A (20.5% id)
+AncRVB,AncRVG_waterbird,115,114,114,0.69,0.579,0.96442,0.97264,0.97264,0.96442,A_full,Fig7_Rota_Intra,PNAS Fig7F: FATCAT 0.81A (47% id)
+AncRVB,AncRVG_waterbird,114,113,113,0.69,0.584,0.96424,0.97253,0.97253,0.96424,B_plddt70,Fig7_Rota_Intra,PNAS Fig7F: FATCAT 0.81A (47% id)
+AncRVBG,RVBactive_GU_391303,115,115,115,0.65,0.609,0.97542,0.97542,0.97542,0.97542,A_full,Fig8_RVBG,PNAS Fig8B: FATCAT 0.65A
+AncRVBG,RVBactive_GU_391303,114,114,114,0.63,0.605,0.97638,0.97638,0.97638,0.97638,B_plddt70,Fig8_RVBG,PNAS Fig8B: FATCAT 0.65A
+AncRVBG,RVGinactive_NC_021589,115,116,115,0.58,0.635,0.98246,0.97413,0.98246,0.97413,A_full,Fig8_RVBG,PNAS Fig8C: FATCAT 0.58A
+AncRVBG,RVGinactive_NC_021589,114,115,114,0.57,0.632,0.98264,0.97424,0.98264,0.97424,B_plddt70,Fig8_RVBG,PNAS Fig8C: FATCAT 0.58A
+RVBactive_GU_391303,RVGinactive_NC_021589,115,116,115,0.72,0.47,0.97049,0.96238,0.97049,0.96238,A_full,Fig8_RVBG,PNAS Fig8D: FATCAT 0.72A
+RVBactive_GU_391303,RVGinactive_NC_021589,114,115,114,0.72,0.465,0.97049,0.96231,0.97049,0.96231,B_plddt70,Fig8_RVBG,PNAS Fig8D: FATCAT 0.72A

@@ -1,0 +1,4 @@
+msa,n_pairs,mean_recall_pct,median_recall_pct,min_recall_pct,max_recall_pct,mean_precision_domain_pct,mean_precision_full_pct,mean_f1_domain_pct,deep_12pair_mean_recall_pct,deep_12pair_mean_f1_pct,motif1_H_concordant_of_15,motif2_H_concordant_of_15,both_motifs_concordant_of_15
+Deposited_ViralPDEs_Geneious,15,70.78,71.43,50.0,88.74,72.02,66.21,71.31,69.79,70.73,15,15,15
+MAFFT_LINSi_untrimmed,15,70.67,73.95,43.18,89.58,69.74,63.26,70.09,71.13,70.73,15,15,15
+FAMSA_untrimmed,15,64.79,67.2,41.18,87.42,60.11,55.93,62.32,61.84,59.56,15,15,15

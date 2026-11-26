@@ -1,0 +1,15 @@
+#                                                                                 --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name                          accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#                  ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+ORF6F|KY370053.1|s1f3|23862_24614|k10  -          KY370053_ORF4_query  -           7.3e-183  604.6   2.3  8.2e-183  604.5   2.3   1.0   1   0   0   1   1   1   1 -
+ORF6F|NC_046955.1|s1f3|23862_24614|k10 -          KY370053_ORF4_query  -           7.3e-183  604.6   2.3  8.2e-183  604.5   2.3   1.0   1   0   0   1   1   1   1 -
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/ky370053_single.hmm
+# Target file:     /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/deep_2026_wild_cov_orfs.fasta
+# Option settings: hmmsearch --tblout /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/deep2026_ky370053_hmm.tblout -E 1e-3 --cpu 1 /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/ky370053_single.hmm /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/deep_2026_wild_cov_orfs.fasta 
+# Current dir:     /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis
+# Date:            Mon Nov 23 23:00:08 2026
+# [ok]

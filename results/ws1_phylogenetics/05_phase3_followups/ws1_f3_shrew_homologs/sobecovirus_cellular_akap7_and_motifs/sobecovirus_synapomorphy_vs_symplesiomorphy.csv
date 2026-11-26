@@ -1,0 +1,7 @@
+viral_clade,total_shared_with_PX207553,shared_also_in_AKAP7_any,shared_also_in_AKAP7_cons,non_AKAP7_shared,unique_non_AKAP7_synapomorphies,example_unique_sites
+ToV,31,14,11,17,7,col7:A(AK=-); col42:G(AK=L); col49:A(AK=S); col72:D(AK=L); col90:T(AK=Q); col95:M(AK=F); col161:D(AK=L)
+AlphaCoV,32,14,12,18,6,col148:E(AK=L); col153:D(AK=K); col165:S(AK=F); col170:S(AK=R); col172:E(AK=G); col173:F(AK=E)
+RVA+MH285839,30,15,11,15,5,col54:F(AK=L); col55:G(AK=L); col117:Y(AK=A); col131:F(AK=A); col141:I(AK=L)
+Merbeco,26,12,9,14,5,col87:F(AK=L); col91:D(AK=G); col126:V(AK=E); col156:S(AK=-); col177:P(AK=L)
+Embeco,31,14,10,17,3,col74:V(AK=L); col162:I(AK=Y); col190:L(AK=M)
+RVBG,18,12,7,6,2,col98:N(AK=Q); col130:P(AK=L)

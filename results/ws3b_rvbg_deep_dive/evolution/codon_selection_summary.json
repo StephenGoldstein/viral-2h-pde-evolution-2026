@@ -1,0 +1,1191 @@
+{
+  "n_matched_complete_taxa": 34,
+  "vp3_backbone_codons": 660,
+  "pde_codons": 129,
+  "full34_MGK_VP3_omega": 0.0638,
+  "full34_MGK_PDE_omega": 0.0876,
+  "clade_ml_omega": {
+    "RVB_all": {
+      "clade_id": "RVB_all",
+      "description": "Intact HMT (Mammalian, all)",
+      "n_taxa": 19,
+      "omega_VP3_MGK": 0.0675,
+      "omega_VP3_CI95_lo": 0.0584,
+      "omega_VP3_CI95_hi": 0.0769,
+      "kappa_VP3_MGK": 4.066,
+      "tree_len_VP3": 8.8505,
+      "lnL_VP3_MGK": -10717.462,
+      "omega_PDE_MGK": 0.086,
+      "omega_PDE_CI95_lo": 0.0637,
+      "omega_PDE_CI95_hi": 0.1129,
+      "kappa_PDE_MGK": 3.674,
+      "tree_len_PDE": 9.9071,
+      "lnL_PDE_MGK": -2080.54,
+      "omega_ratio_PDE_over_VP3_MGK": 1.274,
+      "tree_len_ratio_PDE_over_VP3": 1.119,
+      "LRT_PDE_vs_VP3_omega": 2.5164,
+      "p_PDE_vs_VP3_omega": 0.1126675339368626,
+      "LRT_PDE_vs_neutral1": 381.1284,
+      "p_PDE_vs_neutral1": 7.067922524988516e-85,
+      "omega_VP3_GY": 0.051,
+      "omega_PDE_GY": 0.0585,
+      "omega_ratio_PDE_over_VP3_GY": 1.147
+    },
+    "RVB_Human": {
+      "clade_id": "RVB_Human",
+      "description": "Intact HMT (Mammalian, shallow Human control)",
+      "n_taxa": 8,
+      "omega_VP3_MGK": 0.0932,
+      "omega_VP3_CI95_lo": 0.0666,
+      "omega_VP3_CI95_hi": 0.1281,
+      "kappa_VP3_MGK": 16.522,
+      "tree_len_VP3": 0.4479,
+      "lnL_VP3_MGK": -3484.753,
+      "omega_PDE_MGK": 0.163,
+      "omega_PDE_CI95_lo": 0.0872,
+      "omega_PDE_CI95_hi": 0.2924,
+      "kappa_PDE_MGK": 16.93,
+      "tree_len_PDE": 0.6034,
+      "lnL_PDE_MGK": -676.957,
+      "omega_ratio_PDE_over_VP3_MGK": 1.749,
+      "tree_len_ratio_PDE_over_VP3": 1.347,
+      "LRT_PDE_vs_VP3_omega": 3.0892,
+      "p_PDE_vs_VP3_omega": 0.07881354735685252,
+      "LRT_PDE_vs_neutral1": 39.4846,
+      "p_PDE_vs_neutral1": 3.3065677817800463e-10,
+      "omega_VP3_GY": 0.082,
+      "omega_PDE_GY": 0.148,
+      "omega_ratio_PDE_over_VP3_GY": 1.805
+    },
+    "RVB_BovCapEq": {
+      "clade_id": "RVB_BovCapEq",
+      "description": "Intact HMT (Mammalian, shallow Ruminant/Horse control)",
+      "n_taxa": 7,
+      "omega_VP3_MGK": 0.0985,
+      "omega_VP3_CI95_lo": 0.0729,
+      "omega_VP3_CI95_hi": 0.1313,
+      "kappa_VP3_MGK": 12.885,
+      "tree_len_VP3": 0.524,
+      "lnL_VP3_MGK": -3832.698,
+      "omega_PDE_MGK": 0.1078,
+      "omega_PDE_CI95_lo": 0.0547,
+      "omega_PDE_CI95_hi": 0.1993,
+      "kappa_PDE_MGK": 15.166,
+      "tree_len_PDE": 0.5915,
+      "lnL_PDE_MGK": -678.287,
+      "omega_ratio_PDE_over_VP3_MGK": 1.094,
+      "tree_len_ratio_PDE_over_VP3": 1.129,
+      "LRT_PDE_vs_VP3_omega": 0.0758,
+      "p_PDE_vs_VP3_omega": 0.7830719382114687,
+      "LRT_PDE_vs_neutral1": 57.4696,
+      "p_PDE_vs_neutral1": 3.4324364761191125e-14,
+      "omega_VP3_GY": 0.092,
+      "omega_PDE_GY": 0.1039,
+      "omega_ratio_PDE_over_VP3_GY": 1.129
+    },
+    "RVB_Porcine": {
+      "clade_id": "RVB_Porcine",
+      "description": "Intact HMT (Mammalian, Porcine control)",
+      "n_taxa": 4,
+      "omega_VP3_MGK": 0.0626,
+      "omega_VP3_CI95_lo": 0.051,
+      "omega_VP3_CI95_hi": 0.0753,
+      "kappa_VP3_MGK": 4.486,
+      "tree_len_VP3": 2.82,
+      "lnL_VP3_MGK": -5371.635,
+      "omega_PDE_MGK": 0.0779,
+      "omega_PDE_CI95_lo": 0.0511,
+      "omega_PDE_CI95_hi": 0.1154,
+      "kappa_PDE_MGK": 2.917,
+      "tree_len_PDE": 2.3356,
+      "lnL_PDE_MGK": -977.792,
+      "omega_ratio_PDE_over_VP3_MGK": 1.244,
+      "tree_len_ratio_PDE_over_VP3": 0.828,
+      "LRT_PDE_vs_VP3_omega": 1.0592,
+      "p_PDE_vs_VP3_omega": 0.30339771731683346,
+      "LRT_PDE_vs_neutral1": 181.917,
+      "p_PDE_vs_neutral1": 1.8487296899463201e-41,
+      "omega_VP3_GY": 0.044,
+      "omega_PDE_GY": 0.0402,
+      "omega_ratio_PDE_over_VP3_GY": 0.914
+    },
+    "RVG_Duck_HMT": {
+      "clade_id": "RVG_Duck_HMT",
+      "description": "Intact HMT (Wild Duck, 5-aa loop)",
+      "n_taxa": 3,
+      "omega_VP3_MGK": 0.0318,
+      "omega_VP3_CI95_lo": 0.0227,
+      "omega_VP3_CI95_hi": 0.0439,
+      "kappa_VP3_MGK": 3.651,
+      "tree_len_VP3": 1.1099,
+      "lnL_VP3_MGK": -3599.403,
+      "omega_PDE_MGK": 0.0418,
+      "omega_PDE_CI95_lo": 0.0174,
+      "omega_PDE_CI95_hi": 0.0833,
+      "kappa_PDE_MGK": 8.089,
+      "tree_len_PDE": 3.1195,
+      "lnL_PDE_MGK": -727.691,
+      "omega_ratio_PDE_over_VP3_MGK": 1.314,
+      "tree_len_ratio_PDE_over_VP3": 2.811,
+      "LRT_PDE_vs_VP3_omega": 0.3136,
+      "p_PDE_vs_VP3_omega": 0.5754794376980836,
+      "LRT_PDE_vs_neutral1": 115.4104,
+      "p_PDE_vs_neutral1": 6.3985686948689505e-27,
+      "omega_VP3_GY": 0.0256,
+      "omega_PDE_GY": 0.0374,
+      "omega_ratio_PDE_over_VP3_GY": 1.461
+    },
+    "RVG_Intact_Waterbird_HMT": {
+      "clade_id": "RVG_Intact_Waterbird_HMT",
+      "description": "Intact HMT (3 Wild Ducks + Black-headed Gull)",
+      "n_taxa": 4,
+      "omega_VP3_MGK": 0.0313,
+      "omega_VP3_CI95_lo": 0.0272,
+      "omega_VP3_CI95_hi": 0.0413,
+      "kappa_VP3_MGK": 2.41,
+      "tree_len_VP3": 10.9044,
+      "lnL_VP3_MGK": -5519.105,
+      "omega_PDE_MGK": 0.0523,
+      "omega_PDE_CI95_lo": 0.0391,
+      "omega_PDE_CI95_hi": 0.0892,
+      "kappa_PDE_MGK": 3.383,
+      "tree_len_PDE": 12.1361,
+      "lnL_PDE_MGK": -1105.274,
+      "omega_ratio_PDE_over_VP3_MGK": 1.671,
+      "tree_len_ratio_PDE_over_VP3": 1.113,
+      "LRT_PDE_vs_VP3_omega": 11.9754,
+      "p_PDE_vs_VP3_omega": 0.0005390749369730293,
+      "LRT_PDE_vs_neutral1": 152.3624,
+      "p_PDE_vs_neutral1": 5.279846450816553e-35,
+      "omega_VP3_GY": 0.0286,
+      "omega_PDE_GY": 0.053,
+      "omega_ratio_PDE_over_VP3_GY": 1.853
+    },
+    "RVG_Intact_All_incl_Avocet": {
+      "clade_id": "RVG_Intact_All_incl_Avocet",
+      "description": "Intact HMT/HMS (3 Ducks + Gull + Red-necked Avocet)",
+      "n_taxa": 5,
+      "omega_VP3_MGK": 0.0312,
+      "omega_VP3_CI95_lo": 0.0209,
+      "omega_VP3_CI95_hi": 0.0408,
+      "kappa_VP3_MGK": 2.111,
+      "tree_len_VP3": 16.7994,
+      "lnL_VP3_MGK": -7310.818,
+      "omega_PDE_MGK": 0.0487,
+      "omega_PDE_CI95_lo": 0.0225,
+      "omega_PDE_CI95_hi": 0.0808,
+      "kappa_PDE_MGK": 3.028,
+      "tree_len_PDE": 16.0761,
+      "lnL_PDE_MGK": -1433.039,
+      "omega_ratio_PDE_over_VP3_MGK": 1.561,
+      "tree_len_ratio_PDE_over_VP3": 0.957,
+      "LRT_PDE_vs_VP3_omega": 1.0346,
+      "p_PDE_vs_VP3_omega": 0.3090807033467552,
+      "LRT_PDE_vs_neutral1": 206.9094,
+      "p_PDE_vs_neutral1": 6.488890274512411e-47,
+      "omega_VP3_GY": 0.0247,
+      "omega_PDE_GY": 0.036,
+      "omega_ratio_PDE_over_VP3_GY": 1.457
+    },
+    "RVG_Pigeon_Goose_HMR": {
+      "clade_id": "RVG_Pigeon_Goose_HMR",
+      "description": "Inactivated HMR (4 Pigeons + 1 Goose spillover)",
+      "n_taxa": 5,
+      "omega_VP3_MGK": 0.0811,
+      "omega_VP3_CI95_lo": 0.0663,
+      "omega_VP3_CI95_hi": 0.0985,
+      "kappa_VP3_MGK": 14.147,
+      "tree_len_VP3": 1.6026,
+      "lnL_VP3_MGK": -4620.052,
+      "omega_PDE_MGK": 0.1035,
+      "omega_PDE_CI95_lo": 0.066,
+      "omega_PDE_CI95_hi": 0.1585,
+      "kappa_PDE_MGK": 12.164,
+      "tree_len_PDE": 1.5782,
+      "lnL_PDE_MGK": -845.886,
+      "omega_ratio_PDE_over_VP3_MGK": 1.276,
+      "tree_len_ratio_PDE_over_VP3": 0.985,
+      "LRT_PDE_vs_VP3_omega": 1.1586,
+      "p_PDE_vs_VP3_omega": 0.28175607742122777,
+      "LRT_PDE_vs_neutral1": 117.8992,
+      "p_PDE_vs_neutral1": 1.8242739584837275e-27,
+      "omega_VP3_GY": 0.0636,
+      "omega_PDE_GY": 0.0811,
+      "omega_ratio_PDE_over_VP3_GY": 1.275
+    },
+    "RVG_Galliform_HMN": {
+      "clade_id": "RVG_Galliform_HMN",
+      "description": "Inactivated HMN (3 Chickens + 2 Turkeys)",
+      "n_taxa": 5,
+      "omega_VP3_MGK": 0.055,
+      "omega_VP3_CI95_lo": 0.0432,
+      "omega_VP3_CI95_hi": 0.0693,
+      "kappa_VP3_MGK": 12.246,
+      "tree_len_VP3": 1.2487,
+      "lnL_VP3_MGK": -4242.022,
+      "omega_PDE_MGK": 0.0968,
+      "omega_PDE_CI95_lo": 0.0592,
+      "omega_PDE_CI95_hi": 0.1535,
+      "kappa_PDE_MGK": 18.911,
+      "tree_len_PDE": 1.2827,
+      "lnL_PDE_MGK": -795.543,
+      "omega_ratio_PDE_over_VP3_MGK": 1.76,
+      "tree_len_ratio_PDE_over_VP3": 1.027,
+      "LRT_PDE_vs_VP3_omega": 5.0226,
+      "p_PDE_vs_VP3_omega": 0.025018575427728146,
+      "LRT_PDE_vs_neutral1": 109.1304,
+      "p_PDE_vs_neutral1": 1.5195312151613752e-25,
+      "omega_VP3_GY": 0.0413,
+      "omega_PDE_GY": 0.0712,
+      "omega_ratio_PDE_over_VP3_GY": 1.724
+    },
+    "RVG_Inactivated_HMR_HMN": {
+      "clade_id": "RVG_Inactivated_HMR_HMN",
+      "description": "Inactivated HMR+HMN combined (Terrestrial RVG)",
+      "n_taxa": 10,
+      "omega_VP3_MGK": 0.0648,
+      "omega_VP3_CI95_lo": 0.056,
+      "omega_VP3_CI95_hi": 0.0745,
+      "kappa_VP3_MGK": 9.261,
+      "tree_len_VP3": 3.6625,
+      "lnL_VP3_MGK": -7300.073,
+      "omega_PDE_MGK": 0.0896,
+      "omega_PDE_CI95_lo": 0.0655,
+      "omega_PDE_CI95_hi": 0.1204,
+      "kappa_PDE_MGK": 8.861,
+      "tree_len_PDE": 3.987,
+      "lnL_PDE_MGK": -1413.836,
+      "omega_ratio_PDE_over_VP3_MGK": 1.383,
+      "tree_len_ratio_PDE_over_VP3": 1.089,
+      "LRT_PDE_vs_VP3_omega": 4.1162,
+      "p_PDE_vs_VP3_omega": 0.04247438238281681,
+      "LRT_PDE_vs_neutral1": 292.7274,
+      "p_PDE_vs_neutral1": 1.2655810429949036e-65,
+      "omega_VP3_GY": 0.0494,
+      "omega_PDE_GY": 0.0685,
+      "omega_ratio_PDE_over_VP3_GY": 1.387
+    },
+    "RVG_Terrestrial_plus_Avocet": {
+      "clade_id": "RVG_Terrestrial_plus_Avocet",
+      "description": "Avocet HMS + Inactivated HMR+HMN clade",
+      "n_taxa": 11,
+      "omega_VP3_MGK": 0.0648,
+      "omega_VP3_CI95_lo": 0.0564,
+      "omega_VP3_CI95_hi": 0.0739,
+      "kappa_VP3_MGK": 7.277,
+      "tree_len_VP3": 4.7531,
+      "lnL_VP3_MGK": -8403.207,
+      "omega_PDE_MGK": 0.0916,
+      "omega_PDE_CI95_lo": 0.068,
+      "omega_PDE_CI95_hi": 0.1209,
+      "kappa_PDE_MGK": 6.346,
+      "tree_len_PDE": 5.6168,
+      "lnL_PDE_MGK": -1691.041,
+      "omega_ratio_PDE_over_VP3_MGK": 1.414,
+      "tree_len_ratio_PDE_over_VP3": 1.182,
+      "LRT_PDE_vs_VP3_omega": 5.1824,
+      "p_PDE_vs_VP3_omega": 0.02281678669348622,
+      "LRT_PDE_vs_neutral1": 341.32,
+      "p_PDE_vs_neutral1": 3.2915442831870845e-76,
+      "omega_VP3_GY": 0.0479,
+      "omega_PDE_GY": 0.0729,
+      "omega_ratio_PDE_over_VP3_GY": 1.522
+    },
+    "RVG_All": {
+      "clade_id": "RVG_All",
+      "description": "All complete RVG (n=15)",
+      "n_taxa": 15,
+      "omega_VP3_MGK": 0.0599,
+      "omega_VP3_CI95_lo": 0.0529,
+      "omega_VP3_CI95_hi": 0.0671,
+      "kappa_VP3_MGK": 4.21,
+      "tree_len_VP3": 14.9796,
+      "lnL_VP3_MGK": -13272.712,
+      "omega_PDE_MGK": 0.0822,
+      "omega_PDE_CI95_lo": 0.0629,
+      "omega_PDE_CI95_hi": 0.1046,
+      "kappa_PDE_MGK": 4.473,
+      "tree_len_PDE": 16.0495,
+      "lnL_PDE_MGK": -2671.84,
+      "omega_ratio_PDE_over_VP3_MGK": 1.372,
+      "tree_len_ratio_PDE_over_VP3": 1.071,
+      "LRT_PDE_vs_VP3_omega": 5.354,
+      "p_PDE_vs_VP3_omega": 0.020674787495512402,
+      "LRT_PDE_vs_neutral1": 522.2074,
+      "p_PDE_vs_neutral1": 1.4005374591380206e-115,
+      "omega_VP3_GY": 0.046,
+      "omega_PDE_GY": 0.066,
+      "omega_ratio_PDE_over_VP3_GY": 1.435
+    }
+  },
+  "between_clade_lrts_pde": [
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Inactivated_HMR_HMN",
+      "clade_B": "RVB_all",
+      "omega_A": 0.0896,
+      "omega_B": 0.086,
+      "fold_A_over_B": 1.042,
+      "omega_shared_H0": 0.0872,
+      "lnL_H0": -3494.3997,
+      "lnL_H1": -3494.3762,
+      "LRT_stat": 0.047,
+      "p_value": 0.8283682381829199
+    },
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Inactivated_HMR_HMN",
+      "clade_B": "RVB_Human",
+      "omega_A": 0.0896,
+      "omega_B": 0.163,
+      "fold_A_over_B": 0.55,
+      "omega_shared_H0": 0.1001,
+      "lnL_H0": -2092.2466,
+      "lnL_H1": -2090.7932,
+      "LRT_stat": 2.9068,
+      "p_value": 0.0882067313191443
+    },
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Inactivated_HMR_HMN",
+      "clade_B": "RVB_BovCapEq",
+      "omega_A": 0.0896,
+      "omega_B": 0.1078,
+      "fold_A_over_B": 0.831,
+      "omega_shared_H0": 0.0924,
+      "lnL_H0": -2092.254,
+      "lnL_H1": -2092.1234,
+      "LRT_stat": 0.2612,
+      "p_value": 0.6092969348611177
+    },
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Inactivated_HMR_HMN",
+      "clade_B": "RVG_Intact_Waterbird_HMT",
+      "omega_A": 0.0896,
+      "omega_B": 0.0523,
+      "fold_A_over_B": 1.713,
+      "omega_shared_H0": 0.0785,
+      "lnL_H0": -2520.611,
+      "lnL_H1": -2519.1103,
+      "LRT_stat": 3.0014,
+      "p_value": 0.0831925994083182
+    },
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Inactivated_HMR_HMN",
+      "clade_B": "RVG_Intact_All_incl_Avocet",
+      "omega_A": 0.0896,
+      "omega_B": 0.0487,
+      "fold_A_over_B": 1.84,
+      "omega_shared_H0": 0.0762,
+      "lnL_H0": -2848.9186,
+      "lnL_H1": -2846.8752,
+      "LRT_stat": 4.0868,
+      "p_value": 0.0432193941698517
+    },
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Galliform_HMN",
+      "clade_B": "RVG_Pigeon_Goose_HMR",
+      "omega_A": 0.0968,
+      "omega_B": 0.1035,
+      "fold_A_over_B": 0.935,
+      "omega_shared_H0": 0.1003,
+      "lnL_H0": -1641.4489,
+      "lnL_H1": -1641.4284,
+      "LRT_stat": 0.041,
+      "p_value": 0.8395379220369866
+    },
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Galliform_HMN",
+      "clade_B": "RVB_Human",
+      "omega_A": 0.0968,
+      "omega_B": 0.163,
+      "fold_A_over_B": 0.594,
+      "omega_shared_H0": 0.1168,
+      "lnL_H0": -1473.3757,
+      "lnL_H1": -1472.4998,
+      "LRT_stat": 1.7518,
+      "p_value": 0.18565060722984222
+    },
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Pigeon_Goose_HMR",
+      "clade_B": "RVB_Human",
+      "omega_A": 0.1035,
+      "omega_B": 0.163,
+      "fold_A_over_B": 0.635,
+      "omega_shared_H0": 0.12,
+      "lnL_H0": -1523.5485,
+      "lnL_H1": -1522.8428,
+      "LRT_stat": 1.4114,
+      "p_value": 0.23482412427133842
+    },
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Galliform_HMN",
+      "clade_B": "RVG_Intact_Waterbird_HMT",
+      "omega_A": 0.0968,
+      "omega_B": 0.0523,
+      "fold_A_over_B": 1.851,
+      "omega_shared_H0": 0.0735,
+      "lnL_H0": -1902.2736,
+      "lnL_H1": -1900.8169,
+      "LRT_stat": 2.9134,
+      "p_value": 0.08784650100127547
+    },
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Pigeon_Goose_HMR",
+      "clade_B": "RVG_Intact_Waterbird_HMT",
+      "omega_A": 0.1035,
+      "omega_B": 0.0523,
+      "fold_A_over_B": 1.979,
+      "omega_shared_H0": 0.0785,
+      "lnL_H0": -1953.0535,
+      "lnL_H1": -1951.1599,
+      "LRT_stat": 3.7872,
+      "p_value": 0.051645975089683736
+    },
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Intact_Waterbird_HMT",
+      "clade_B": "RVB_all",
+      "omega_A": 0.0523,
+      "omega_B": 0.086,
+      "fold_A_over_B": 0.608,
+      "omega_shared_H0": 0.0768,
+      "lnL_H0": -3187.1241,
+      "lnL_H1": -3185.8143,
+      "LRT_stat": 2.6196,
+      "p_value": 0.10555104520602672
+    },
+    {
+      "domain": "PDE",
+      "clade_A": "RVG_Intact_All_incl_Avocet",
+      "clade_B": "RVB_all",
+      "omega_A": 0.0487,
+      "omega_B": 0.086,
+      "fold_A_over_B": 0.566,
+      "omega_shared_H0": 0.0748,
+      "lnL_H0": -3515.3978,
+      "lnL_H1": -3513.5792,
+      "LRT_stat": 3.6372,
+      "p_value": 0.05650188297951052
+    }
+  ],
+  "pos90_codon_asr": {
+    "AncRVB": {
+      "iqtree_pde_node": "Node9",
+      "iqtree_bb_node": "Node9",
+      "best_codon_90": "ACA",
+      "best_aa_90": "T",
+      "best_pp_90": 0.4072,
+      "top4_codons": [
+        {
+          "codon": "ACA",
+          "aa": "T",
+          "pp": 0.4072
+        },
+        {
+          "codon": "ACT",
+          "aa": "T",
+          "pp": 0.2411
+        },
+        {
+          "codon": "ACG",
+          "aa": "T",
+          "pp": 0.2209
+        },
+        {
+          "codon": "ACC",
+          "aa": "T",
+          "pp": 0.1241
+        }
+      ]
+    },
+    "AncRVG": {
+      "iqtree_pde_node": "Node10",
+      "iqtree_bb_node": "Node10",
+      "best_codon_90": "ACT",
+      "best_aa_90": "T",
+      "best_pp_90": 0.3416,
+      "top4_codons": [
+        {
+          "codon": "ACT",
+          "aa": "T",
+          "pp": 0.3416
+        },
+        {
+          "codon": "ACA",
+          "aa": "T",
+          "pp": 0.3043
+        },
+        {
+          "codon": "ACC",
+          "aa": "T",
+          "pp": 0.1736
+        },
+        {
+          "codon": "ACG",
+          "aa": "T",
+          "pp": 0.1685
+        }
+      ]
+    },
+    "AncRVG_Duck_HMT": {
+      "iqtree_pde_node": "Node22",
+      "iqtree_bb_node": "Node22",
+      "best_codon_90": "ACA",
+      "best_aa_90": "T",
+      "best_pp_90": 0.4825,
+      "top4_codons": [
+        {
+          "codon": "ACA",
+          "aa": "T",
+          "pp": 0.4825
+        },
+        {
+          "codon": "ACG",
+          "aa": "T",
+          "pp": 0.4491
+        },
+        {
+          "codon": "ACT",
+          "aa": "T",
+          "pp": 0.0441
+        },
+        {
+          "codon": "ACC",
+          "aa": "T",
+          "pp": 0.0229
+        }
+      ]
+    },
+    "AncRVG_Gull_Avocet_Terr": {
+      "iqtree_pde_node": "Node11",
+      "iqtree_bb_node": "Node11",
+      "best_codon_90": "ACT",
+      "best_aa_90": "T",
+      "best_pp_90": 0.499,
+      "top4_codons": [
+        {
+          "codon": "ACT",
+          "aa": "T",
+          "pp": 0.499
+        },
+        {
+          "codon": "ACC",
+          "aa": "T",
+          "pp": 0.2288
+        },
+        {
+          "codon": "ACA",
+          "aa": "T",
+          "pp": 0.1268
+        },
+        {
+          "codon": "ACG",
+          "aa": "T",
+          "pp": 0.069
+        }
+      ]
+    },
+    "AncRVG_Avocet_Terr": {
+      "iqtree_pde_node": "Node12",
+      "iqtree_bb_node": "Node12",
+      "best_codon_90": "AGT",
+      "best_aa_90": "S",
+      "best_pp_90": 0.7252,
+      "top4_codons": [
+        {
+          "codon": "AGT",
+          "aa": "S",
+          "pp": 0.7252
+        },
+        {
+          "codon": "AGC",
+          "aa": "S",
+          "pp": 0.1782
+        },
+        {
+          "codon": "AAT",
+          "aa": "N",
+          "pp": 0.0526
+        },
+        {
+          "codon": "AAC",
+          "aa": "N",
+          "pp": 0.0129
+        }
+      ]
+    },
+    "AncRVG_Inactivated_HMR_HMN": {
+      "iqtree_pde_node": "Node13",
+      "iqtree_bb_node": "Node13",
+      "best_codon_90": "AGT",
+      "best_aa_90": "S",
+      "best_pp_90": 0.7499,
+      "top4_codons": [
+        {
+          "codon": "AGT",
+          "aa": "S",
+          "pp": 0.7499
+        },
+        {
+          "codon": "AGC",
+          "aa": "S",
+          "pp": 0.1172
+        },
+        {
+          "codon": "AAT",
+          "aa": "N",
+          "pp": 0.0893
+        },
+        {
+          "codon": "AGA",
+          "aa": "R",
+          "pp": 0.0156
+        }
+      ]
+    },
+    "AncRVG_Pigeon_Goose_HMR": {
+      "iqtree_pde_node": "Node14",
+      "iqtree_bb_node": "Node14",
+      "best_codon_90": "AGA",
+      "best_aa_90": "R",
+      "best_pp_90": 0.9783,
+      "top4_codons": [
+        {
+          "codon": "AGA",
+          "aa": "R",
+          "pp": 0.9783
+        },
+        {
+          "codon": "AGG",
+          "aa": "R",
+          "pp": 0.0208
+        },
+        {
+          "codon": "AGT",
+          "aa": "S",
+          "pp": 0.0005
+        },
+        {
+          "codon": "AGC",
+          "aa": "S",
+          "pp": 0.0002
+        }
+      ]
+    },
+    "AncRVG_Galliform_HMN": {
+      "iqtree_pde_node": "Node18",
+      "iqtree_bb_node": "Node18",
+      "best_codon_90": "AAT",
+      "best_aa_90": "N",
+      "best_pp_90": 0.9547,
+      "top4_codons": [
+        {
+          "codon": "AAT",
+          "aa": "N",
+          "pp": 0.9547
+        },
+        {
+          "codon": "AAC",
+          "aa": "N",
+          "pp": 0.0405
+        },
+        {
+          "codon": "AGT",
+          "aa": "S",
+          "pp": 0.0045
+        },
+        {
+          "codon": "AGC",
+          "aa": "S",
+          "pp": 0.0002
+        }
+      ]
+    },
+    "AncRVG_Chicken_HMN": {
+      "iqtree_pde_node": "Node19",
+      "iqtree_bb_node": "Node19",
+      "best_codon_90": "AAT",
+      "best_aa_90": "N",
+      "best_pp_90": 0.9511,
+      "top4_codons": [
+        {
+          "codon": "AAT",
+          "aa": "N",
+          "pp": 0.9511
+        },
+        {
+          "codon": "AAC",
+          "aa": "N",
+          "pp": 0.0487
+        },
+        {
+          "codon": "AGT",
+          "aa": "S",
+          "pp": 0.0001
+        },
+        {
+          "codon": "AGC",
+          "aa": "S",
+          "pp": 0.0
+        }
+      ]
+    },
+    "AncRVG_Turkey_HMN": {
+      "iqtree_pde_node": "Node21",
+      "iqtree_bb_node": "Node21",
+      "best_codon_90": "AAT",
+      "best_aa_90": "N",
+      "best_pp_90": 0.9999,
+      "top4_codons": [
+        {
+          "codon": "AAT",
+          "aa": "N",
+          "pp": 0.9999
+        },
+        {
+          "codon": "AAC",
+          "aa": "N",
+          "pp": 0.0001
+        },
+        {
+          "codon": "AAA",
+          "aa": "K",
+          "pp": 0.0
+        },
+        {
+          "codon": "AAG",
+          "aa": "K",
+          "pp": 0.0
+        }
+      ]
+    },
+    "AncRVB_Human": {
+      "iqtree_pde_node": "Node1",
+      "iqtree_bb_node": "Node1",
+      "best_codon_90": "ACG",
+      "best_aa_90": "T",
+      "best_pp_90": 0.6591,
+      "top4_codons": [
+        {
+          "codon": "ACG",
+          "aa": "T",
+          "pp": 0.6591
+        },
+        {
+          "codon": "ACA",
+          "aa": "T",
+          "pp": 0.331
+        },
+        {
+          "codon": "ACT",
+          "aa": "T",
+          "pp": 0.0065
+        },
+        {
+          "codon": "ACC",
+          "aa": "T",
+          "pp": 0.0034
+        }
+      ]
+    },
+    "AncRVB_BovCapEq": {
+      "iqtree_pde_node": "Node24",
+      "iqtree_bb_node": "Node24",
+      "best_codon_90": "ACA",
+      "best_aa_90": "T",
+      "best_pp_90": 0.9976,
+      "top4_codons": [
+        {
+          "codon": "ACA",
+          "aa": "T",
+          "pp": 0.9976
+        },
+        {
+          "codon": "ACG",
+          "aa": "T",
+          "pp": 0.0024
+        },
+        {
+          "codon": "ACC",
+          "aa": "T",
+          "pp": 0.0
+        },
+        {
+          "codon": "ACT",
+          "aa": "T",
+          "pp": 0.0
+        }
+      ]
+    }
+  },
+  "pairwise_summary": {
+    "RVB_all": {
+      "n_pairs_total": 171,
+      "n_pairs_nonsat_dNdS": 50,
+      "VP3_median_dNdS": 0.0536,
+      "VP3_dNdS_CI95": [
+        0.0516,
+        0.059
+      ],
+      "PDE_median_dNdS": 0.0881,
+      "PDE_dNdS_CI95": [
+        0.0687,
+        0.1221
+      ],
+      "VP3_median_pNpS": 0.2364,
+      "PDE_median_pNpS": 0.3647,
+      "median_PDE_over_VP3_pN": 1.354,
+      "PDE_over_VP3_pN_CI95": [
+        1.331,
+        1.407
+      ],
+      "median_PDE_over_VP3_dN": 1.462,
+      "PDE_over_VP3_dN_CI95": [
+        1.409,
+        1.54
+      ],
+      "wilcoxon_PDE_vs_VP3_dNdS_p": 0.007380741603101981
+    },
+    "RVB_Human": {
+      "n_pairs_total": 28,
+      "n_pairs_nonsat_dNdS": 28,
+      "VP3_median_dNdS": 0.053,
+      "VP3_dNdS_CI95": [
+        0.0481,
+        0.0665
+      ],
+      "PDE_median_dNdS": 0.1014,
+      "PDE_dNdS_CI95": [
+        0.0709,
+        0.1207
+      ],
+      "VP3_median_pNpS": 0.0695,
+      "PDE_median_pNpS": 0.1081,
+      "median_PDE_over_VP3_pN": 1.976,
+      "PDE_over_VP3_pN_CI95": [
+        1.826,
+        2.785
+      ],
+      "median_PDE_over_VP3_dN": 1.982,
+      "PDE_over_VP3_dN_CI95": [
+        1.844,
+        2.8
+      ],
+      "wilcoxon_PDE_vs_VP3_dNdS_p": 0.006548762321472168
+    },
+    "RVB_BovCapEq": {
+      "n_pairs_total": 21,
+      "n_pairs_nonsat_dNdS": 18,
+      "VP3_median_dNdS": 0.0593,
+      "VP3_dNdS_CI95": [
+        0.0535,
+        0.0614
+      ],
+      "PDE_median_dNdS": 0.0581,
+      "PDE_dNdS_CI95": [
+        0.0409,
+        0.0668
+      ],
+      "VP3_median_pNpS": 0.0717,
+      "PDE_median_pNpS": 0.076,
+      "median_PDE_over_VP3_pN": 0.98,
+      "PDE_over_VP3_pN_CI95": [
+        0.596,
+        1.263
+      ],
+      "median_PDE_over_VP3_dN": 0.98,
+      "PDE_over_VP3_dN_CI95": [
+        0.751,
+        1.268
+      ],
+      "wilcoxon_PDE_vs_VP3_dNdS_p": 0.7337265014648438
+    },
+    "RVB_Porcine": {
+      "n_pairs_total": 6,
+      "n_pairs_nonsat_dNdS": 4,
+      "VP3_median_dNdS": 0.0398,
+      "VP3_dNdS_CI95": [
+        0.0312,
+        0.0454
+      ],
+      "PDE_median_dNdS": 0.05,
+      "PDE_dNdS_CI95": [
+        0.0296,
+        0.0842
+      ],
+      "VP3_median_pNpS": 0.1218,
+      "PDE_median_pNpS": 0.1402,
+      "median_PDE_over_VP3_pN": 1.046,
+      "PDE_over_VP3_pN_CI95": [
+        0.941,
+        1.138
+      ],
+      "median_PDE_over_VP3_dN": 1.049,
+      "PDE_over_VP3_dN_CI95": [
+        0.938,
+        1.149
+      ],
+      "wilcoxon_PDE_vs_VP3_dNdS_p": 1.0
+    },
+    "RVG_Duck_HMT": {
+      "n_pairs_total": 3,
+      "n_pairs_nonsat_dNdS": 1,
+      "VP3_median_dNdS": 0.0359,
+      "VP3_dNdS_CI95": [
+        0.0127,
+        0.0591
+      ],
+      "PDE_median_dNdS": 0.154,
+      "PDE_dNdS_CI95": [
+        0.154,
+        0.154
+      ],
+      "VP3_median_pNpS": 0.0502,
+      "PDE_median_pNpS": 0.1419,
+      "median_PDE_over_VP3_pN": 3.085,
+      "PDE_over_VP3_pN_CI95": [
+        2.882,
+        3.201
+      ],
+      "median_PDE_over_VP3_dN": 3.117,
+      "PDE_over_VP3_dN_CI95": [
+        3.031,
+        3.389
+      ],
+      "wilcoxon_PDE_vs_VP3_dNdS_p": null
+    },
+    "RVG_Intact_Waterbird_HMT": {
+      "n_pairs_total": 6,
+      "n_pairs_nonsat_dNdS": 1,
+      "VP3_median_dNdS": 0.0359,
+      "VP3_dNdS_CI95": [
+        0.0127,
+        0.0591
+      ],
+      "PDE_median_dNdS": 0.154,
+      "PDE_dNdS_CI95": [
+        0.154,
+        0.154
+      ],
+      "VP3_median_pNpS": 0.2144,
+      "PDE_median_pNpS": 0.3196,
+      "median_PDE_over_VP3_pN": 2.143,
+      "PDE_over_VP3_pN_CI95": [
+        1.362,
+        3.143
+      ],
+      "median_PDE_over_VP3_dN": 2.317,
+      "PDE_over_VP3_dN_CI95": [
+        1.532,
+        3.253
+      ],
+      "wilcoxon_PDE_vs_VP3_dNdS_p": null
+    },
+    "RVG_Intact_All_incl_Avocet": {
+      "n_pairs_total": 10,
+      "n_pairs_nonsat_dNdS": 1,
+      "VP3_median_dNdS": 0.0359,
+      "VP3_dNdS_CI95": [
+        0.0127,
+        0.0591
+      ],
+      "PDE_median_dNdS": 0.13,
+      "PDE_dNdS_CI95": [
+        0.106,
+        0.154
+      ],
+      "VP3_median_pNpS": 0.3688,
+      "PDE_median_pNpS": 0.4152,
+      "median_PDE_over_VP3_pN": 1.362,
+      "PDE_over_VP3_pN_CI95": [
+        1.073,
+        2.882
+      ],
+      "median_PDE_over_VP3_dN": 1.532,
+      "PDE_over_VP3_dN_CI95": [
+        1.097,
+        3.031
+      ],
+      "wilcoxon_PDE_vs_VP3_dNdS_p": null
+    },
+    "RVG_Pigeon_Goose_HMR": {
+      "n_pairs_total": 10,
+      "n_pairs_nonsat_dNdS": 9,
+      "VP3_median_dNdS": 0.047,
+      "VP3_dNdS_CI95": [
+        0.0384,
+        0.0573
+      ],
+      "PDE_median_dNdS": 0.0703,
+      "PDE_dNdS_CI95": [
+        0.0578,
+        0.1012
+      ],
+      "VP3_median_pNpS": 0.0922,
+      "PDE_median_pNpS": 0.1234,
+      "median_PDE_over_VP3_pN": 1.384,
+      "PDE_over_VP3_pN_CI95": [
+        0.743,
+        1.509
+      ],
+      "median_PDE_over_VP3_dN": 1.406,
+      "PDE_over_VP3_dN_CI95": [
+        0.736,
+        1.535
+      ],
+      "wilcoxon_PDE_vs_VP3_dNdS_p": 0.00390625
+    },
+    "RVG_Galliform_HMN": {
+      "n_pairs_total": 10,
+      "n_pairs_nonsat_dNdS": 10,
+      "VP3_median_dNdS": 0.0405,
+      "VP3_dNdS_CI95": [
+        0.0364,
+        0.0447
+      ],
+      "PDE_median_dNdS": 0.0771,
+      "PDE_dNdS_CI95": [
+        0.0724,
+        0.0937
+      ],
+      "VP3_median_pNpS": 0.0654,
+      "PDE_median_pNpS": 0.1175,
+      "median_PDE_over_VP3_pN": 1.538,
+      "PDE_over_VP3_pN_CI95": [
+        1.495,
+        1.789
+      ],
+      "median_PDE_over_VP3_dN": 1.558,
+      "PDE_over_VP3_dN_CI95": [
+        1.512,
+        1.947
+      ],
+      "wilcoxon_PDE_vs_VP3_dNdS_p": 0.001953125
+    },
+    "RVG_Inactivated_HMR_HMN": {
+      "n_pairs_total": 45,
+      "n_pairs_nonsat_dNdS": 36,
+      "VP3_median_dNdS": 0.0416,
+      "VP3_dNdS_CI95": [
+        0.0392,
+        0.0485
+      ],
+      "PDE_median_dNdS": 0.0766,
+      "PDE_dNdS_CI95": [
+        0.0703,
+        0.0849
+      ],
+      "VP3_median_pNpS": 0.1034,
+      "PDE_median_pNpS": 0.1574,
+      "median_PDE_over_VP3_pN": 1.509,
+      "PDE_over_VP3_pN_CI95": [
+        1.46,
+        1.541
+      ],
+      "median_PDE_over_VP3_dN": 1.535,
+      "PDE_over_VP3_dN_CI95": [
+        1.5,
+        1.571
+      ],
+      "wilcoxon_PDE_vs_VP3_dNdS_p": 1.67956217147838e-07
+    }
+  },
+  "mann_whitney_tests": {
+    "PDE_over_VP3_pN:RVG_Inactivated_HMR_HMN_vs_RVB_all": {
+      "n_A": 44,
+      "median_A": 1.5087,
+      "n_B": 170,
+      "median_B": 1.3536,
+      "U_stat": 5468.0,
+      "p_value": 2.371266667787873e-06
+    },
+    "PDE_over_VP3_pN:RVG_Inactivated_HMR_HMN_vs_RVB_Human": {
+      "n_A": 44,
+      "median_A": 1.5087,
+      "n_B": 28,
+      "median_B": 1.976,
+      "U_stat": 209.0,
+      "p_value": 2.658213738877387e-06
+    },
+    "PDE_over_VP3_pN:RVG_Inactivated_HMR_HMN_vs_RVG_Intact_Waterbird_HMT": {
+      "n_A": 44,
+      "median_A": 1.5087,
+      "n_B": 6,
+      "median_B": 2.1434,
+      "U_stat": 106.0,
+      "p_value": 0.44647962812572595
+    },
+    "PDE_over_VP3_pN:RVG_Galliform_HMN_vs_RVG_Pigeon_Goose_HMR": {
+      "n_A": 10,
+      "median_A": 1.5384,
+      "n_B": 9,
+      "median_B": 1.3844,
+      "U_stat": 75.0,
+      "p_value": 0.015964678265422288
+    },
+    "PDE_over_VP3_dN:RVG_Inactivated_HMR_HMN_vs_RVB_all": {
+      "n_A": 44,
+      "median_A": 1.5347,
+      "n_B": 170,
+      "median_B": 1.4622,
+      "U_stat": 4631.0,
+      "p_value": 0.014994172800392303
+    },
+    "PDE_over_VP3_dN:RVG_Inactivated_HMR_HMN_vs_RVB_Human": {
+      "n_A": 44,
+      "median_A": 1.5347,
+      "n_B": 28,
+      "median_B": 1.9821,
+      "U_stat": 228.0,
+      "p_value": 7.60088099603817e-06
+    },
+    "PDE_over_VP3_dN:RVG_Inactivated_HMR_HMN_vs_RVG_Intact_Waterbird_HMT": {
+      "n_A": 44,
+      "median_A": 1.5347,
+      "n_B": 6,
+      "median_B": 2.317,
+      "U_stat": 60.0,
+      "p_value": 0.032792276728176334
+    },
+    "PDE_over_VP3_dN:RVG_Galliform_HMN_vs_RVG_Pigeon_Goose_HMR": {
+      "n_A": 10,
+      "median_A": 1.5585,
+      "n_B": 9,
+      "median_B": 1.4063,
+      "U_stat": 74.0,
+      "p_value": 0.019910163043817375
+    },
+    "PDE_dN_dS:RVG_Inactivated_HMR_HMN_vs_RVB_all": {
+      "n_A": 39,
+      "median_A": 0.0766,
+      "n_B": 67,
+      "median_B": 0.0881,
+      "U_stat": 1089.0,
+      "p_value": 0.1550983280560867
+    },
+    "PDE_dN_dS:RVG_Inactivated_HMR_HMN_vs_RVB_Human": {
+      "n_A": 39,
+      "median_A": 0.0766,
+      "n_B": 28,
+      "median_B": 0.1014,
+      "U_stat": 383.0,
+      "p_value": 0.03883631318602966
+    },
+    "PDE_dN_dS:RVG_Galliform_HMN_vs_RVG_Pigeon_Goose_HMR": {
+      "n_A": 10,
+      "median_A": 0.0771,
+      "n_B": 9,
+      "median_B": 0.0703,
+      "U_stat": 52.0,
+      "p_value": 0.595126048155408
+    }
+  }
+}

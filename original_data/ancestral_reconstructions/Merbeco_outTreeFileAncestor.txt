@@ -1,0 +1,56 @@
+name	parent  child
+NM_018747_-_Akap7_FL                                      N1     
+HKU5                                                      N4     
+MN611520_-_nonstructural_protein_NS3c_translation         N4     
+KJ473820_-_Orf4b_-_hypothetical_protein_ORF3c_translation N3     
+MERSr-CoV_Pangolin                                        N5     
+EF065505_-_NS3c_CDS                                       N7     
+MH002339_-_orf4b_CDS                                      N7     
+DQ648794_-_Orf4b_-_Orf4b_translation                      N8     
+KJ473822_-_Orf4b_-_hypothetical_protein_ORF3c_translation N8     
+MOW_BatCoV15-22                                           N9     
+PDF_2180                                                  N12    
+KJ477102_-_ORF4b_CDS_translation                          N14    
+MERS-CoV                                                  N14    
+NeoCoV_5038                                               N15    
+NeoCoV_RSA2011                                            N15    
+MG987421_-_ORF4b_translation                              N17    
+MG987420_-_ORF4b_translation                              N18    
+HKU25                                                     N18    
+MG021451_-_ORF4b_translation                              N20    
+LC706865_-_ORF4b_translation                              N20    
+LC706864_-_ORF4b_translation                              N22    
+SC2013                                                    N23    
+VsCoV-1                                                   N24    
+LC706863_-_ORF4b_translation                              N24    
+ON325307_-_ORF4b_CDS_-_ORF4b_translation                  N21    
+ON378807_-_Orf4b_translation                              N25    
+MERSr-CoV_Hsavii                                          N26    
+MERSr-CoV_Pkuhlii                                         N26    
+N1                                                        root!                                                      NM_018747_-_Akap7_FL N2 N9
+N2                                                        N1      N3 N5
+N3                                                        N2      N4 KJ473820_-_Orf4b_-_hypothetical_protein_ORF3c_translation
+N4                                                        N3      HKU5 MN611520_-_nonstructural_protein_NS3c_translation
+N5                                                        N2      MERSr-CoV_Pangolin N6
+N6                                                        N5      N7 N8
+N7                                                        N6      EF065505_-_NS3c_CDS MH002339_-_orf4b_CDS
+N8                                                        N6      DQ648794_-_Orf4b_-_Orf4b_translation KJ473822_-_Orf4b_-_hypothetical_protein_ORF3c_translation
+N9                                                        N1      MOW_BatCoV15-22 N10
+N10                                                       N9      N11 N25
+N11                                                       N10     N12 N16
+N12                                                       N11     PDF_2180 N13
+N13                                                       N12     N14 N15
+N14                                                       N13     KJ477102_-_ORF4b_CDS_translation MERS-CoV
+N15                                                       N13     NeoCoV_5038 NeoCoV_RSA2011
+N16                                                       N11     N17 N19
+N17                                                       N16     MG987421_-_ORF4b_translation N18
+N18                                                       N17     MG987420_-_ORF4b_translation HKU25
+N19                                                       N16     N20 N21
+N20                                                       N19     MG021451_-_ORF4b_translation LC706865_-_ORF4b_translation
+N21                                                       N19     N22 ON325307_-_ORF4b_CDS_-_ORF4b_translation
+N22                                                       N21     LC706864_-_ORF4b_translation N23
+N23                                                       N22     SC2013 N24
+N24                                                       N23     VsCoV-1 LC706863_-_ORF4b_translation
+N25                                                       N10     ON378807_-_Orf4b_translation N26
+N26                                                       N25     MERSr-CoV_Hsavii MERSr-CoV_Pkuhlii
+

@@ -1,0 +1,13 @@
+criterion,pde_total,pde_Embeco,pde_AlphaCoV,pde_ToV,pde_Merbeco,pde_InterClade,rdrp_total,rdrp_Embeco,rdrp_AlphaCoV,rdrp_ToV,rdrp_Merbeco,rdrp_InterClade
+emp_UFB_all_ge_70,27,20,3,3,1,0,25,19,2,3,1,0
+emp_UFB_bl_gt_1e4_ge_70,26,19,3,3,1,0,22,16,2,3,1,0
+emp_UFB_all_ge_80,14,13,0,1,0,0,15,13,0,2,0,0
+emp_UFB_bl_gt_1e4_ge_80,14,13,0,1,0,0,13,11,0,2,0,0
+emp_UFB_all_ge_85,14,13,0,1,0,0,15,13,0,2,0,0
+emp_UFB_bl_gt_1e4_ge_85,14,13,0,1,0,0,13,11,0,2,0,0
+emp_UFB_all_ge_90,8,8,0,0,0,0,9,9,0,0,0,0
+emp_UFB_bl_gt_1e4_ge_90,8,8,0,0,0,0,7,7,0,0,0,0
+emp_UFB_all_ge_95,4,4,0,0,0,0,6,6,0,0,0,0
+emp_UFB_bl_gt_1e4_ge_95,3,3,0,0,0,0,4,4,0,0,0,0
+strict_SH80_UFB85_bl_gt_1e4,14,13,0,1,0,0,12,10,0,2,0,0
+strict_SH90_UFB95_bl_gt_1e4,4,4,0,0,0,0,4,4,0,0,0,0

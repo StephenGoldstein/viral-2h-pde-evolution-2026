@@ -1,0 +1,200 @@
+{
+  "query_date": "2026-11-21",
+  "RNASEL_refseq_audit": {
+    "Homo_sapiens": {
+      "gene_id": "6041",
+      "refseq_protein": "NP_066956.1",
+      "length_aa": 741,
+      "pct_id_to_human": 100.0,
+      "key_sites": {
+        "Y312_25A_binding": "Y",
+        "K240_25A_binding": "K",
+        "K274_25A_binding": "K",
+        "R667_KEN_catalytic": "R",
+        "N668_KEN_catalytic": "N",
+        "H672_KEN_catalytic": "H"
+      },
+      "ken_motif_window": "FIRNLGEHIDEE"
+    },
+    "Gallus_gallus": {
+      "gene_id": "424410",
+      "refseq_protein": "XP_046778470.1",
+      "length_aa": 703,
+      "pct_id_to_human": 43.62,
+      "key_sites": {
+        "Y312_25A_binding": "R",
+        "K240_25A_binding": "R",
+        "K274_25A_binding": "Q",
+        "R667_KEN_catalytic": "R",
+        "N668_KEN_catalytic": "N",
+        "H672_KEN_catalytic": "H"
+      },
+      "ken_motif_window": "LIRNLDEH"
+    },
+    "Meleagris_gallopavo": {
+      "gene_id": "100547585",
+      "refseq_protein": "XP_010714059.2",
+      "length_aa": 686,
+      "pct_id_to_human": 43.09,
+      "key_sites": {
+        "Y312_25A_binding": "R",
+        "K240_25A_binding": "K",
+        "K274_25A_binding": "Q",
+        "R667_KEN_catalytic": "R",
+        "N668_KEN_catalytic": "N",
+        "H672_KEN_catalytic": "H"
+      },
+      "ken_motif_window": "FIRNLDEH"
+    },
+    "Anas_platyrhynchos": {
+      "gene_id": "101800595",
+      "refseq_protein": "XP_027318183.3",
+      "length_aa": 718,
+      "pct_id_to_human": 44.15,
+      "key_sites": {
+        "Y312_25A_binding": "Y",
+        "K240_25A_binding": "K",
+        "K274_25A_binding": "N",
+        "R667_KEN_catalytic": "R",
+        "N668_KEN_catalytic": "N",
+        "H672_KEN_catalytic": "H"
+      },
+      "ken_motif_window": "FIRNLDEH"
+    },
+    "Columba_livia": {
+      "gene_id": "102084643",
+      "refseq_protein": "XP_064927902.1",
+      "length_aa": 701,
+      "pct_id_to_human": 45.41,
+      "key_sites": {
+        "Y312_25A_binding": "R",
+        "K240_25A_binding": "K",
+        "K274_25A_binding": "N",
+        "R667_KEN_catalytic": "R",
+        "N668_KEN_catalytic": "N",
+        "H672_KEN_catalytic": "H"
+      },
+      "ken_motif_window": "FIRNMDEH"
+    }
+  },
+  "OASL_OAS1_refseq_audit": {
+    "Homo_sapiens_OAS1": {
+      "gene_id": "4938",
+      "refseq_protein": "NP_058132.2",
+      "length_aa": 400,
+      "pct_id_to_human_OAS1": 100.0,
+      "catalytic_triad_sites": {
+        "D75_Mg_triad": "D",
+        "D77_Mg_triad": "D",
+        "D148_Mg_triad": "D",
+        "K213_ATP_binding": "K"
+      },
+      "catalytic_DDD_intact": true,
+      "has_Cterm_UbL_extension": false
+    },
+    "Homo_sapiens_OASL": {
+      "gene_id": "8638",
+      "refseq_protein": "NP_003724.1",
+      "length_aa": 514,
+      "pct_id_to_human_OAS1": 38.2,
+      "catalytic_triad_sites": {
+        "D75_Mg_triad": "E",
+        "D77_Mg_triad": "E",
+        "D148_Mg_triad": "T",
+        "K213_ATP_binding": "K"
+      },
+      "catalytic_DDD_intact": false,
+      "has_Cterm_UbL_extension": true
+    },
+    "Gallus_gallus_OASL": {
+      "gene_id": "395908",
+      "refseq_protein": "XP_046782048.1",
+      "length_aa": 484,
+      "pct_id_to_human_OAS1": 45.58,
+      "catalytic_triad_sites": {
+        "D75_Mg_triad": "D",
+        "D77_Mg_triad": "D",
+        "D148_Mg_triad": "D",
+        "K213_ATP_binding": "K"
+      },
+      "catalytic_DDD_intact": true,
+      "has_Cterm_UbL_extension": true
+    },
+    "Meleagris_gallopavo_OASL": {
+      "gene_id": "104913141",
+      "refseq_protein": "XP_085091684.1",
+      "length_aa": 513,
+      "pct_id_to_human_OAS1": 43.94,
+      "catalytic_triad_sites": {
+        "D75_Mg_triad": "D",
+        "D77_Mg_triad": "D",
+        "D148_Mg_triad": "D",
+        "K213_ATP_binding": "K"
+      },
+      "catalytic_DDD_intact": true,
+      "has_Cterm_UbL_extension": true
+    },
+    "Anas_platyrhynchos_OASL": {
+      "gene_id": "101800895",
+      "refseq_protein": "XP_038041887.2",
+      "length_aa": 503,
+      "pct_id_to_human_OAS1": 43.78,
+      "catalytic_triad_sites": {
+        "D75_Mg_triad": "D",
+        "D77_Mg_triad": "D",
+        "D148_Mg_triad": "D",
+        "K213_ATP_binding": "K"
+      },
+      "catalytic_DDD_intact": true,
+      "has_Cterm_UbL_extension": true
+    },
+    "Columba_livia_OASL": {
+      "gene_id": "102086122",
+      "refseq_protein": "XP_005508920.1",
+      "length_aa": 518,
+      "pct_id_to_human_OAS1": 45.19,
+      "catalytic_triad_sites": {
+        "D75_Mg_triad": "D",
+        "D77_Mg_triad": "D",
+        "D148_Mg_triad": "D",
+        "K213_ATP_binding": "K"
+      },
+      "catalytic_DDD_intact": true,
+      "has_Cterm_UbL_extension": true
+    }
+  },
+  "RIGI_DDX58_repertoire": {
+    "Gallus_gallus": {
+      "order": "Galliformes",
+      "RIGI_DDX58_present": false,
+      "gene_id": null,
+      "note": "Lost in Galliformes (Barber et al. 2010 PNAS)"
+    },
+    "Meleagris_gallopavo": {
+      "order": "Galliformes",
+      "RIGI_DDX58_present": false,
+      "gene_id": null,
+      "note": "Lost in Galliformes"
+    },
+    "Anas_platyrhynchos": {
+      "order": "Anseriformes",
+      "RIGI_DDX58_present": true,
+      "gene_id": "101789567",
+      "note": "Intact RIG-I"
+    },
+    "Columba_livia": {
+      "order": "Columbiformes",
+      "RIGI_DDX58_present": true,
+      "gene_id": "102098789",
+      "note": "Intact RIG-I \u2014 falsifies galliform-specific RIG-I loss as sole driver of ancestral HMR+HMN PDE inactivation!"
+    }
+  },
+  "key_literature_pmids": {
+    "25878106": "Ogden et al. 2015 J Virol \u2014 RVBactive cleaves 2-5A; RVGinactive (NC_021589) inactive and N90T reversion fails to rescue",
+    "27849431": "Tag-El-Din-Hassan et al. 2017 J Interferon Cytokine Res \u2014 Chicken OASL (chOASL) possesses 2-5A synthetase enzymatic activity AND RNase L-independent anti-flavivirus activity",
+    "29715528": "Tag-El-Din-Hassan et al. 2018 Infect Genet Evol \u2014 Duck, goose, and chicken encode only a single OAS gene (OASL), ALL enzymatically active 2-5A synthetases; ratites (ostrich) retain both OAS1 and OASL",
+    "29973937": "Rong et al. 2018 Front Immunol \u2014 Avian (duck/ostrich) OASL activates OAS/RNase L in a UbL-dependent manner, unlike human OASL which lost 2-5A enzymatic activity",
+    "38639485": "2024 J Virol \u2014 Chicken OASL suppresses dsRNA virus (IBDV) via autophagy degradation of VP2 independently of 2-5A enzymatic activity",
+    "40127066": "2025 PLoS One \u2014 Black-headed gull (Chroicocephalus ridibundus) RVG strain gull/MR04_RV/HUN/2014 (PP239051 VP3, intact HMTI ACT!)"
+  }
+}

@@ -1,0 +1,10 @@
+ortholog,accession,species,indels_vs_2vfk,Human_5JJ2_Q9P0M2,Mouse_NM018747_NP061217,Rat_2VFK_Q6JP77,Bat_Pipistrellus_kuhlii,Bat_Myotis_lucifugus,Bat_Eptesicus_fuscus,Bat_Rhinolophus_ferrumequinum,Avian_Gallus_gallus,Avian_Anas_platyrhynchos
+Human_5JJ2_Q9P0M2,NP_057461.2,Homo sapiens,0,100.0,83.41,83.41,87.25,85.78,87.25,83.9,63.24,64.22
+Mouse_NM018747_NP061217,NP_061217.3,Mus musculus,0,83.41,100.0,96.1,79.41,78.92,79.41,78.54,57.84,60.78
+Rat_2VFK_Q6JP77,NP_001001801.1,Rattus norvegicus,0,83.41,96.1,100.0,78.43,77.94,78.43,77.56,57.35,59.8
+Bat_Pipistrellus_kuhlii,XP_036270412.1,Pipistrellus kuhlii,1,87.25,79.41,78.43,100.0,92.65,97.55,88.24,60.1,62.07
+Bat_Myotis_lucifugus,XP_023606040.1,Myotis lucifugus,1,85.78,78.92,77.94,92.65,100.0,95.1,86.27,58.13,60.1
+Bat_Eptesicus_fuscus,XP_054578259.1,Eptesicus fuscus,1,87.25,79.41,78.43,97.55,95.1,100.0,87.75,60.1,62.07
+Bat_Rhinolophus_ferrumequinum,XP_032958387.1,Rhinolophus ferrumequinum,15,83.9,78.54,77.56,88.24,86.27,87.75,100.0,61.27,63.24
+Avian_Gallus_gallus,XP_004940277.5,Gallus gallus,1,63.24,57.84,57.35,60.1,58.13,60.1,61.27,100.0,87.75
+Avian_Anas_platyrhynchos,XP_027310312.3,Anas platyrhynchos,1,64.22,60.78,59.8,62.07,60.1,62.07,63.24,87.75,100.0

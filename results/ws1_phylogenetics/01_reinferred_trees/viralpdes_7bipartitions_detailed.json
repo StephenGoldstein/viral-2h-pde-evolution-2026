@@ -1,0 +1,352 @@
+{
+  "ViralPDEs_deposited_JTT+FO_b100": {
+    "n_taxa": 173,
+    "bipartitions": {
+      "Merbeco": {
+        "present": true,
+        "label": "100",
+        "sh_alrt": null,
+        "boot": 100.0,
+        "edge_length": 1.30731
+      },
+      "RVA+MH285839": {
+        "present": true,
+        "label": "100",
+        "sh_alrt": null,
+        "boot": 100.0,
+        "edge_length": 1.28242
+      },
+      "RVBG": {
+        "present": true,
+        "label": "98",
+        "sh_alrt": null,
+        "boot": 98.0,
+        "edge_length": 0.982056
+      },
+      "ToV": {
+        "present": true,
+        "label": "52",
+        "sh_alrt": null,
+        "boot": 52.0,
+        "edge_length": 0.415675
+      },
+      "AlphaCoV": {
+        "present": true,
+        "label": "99",
+        "sh_alrt": null,
+        "boot": 99.0,
+        "edge_length": 0.418188
+      },
+      "Embeco": {
+        "present": true,
+        "label": "33",
+        "sh_alrt": null,
+        "boot": 33.0,
+        "edge_length": 0.207042
+      },
+      "Embeco+AlphaCoV": {
+        "present": true,
+        "label": "50",
+        "sh_alrt": null,
+        "boot": 50.0,
+        "edge_length": 0.314514
+      }
+    },
+    "embeco_alpha_relationship": "sister (both monophyletic inside Embeco+AlphaCoV)",
+    "backbone_5clade_splits": [
+      [
+        "(Embeco+AlphaCoV+ToV)",
+        "23",
+        0.207914
+      ],
+      [
+        "(RVA+RVBG)",
+        "40",
+        0.136025
+      ]
+    ]
+  },
+  "ViralPDEs_IQT3_MFP": {
+    "n_taxa": 173,
+    "bipartitions": {
+      "Merbeco": {
+        "present": true,
+        "label": "99.8/100",
+        "sh_alrt": 99.8,
+        "boot": 100.0,
+        "edge_length": 1.902607
+      },
+      "RVA+MH285839": {
+        "present": true,
+        "label": "100/100",
+        "sh_alrt": 100.0,
+        "boot": 100.0,
+        "edge_length": 2.479561
+      },
+      "RVBG": {
+        "present": true,
+        "label": "99.6/100",
+        "sh_alrt": 99.6,
+        "boot": 100.0,
+        "edge_length": 1.540304
+      },
+      "ToV": {
+        "present": true,
+        "label": "97.7/94",
+        "sh_alrt": 97.7,
+        "boot": 94.0,
+        "edge_length": 0.683488
+      },
+      "AlphaCoV": {
+        "present": true,
+        "label": "99.7/100",
+        "sh_alrt": 99.7,
+        "boot": 100.0,
+        "edge_length": 0.555515
+      },
+      "Embeco": {
+        "present": true,
+        "label": "94/88",
+        "sh_alrt": 94.0,
+        "boot": 88.0,
+        "edge_length": 0.274111
+      },
+      "Embeco+AlphaCoV": {
+        "present": true,
+        "label": "84.4/88",
+        "sh_alrt": 84.4,
+        "boot": 88.0,
+        "edge_length": 0.345858
+      }
+    },
+    "embeco_alpha_relationship": "sister (both monophyletic inside Embeco+AlphaCoV)",
+    "backbone_5clade_splits": [
+      [
+        "(Embeco+AlphaCoV+ToV)",
+        "77.5/77",
+        0.421898
+      ],
+      [
+        "(Merbeco+RVBG)",
+        "71.9/72",
+        0.360928
+      ]
+    ]
+  },
+  "ViralPDEs_IQT3_LGC20FG_PMSF": {
+    "n_taxa": 173,
+    "bipartitions": {
+      "Merbeco": {
+        "present": true,
+        "label": "99.8/100",
+        "sh_alrt": 99.8,
+        "boot": 100.0,
+        "edge_length": 2.994362
+      },
+      "RVA+MH285839": {
+        "present": true,
+        "label": "100/100",
+        "sh_alrt": 100.0,
+        "boot": 100.0,
+        "edge_length": 3.483537
+      },
+      "RVBG": {
+        "present": true,
+        "label": "99.4/100",
+        "sh_alrt": 99.4,
+        "boot": 100.0,
+        "edge_length": 2.403767
+      },
+      "ToV": {
+        "present": true,
+        "label": "89/96",
+        "sh_alrt": 89.0,
+        "boot": 96.0,
+        "edge_length": 0.773335
+      },
+      "AlphaCoV": {
+        "present": true,
+        "label": "99.5/90",
+        "sh_alrt": 99.5,
+        "boot": 90.0,
+        "edge_length": 0.608168
+      },
+      "Embeco": {
+        "present": true,
+        "label": "93.1/85",
+        "sh_alrt": 93.1,
+        "boot": 85.0,
+        "edge_length": 0.293726
+      },
+      "Embeco+AlphaCoV": {
+        "present": true,
+        "label": "74.6/70",
+        "sh_alrt": 74.6,
+        "boot": 70.0,
+        "edge_length": 0.290259
+      }
+    },
+    "embeco_alpha_relationship": "sister (both monophyletic inside Embeco+AlphaCoV)",
+    "backbone_5clade_splits": [
+      [
+        "(Merbeco+RVBG)",
+        "76/67",
+        0.755508
+      ],
+      [
+        "(RVA+ToV)",
+        "0/35",
+        0.071116
+      ]
+    ]
+  },
+  "ViralPDEs_Shrew_deposited_JTT+FO_b100": {
+    "n_taxa": 174,
+    "bipartitions": {
+      "Merbeco": {
+        "present": true,
+        "label": "100",
+        "sh_alrt": null,
+        "boot": 100.0,
+        "edge_length": 1.331435
+      },
+      "RVA+MH285839": {
+        "present": true,
+        "label": "100",
+        "sh_alrt": null,
+        "boot": 100.0,
+        "edge_length": 1.317783
+      },
+      "RVBG": {
+        "present": true,
+        "label": "98",
+        "sh_alrt": null,
+        "boot": 98.0,
+        "edge_length": 0.800568
+      },
+      "ToV": {
+        "present": true,
+        "label": "66",
+        "sh_alrt": null,
+        "boot": 66.0,
+        "edge_length": 0.461231
+      },
+      "AlphaCoV": {
+        "present": true,
+        "label": "96",
+        "sh_alrt": null,
+        "boot": 96.0,
+        "edge_length": 0.433959
+      },
+      "Embeco": {
+        "present": true,
+        "label": "41",
+        "sh_alrt": null,
+        "boot": 41.0,
+        "edge_length": 0.194088
+      },
+      "Embeco+AlphaCoV": {
+        "present": true,
+        "label": "54",
+        "sh_alrt": null,
+        "boot": 54.0,
+        "edge_length": 0.268453
+      }
+    },
+    "embeco_alpha_relationship": "sister (both monophyletic inside Embeco+AlphaCoV)",
+    "backbone_5clade_splits": [
+      [
+        "(Embeco+AlphaCoV+ToV)",
+        "32",
+        0.216057
+      ]
+    ],
+    "shrew_placement": {
+      "shrew_taxon": "KY370053_-_Orf4_translation",
+      "shrew_branch_length": 1.213306,
+      "attachment_parent_support": "48",
+      "sister_clades_when_rooted_at_RVA": {
+        "RVBG": 28
+      },
+      "adjacent_clades_when_rooted_at_RVA": {
+        "Merbeco": 27,
+        "ToV": 18,
+        "Embeco": 55,
+        "AlphaCoV": 10
+      }
+    }
+  },
+  "ViralPDEs_Shrew_IQT3_MFP": {
+    "n_taxa": 174,
+    "bipartitions": {
+      "Merbeco": {
+        "present": true,
+        "label": "100/100",
+        "sh_alrt": 100.0,
+        "boot": 100.0,
+        "edge_length": 2.121476
+      },
+      "RVA+MH285839": {
+        "present": true,
+        "label": "100/100",
+        "sh_alrt": 100.0,
+        "boot": 100.0,
+        "edge_length": 2.499361
+      },
+      "RVBG": {
+        "present": true,
+        "label": "99.1/100",
+        "sh_alrt": 99.1,
+        "boot": 100.0,
+        "edge_length": 1.399647
+      },
+      "ToV": {
+        "present": true,
+        "label": "99.1/100",
+        "sh_alrt": 99.1,
+        "boot": 100.0,
+        "edge_length": 0.77031
+      },
+      "AlphaCoV": {
+        "present": true,
+        "label": "99.8/100",
+        "sh_alrt": 99.8,
+        "boot": 100.0,
+        "edge_length": 0.570047
+      },
+      "Embeco": {
+        "present": true,
+        "label": "92.7/93",
+        "sh_alrt": 92.7,
+        "boot": 93.0,
+        "edge_length": 0.248326
+      },
+      "Embeco+AlphaCoV": {
+        "present": true,
+        "label": "82.7/85",
+        "sh_alrt": 82.7,
+        "boot": 85.0,
+        "edge_length": 0.255288
+      }
+    },
+    "embeco_alpha_relationship": "sister (both monophyletic inside Embeco+AlphaCoV)",
+    "backbone_5clade_splits": [
+      [
+        "(Embeco+AlphaCoV+ToV)",
+        "82.9/85",
+        0.39069
+      ]
+    ],
+    "shrew_placement": {
+      "shrew_taxon": "KY370053_-_Orf4_translation",
+      "shrew_branch_length": 2.059975,
+      "attachment_parent_support": "65.6/62",
+      "sister_clades_when_rooted_at_RVA": {
+        "RVBG": 28
+      },
+      "adjacent_clades_when_rooted_at_RVA": {
+        "Merbeco": 27
+      }
+    }
+  }
+}

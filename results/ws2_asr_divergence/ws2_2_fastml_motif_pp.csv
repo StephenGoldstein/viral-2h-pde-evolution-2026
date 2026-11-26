@@ -1,0 +1,269 @@
+clade,node_id,paper_name,motif_tag,aln_col_1idx,ungapped_pos_1idx,reconstructed_char,akap7_char,map_aa,map_pp,second_aa,second_pp,af2_plddt
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",AKAP7_PNYFL_pos1,130,60,P,P,P,0.981187,S,0.005914,91.85
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",AKAP7_PNYFL_pos2,131,61,T,N,T,0.88482,A,0.037202,92.15
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",AKAP7_PNYFL_pos3,132,62,H,Y,H,0.952731,Y,0.021273,94.19
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",AKAP7_PNYFL_pos4,133,63,Y,F,Y,0.704712,C,0.239066,95.11
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",AKAP7_PNYFL_pos5,134,64,L,L,L,0.679996,I,0.146485,96.23
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",Catalytic_HxST_1_pos1,172,96,H,H,H,0.957574,Y,0.013133,93.73
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",Catalytic_HxST_1_pos2,173,97,I,I,I,0.597822,V,0.350787,95.11
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",Catalytic_HxST_1_pos3,174,98,T,T,T,0.888289,A,0.036851,95.99
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",Catalytic_HxST_1_pos4,175,99,L,L,L,0.771453,I,0.096882,95.75
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",AKAP7_GILAG_pos1,252,168,G,G,G,0.954099,A,0.018832,91.58
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",AKAP7_GILAG_pos2,253,169,Y,I,Y,0.96363,F,0.02835,92.88
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",AKAP7_GILAG_pos3,254,170,N,L,N,0.676649,T,0.08556,91.98
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",AKAP7_GILAG_pos4,255,171,I,A,I,0.764379,V,0.179395,92.85
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",AKAP7_GILAG_pos5,256,172,Y,G,Y,0.978532,F,0.011002,93.36
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",Catalytic_HxST_2_pos1,263,179,H,H,H,0.957574,Y,0.013133,94.56
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",Catalytic_HxST_2_pos2,264,180,M,L,M,0.942222,L,0.024521,93.56
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",Catalytic_HxST_2_pos3,265,181,S,T,S,0.855131,T,0.035173,92.27
+Merbeco,N1,"AncMerbeco (Fig.3B root, trifurcating with NM_018747)",Catalytic_HxST_2_pos4,266,182,L,F,L,0.533293,I,0.203994,90.21
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",AKAP7_PNYFL_pos1,130,63,P,P,P,0.999969,S,1.7e-05,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",AKAP7_PNYFL_pos2,131,64,T,N,T,0.999515,A,0.000219,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",AKAP7_PNYFL_pos3,132,65,H,Y,H,0.999921,Y,3.2e-05,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",AKAP7_PNYFL_pos4,133,66,C,F,C,0.999993,Y,5e-06,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",AKAP7_PNYFL_pos5,134,67,I,L,I,0.998257,V,0.001505,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",Catalytic_HxST_1_pos1,172,99,H,H,H,0.999923,Y,3.1e-05,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",Catalytic_HxST_1_pos2,173,100,V,I,V,0.998638,I,0.001231,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",Catalytic_HxST_1_pos3,174,101,T,T,T,0.999515,A,0.000219,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",Catalytic_HxST_1_pos4,175,102,V,L,V,0.959591,I,0.039622,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",AKAP7_GILAG_pos1,252,173,G,G,G,0.999959,S,1.4e-05,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",AKAP7_GILAG_pos2,253,174,Y,I,Y,0.999952,F,3.3e-05,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",AKAP7_GILAG_pos3,254,175,N,L,N,0.999255,D,0.000443,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",AKAP7_GILAG_pos4,255,176,V,A,V,0.994148,I,0.003514,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",AKAP7_GILAG_pos5,256,177,Y,G,Y,0.999954,F,3e-05,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",Catalytic_HxST_2_pos1,263,184,H,H,H,0.999923,Y,3.1e-05,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",Catalytic_HxST_2_pos2,264,185,M,L,M,0.999914,L,3.5e-05,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",Catalytic_HxST_2_pos3,265,186,S,T,S,0.999257,T,0.000238,
+Merbeco,N3,"AncHKU5 (HKU5 clade, Fig.3B)",Catalytic_HxST_2_pos4,266,187,L,F,L,0.999784,M,7.4e-05,
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",AKAP7_PNYFL_pos1,130,73,P,P,P,0.999605,S,0.000191,91.75
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",AKAP7_PNYFL_pos2,131,74,T,N,T,0.993039,A,0.003024,92.39
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",AKAP7_PNYFL_pos3,132,75,H,Y,H,0.998869,Y,0.000485,93.92
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",AKAP7_PNYFL_pos4,133,76,C,F,C,0.999908,Y,6.5e-05,94.87
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",AKAP7_PNYFL_pos5,134,77,V,L,V,0.972245,I,0.024115,95.38
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",Catalytic_HxST_1_pos1,172,109,H,H,H,0.998887,Y,0.000457,95.28
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",Catalytic_HxST_1_pos2,173,110,V,I,V,0.98332,I,0.014662,96.44
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",Catalytic_HxST_1_pos3,174,111,T,T,T,0.993047,A,0.003021,96.94
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",Catalytic_HxST_1_pos4,175,112,I,L,I,0.511402,L,0.424906,95.14
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",AKAP7_GILAG_pos1,252,183,G,G,G,0.999476,S,0.000161,86.45
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",AKAP7_GILAG_pos2,253,184,Y,I,Y,0.999422,F,0.000406,87.63
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",AKAP7_GILAG_pos3,254,185,E,L,E,0.976577,D,0.019459,87.84
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",AKAP7_GILAG_pos4,255,186,I,A,I,0.981409,V,0.016403,89.62
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",AKAP7_GILAG_pos5,256,187,Y,G,Y,0.999452,F,0.000374,90.77
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",Catalytic_HxST_2_pos1,263,194,H,H,H,0.998887,Y,0.000457,96.71
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",Catalytic_HxST_2_pos2,264,195,M,L,M,0.99863,L,0.000561,95.65
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",Catalytic_HxST_2_pos3,265,196,S,T,S,0.989007,T,0.003326,95.15
+Merbeco,N5,"AncHKU4 (HKU4+Pangolin clade, Fig.3B/6D)",Catalytic_HxST_2_pos4,266,197,L,F,L,0.997228,M,0.000872,94.54
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos1,130,65,P,P,P,0.999984,S,9e-06,91.56
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos2,131,66,T,N,T,0.999775,A,0.000106,91.69
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos3,132,67,H,Y,H,0.999969,Q,1.3e-05,94.78
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos4,133,68,Y,F,Y,0.999974,F,1.6e-05,96.12
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos5,134,69,I,L,I,0.839804,V,0.133944,97.21
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos1,172,106,H,H,H,0.999969,Q,1.3e-05,97.06
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos2,173,107,I,I,I,0.999365,V,0.000578,97.55
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos3,174,108,T,T,T,0.999775,A,0.000106,96.94
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos4,175,109,L,L,L,0.999927,M,3e-05,96.89
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",AKAP7_GILAG_pos1,252,183,G,G,G,0.999982,S,7e-06,93.24
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",AKAP7_GILAG_pos2,253,184,F,I,F,0.999888,Y,0.000106,93.86
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",AKAP7_GILAG_pos3,254,185,S,L,S,0.997189,P,0.001489,91.98
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",AKAP7_GILAG_pos4,255,186,L,A,L,0.995965,I,0.003136,93.16
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",AKAP7_GILAG_pos5,256,187,Y,G,Y,0.999973,F,1.6e-05,91.95
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos1,263,194,H,H,H,0.999969,Q,1.3e-05,97.19
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos2,264,195,M,L,M,0.999964,L,1.6e-05,97.68
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos3,265,196,S,T,S,0.999632,T,0.000127,96.17
+Merbeco,N13,"AncMERS (MERS/NeoCoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos4,266,197,I,F,I,0.992173,V,0.00769,95.64
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos1,130,61,P,P,P,0.999962,S,2.1e-05,92.57
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos2,131,62,T,N,T,0.99922,A,0.00038,93.07
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos3,132,63,H,Y,H,0.999917,Q,3.4e-05,95.64
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos4,133,64,Y,F,Y,0.999936,F,4.1e-05,96.61
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos5,134,65,L,L,L,0.993856,V,0.003321,97.68
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos1,172,102,H,H,H,0.999917,Q,3.4e-05,97.1
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos2,173,103,I,I,I,0.995476,V,0.004092,97.33
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos3,174,104,T,T,T,0.99922,A,0.00038,97.06
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos4,175,105,L,L,L,0.999781,M,9.4e-05,96.95
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",AKAP7_GILAG_pos1,252,174,G,G,G,0.999943,A,2.1e-05,93.46
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",AKAP7_GILAG_pos2,253,175,Y,I,Y,0.996182,F,0.003788,94.76
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",AKAP7_GILAG_pos3,254,176,T,L,T,0.96894,N,0.012327,94.12
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",AKAP7_GILAG_pos4,255,177,I,A,I,0.993949,V,0.004267,94.5
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",AKAP7_GILAG_pos5,256,178,Y,G,Y,0.878543,H,0.121378,94.28
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos1,263,185,H,H,H,0.999917,Q,3.4e-05,95.87
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos2,264,186,L,L,L,0.941131,M,0.057328,97.02
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos3,265,187,S,T,S,0.998495,T,0.00054,95.25
+Merbeco,N16,"AncHKU25 (HKU25/SC2013/VsCoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos4,266,188,V,F,V,0.987888,I,0.011803,94.24
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos1,130,61,P,P,P,0.999749,S,0.000128,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos2,131,62,T,N,T,0.99632,A,0.001671,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos3,132,63,H,Y,H,0.99944,Q,0.00022,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos4,133,64,Y,F,Y,0.999627,F,0.000244,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",AKAP7_PNYFL_pos5,134,65,L,L,L,0.998743,M,0.000449,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos1,172,102,H,H,H,0.99944,Q,0.00022,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos2,173,103,I,I,I,0.841316,L,0.119776,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos3,174,104,T,T,T,0.99632,A,0.00167,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",Catalytic_HxST_1_pos4,175,105,L,L,L,0.99891,M,0.0004,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",AKAP7_GILAG_pos1,252,175,G,G,G,0.999634,A,0.000129,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",AKAP7_GILAG_pos2,253,176,F,I,F,0.962364,Y,0.037426,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",AKAP7_GILAG_pos3,254,177,T,L,T,0.73533,N,0.233898,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",AKAP7_GILAG_pos4,255,178,L,A,L,0.853471,I,0.089097,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",AKAP7_GILAG_pos5,256,179,Y,G,Y,0.982248,H,0.017368,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos1,263,186,H,H,H,0.99944,Q,0.00022,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos2,264,187,M,L,M,0.998404,L,0.001034,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos3,265,188,S,T,S,0.993849,T,0.002,
+Merbeco,N25,"AncEuro (European bat MERSr-CoV clade, Fig.3B/6D)",Catalytic_HxST_2_pos4,266,189,V,F,V,0.980259,I,0.018379,
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",Nterm_ADD_manual_pos1,1,1,A,A,A,0.93877,T,0.019939,83.66
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",Nterm_ADD_manual_pos2,2,2,D,D,D,0.956518,E,0.034307,84.07
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",Nterm_ADD_manual_pos3,3,3,D,D,D,0.666386,E,0.117621,90.17
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",AKAP7_PNYFL_homolog_pos1,4,4,P,P,P,0.994559,S,0.001991,93.85
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",AKAP7_PNYFL_homolog_pos2,5,5,K,K,K,0.893714,Q,0.042814,95.79
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",AKAP7_PNYFL_homolog_pos3,6,6,Y,Y,Y,0.946033,F,0.052065,97.32
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",AKAP7_PNYFL_homolog_pos4,7,7,Y,F,Y,0.86129,C,0.082711,96.48
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",Catalytic_HxST_1_pos1,16,16,H,H,H,0.985238,Y,0.005549,96.57
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",Catalytic_HxST_1_pos2,17,17,I,I,I,0.927788,V,0.053074,97.45
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",Catalytic_HxST_1_pos3,18,18,T,T,T,0.940502,A,0.021874,96.24
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",Catalytic_HxST_1_pos4,19,19,L,L,L,0.939315,I,0.029253,96.12
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",AKAP7_GILAG_pos1,76,76,G,G,G,0.556625,D,0.283219,94.76
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",AKAP7_GILAG_pos2,77,77,I,I,I,0.927746,V,0.053081,95.53
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",AKAP7_GILAG_pos3,78,78,P,L,P,0.993547,S,0.002273,94.34
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",AKAP7_GILAG_pos4,79,79,C,A,C,0.999042,S,0.000385,92.85
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",AKAP7_GILAG_pos5,80,80,Q,G,Q,0.978591,H,0.004907,87.34
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",Catalytic_HxST_2_pos1,88,88,H,H,H,0.985238,Y,0.005549,97.25
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",Catalytic_HxST_2_pos2,89,89,M,L,M,0.980168,L,0.008268,97.52
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",Catalytic_HxST_2_pos3,90,90,T,T,T,0.881547,S,0.052085,94.32
+RVBG,N1,"AncRVBG (Fig.7C root, trifurcating with NM_018747)",Catalytic_HxST_2_pos4,91,91,I,F,I,0.656065,V,0.315279,94.25
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",Nterm_ADD_manual_pos1,1,1,A,A,A,0.947412,T,0.017882,82.24
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",Nterm_ADD_manual_pos2,2,2,D,D,D,0.96362,E,0.029861,83.34
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",Nterm_ADD_manual_pos3,3,3,D,D,D,0.662514,E,0.106596,90.47
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",AKAP7_PNYFL_homolog_pos1,4,4,P,P,P,0.996886,S,0.001179,94.08
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",AKAP7_PNYFL_homolog_pos2,5,5,K,K,K,0.885249,Q,0.058755,96.06
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",AKAP7_PNYFL_homolog_pos3,6,6,Y,Y,Y,0.933379,F,0.065475,97.37
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",AKAP7_PNYFL_homolog_pos4,7,7,Y,F,Y,0.967264,C,0.015442,96.47
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",Catalytic_HxST_1_pos1,16,16,H,H,H,0.989516,Y,0.00437,95.52
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",Catalytic_HxST_1_pos2,17,17,I,I,I,0.936947,V,0.047857,96.83
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",Catalytic_HxST_1_pos3,18,18,T,T,T,0.949174,A,0.019359,95.97
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",Catalytic_HxST_1_pos4,19,19,L,L,L,0.922385,I,0.043856,96.22
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",AKAP7_GILAG_pos1,76,76,G,G,G,0.608197,D,0.207242,96.31
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",AKAP7_GILAG_pos2,77,77,I,I,I,0.936889,V,0.047869,96.64
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",AKAP7_GILAG_pos3,78,78,P,L,P,0.996481,S,0.001304,95.07
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",AKAP7_GILAG_pos4,79,79,C,A,C,0.999801,S,6.7e-05,94.17
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",AKAP7_GILAG_pos5,80,80,Q,G,Q,0.98445,H,0.003877,86.37
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",Catalytic_HxST_2_pos1,88,88,H,H,H,0.989516,Y,0.00437,96.47
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",Catalytic_HxST_2_pos2,89,89,M,L,M,0.985447,L,0.006053,96.44
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",Catalytic_HxST_2_pos3,90,90,T,T,T,0.867381,S,0.066262,90.22
+RVBG,N2,"AncRVG (RVG clade, Fig.7C)",Catalytic_HxST_2_pos4,91,91,I,F,I,0.65193,V,0.32643,89.83
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",Nterm_ADD_manual_pos1,1,1,A,A,A,1.0,T,0.0,86.95
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",Nterm_ADD_manual_pos2,2,2,D,D,D,1.0,E,0.0,88.1
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",Nterm_ADD_manual_pos3,3,3,R,D,R,1.0,K,0.0,92.29
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",AKAP7_PNYFL_homolog_pos1,4,4,P,P,P,1.0,S,0.0,95.11
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",AKAP7_PNYFL_homolog_pos2,5,5,K,K,K,1.0,R,0.0,96.75
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",AKAP7_PNYFL_homolog_pos3,6,6,F,Y,F,1.0,Y,0.0,97.8
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",AKAP7_PNYFL_homolog_pos4,7,7,Y,F,Y,1.0,F,0.0,97.13
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",Catalytic_HxST_1_pos1,16,16,H,H,H,1.0,Y,0.0,95.23
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",Catalytic_HxST_1_pos2,17,17,I,I,I,1.0,V,0.0,96.16
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",Catalytic_HxST_1_pos3,18,18,T,T,T,1.0,A,0.0,96.41
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",Catalytic_HxST_1_pos4,19,19,I,L,I,1.0,V,0.0,96.5
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",AKAP7_GILAG_pos1,76,76,G,G,G,1.0,D,0.0,97.0
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",AKAP7_GILAG_pos2,77,77,I,I,I,1.0,V,0.0,97.29
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",AKAP7_GILAG_pos3,78,78,P,L,P,1.0,S,0.0,95.88
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",AKAP7_GILAG_pos4,79,79,C,A,C,1.0,S,0.0,95.42
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",AKAP7_GILAG_pos5,80,80,Q,G,Q,1.0,H,0.0,88.5
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",Catalytic_HxST_2_pos1,88,88,H,H,H,1.0,Y,0.0,96.0
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",Catalytic_HxST_2_pos2,89,89,M,L,M,1.0,L,0.0,95.48
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",Catalytic_HxST_2_pos3,90,90,T,T,T,1.0,S,0.0,94.04
+RVBG,N3,"AncRVG_Waterbird (Waterbird clade, Fig.7C)",Catalytic_HxST_2_pos4,91,91,I,F,I,1.0,V,0.0,89.51
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",Nterm_ADD_manual_pos1,1,1,A,A,A,0.993772,T,0.002573,84.26
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",Nterm_ADD_manual_pos2,2,2,D,D,D,0.994872,E,0.004294,86.97
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",Nterm_ADD_manual_pos3,3,3,D,D,D,0.861146,N,0.088576,91.46
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",AKAP7_PNYFL_homolog_pos1,4,4,P,P,P,0.999667,S,0.000161,94.67
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",AKAP7_PNYFL_homolog_pos2,5,5,Q,K,Q,0.98356,K,0.009244,96.48
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",AKAP7_PNYFL_homolog_pos3,6,6,Y,Y,Y,0.998717,F,0.001131,97.7
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",AKAP7_PNYFL_homolog_pos4,7,7,Y,F,Y,0.999252,F,0.00046,97.18
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",Catalytic_HxST_1_pos1,16,16,H,H,H,0.99911,Y,0.000359,97.56
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",Catalytic_HxST_1_pos2,17,17,I,I,I,0.990085,V,0.00838,97.75
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",Catalytic_HxST_1_pos3,18,18,T,T,T,0.994367,A,0.002459,97.05
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",Catalytic_HxST_1_pos4,19,19,L,L,L,0.997415,I,0.00082,96.91
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",AKAP7_GILAG_pos1,76,76,R,G,R,0.53594,H,0.32324,96.47
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",AKAP7_GILAG_pos2,77,77,I,I,I,0.989751,V,0.008488,96.77
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",AKAP7_GILAG_pos3,78,78,P,L,P,0.997832,A,0.001448,95.28
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",AKAP7_GILAG_pos4,79,79,C,A,C,0.99998,S,9e-06,95.02
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",AKAP7_GILAG_pos5,80,80,Q,G,Q,0.998595,H,0.000476,88.7
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",Catalytic_HxST_2_pos1,88,88,H,H,H,0.99911,Y,0.000359,96.43
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",Catalytic_HxST_2_pos2,89,89,M,L,M,0.998952,L,0.000424,96.79
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",Catalytic_HxST_2_pos3,90,90,S,T,S,0.687549,N,0.19612,94.48
+RVBG,N4,"AncRVG_Chicken (Chicken clade, Fig.7C)",Catalytic_HxST_2_pos4,91,91,V,F,V,0.978414,I,0.019754,91.79
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",Nterm_ADD_manual_pos1,1,1,A,A,A,0.963839,T,0.013184,82.94
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",Nterm_ADD_manual_pos2,2,2,D,D,D,0.974398,E,0.021435,83.51
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",Nterm_ADD_manual_pos3,3,3,D,D,D,0.662776,E,0.143771,90.44
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",AKAP7_PNYFL_homolog_pos1,4,4,P,P,P,0.998252,S,0.000726,93.83
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",AKAP7_PNYFL_homolog_pos2,5,5,K,K,K,0.918506,R,0.029309,95.85
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",AKAP7_PNYFL_homolog_pos3,6,6,Y,Y,Y,0.968494,F,0.030707,97.46
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",AKAP7_PNYFL_homolog_pos4,7,7,C,F,C,0.62156,Y,0.212751,96.21
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",Catalytic_HxST_1_pos1,16,16,H,H,H,0.994128,Y,0.002534,96.91
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",Catalytic_HxST_1_pos2,17,17,I,I,I,0.953341,V,0.036871,97.61
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",Catalytic_HxST_1_pos3,18,18,T,T,T,0.965704,A,0.013785,96.2
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",Catalytic_HxST_1_pos4,19,19,L,L,L,0.984501,I,0.005371,96.53
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",AKAP7_GILAG_pos1,76,76,D,G,D,0.931137,E,0.036548,95.93
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",AKAP7_GILAG_pos2,77,77,I,I,I,0.953328,V,0.036874,96.96
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",AKAP7_GILAG_pos3,78,78,P,L,P,0.998178,S,0.000752,95.4
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",AKAP7_GILAG_pos4,79,79,C,A,C,0.999901,S,3.6e-05,94.12
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",AKAP7_GILAG_pos5,80,80,Q,G,Q,0.990955,H,0.00253,87.62
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",Catalytic_HxST_2_pos1,88,88,H,H,H,0.994128,Y,0.002534,97.5
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",Catalytic_HxST_2_pos2,89,89,M,L,M,0.992018,L,0.003305,97.77
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",Catalytic_HxST_2_pos3,90,90,T,T,T,0.952676,S,0.017621,94.31
+RVBG,N9,"AncRVB (RVB clade, Fig.7C)",Catalytic_HxST_2_pos4,91,91,I,F,I,0.682594,V,0.297206,95.08
+RVBG,N10,AncRVB_Porcine_candidate_N10,Nterm_ADD_manual_pos1,1,1,A,A,A,0.999989,T,5e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,Nterm_ADD_manual_pos2,2,2,D,D,D,0.999989,E,9e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,Nterm_ADD_manual_pos3,3,3,K,D,K,0.99998,R,8e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,AKAP7_PNYFL_homolog_pos1,4,4,P,P,P,0.999999,S,0.0,
+RVBG,N10,AncRVB_Porcine_candidate_N10,AKAP7_PNYFL_homolog_pos2,5,5,T,K,T,0.999977,S,7e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,AKAP7_PNYFL_homolog_pos3,6,6,Y,Y,Y,0.996414,H,0.003572,
+RVBG,N10,AncRVB_Porcine_candidate_N10,AKAP7_PNYFL_homolog_pos4,7,7,C,F,C,0.999998,Y,1e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,Catalytic_HxST_1_pos1,16,16,H,H,H,0.999998,Q,1e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,Catalytic_HxST_1_pos2,17,17,I,I,I,0.999979,V,1.9e-05,
+RVBG,N10,AncRVB_Porcine_candidate_N10,Catalytic_HxST_1_pos3,18,18,T,T,T,0.99999,A,5e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,Catalytic_HxST_1_pos4,19,19,L,L,L,0.999997,M,1e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,AKAP7_GILAG_pos1,76,76,D,G,D,0.999987,E,1.1e-05,
+RVBG,N10,AncRVB_Porcine_candidate_N10,AKAP7_GILAG_pos2,77,77,I,I,I,0.999979,V,1.9e-05,
+RVBG,N10,AncRVB_Porcine_candidate_N10,AKAP7_GILAG_pos3,78,78,P,L,P,0.999999,S,0.0,
+RVBG,N10,AncRVB_Porcine_candidate_N10,AKAP7_GILAG_pos4,79,79,C,A,C,1.0,S,0.0,
+RVBG,N10,AncRVB_Porcine_candidate_N10,AKAP7_GILAG_pos5,80,80,Q,G,Q,0.999998,H,1e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,Catalytic_HxST_2_pos1,88,88,H,H,H,0.999998,Q,1e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,Catalytic_HxST_2_pos2,89,89,M,L,M,0.999998,L,1e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,Catalytic_HxST_2_pos3,90,90,T,T,T,0.999989,A,5e-06,
+RVBG,N10,AncRVB_Porcine_candidate_N10,Catalytic_HxST_2_pos4,91,91,I,F,I,0.999966,V,3.1e-05,
+RVBG,N17,AncRVB_Bovine_candidate_N17,Nterm_ADD_manual_pos1,1,1,A,A,A,0.999415,T,0.000288,
+RVBG,N17,AncRVB_Bovine_candidate_N17,Nterm_ADD_manual_pos2,2,2,D,D,D,0.999404,E,0.000512,
+RVBG,N17,AncRVB_Bovine_candidate_N17,Nterm_ADD_manual_pos3,3,3,D,D,D,0.803085,E,0.196459,
+RVBG,N17,AncRVB_Bovine_candidate_N17,AKAP7_PNYFL_homolog_pos1,4,4,P,P,P,0.999973,S,1.5e-05,
+RVBG,N17,AncRVB_Bovine_candidate_N17,AKAP7_PNYFL_homolog_pos2,5,5,K,K,K,0.999596,R,0.000343,
+RVBG,N17,AncRVB_Bovine_candidate_N17,AKAP7_PNYFL_homolog_pos3,6,6,Y,Y,Y,0.999358,F,0.000622,
+RVBG,N17,AncRVB_Bovine_candidate_N17,AKAP7_PNYFL_homolog_pos4,7,7,A,F,A,0.998922,T,0.000422,
+RVBG,N17,AncRVB_Bovine_candidate_N17,Catalytic_HxST_1_pos1,16,16,H,H,H,0.999944,Q,2.3e-05,
+RVBG,N17,AncRVB_Bovine_candidate_N17,Catalytic_HxST_1_pos2,17,17,I,I,I,0.99865,V,0.001231,
+RVBG,N17,AncRVB_Bovine_candidate_N17,Catalytic_HxST_1_pos3,18,18,T,T,T,0.99952,A,0.000229,
+RVBG,N17,AncRVB_Bovine_candidate_N17,Catalytic_HxST_1_pos4,19,19,L,L,L,0.999852,M,6.2e-05,
+RVBG,N17,AncRVB_Bovine_candidate_N17,AKAP7_GILAG_pos1,76,76,D,G,D,0.999335,E,0.000565,
+RVBG,N17,AncRVB_Bovine_candidate_N17,AKAP7_GILAG_pos2,77,77,I,I,I,0.99865,V,0.001231,
+RVBG,N17,AncRVB_Bovine_candidate_N17,AKAP7_GILAG_pos3,78,78,P,L,P,0.999965,S,1.7e-05,
+RVBG,N17,AncRVB_Bovine_candidate_N17,AKAP7_GILAG_pos4,79,79,C,A,C,0.999998,S,1e-06,
+RVBG,N17,AncRVB_Bovine_candidate_N17,AKAP7_GILAG_pos5,80,80,Q,G,Q,0.999901,H,4.4e-05,
+RVBG,N17,AncRVB_Bovine_candidate_N17,Catalytic_HxST_2_pos1,88,88,H,H,H,0.999944,Q,2.3e-05,
+RVBG,N17,AncRVB_Bovine_candidate_N17,Catalytic_HxST_2_pos2,89,89,M,L,M,0.999947,I,2.1e-05,
+RVBG,N17,AncRVB_Bovine_candidate_N17,Catalytic_HxST_2_pos3,90,90,T,T,T,0.999492,A,0.00024,
+RVBG,N17,AncRVB_Bovine_candidate_N17,Catalytic_HxST_2_pos4,91,91,V,F,V,0.691759,I,0.164112,
+RVBG,N20,AncRVB_Human_candidate_N20,Nterm_ADD_manual_pos1,1,1,A,A,A,0.999807,T,9.3e-05,
+RVBG,N20,AncRVB_Human_candidate_N20,Nterm_ADD_manual_pos2,2,2,D,D,D,0.9998,E,0.000168,
+RVBG,N20,AncRVB_Human_candidate_N20,Nterm_ADD_manual_pos3,3,3,D,D,D,0.999085,E,0.000858,
+RVBG,N20,AncRVB_Human_candidate_N20,AKAP7_PNYFL_homolog_pos1,4,4,P,P,P,0.999989,S,6e-06,
+RVBG,N20,AncRVB_Human_candidate_N20,AKAP7_PNYFL_homolog_pos2,5,5,K,K,K,0.999869,R,0.000111,
+RVBG,N20,AncRVB_Human_candidate_N20,AKAP7_PNYFL_homolog_pos3,6,6,F,Y,F,0.998464,Y,0.001528,
+RVBG,N20,AncRVB_Human_candidate_N20,AKAP7_PNYFL_homolog_pos4,7,7,A,F,A,0.999693,T,0.000126,
+RVBG,N20,AncRVB_Human_candidate_N20,Catalytic_HxST_1_pos1,16,16,H,H,H,0.999978,Q,9e-06,
+RVBG,N20,AncRVB_Human_candidate_N20,Catalytic_HxST_1_pos2,17,17,I,I,I,0.999572,V,0.000388,
+RVBG,N20,AncRVB_Human_candidate_N20,Catalytic_HxST_1_pos3,18,18,T,T,T,0.99984,A,7.5e-05,
+RVBG,N20,AncRVB_Human_candidate_N20,Catalytic_HxST_1_pos4,19,19,L,L,L,0.999947,M,2.2e-05,
+RVBG,N20,AncRVB_Human_candidate_N20,AKAP7_GILAG_pos1,76,76,D,G,D,0.999784,E,0.000181,
+RVBG,N20,AncRVB_Human_candidate_N20,AKAP7_GILAG_pos2,77,77,I,I,I,0.999572,V,0.000388,
+RVBG,N20,AncRVB_Human_candidate_N20,AKAP7_GILAG_pos3,78,78,P,L,P,0.999989,S,6e-06,
+RVBG,N20,AncRVB_Human_candidate_N20,AKAP7_GILAG_pos4,79,79,C,A,C,0.999999,S,0.0,
+RVBG,N20,AncRVB_Human_candidate_N20,AKAP7_GILAG_pos5,80,80,Q,G,Q,0.999963,H,1.6e-05,
+RVBG,N20,AncRVB_Human_candidate_N20,Catalytic_HxST_2_pos1,88,88,H,H,H,0.999978,Q,9e-06,
+RVBG,N20,AncRVB_Human_candidate_N20,Catalytic_HxST_2_pos2,89,89,M,L,M,0.99998,I,8e-06,
+RVBG,N20,AncRVB_Human_candidate_N20,Catalytic_HxST_2_pos3,90,90,T,T,T,0.999834,A,7.8e-05,
+RVBG,N20,AncRVB_Human_candidate_N20,Catalytic_HxST_2_pos4,91,91,I,F,I,0.537295,V,0.461791,

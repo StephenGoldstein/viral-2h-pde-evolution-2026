@@ -1,0 +1,543 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/sobecovirus_cellular_akap7_and_motifs/ViralPDEs_181_3D_with_Sobeco_and_7VertebrateAKAP7.fasta
+Type of analysis: tree reconstruction
+Random seed number: 2024
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+NOTE: Alignment sequence type is auto-detected. If in doubt, specify it via -st option.
+Input data: 181 sequences with 212 amino-acid sites
+Number of constant sites: 3 (= 1.41509% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 3 (= 1.41509% of all sites)
+Number of parsimony informative sites: 206
+Number of distinct site patterns: 211
+
+SUBSTITUTION PROCESS
+--------------------
+
+Mixture model of substitution: MIX{LG+F+F,LG+FC20pi1,LG+FC20pi2,LG+FC20pi3,LG+FC20pi4,LG+FC20pi5,LG+FC20pi6,LG+FC20pi7,LG+FC20pi8,LG+FC20pi9,LG+FC20pi10,LG+FC20pi11,LG+FC20pi12,LG+FC20pi13,LG+FC20pi14,LG+FC20pi15,LG+FC20pi16,LG+FC20pi17,LG+FC20pi18,LG+FC20pi19,LG+FC20pi20}+G4
+
+  No  Component      Rate    Weight   Parameters
+   1  LG+F          1.0000   0.7861   LG+F+F
+   2  LG+FC20pi1    1.0000   0.0066   LG+FC20pi1
+   3  LG+FC20pi2    1.0000   0.0375   LG+FC20pi2
+   4  LG+FC20pi3    1.0000   0.0184   LG+FC20pi3
+   5  LG+FC20pi4    1.0000   0.0077   LG+FC20pi4
+   6  LG+FC20pi5    1.0000   0.0100   LG+FC20pi5
+   7  LG+FC20pi6    1.0000   0.0060   LG+FC20pi6
+   8  LG+FC20pi7    1.0000   0.0111   LG+FC20pi7
+   9  LG+FC20pi8    1.0000   0.0000   LG+FC20pi8
+  10  LG+FC20pi9    1.0000   0.0000   LG+FC20pi9
+  11  LG+FC20pi10   1.0000   0.0063   LG+FC20pi10
+  12  LG+FC20pi11   1.0000   0.0100   LG+FC20pi11
+  13  LG+FC20pi12   1.0000   0.0336   LG+FC20pi12
+  14  LG+FC20pi13   1.0000   0.0000   LG+FC20pi13
+  15  LG+FC20pi14   1.0000   0.0000   LG+FC20pi14
+  16  LG+FC20pi15   1.0000   0.0061   LG+FC20pi15
+  17  LG+FC20pi16   1.0000   0.0000   LG+FC20pi16
+  18  LG+FC20pi17   1.0000   0.0250   LG+FC20pi17
+  19  LG+FC20pi18   1.0000   0.0261   LG+FC20pi18
+  20  LG+FC20pi19   1.0000   0.0046   LG+FC20pi19
+  21  LG+FC20pi20   1.0000   0.0049   LG+FC20pi20
+
+Model for mixture component 1: LG+F
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0431
+  pi(R) = 0.0347
+  pi(N) = 0.0444
+  pi(D) = 0.0638
+  pi(C) = 0.0186
+  pi(Q) = 0.0406
+  pi(E) = 0.0538
+  pi(G) = 0.0483
+  pi(H) = 0.0407
+  pi(I) = 0.0856
+  pi(L) = 0.1017
+  pi(K) = 0.0651
+  pi(M) = 0.0265
+  pi(F) = 0.0573
+  pi(P) = 0.0433
+  pi(S) = 0.0567
+  pi(T) = 0.0529
+  pi(W) = 0.0094
+  pi(Y) = 0.0403
+  pi(V) = 0.0733
+
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.8875
+
+ Category  Relative_rate  Proportion
+  1         0.2795         0.2500
+  2         0.6425         0.2500
+  3         1.0669         0.2500
+  4         2.0111         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -15990.3432 (s.e. 503.4642)
+Unconstrained log-likelihood (without tree): -1134.2100
+Number of free parameters (#branches + #model parameters): 393
+Akaike information criterion (AIC) score: 32766.6864
+Corrected Akaike information criterion (AICc) score: 342450.6864
+Bayesian information criterion (BIC) score: 34085.8248
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 393
+Sample size (n, alignment length): 212
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 42.6401
+Sum of internal branch lengths: 30.7425 (72.0977% of tree length)
+
+WARNING: 26 near-zero internal branches (<0.0047) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'AB354579_-_32_kDa_protein_CDS' is drawn at root
+
++**AB354579_-_32_kDa_protein_CDS
+|
+|        +--AY391777_-_NS2a_CDS
+|     +--|
+|     |  |                    +--AY700211_-_nonstructural_protein_2a_CDS
+|     |  |                 +--|
+|     |  |                 |  +--NC_012936_-_32_kD_non-structural_protein_CDS
+|     |  |              +--|
+|     |  |              |  |                       +--KF294370_-_Orf2
+|     |  |              |  |                    +--|
+|     |  |              |  |                    |  +--KF294371_-_Orf2
+|     |  |              |  |                 +--|
+|     |  |              |  |                 |  +**KY370051_-_Orf2
+|     |  |              |  |              +--|
+|     |  |              |  |              |  |  +--KF294372_-_Orf2
+|     |  |              |  |              |  +**|
+|     |  |              |  |              |     |  +**MW773844_-_Orf2
+|     |  |              |  |              |     +--|
+|     |  |              |  |              |        +--MZ328295_-_NS2a_CDS
+|     |  |              |  |           +--|
+|     |  |              |  |           |  |     +--KY370043_-_Orf2
+|     |  |              |  |           |  |  +--|
+|     |  |              |  |           |  |  |  |     +--KY370048_-_Orf2
+|     |  |              |  |           |  |  |  |  +--|
+|     |  |              |  |           |  |  |  |  |  |  +--KY370049_-_Orf2
+|     |  |              |  |           |  |  |  |  |  +--|
+|     |  |              |  |           |  |  |  |  |     +--MT085173_-_Orf2
+|     |  |              |  |           |  |  |  +**|
+|     |  |              |  |           |  |  |     |  +--MW855473_-_Orf2
+|     |  |              |  |           |  |  |     +--|
+|     |  |              |  |           |  |  |        +--OM480511_-_Orf2
+|     |  |              |  |           |  +--|
+|     |  |              |  |           |     +--MT820632_-_Orf2
+|     |  |              |  |        +**|
+|     |  |              |  |        |  |  +--MT085168_-_Orf2
+|     |  |              |  |        |  +--|
+|     |  |              |  |        |     +--MT085172_-_Orf2
+|     |  |              |  |     +--|
+|     |  |              |  |     |  |  +--MT085170_-_Orf2
+|     |  |              |  |     |  +--|
+|     |  |              |  |     |     +--MT085174_-_Orf2
+|     |  |              |  |  +--|
+|     |  |              |  |  |  +--MT085171_-_Orf2
+|     |  |              |  +--|
+|     |  |              |     |  +--MH687968_-_nonstructural_protein_NS2a_CDS
+|     |  |              |     +--|
+|     |  |              |        +--MH687970_-_nonstructural_protein_NS2a_CDS
+|     |  |           +--|
+|     |  |           |  |  +--MZ293743_-_NS2_protein_CDS
+|     |  |           |  +--|
+|     |  |           |     |  +--NC_046954_-_Orf2
+|     |  |           |     +--|
+|     |  |           |        |  +--OM373090_-_Orf2
+|     |  |           |        +--|
+|     |  |           |           |                                                  +--AB792646
+|     |  |           |           |                                               +--|
+|     |  |           |           |                                               |  |  +--MK292705
+|     |  |           |           |                                               |  +--|
+|     |  |           |           |                                               |     +--MT815944
+|     |  |           |           |                                            +--|
+|     |  |           |           |                                            |  +--JN903523
+|     |  |           |           |                                         +--|
+|     |  |           |           |                                         |  |                          +--FJ947375
+|     |  |           |           |                                         |  |                       +--|
+|     |  |           |           |                                         |  |                       |  +**KX778614
+|     |  |           |           |                                         |  |                    +--|
+|     |  |           |           |                                         |  |                    |  |  +**HM534674
+|     |  |           |           |                                         |  |                    |  +**|
+|     |  |           |           |                                         |  |                    |     +--KY055418
+|     |  |           |           |                                         |  |                 +--|
+|     |  |           |           |                                         |  |                 |  +**KX655530
+|     |  |           |           |                                         |  |              +**|
+|     |  |           |           |                                         |  |              |  +--KX988277
+|     |  |           |           |                                         |  |           +--|
+|     |  |           |           |                                         |  |           |  +--MT025866
+|     |  |           |           |                                         |  |        +**|
+|     |  |           |           |                                         |  |        |  |  +**JX290177
+|     |  |           |           |                                         |  |        |  +--|
+|     |  |           |           |                                         |  |        |     +**KC113251
+|     |  |           |           |                                         |  |     +--|
+|     |  |           |           |                                         |  |     |  +--MH624175
+|     |  |           |           |                                         |  |  +--|
+|     |  |           |           |                                         |  |  |  +--MK227400
+|     |  |           |           |                                         |  +--|
+|     |  |           |           |                                         |     |  +--MH285828
+|     |  |           |           |                                         |     +--|
+|     |  |           |           |                                         |        |  +**MH285839
+|     |  |           |           |                                         |        +--|
+|     |  |           |           |                                         |           +**NC_040408
+|     |  |           |           |                                      +--|
+|     |  |           |           |                                      |  |           +--KC178781
+|     |  |           |           |                                      |  |        +--|
+|     |  |           |           |                                      |  |        |  +--KY055429
+|     |  |           |           |                                      |  |     +--|
+|     |  |           |           |                                      |  |     |  |                       +--KC178782
+|     |  |           |           |                                      |  |     |  |                    +--|
+|     |  |           |           |                                      |  |     |  |                    |  +--MF997037
+|     |  |           |           |                                      |  |     |  |                 +**|
+|     |  |           |           |                                      |  |     |  |                 |  |  +**KC178788
+|     |  |           |           |                                      |  |     |  |                 |  +--|
+|     |  |           |           |                                      |  |     |  |                 |     |  +**KX655440
+|     |  |           |           |                                      |  |     |  |                 |     +--|
+|     |  |           |           |                                      |  |     |  |                 |        +**KX655475
+|     |  |           |           |                                      |  |     |  |              +**|
+|     |  |           |           |                                      |  |     |  |              |  +--KC178784
+|     |  |           |           |                                      |  |     |  |           +**|
+|     |  |           |           |                                      |  |     |  |           |  +--KX655464
+|     |  |           |           |                                      |  |     |  |        +--|
+|     |  |           |           |                                      |  |     |  |        |  +--KC178783
+|     |  |           |           |                                      |  |     |  |     +**|
+|     |  |           |           |                                      |  |     |  |     |  +**KX655508
+|     |  |           |           |                                      |  |     |  |  +--|
+|     |  |           |           |                                      |  |     |  |  |  +--KC178786
+|     |  |           |           |                                      |  |     |  +--|
+|     |  |           |           |                                      |  |     |     +--KX655453
+|     |  |           |           |                                      |  |  +--|
+|     |  |           |           |                                      |  |  |  +--KC178789
+|     |  |           |           |                                      |  +--|
+|     |  |           |           |                                      |     |  +--KU956008
+|     |  |           |           |                                      |     +--|
+|     |  |           |           |                                      |        +--LC074700
+|     |  |           |           |                      +---------------|
+|     |  |           |           |                      |               +--MT276819
+|     |  |           |           |             +--------|
+|     |  |           |           |             |        |                                +--EU490416
+|     |  |           |           |             |        |                             +--|
+|     |  |           |           |             |        |                             |  |  +--EU490417
+|     |  |           |           |             |        |                             |  +--|
+|     |  |           |           |             |        |                             |     |        +--GU377215
+|     |  |           |           |             |        |                             |     |     +**|
+|     |  |           |           |             |        |                             |     |     |  +**JQ904184
+|     |  |           |           |             |        |                             |     |  +--|
+|     |  |           |           |             |        |                             |     |  |  |  +**GU377226
+|     |  |           |           |             |        |                             |     |  |  +**|
+|     |  |           |           |             |        |                             |     |  |     |  +**JQ904185
+|     |  |           |           |             |        |                             |     |  |     +--|
+|     |  |           |           |             |        |                             |     |  |        +**KP753136
+|     |  |           |           |             |        |                             |     +**|
+|     |  |           |           |             |        |                             |        |  +**GU391303
+|     |  |           |           |             |        |                             |        +--|
+|     |  |           |           |             |        |                             |           +**NC_021551
+|     |  |           |           |             |        |                          +--|
+|     |  |           |           |             |        |                          |  |        +--KR052716
+|     |  |           |           |             |        |                          |  |     +--|
+|     |  |           |           |             |        |                          |  |     |  +--KU744406
+|     |  |           |           |             |        |                          |  |  +--|
+|     |  |           |           |             |        |                          |  |  |  +--MG272129
+|     |  |           |           |             |        |                          |  +--|
+|     |  |           |           |             |        |                          |     +--MK379278
+|     |  |           |           |             |        |                       +--|
+|     |  |           |           |             |        |                       |  |         +--KY689689
+|     |  |           |           |             |        |                       |  |      +--|
+|     |  |           |           |             |        |                       |  |      |  |     +--LC185660
+|     |  |           |           |             |        |                       |  |      |  |  +**|
+|     |  |           |           |             |        |                       |  |      |  |  |  +**LC185664
+|     |  |           |           |             |        |                       |  |      |  +**|
+|     |  |           |           |             |        |                       |  |      |     +**LC185665
+|     |  |           |           |             |        |                       |  |   +**|
+|     |  |           |           |             |        |                       |  |   |  +--MZ327690
+|     |  |           |           |             |        |                       |  +---|
+|     |  |           |           |             |        |                       |      +--LC185668
+|     |  |           |           |             |        |                    +--|
+|     |  |           |           |             |        |                    |  |         +--KC876012
+|     |  |           |           |             |        |                    |  |      +--|
+|     |  |           |           |             |        |                    |  |      |  +--MF768266
+|     |  |           |           |             |        |                    |  |   +--|
+|     |  |           |           |             |        |                    |  |   |  |     +--KJ752086
+|     |  |           |           |             |        |                    |  |   |  |  +**|
+|     |  |           |           |             |        |                    |  |   |  |  |  +--NC_021589
+|     |  |           |           |             |        |                    |  |   |  +--|
+|     |  |           |           |             |        |                    |  |   |     +--KY689678
+|     |  |           |           |             |        |                    |  +---|
+|     |  |           |           |             |        |                    |      +--MH453852
+|     |  |           |           |             |        +--------------------|
+|     |  |           |           |             |                             |   +--MT894415
+|     |  |           |           |             |                             +---|
+|     |  |           |           |             |                                 +**MW388695
+|     |  |           |           |          +--|
+|     |  |           |           |          |  |                                           +--DQ648794_-_Orf4b_-_Orf4b_translation
+|     |  |           |           |          |  |                                        +--|
+|     |  |           |           |          |  |                                        |  +--KJ473822_-_Orf4b_-_hypothetical_protein_ORF3c_translation
+|     |  |           |           |          |  |                                     +--|
+|     |  |           |           |          |  |                                     |  +--EF065505_-_NS3c_CDS
+|     |  |           |           |          |  |                                  +--|
+|     |  |           |           |          |  |                                  |  +**MH002339_-_orf4b_CDS
+|     |  |           |           |          |  |                              +---|
+|     |  |           |           |          |  |                              |   +--MERSr-CoV_Pangolin
+|     |  |           |           |          |  |                          +---|
+|     |  |           |           |          |  |                          |   |      +--HKU5
+|     |  |           |           |          |  |                          |   |   +--|
+|     |  |           |           |          |  |                          |   |   |  +--MN611520_-_nonstructural_protein_NS3c_translation
+|     |  |           |           |          |  |                          |   +---|
+|     |  |           |           |          |  |                          |       +--KJ473820_-_Orf4b_-_hypothetical_protein_ORF3c_translation
+|     |  |           |           |          |  +--------------------------|
+|     |  |           |           |          |                             |              +--HKU25
+|     |  |           |           |          |                             |           +--|
+|     |  |           |           |          |                             |           |  +**MG987420_-_ORF4b_translation
+|     |  |           |           |          |                             |        +--|
+|     |  |           |           |          |                             |        |  +**MG987421_-_ORF4b_translation
+|     |  |           |           |          |                             |     +--|
+|     |  |           |           |          |                             |     |  |              +**LC706863_-_ORF4b_translation
+|     |  |           |           |          |                             |     |  |           +--|
+|     |  |           |           |          |                             |     |  |           |  +**VsCoV-1
+|     |  |           |           |          |                             |     |  |        +**|
+|     |  |           |           |          |                             |     |  |        |  +--LC706864_-_ORF4b_translation
+|     |  |           |           |          |                             |     |  |     +--|
+|     |  |           |           |          |                             |     |  |     |  +**SC2013
+|     |  |           |           |          |                             |     |  |  +--|
+|     |  |           |           |          |                             |     |  |  |  +--ON325307_-_ORF4b_CDS_-_ORF4b_translation
+|     |  |           |           |          |                             |     |  +--|
+|     |  |           |           |          |                             |     |     |  +--LC706865_-_ORF4b_translation
+|     |  |           |           |          |                             |     |     +--|
+|     |  |           |           |          |                             |     |        +--MG021451_-_ORF4b_translation
+|     |  |           |           |          |                             |  +--|
+|     |  |           |           |          |                             |  |  |           +--KJ477102_-_ORF4b_CDS_translation
+|     |  |           |           |          |                             |  |  |        +--|
+|     |  |           |           |          |                             |  |  |        |  +**MERS-CoV
+|     |  |           |           |          |                             |  |  |     +--|
+|     |  |           |           |          |                             |  |  |     |  |  +**NeoCoV_5038
+|     |  |           |           |          |                             |  |  |     |  +--|
+|     |  |           |           |          |                             |  |  |     |     +--NeoCoV_RSA2011
+|     |  |           |           |          |                             |  |  |  +--|
+|     |  |           |           |          |                             |  |  |  |  +--PDF_2180
+|     |  |           |           |          |                             |  |  +--|
+|     |  |           |           |          |                             |  |     |     +**MERSr-CoV_Hsavii
+|     |  |           |           |          |                             |  |     |  +--|
+|     |  |           |           |          |                             |  |     |  |  +--MERSr-CoV_Pkuhlii
+|     |  |           |           |          |                             |  |     +--|
+|     |  |           |           |          |                             |  |        +--ON378807_-_Orf4b_translation
+|     |  |           |           |          |                             +--|
+|     |  |           |           |          |                                +--MOW_BatCoV15-22
+|     |  |           |           |      +---|
+|     |  |           |           |      |   |  +----------------PX207553_Sobecovirus_ORF3a
+|     |  |           |           |      |   +**|
+|     |  |           |           |      |      |                              +--AKAP7_Human_5JJ2
+|     |  |           |           |      |      |                           +**|
+|     |  |           |           |      |      |                           |  +--AKAP7_BankVole_Myodes
+|     |  |           |           |      |      |                        +--|
+|     |  |           |           |      |      |                        |  +--AKAP7_Shrew_Sorex
+|     |  |           |           |      |      |                     +--|
+|     |  |           |           |      |      |                     |  |  +--AKAP7_MallardDuck_Anas
+|     |  |           |           |      |      |                     |  +--|
+|     |  |           |           |      |      |                     |     +--AKAP7_Alligator
+|     |  |           |           |      |      +---------------------|
+|     |  |           |           |      |                            |  +---AKAP7_Frog_Xenopus
+|     |  |           |           |      |                            +--|
+|     |  |           |           |      |                               +----AKAP7_Zebrafish_Danio
+|     |  |           |           |  +---|
+|     |  |           |           |  |   |           +--Antelope_ToV
+|     |  |           |           |  |   |        +--|
+|     |  |           |           |  |   |        |  |        +**BToV_Kagoshima
+|     |  |           |           |  |   |        |  |     +--|
+|     |  |           |           |  |   |        |  |     |  +--Bangali_ToV
+|     |  |           |           |  |   |        |  |  +--|
+|     |  |           |           |  |   |        |  |  |  +--BToV_Yak
+|     |  |           |           |  |   |        |  +--|
+|     |  |           |           |  |   |        |     |                    +--Guangxi_ToV
+|     |  |           |           |  |   |        |     |                 +**|
+|     |  |           |           |  |   |        |     |                 |  +--PToV_HB1
+|     |  |           |           |  |   |        |     |              +**|
+|     |  |           |           |  |   |        |     |              |  +--PToV_ZJU39
+|     |  |           |           |  |   |        |     |           +--|
+|     |  |           |           |  |   |        |     |           |  +--Hubei_ToV
+|     |  |           |           |  |   |        |     |        +--|
+|     |  |           |           |  |   |        |     |        |  +--PToV_SH1
+|     |  |           |           |  |   |        |     |     +--|
+|     |  |           |           |  |   |        |     |     |  +--PToV_NPL2014
+|     |  |           |           |  |   |        |     |  +--|
+|     |  |           |           |  |   |        |     |  |  |     +--PToV_15211
+|     |  |           |           |  |   |        |     |  |  |  +--|
+|     |  |           |           |  |   |        |     |  |  |  |  +**PToV_15215
+|     |  |           |           |  |   |        |     |  |  +--|
+|     |  |           |           |  |   |        |     |  |     +**PToV_Ibaraki
+|     |  |           |           |  |   |        |     +--|
+|     |  |           |           |  |   |        |        +--PToV_Ger
+|     |  |           |           |  |   |     +--|
+|     |  |           |           |  |   |     |  |     +--BreV
+|     |  |           |           |  |   |     |  |  +--|
+|     |  |           |           |  |   |     |  |  |  +**PToV_Tasmania
+|     |  |           |           |  |   |     |  +--|
+|     |  |           |           |  |   |     |     +--Goat_ToV
+|     |  |           |           |  |   +-----|
+|     |  |           |           |  |         +--Berne_ToV
+|     |  |           |           +--|
+|     |  |           |              |              +--KY370045_-_Orf2
+|     |  |           |              |           +--|
+|     |  |           |              |           |  |        +--MK163627_-_NS2_CDS
+|     |  |           |              |           |  |     +--|
+|     |  |           |              |           |  |     |  |  +--MW802582_-_Orf2
+|     |  |           |              |           |  |     |  +--|
+|     |  |           |              |           |  |     |     +--NC_032730_-_Orf2
+|     |  |           |              |           |  |  +**|
+|     |  |           |              |           |  |  |  |  +--MT549854_-_NS2_CDS
+|     |  |           |              |           |  |  |  +--|
+|     |  |           |              |           |  |  |     +--MT820626_-_ORF2_CDS
+|     |  |           |              |           |  +--|
+|     |  |           |              |           |     +--MZ328301_-_NS2_CDS
+|     |  |           |              |        +--|
+|     |  |           |              |        |  +--MT820627_-_ORF2_CDS
+|     |  |           |              |    +---|
+|     |  |           |              |    |   +--KY370054_-_Orf2a
+|     |  |           |              +----|
+|     |  |           |                   +--MZ577265_-_NS2_CDS
+|     |  |        +--|
+|     |  |        |  +--KY370052_-_Orf2
+|     |  |     +--|
+|     |  |     |  |        +--KF294357_-_Orf2
+|     |  |     |  |     +--|
+|     |  |     |  |     |  |        +--KY370047_-_Orf2
+|     |  |     |  |     |  |     +--|
+|     |  |     |  |     |  |     |  |  +**MT820628_-_NS2a_CDS
+|     |  |     |  |     |  |     |  +--|
+|     |  |     |  |     |  |     |     +--MT820629_-_NS2a_CDS
+|     |  |     |  |     |  |  +**|
+|     |  |     |  |     |  |  |  +--MT820630_-_NS2a_CDS
+|     |  |     |  |     |  +--|
+|     |  |     |  |     |     +--MW802581_-_Orf2
+|     |  |     |  |  +--|
+|     |  |     |  |  |  +--NC_026011_-_non-structural_protein_NS2a_CDS
+|     |  |     |  +--|
+|     |  |     |     +--MH687976_-_nonstructural_protein_NS2a_CDS
+|     |  |  +--|
+|     |  |  |  |  +**EF446615_-_NS2_CDS
+|     |  |  |  +--|
+|     |  |  |     |  +--LC061272_-_NS2_CDS
+|     |  |  |     +--|
+|     |  |  |        |     +**LC061273_-_NS2_CDS
+|     |  |  |        |  +**|
+|     |  |  |        |  |  +**LC061274_-_NS2_CDS
+|     |  |  |        +--|
+|     |  |  |           +--MZ562881_-_NS2_accessory_protein_CDS
+|     |  +--|
+|     |     |  +**OL770366_-_NS2_CDS
+|     |     +--|
+|     |        +**OM937885_-_NS2_CDS
+|  +--|
+|  |  |  +--DQ011855_-_NS2_CDS
+|  |  +--|
+|  |     |  +**KY994645_-_NS2_CDS
+|  |     +--|
+|  |        +--MF083115_-_NS2_CDS
++--|
+|  |           +**EF424621_-_32_kDa_non-structural_protein_CDS
+|  |        +--|
+|  |        |  +**EF424623_-_32_kDa_non-structural_protein_CDS
+|  |     +**|
+|  |     |  |  +**FJ425184_-_32_kDa_non-structural_protein_CDS
+|  |     |  +--|
+|  |     |     +**FJ425189_-_32_kDa_non-structural_protein_CDS
+|  |  +--|
+|  |  |  +--MN514967_-_NS2_protein_CDS
+|  +--|
+|     +--KU558922_-_32kDa_CDS
+|
++**JX860640_-_32_kDa_protein_CDS
+
+Tree in newick format:
+
+(AB354579_-_32_kDa_protein_CDS:0.0000010000,(((AY391777_-_NS2a_CDS:0.0234820163,(((((((AY700211_-_nonstructural_protein_2a_CDS:0.0569848301,NC_012936_-_32_kD_non-structural_protein_CDS:0.0734875952):0.0949387059,((((((((KF294370_-_Orf2:0.0123871835,KF294371_-_Orf2:0.0065688146):0.0127894271,KY370051_-_Orf2:0.0000010000):0.0389623747,(KF294372_-_Orf2:0.0385110498,(MW773844_-_Orf2:0.0003809147,MZ328295_-_NS2a_CDS:0.0444051951):0.0262005930):0.0000027534):0.0142420935,((KY370043_-_Orf2:0.0564042258,((KY370048_-_Orf2:0.0062975647,(KY370049_-_Orf2:0.0568005706,MT085173_-_Orf2:0.0322881036):0.0283018099):0.0063323805,(MW855473_-_Orf2:0.0092576937,OM480511_-_Orf2:0.0064667169):0.0301348205):0.0000021571):0.0207261149,MT820632_-_Orf2:0.0468954033):0.0106546677):0.0208363688,(MT085168_-_Orf2:0.0174897570,MT085172_-_Orf2:0.0644775309):0.0175373852):0.0000021571,(MT085170_-_Orf2:0.0061326464,MT085174_-_Orf2:0.0190123692):0.0255196882):0.0401019974,MT085171_-_Orf2:0.0641582418):0.0275260349,(MH687968_-_nonstructural_protein_NS2a_CDS:0.0313029995,MH687970_-_nonstructural_protein_NS2a_CDS:0.0066952323):0.0651849874):0.1640749102):0.2636176318,(MZ293743_-_NS2_protein_CDS:0.5001762855,(NC_046954_-_Orf2:0.4429108890,(OM373090_-_Orf2:0.3848778803,((((((((((AB792646:0.0430845287,(MK292705:0.0254514586,MT815944:0.0078154498):0.0500894255):0.0894724317,JN903523:0.0855255972):0.0373180895,(((((((((FJ947375:0.0079072402,KX778614:0.0000010000):0.0158929950,(HM534674:0.0000010000,KY055418:0.1177128346):0.0000010000):0.0079108944,KX655530:0.0000010000):0.0241159983,KX988277:0.0514097152):0.0000010000,MT025866:0.0320550118):0.0324564800,(JX290177:0.0000010000,KC113251:0.0000010000):0.0159240125):0.0000010000,MH624175:0.0080153787):0.0112179454,MK227400:0.0244653615):0.1485049909,(MH285828:0.0762496198,(MH285839:0.0000010000,NC_040408:0.0000010000):0.2477511931):0.0575473541):0.0197473626):0.0423046801,((((KC178781:0.0169034293,KY055429:0.0588452440):0.0205803480,((((((((KC178782:0.0253211065,MF997037:0.0253014386):0.0080044430,(KC178788:0.0000010000,(KX655440:0.0000010000,KX655475:0.0000010000):0.0081510467):0.0082129410):0.0000010000,KC178784:0.0081840605):0.0000010000,KX655464:0.0166209509):0.0000010000,KC178783:0.0165008978):0.0081864648,KX655508:0.0000010000):0.0000010000,KC178786:0.0164066197):0.0075449362,KX655453:0.0255401340):0.0562229252):0.0067370422,KC178789:0.0479896271):0.0824031112,(KU956008:0.0256375390,LC074700:0.0083184523):0.0858638843):0.0674131294):0.3307187607,MT276819:0.1475283854):2.2449957018,(((((EU490416:0.0205133292,(EU490417:0.0109986981,(((GU377215:0.0110131499,JQ904184:0.0000010000):0.0000010000,(GU377226:0.0000010000,(JQ904185:0.0000010000,KP753136:0.0000010000):0.0110901463):0.0000010000):0.0110040517,(GU391303:0.0000010000,NC_021551:0.0000010000):0.0110097422):0.0000010000):0.0841245807):0.3162528082,(((KR052716:0.0516290534,KU744406:0.0810480232):0.0662256872,MG272129:0.0862451158):0.0913741253,MK379278:0.1135150605):0.1529885063):0.3167885513,(((KY689689:0.0117087675,((LC185660:0.0117130262,LC185664:0.0000010000):0.0000010000,LC185665:0.0000010000):0.0000010000):0.0103730266,MZ327690:0.0375374202):0.0000027682,LC185668:0.0772400164):0.5339913541):0.4548353710,(((KC876012:0.0760428204,MF768266:0.1645991225):0.0966361733,((KJ752086:0.0723826803,NC_021589:0.0405241758):0.0022280352,KY689678:0.0904667098):0.0963905774):0.2003226765,MH453852:0.1700898338):0.5700331913):0.0820646840,(MT894415:0.0733734945,MW388695:0.0000022366):0.6495972342):2.8058605740):1.3217384440,((((((DQ648794_-_Orf4b_-_Orf4b_translation:0.0179083550,KJ473822_-_Orf4b_-_hypothetical_protein_ORF3c_translation:0.0111752340):0.0175404912,EF065505_-_NS3c_CDS:0.0254595900):0.0059967183,MH002339_-_orf4b_CDS:0.0039121941):0.2323556877,MERSr-CoV_Pangolin:0.1163041703):0.5547459621,((HKU5:0.0228033301,MN611520_-_nonstructural_protein_NS3c_translation:0.0125029642):0.0482944879,KJ473820_-_Orf4b_-_hypothetical_protein_ORF3c_translation:0.0419995705):0.5658213229):0.5350005362,(((((HKU25:0.0233345275,MG987420_-_ORF4b_translation:0.0000010000):0.0057381780,MG987421_-_ORF4b_translation:0.0000010000):0.2783073598,(((((LC706863_-_ORF4b_translation:0.0000010000,VsCoV-1:0.0000010000):0.0058208137,LC706864_-_ORF4b_translation:0.0058254957):0.0000010000,SC2013:0.0000010000):0.0867076114,ON325307_-_ORF4b_CDS_-_ORF4b_translation:0.0572721350):0.0401235120,(LC706865_-_ORF4b_translation:0.0543780017,MG021451_-_ORF4b_translation:0.1344838608):0.1926578204):0.0344176500):0.1601670555,((((KJ477102_-_ORF4b_CDS_translation:0.0054001157,MERS-CoV:0.0000010000):0.1116151009,(NeoCoV_5038:0.0000010000,NeoCoV_RSA2011:0.0160922418):0.0207816887):0.2027277312,PDF_2180:0.2093915660):0.4705551968,((MERSr-CoV_Hsavii:0.0000021571,MERSr-CoV_Pkuhlii:0.0167673254):0.1236959229,ON378807_-_Orf4b_translation:0.4321074044):0.2390301082):0.1066807616):0.2217024127,MOW_BatCoV15-22:0.2704800653):0.3484713912):3.7186301174):0.0366954315,(PX207553_Sobecovirus_ORF3a:2.3058877180,((((AKAP7_Human_5JJ2:0.0584114646,AKAP7_BankVole_Myodes:0.1578652428):0.0000020873,AKAP7_Shrew_Sorex:0.2199580117):0.2787737100,(AKAP7_MallardDuck_Anas:0.1434674185,AKAP7_Alligator:0.1872087498):0.0617371246):0.1274428014,(AKAP7_Frog_Xenopus:0.5606305544,AKAP7_Zebrafish_Danio:0.6975098301):0.1075413988):3.0622044731):0.0000021087):0.6030682551,(((Antelope_ToV:0.2166483782,(((BToV_Kagoshima:0.0000010000,Bangali_ToV:0.0710330657):0.0237316470,BToV_Yak:0.0170787681):0.0324642284,(((((((Guangxi_ToV:0.0078900393,PToV_HB1:0.0238832679):0.0000010000,PToV_ZJU39:0.0078704661):0.0000010000,Hubei_ToV:0.0078927947):0.0352032787,PToV_SH1:0.0089618429):0.0156651129,PToV_NPL2014:0.0084510211):0.0245406790,((PToV_15211:0.0080710892,PToV_15215:0.0000010000):0.0080112203,PToV_Ibaraki:0.0000010000):0.0081517071):0.0098146732,PToV_Ger:0.0160560559):0.0076118102):0.0848078265):0.1301119601,((BreV:0.0081690816,PToV_Tasmania:0.0000010000):0.0216456583,Goat_ToV:0.0197566454):0.0938071643):0.0989550135,Berne_ToV:0.0613320798):0.9121195044):0.5483252994,((((KY370045_-_Orf2:0.0181149946,(((MK163627_-_NS2_CDS:0.0351107691,(MW802582_-_Orf2:0.0174741682,NC_032730_-_Orf2:0.0055341804):0.0118986668):0.0170960993,(MT549854_-_NS2_CDS:0.0229114581,MT820626_-_ORF2_CDS:0.0478959624):0.0116217029):0.0000021571,MZ328301_-_NS2_CDS:0.0403437011):0.0468500927):0.0550949774,MT820627_-_ORF2_CDS:0.0867360718):0.0259387910,KY370054_-_Orf2a:0.0348418627):0.5402480536,MZ577265_-_NS2_CDS:0.3047089984):0.6978428631):0.2020492603):0.1545046386):0.2571211291):0.0794116980):0.2614387740,KY370052_-_Orf2:0.2427464977):0.1277748849,(((KF294357_-_Orf2:0.0060965949,(((KY370047_-_Orf2:0.0331831940,(MT820628_-_NS2a_CDS:0.0000010000,MT820629_-_NS2a_CDS:0.0062048484):0.1143169462):0.1140339054,MT820630_-_NS2a_CDS:0.0247421868):0.0000028321,MW802581_-_Orf2:0.0061915724):0.0061950572):0.0055789351,NC_026011_-_non-structural_protein_NS2a_CDS:0.0379890450):0.0246991639,MH687976_-_nonstructural_protein_NS2a_CDS:0.0475136565):0.3398274480):0.1650903031,(EF446615_-_NS2_CDS:0.0000021571,(LC061272_-_NS2_CDS:0.0115513669,((LC061273_-_NS2_CDS:0.0000010000,LC061274_-_NS2_CDS:0.0000010000):0.0000010000,MZ562881_-_NS2_accessory_protein_CDS:0.0057906257):0.0057850633):0.0116969686):0.3654551769):0.1152073049,(OL770366_-_NS2_CDS:0.0000010000,OM937885_-_NS2_CDS:0.0000010000):0.0788645072):0.0213974465):0.0083097005,(DQ011855_-_NS2_CDS:0.0175890682,(KY994645_-_NS2_CDS:0.0000010000,MF083115_-_NS2_CDS:0.0057977542):0.0117148178):0.0238639167):0.0088891071,((((EF424621_-_32_kDa_non-structural_protein_CDS:0.0000010000,EF424623_-_32_kDa_non-structural_protein_CDS:0.0000010000):0.0057633738,(FJ425184_-_32_kDa_non-structural_protein_CDS:0.0000010000,FJ425189_-_32_kDa_non-structural_protein_CDS:0.0000010000):0.0057912222):0.0000010000,MN514967_-_NS2_protein_CDS:0.0117192250):0.0101174465,KU558922_-_32kDa_CDS:0.0176643154):0.0071574058):0.0060855574,JX860640_-_32_kDa_protein_CDS:0.0000010000);
+
+
+USER TREES
+----------
+
+See /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/sobecovirus_cellular_akap7_and_motifs/au_181_3d_eval_c20.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH    p-WKH    p-WSH       c-ELW       p-AU
+-------------------------------------------------------------------------------------------
+  1 -15924.50333       0   0.255 +  0.534 +      1 +  0.534 +   0.92 +     0.251 +        1 + 
+  2 -15925.31189 0.80855   0.278 +  0.466 +  0.802 +  0.466 +  0.801 +     0.274 +    0.569 + 
+  3 -15931.78756  7.2842  0.0545 +  0.222 +  0.576 +  0.222 +  0.581 +    0.0547 +    0.262 + 
+  4 -15927.55819  3.0549   0.181 +  0.368 +  0.717 +  0.368 +  0.722 +     0.179 +    0.454 + 
+  5  -15930.6768  6.1735  0.0671 +  0.227 +  0.591 +  0.227 +  0.641 +    0.0676 +    0.352 + 
+  6 -15932.96315  8.4598    0.02 -  0.162 +  0.492 +  0.162 +  0.494 +     0.024 -    0.135 + 
+  7 -15929.33233   4.829   0.141 +  0.322 +  0.642 +  0.322 +  0.639 +     0.141 +    0.373 + 
+  8 -15931.65326  7.1499  0.0048 -  0.155 +  0.559 +  0.155 +  0.508 +   0.00802 -   0.0696 + 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+p-WKH   : p-value of weighted KH test.
+p-WSH   : p-value of weighted SH test.
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+Currently, we only support exporting AliSim commands automatically from the analysis for common models of DNA, Protein, Binary, and Morphological data. To simulate data from other models (mixture, lie-markov, etc), please refer to the User Manual of AliSim. Thanks!
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Tue Nov 24 13:30:48 2026
+Total CPU time used: 118 seconds (0h:1m:57s)
+Total wall-clock time used: 75 seconds (0h:1m:14s)
+

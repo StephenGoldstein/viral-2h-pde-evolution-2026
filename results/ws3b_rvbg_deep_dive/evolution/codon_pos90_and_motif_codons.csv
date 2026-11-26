@@ -1,0 +1,39 @@
+accession,lineage,group,is_dedup_rep,host_category,avian_order,country,collection_date,motif1_HxST,motif2_HxST,col90_aa,col90_codon,col15_aa,col15_codon,col51_aa,col51_codon,col54_aa,col54_codon,col78_aa,col82_aa,loop_93_98,col105_aa,col105_codon,cds_matches_translation,has_assembly_ngap_or_X
+EU490416,RVB,RVB_deposited,1,Human,Mammalia,China,,HITL,HMTI,T,ACG,N,AAT,G,GGC,K,AAG,P,H,TECNVP,R,AGA,True,0
+EU490417,RVB,RVB_deposited,1,Human,Mammalia,India,,HITL,HMTV,T,ACA,N,AAT,G,GGC,R,AGG,P,H,TERNVP,R,AGG,True,0
+GU377215,RVB,RVB_deposited,1,Human,Mammalia,India,Jan-2008,HITL,HMTV,T,ACA,N,AAT,G,GGC,K,AAG,P,H,TESNVP,R,AGG,True,0
+GU377226,RVB,RVB_deposited,1,Human,Mammalia,India,Nov-2007,HITL,HMTV,T,ACA,N,AAT,G,GGC,K,AAG,P,H,TESNVP,R,AGG,True,0
+GU391303,RVB,RVB_deposited,1,Human,Mammalia,Bangladesh,Mar-2002,HITL,HMTV,T,ACA,N,AAT,G,GGC,K,AAG,P,H,TERNVP,R,AGG,True,0
+JQ904184,RVB,RVB_deposited,1,Human,Mammalia,India,Apr-2010,HITL,HMTV,T,ACA,N,AAT,G,GGC,K,AAG,P,H,TESNVP,R,AGG,True,0
+JQ904185,RVB,RVB_deposited,1,Human,Mammalia,India,Jun-2010,HITL,HMTV,T,ACA,N,AAT,G,GGC,K,AAG,P,H,TESNVP,R,AGG,True,0
+KP753136,RVB,RVB_deposited,1,Human,Mammalia,Senegal,20-Dec-2010,HITL,HMTV,T,ACA,N,AAT,G,GGC,K,AAG,P,H,TESNVP,R,AGG,True,0
+KR052716,RVB,RVB_deposited,1,Porcine,Mammalia,USA: Ohio,,HITL,HMTL,T,ACT,N,AAC,G,GGC,N,AAT,A,H,DDKNIP,R,AGG,True,0
+KU744406,RVB,RVB_deposited,1,Porcine,Mammalia,Russia,Nov-2015,HITL,HMTL,T,ACT,N,AAT,G,GGC,N,AAC,P,H,DDRNVP,K,AAA,True,0
+KY689689,RVB,RVB_deposited,1,Other_Mammal,Mammalia,USA,2016,HITL,HMTI,T,ACA,N,AAC,G,GGA,D,GAT,P,T,DQSDIP,S,TCG,True,0
+LC185660,RVB,RVB_deposited,1,Bovine,Mammalia,Japan,1999,HITL,HMTI,T,ACA,N,AAC,G,GGA,D,GAT,P,T,DQSDIP,S,TCA,True,0
+LC185664,RVB,RVB_deposited,1,Bovine,Mammalia,Japan,2005,HITL,HMTI,T,ACA,N,AAC,G,GGA,D,GAT,P,T,DQSDIP,S,TCA,True,0
+LC185665,RVB,RVB_deposited,1,Bovine,Mammalia,Japan,2005,HITL,HMTI,T,ACA,N,AAC,G,GGA,D,GAT,P,T,DQSDIP,S,TCA,True,0
+LC185667,RVB,RVB_deposited,1,Bovine,Mammalia,Japan,2006,HITL,HMTI,T,ACA,N,AAC,G,GGA,D,GAT,P,T,DQSDIP,S,TCA,True,0
+LC185668,RVB,RVB_deposited,1,Bovine,Mammalia,Japan,2011,HITL,HMTI,T,ACA,N,AAC,G,GGA,D,GAT,P,T,DQSDIP,S,TCG,True,0
+MG272129,RVB,RVB_deposited,1,Porcine,Mammalia,USA: Illinois,03-Jul-2013,HITL,HMTL,T,ACT,N,AAT,G,GGT,K,AAG,P,H,DEKCLP,R,AGA,True,0
+MK379278,RVB,RVB_deposited,1,Porcine,Mammalia,China,Apr-2017,HITL,HMTV,T,ACA,N,AAT,G,GGT,P,CCC,P,H,DEKCIP,R,CGA,True,0
+MZ327690,RVB,RVB_deposited,1,Other_Mammal,Mammalia,USA,17-Mar-2021,HITL,HMTI,T,ACG,N,AAC,G,GGA,D,GAT,P,T,DQSDIP,S,TCG,True,0
+NC_021551,RVB,RVB_deposited,0,Human,Mammalia,Bangladesh,,HITL,HMTV,T,ACA,N,AAT,G,GGC,K,AAG,P,H,TERNVP,R,AGG,True,0
+MK204403,RVG,RVG_new_NCBI,1,Duck/Anseriform,Anseriformes,Australia: Victoria,2017,HITI,----,-,,N,AAC,X,NNN,X,NNG,-,-,------,E,GAG,True,1
+MT894415,RVG,RVG_deposited,1,Duck/Anseriform,Anseriformes,Australia,Aug-2018,HITI,HMTI,T,ACG,N,AAC,A,GCT,K,AAA,P,H,DD-DIP,R,AGG,True,0
+MW388695,RVG,RVG_deposited,1,Duck/Anseriform,Anseriformes,Australia,Nov-2019,HITI,HMTI,T,ACG,N,AAT,A,GCT,K,AAA,P,H,DD-DMP,R,AGG,True,0
+PP558644,RVG,RVG_new_NCBI,1,Duck/Anseriform,Anseriformes,USA,2021,HITI,HMTI,T,ACA,N,AAT,A,GCG,R,AGG,P,H,DD-DVP,K,AAG,True,0
+PQ465875,RVG,RVG_new_NCBI,1,Goose/Anseriform,Anseriformes,China: Sichuan province,Aug-2023,HITL,HMRV,R,AGA,S,AGT,G,GGA,N,AAC,P,S,EDGDDK,E,GAA,True,0
+MH453852,RVG,RVG_deposited,1,Shorebird/Charadriiform,Charadriiformes,Australia: Innaminka Regional Reserve,2013,HITL,HMSV,S,AGT,S,AGT,N,AAT,K,AAA,P,S,EDGDDK,R,AGA,True,1
+PP239051,RVG,RVG_new_NCBI,1,Shorebird/Charadriiform,Charadriiformes,Hungary,Jul-2014,HITL,HMTI,T,ACT,G,GGA,G,GGC,P,CCC,G,S,EGVKPI,K,AAG,True,0
+PQ572708,RVG,RVG_new_NCBI,1,Shorebird/Charadriiform,Charadriiformes,"Antarctica: South Shetland Islands, Keller Peninsula",02-Feb-2023,HITI,HMKT,K,AAA,R,AGA,G,GGA,E,GAA,G,S,GKPLIK,C,TGT,True,0
+KC876012,RVG,RVG_deposited,1,Pigeon/Dove,Columbiformes,Hong Kong,2011,HITL,HMRV,R,AGA,S,AGT,K,AAA,N,AAT,P,S,EDGDDK,E,GAG,True,0
+MF768266,RVG,RVG_deposited,1,Pigeon/Dove,Columbiformes,China,2014-03-01,HITL,HMRV,R,AGA,S,AGT,K,AAG,N,AAT,P,S,EDGDDK,E,GAA,True,0
+OR800298,RVG,RVG_new_NCBI,1,Pigeon/Dove,Columbiformes,Thailand,20-Jun-2023,HITL,HMRV,R,AGA,S,AGT,K,AAA,N,AAT,P,S,EDGDDK,E,GAG,True,0
+PP849433,RVG,RVG_new_NCBI,1,Pigeon/Dove,Columbiformes,Poland,02-Aug-2023,HITL,HMRV,R,AGA,S,AGT,K,AAA,N,AAT,P,S,DDGDDK,E,GAA,True,0
+JQ920005,RVG,RVG_new_NCBI,0,Chicken,Galliformes,Germany,2003,HITL,HMNV,N,AAT,S,AGT,K,AAA,N,AAT,A,S,EDGDDK,E,GAG,True,0
+KJ752086,RVG,RVG_deposited,1,Chicken,Galliformes,South Africa: Giyani-Limpopo,06-Feb-2011,HITL,HMNV,N,AAT,S,AGT,E,GAA,N,AAT,A,S,EDGDDK,E,GAA,True,0
+KY689678,RVG,RVG_deposited,1,Turkey,Galliformes,USA,2016,HITL,HMNV,N,AAT,S,AGT,K,AAA,N,AAC,A,S,EDGDDK,E,GAG,True,0
+MF120216,RVG,RVG_new_NCBI,1,Turkey,Galliformes,USA,2016,HITL,HMNV,N,AAT,S,AGT,K,AAA,N,AAC,A,S,EDGDDK,E,GAG,True,0
+NC_021589,RVG,RVG_deposited,1,Chicken,Galliformes,Germany,2003,HITL,HMNV,N,AAT,S,AGT,K,AAA,N,AAT,A,S,EDGDDK,E,GAG,True,0
+PP228908,RVG,RVG_new_NCBI,1,Chicken,Galliformes,South Africa,28-Jan-2022,HITL,HMNV,N,AAC,S,AGT,R,AGA,S,AGT,A,S,EDGDDK,E,GAA,True,0

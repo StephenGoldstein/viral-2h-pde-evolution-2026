@@ -1,0 +1,107 @@
+{
+  "mantel_pairwise_matrices": {
+    "regimeC_core_13models_seqid_vs_RMSD": {
+      "n_taxa": 13,
+      "n_pairs": 78,
+      "pearson_r": -0.9487,
+      "r2": 0.9,
+      "mantel_p_pearson": 0.0001,
+      "spearman_rho": -0.7699,
+      "mantel_p_spearman": 0.0001,
+      "n_perm": 10000
+    },
+    "regimeC_core_13models_seqid_vs_TMmax": {
+      "n_taxa": 13,
+      "n_pairs": 78,
+      "pearson_r": 0.924,
+      "r2": 0.8538,
+      "mantel_p_pearson": 0.0001,
+      "spearman_rho": 0.647,
+      "mantel_p_spearman": 0.0003,
+      "n_perm": 10000
+    },
+    "regimeC_6clade_means_interclade_seqid_vs_RMSD": {
+      "n_taxa": 6,
+      "n_pairs": 15,
+      "pearson_r": -0.8518,
+      "r2": 0.7256,
+      "mantel_p_pearson": 0.0056,
+      "spearman_rho": -0.6792,
+      "mantel_p_spearman": 0.0069,
+      "n_perm": 10000
+    },
+    "regimeC_6clade_means_interclade_seqid_vs_TMmax": {
+      "n_taxa": 6,
+      "n_pairs": 15,
+      "pearson_r": 0.7447,
+      "r2": 0.5545,
+      "mantel_p_pearson": 0.0373,
+      "spearman_rho": 0.3128,
+      "mantel_p_spearman": 0.23738,
+      "n_perm": 10000
+    },
+    "regimeA_full_noncore_seqid_vs_RMSD": {
+      "n_taxa": 19,
+      "n_pairs": 171,
+      "pearson_r": -0.7308,
+      "r2": 0.5341,
+      "mantel_p_pearson": 0.0001,
+      "spearman_rho": -0.5149,
+      "mantel_p_spearman": 0.0001,
+      "n_perm": 10000
+    }
+  },
+  "host_5JJ2_clade_means": {
+    "C_core_compact_vs_5JJ2_n6_clades": {
+      "n_clades": 6,
+      "clades": [
+        "Embeco",
+        "Merbeco",
+        "RVA",
+        "RVBG",
+        "Rodent_AlphaCoV",
+        "Torovirus"
+      ],
+      "seqid_vs_TM_norm_viral_spearman_rho": 0.8286,
+      "seqid_vs_TM_norm_viral_spearman_p": 0.04156,
+      "seqid_vs_TM_norm_viral_pearson_r": 0.9048,
+      "seqid_vs_TM_norm_viral_pearson_p": 0.01316,
+      "seqid_vs_RMSD_spearman_rho": -0.3143,
+      "seqid_vs_RMSD_spearman_p": 0.54409
+    },
+    "C_core_plddt70_vs_5JJ2_n6_clades": {
+      "n_clades": 6,
+      "clades": [
+        "Embeco",
+        "Merbeco",
+        "RVA",
+        "RVBG",
+        "Rodent_AlphaCoV",
+        "Torovirus"
+      ],
+      "seqid_vs_TM_norm_viral_spearman_rho": 0.8286,
+      "seqid_vs_TM_norm_viral_spearman_p": 0.04156,
+      "seqid_vs_TM_norm_viral_pearson_r": 0.8098,
+      "seqid_vs_TM_norm_viral_pearson_p": 0.05081,
+      "seqid_vs_RMSD_spearman_rho": -0.3143,
+      "seqid_vs_RMSD_spearman_p": 0.54409
+    },
+    "B_plddt70_vs_5JJ2_n6_clades": {
+      "n_clades": 6,
+      "clades": [
+        "Embeco",
+        "Merbeco",
+        "RVA",
+        "RVBG",
+        "Rodent_AlphaCoV",
+        "Torovirus"
+      ],
+      "seqid_vs_TM_norm_viral_spearman_rho": 0.7143,
+      "seqid_vs_TM_norm_viral_spearman_p": 0.11079,
+      "seqid_vs_TM_norm_viral_pearson_r": 0.3208,
+      "seqid_vs_TM_norm_viral_pearson_p": 0.53526,
+      "seqid_vs_RMSD_spearman_rho": -0.0286,
+      "seqid_vs_RMSD_spearman_p": 0.95715
+    }
+  }
+}

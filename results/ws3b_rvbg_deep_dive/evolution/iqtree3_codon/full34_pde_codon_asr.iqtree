@@ -1,0 +1,143 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws3b_rvbg_deep_dive/evolution/expanded_pde_codon.fa
+User tree file name: /Users/stephengoldstein/Library/Mobile Documents/com~apple~CloudDocs/PNAS_2024_reanalysis/results/ws3b_rvbg_deep_dive/evolution/iqtree3_expanded/vp3_backbone_clean_topo.nwk
+Type of analysis: tree reconstruction
+Random seed number: 2024
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 34 sequences with 129 codon sites
+Number of constant sites: 16 (= 12.4031% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 16 (= 12.4031% of all sites)
+Number of parsimony informative sites: 113
+Number of distinct site patterns: 116
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: MGK+F3X4
+
+Nonsynonymous/synonymous ratio (omega): 0.0876
+Transition/transversion ratio (kappa): 4.0036
+Model of rate heterogeneity: Uniform
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -4639.7034 (s.e. 216.1087)
+Unconstrained log-likelihood (without tree): -592.1852
+Number of free parameters (#branches + #model parameters): 76
+Akaike information criterion (AIC) score: 9431.4068
+Corrected Akaike information criterion (AICc) score: 9656.4837
+Bayesian information criterion (BIC) score: 9648.7525
+
+Total tree length (sum of branch lengths): 27.1371
+Sum of internal branch lengths: 17.3873 (64.0719% of tree length)
+
+WARNING: 6 near-zero internal branches (<0.0078) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'EU490416' is drawn at root
+
+NOTE: Branch lengths are interpreted as number of nucleotide substitutions per codon site!
+      Rescale them by 1/3 if you want to have #nt substitutions per nt site
+
++--EU490416
+| (Node1)
+|     +--EU490417
+|  +**| (Node3)
+|  |  +--GU391303
++--| (Node2)
+|  |  +--GU377215
+|  +--| (Node4)
+|     |  +--GU377226
+|     +**| (Node5)
+|        |     +--JQ904184
+|        |  +**| (Node7)
+|        |  |  +--KP753136
+|        +--| (Node6)
+|           +**JQ904185
+|
+|                                                         +**KC876012
+|                                                      +--| (Node16)
+|                                                      |  +**OR800298
+|                                                   +--| (Node15)
+|                                                   |  +--PP849433
+|                                               +---| (Node14)
+|                                               |   |  +--MF768266
+|                                               |   +--| (Node17)
+|                                               |      +--PQ465875
+|                                           +---| (Node13)
+|                                           |   |        +--KJ752086
+|                                           |   |     +--| (Node20)
+|                                           |   |     |  +--NC_021589
+|                                           |   |  +--| (Node19)
+|                                           |   |  |  +--PP228908
+|                                           |   +--| (Node18)
+|                                           |      |  +--KY689678
+|                                           |      +--| (Node21)
+|                                           |         +--MF120216
+|                                   +-------| (Node12)
+|                                   |       +------MH453852
+|                            +------| (Node11)
+|                            |      +---------------------PP239051
+|                  +---------| (Node10)
+|                  |         |                     +--MT894415
+|                  |         |                 +---| (Node23)
+|                  |         |                 |   +--MW388695
+|                  |         +-----------------| (Node22)
+|                  |                           +----PP558644
+|         +--------| (Node9)
+|         |        |                     +--KY689689
+|         |        |                  +--| (Node26)
+|         |        |                  |  +--MZ327690
+|         |        |               +**| (Node25)
+|         |        |               |  |  +--LC185660
+|         |        |               |  +--| (Node27)
+|         |        |               |     |     +**LC185664
+|         |        |               |     |  +**| (Node29)
+|         |        |               |     |  |  +**LC185665
+|         |        |               |     +**| (Node28)
+|         |        |               |        +**LC185667
+|         |        +---------------| (Node24)
+|         |                        +--LC185668
++---------| (Node8)
+          |            +--KR052716
+          |         +--| (Node32)
+          |         |  +--KU744406
+          |      +--| (Node31)
+          |      |  +--MG272129
+          +------| (Node30)
+                 +--MK379278
+
+Tree in newick format:
+
+(EU490416:0.1314382420,((EU490417:0.0178446512,GU391303:0.0090168927)Node3:0.0000024434,(GU377215:0.0303739667,(GU377226:0.0139063558,((JQ904184:0.0177407736,KP753136:0.0087945657)Node7:0.0000022178,JQ904185:0.0000025240)Node6:0.0125752715)Node5:0.0000018302)Node4:0.0693057635)Node2:0.2911546650,(((((((((KC876012:0.0000018301,OR800298:0.0000018301)Node16:0.2103565998,PP849433:0.2463365501)Node15:0.1229599277,(MF768266:0.3372913879,PQ465875:0.4238079280)Node17:0.1202406395)Node14:0.6385663978,(((KJ752086:0.1803293335,NC_021589:0.1807988716)Node20:0.0675416427,PP228908:0.3996621881)Node19:0.0806562339,(KY689678:0.0131659995,MF120216:0.0239006291)Node21:0.2377134845)Node18:0.3502777825)Node13:0.6498968889,MH453852:1.1336946863)Node12:1.2979507558,PP239051:3.2958358449)Node11:1.1838111944,((MT894415:0.0293525283,MW388695:0.1156903424)Node23:0.6218648289,PP558644:0.8247134530)Node22:2.7079680410)Node10:1.5095077609,(((KY689689:0.0228442895,MZ327690:0.1584350681)Node26:0.0296224182,(LC185660:0.0174678237,((LC185664:0.0000018301,LC185665:0.0000018301)Node29:0.0000025462,LC185667:0.0000025482)Node28:0.0000025365)Node27:0.0591193813)Node25:0.0000021899,LC185668:0.2735004199)Node24:2.4555542330)Node9:1.4146317860,(((KR052716:0.3311560172,KU744406:0.4017393093)Node32:0.4065538127,MG272129:0.4397938844)Node31:0.3815278631,MK379278:0.4608445695)Node30:1.1359622981)Node8:1.5423025263)Node1;
+
+ALISIM COMMAND
+--------------
+Currently, we only support exporting AliSim commands automatically from the analysis for common models of DNA, Protein, Binary, and Morphological data. To simulate data from other models (mixture, lie-markov, etc), please refer to the User Manual of AliSim. Thanks!
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Nov 21 19:21:12 2026
+Total CPU time used: 3.38138 seconds (0h:0m:3s)
+Total wall-clock time used: 2.79479 seconds (0h:0m:2s)
+

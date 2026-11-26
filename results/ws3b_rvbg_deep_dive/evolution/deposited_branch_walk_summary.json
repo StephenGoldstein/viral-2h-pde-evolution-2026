@@ -1,0 +1,493 @@
+{
+  "node_mapping": {
+    "AncRVBG": {
+      "fastml_node": "N1",
+      "iqtree_node": "Node20",
+      "n_leaves": 28,
+      "leaves": [
+        "EU490416",
+        "EU490417",
+        "GU377215",
+        "GU377226",
+        "GU391303",
+        "JQ904184",
+        "JQ904185",
+        "KC876012",
+        "KJ752086",
+        "KP753136",
+        "KR052716",
+        "KU744406",
+        "KY689678",
+        "KY689689",
+        "LC185660",
+        "LC185664",
+        "LC185665",
+        "LC185667",
+        "LC185668",
+        "MF768266",
+        "MG272129",
+        "MH453852",
+        "MK379278",
+        "MT894415",
+        "MW388695",
+        "MZ327690",
+        "NC_021551",
+        "NC_021589"
+      ],
+      "iqtree_branch_len": 0.0,
+      "description": "Root of RVB+RVG (28 taxa)"
+    },
+    "AncRVG": {
+      "fastml_node": "N2",
+      "iqtree_node": "Node21",
+      "n_leaves": 8,
+      "leaves": [
+        "KC876012",
+        "KJ752086",
+        "KY689678",
+        "MF768266",
+        "MH453852",
+        "MT894415",
+        "MW388695",
+        "NC_021589"
+      ],
+      "iqtree_branch_len": 0.0986,
+      "description": "Root of RVG (8 taxa: 2 Waterbird + 6 Chicken)"
+    },
+    "AncRVG_waterbird": {
+      "fastml_node": "N3",
+      "iqtree_node": "Node27",
+      "n_leaves": 2,
+      "leaves": [
+        "MT894415",
+        "MW388695"
+      ],
+      "iqtree_branch_len": 0.55867,
+      "description": "Waterbird RVG clade (MT894415, MW388695; intact HMT)"
+    },
+    "AncRVG_chicken": {
+      "fastml_node": "N4",
+      "iqtree_node": "Node22",
+      "n_leaves": 6,
+      "leaves": [
+        "KC876012",
+        "KJ752086",
+        "KY689678",
+        "MF768266",
+        "MH453852",
+        "NC_021589"
+      ],
+      "iqtree_branch_len": 0.6515,
+      "description": "Chicken RVG stem (6 taxa: basal HMS MH453852 + 5 HMR/HMN)"
+    },
+    "AncRVG_HMR_HMN": {
+      "fastml_node": "N5",
+      "iqtree_node": "Node23",
+      "n_leaves": 5,
+      "leaves": [
+        "KC876012",
+        "KJ752086",
+        "KY689678",
+        "MF768266",
+        "NC_021589"
+      ],
+      "iqtree_branch_len": 0.15814,
+      "description": "Inactivated Chicken RVG stem (5 taxa: 2 HMR + 3 HMN)"
+    },
+    "AncRVG_HMN": {
+      "fastml_node": "N6",
+      "iqtree_node": "Node24",
+      "n_leaves": 3,
+      "leaves": [
+        "KJ752086",
+        "KY689678",
+        "NC_021589"
+      ],
+      "iqtree_branch_len": 0.0711,
+      "description": "Chicken HMN clade (3 taxa: KY689678, NC_021589, KJ752086)"
+    },
+    "AncRVG_HMN_core": {
+      "fastml_node": "N7",
+      "iqtree_node": "Node25",
+      "n_leaves": 2,
+      "leaves": [
+        "KJ752086",
+        "NC_021589"
+      ],
+      "iqtree_branch_len": 0.0,
+      "description": "Chicken HMN pair (NC_021589 RVGinactive + KJ752086)"
+    },
+    "AncRVG_HMR": {
+      "fastml_node": "N8",
+      "iqtree_node": "Node26",
+      "n_leaves": 2,
+      "leaves": [
+        "KC876012",
+        "MF768266"
+      ],
+      "iqtree_branch_len": 0.0744,
+      "description": "Chicken HMR sister clade (2 taxa: KC876012, MF768266)"
+    },
+    "AncRVB": {
+      "fastml_node": "N9",
+      "iqtree_node": "Node13",
+      "n_leaves": 20,
+      "leaves": [
+        "EU490416",
+        "EU490417",
+        "GU377215",
+        "GU377226",
+        "GU391303",
+        "JQ904184",
+        "JQ904185",
+        "KP753136",
+        "KR052716",
+        "KU744406",
+        "KY689689",
+        "LC185660",
+        "LC185664",
+        "LC185665",
+        "LC185667",
+        "LC185668",
+        "MG272129",
+        "MK379278",
+        "MZ327690",
+        "NC_021551"
+      ],
+      "iqtree_branch_len": 0.38842,
+      "description": "Root of RVB (20 taxa)"
+    },
+    "AncRVB_Porcine": {
+      "fastml_node": "N10",
+      "iqtree_node": "Node14",
+      "n_leaves": 7,
+      "leaves": [
+        "KY689689",
+        "LC185660",
+        "LC185664",
+        "LC185665",
+        "LC185667",
+        "LC185668",
+        "MZ327690"
+      ],
+      "iqtree_branch_len": 0.43641,
+      "description": "RVB Porcine/Asian clade (7 taxa)"
+    },
+    "AncRVB_BovHum": {
+      "fastml_node": "N16",
+      "iqtree_node": "Node9",
+      "n_leaves": 13,
+      "leaves": [
+        "EU490416",
+        "EU490417",
+        "GU377215",
+        "GU377226",
+        "GU391303",
+        "JQ904184",
+        "JQ904185",
+        "KP753136",
+        "KR052716",
+        "KU744406",
+        "MG272129",
+        "MK379278",
+        "NC_021551"
+      ],
+      "iqtree_branch_len": 0.33689,
+      "description": "RVB Bovine+Human clade (13 taxa)"
+    },
+    "AncRVB_Bovine": {
+      "fastml_node": "N17",
+      "iqtree_node": "Node10",
+      "n_leaves": 4,
+      "leaves": [
+        "KR052716",
+        "KU744406",
+        "MG272129",
+        "MK379278"
+      ],
+      "iqtree_branch_len": 0.17802,
+      "description": "RVB Bovine clade (4 taxa)"
+    },
+    "AncRVB_Human": {
+      "fastml_node": "N20",
+      "iqtree_node": "Node8",
+      "n_leaves": 9,
+      "leaves": [
+        "EU490416",
+        "EU490417",
+        "GU377215",
+        "GU377226",
+        "GU391303",
+        "JQ904184",
+        "JQ904185",
+        "KP753136",
+        "NC_021551"
+      ],
+      "iqtree_branch_len": 0.24036,
+      "description": "RVB Human/Murine clade (9 taxa)"
+    },
+    "AncRVB_GU391303_clade": {
+      "fastml_node": "N23",
+      "iqtree_node": "Node1",
+      "n_leaves": 2,
+      "leaves": [
+        "GU391303",
+        "NC_021551"
+      ],
+      "iqtree_branch_len": 0.00805,
+      "description": "RVBactive pair (GU391303 + NC_021551)"
+    }
+  },
+  "branch_substitution_counts": {
+    "AncRVBG -> AncRVG": {
+      "iqtree_n_subs": 8,
+      "fastml_n_subs": 12,
+      "both_agree_n_subs": 2,
+      "cleft_le10A_subs": [
+        "K14I",
+        "R47K",
+        "N48G",
+        "K49E",
+        "N52D",
+        "I53M",
+        "S95G",
+        "I97M",
+        "K109Y"
+      ]
+    },
+    "AncRVG -> AncRVG_waterbird": {
+      "iqtree_n_subs": 28,
+      "fastml_n_subs": 34,
+      "both_agree_n_subs": 22,
+      "cleft_le10A_subs": [
+        "Y6F",
+        "K11R",
+        "L19I",
+        "Q20A",
+        "K47N",
+        "N48G",
+        "K49E",
+        "F50L",
+        "G51A",
+        "D52G",
+        "L53N",
+        "A56R",
+        "L57F",
+        "L64F",
+        "G95-",
+        "I97M",
+        "V110S",
+        "E112A",
+        "R115A"
+      ]
+    },
+    "AncRVG_waterbird -> MT894415": {
+      "iqtree_n_subs": 6,
+      "fastml_n_subs": 6,
+      "both_agree_n_subs": 6,
+      "cleft_le10A_subs": [
+        "N47D",
+        "M97I",
+        "I101V",
+        "A112V"
+      ]
+    },
+    "AncRVG -> AncRVG_chicken": {
+      "iqtree_n_subs": 36,
+      "fastml_n_subs": 28,
+      "both_agree_n_subs": 22,
+      "cleft_le10A_subs": [
+        "R11K",
+        "I14K",
+        "N15S",
+        "Y44R",
+        "L45V",
+        "K47E",
+        "N48T",
+        "E49K",
+        "G51N",
+        "G52D",
+        "L53R",
+        "A56T",
+        "H82S",
+        "T90S",
+        "I91V",
+        "D93E",
+        "M97D",
+        "P98K",
+        "I108V",
+        "V110T",
+        "E112K"
+      ]
+    },
+    "AncRVG_chicken -> MH453852": {
+      "iqtree_n_subs": 8,
+      "fastml_n_subs": 12,
+      "both_agree_n_subs": 8,
+      "cleft_le10A_subs": [
+        "K43R",
+        "E47P",
+        "K49F",
+        "M53R",
+        "L64V",
+        "I86V",
+        "V110T"
+      ]
+    },
+    "AncRVG_chicken -> AncRVG_HMR_HMN": {
+      "iqtree_n_subs": 17,
+      "fastml_n_subs": 12,
+      "both_agree_n_subs": 11,
+      "cleft_le10A_subs": [
+        "K14M",
+        "N51K",
+        "R53M",
+        "K54N",
+        "T56V",
+        "S90N",
+        "T110V"
+      ]
+    },
+    "AncRVG_HMR_HMN -> AncRVG_HMR": {
+      "iqtree_n_subs": 9,
+      "fastml_n_subs": 8,
+      "both_agree_n_subs": 7,
+      "cleft_le10A_subs": [
+        "M14I",
+        "N90R",
+        "K112R"
+      ]
+    },
+    "AncRVG_HMR -> KC876012": {
+      "iqtree_n_subs": 6,
+      "fastml_n_subs": 7,
+      "both_agree_n_subs": 5,
+      "cleft_le10A_subs": [
+        "I14T"
+      ]
+    },
+    "AncRVG_HMR -> MF768266": {
+      "iqtree_n_subs": 12,
+      "fastml_n_subs": 12,
+      "both_agree_n_subs": 11,
+      "cleft_le10A_subs": [
+        "K11S",
+        "E47V",
+        "V108I",
+        "V110A",
+        "R112Q"
+      ]
+    },
+    "AncRVG_HMR_HMN -> AncRVG_HMN": {
+      "iqtree_n_subs": 7,
+      "fastml_n_subs": 6,
+      "both_agree_n_subs": 5,
+      "cleft_le10A_subs": [
+        "M53L"
+      ]
+    },
+    "AncRVG_HMN -> KY689678": {
+      "iqtree_n_subs": 8,
+      "fastml_n_subs": 7,
+      "both_agree_n_subs": 6,
+      "cleft_le10A_subs": [
+        "K11R",
+        "M14A",
+        "V56T",
+        "V110A"
+      ]
+    },
+    "AncRVG_HMN -> AncRVG_HMN_core": {
+      "iqtree_n_subs": 0,
+      "fastml_n_subs": 1,
+      "both_agree_n_subs": 0,
+      "cleft_le10A_subs": []
+    },
+    "AncRVG_HMN_core -> NC_021589": {
+      "iqtree_n_subs": 3,
+      "fastml_n_subs": 4,
+      "both_agree_n_subs": 3,
+      "cleft_le10A_subs": [
+        "I14M"
+      ]
+    },
+    "AncRVG_HMN_core -> KJ752086": {
+      "iqtree_n_subs": 6,
+      "fastml_n_subs": 5,
+      "both_agree_n_subs": 5,
+      "cleft_le10A_subs": [
+        "M14I",
+        "K49E",
+        "K51E",
+        "D52N"
+      ]
+    },
+    "AncRVBG -> AncRVB": {
+      "iqtree_n_subs": 20,
+      "fastml_n_subs": 13,
+      "both_agree_n_subs": 7,
+      "cleft_le10A_subs": [
+        "Y7C",
+        "A9M",
+        "V10L",
+        "R11L",
+        "K49R",
+        "G52N",
+        "G95S",
+        "Y109K"
+      ]
+    },
+    "AncRVB -> AncRVB_BovHum": {
+      "iqtree_n_subs": 22,
+      "fastml_n_subs": 17,
+      "both_agree_n_subs": 13,
+      "cleft_le10A_subs": [
+        "C7A",
+        "L11M",
+        "S12C",
+        "K14N",
+        "L42I",
+        "R49D",
+        "L53I",
+        "I91V",
+        "S95K",
+        "D96N",
+        "N107D",
+        "V110I"
+      ]
+    },
+    "AncRVB_BovHum -> AncRVB_Human": {
+      "iqtree_n_subs": 17,
+      "fastml_n_subs": 18,
+      "both_agree_n_subs": 14,
+      "cleft_le10A_subs": [
+        "Y6F",
+        "M11S",
+        "N14V",
+        "Y44K",
+        "K49D",
+        "A56I",
+        "L64I",
+        "V91I",
+        "D93T",
+        "K95R",
+        "I97V",
+        "I108L",
+        "K109T"
+      ]
+    },
+    "AncRVB_Human -> AncRVB_GU391303_clade": {
+      "iqtree_n_subs": 8,
+      "fastml_n_subs": 8,
+      "both_agree_n_subs": 8,
+      "cleft_le10A_subs": [
+        "M9T",
+        "G46D",
+        "R47K",
+        "I91V",
+        "T109I"
+      ]
+    }
+  },
+  "total_branch_events_logged": 255
+}

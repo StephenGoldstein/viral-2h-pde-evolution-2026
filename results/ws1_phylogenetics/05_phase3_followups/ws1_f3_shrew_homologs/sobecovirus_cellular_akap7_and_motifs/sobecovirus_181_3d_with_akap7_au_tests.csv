@@ -1,0 +1,17 @@
+model,tree_idx,hypothesis,description,logL,deltaL,c_ELW,p_AU,rejected_0.05
+Q.INSECT+I+G4,1,H0_unconstrained_MFP,Unconstrained 181-taxon 3D+AKAP7 ML tree (Q.INSECT+I+G4),-15980.04601,0.0,0.242,1.0,False
+Q.INSECT+I+G4,2,H0b_unconstrained_C20_PMSF,Unconstrained 181-taxon 3D+AKAP7 ML tree (LG+C20+F+G PMSF),-15986.21467,6.1687,0.105,0.316,False
+Q.INSECT+I+G4,3,H1_Sobeco_with_AKAP7,PX207553 sister to Cellular AKAP7 (independent capture),-15983.68264,3.6366,0.104,0.42,False
+Q.INSECT+I+G4,4,H2_Sobeco_with_RVA,PX207553 sister to Rotavirus A VP3,-15982.37559,2.3296,0.2,0.524,False
+Q.INSECT+I+G4,5,H3_Sobeco_with_ToV,PX207553 sister to Torovirus,-15983.53395,3.4879,0.111,0.507,False
+Q.INSECT+I+G4,6,H4_Sobeco_with_EmbecoAlpha,PX207553 sister to Embeco+AlphaCoV NS2,-15984.95658,4.9106,0.0494,0.21,False
+Q.INSECT+I+G4,7,H5_Sobeco_with_Merbeco,PX207553 sister to Merbecovirus NS4b,-15983.99912,3.9531,0.176,0.451,False
+Q.INSECT+I+G4,8,H6_Sobeco_with_RVBG,PX207553 sister to Rotavirus B/G VP3,-15986.68187,6.6359,0.0124,0.107,False
+LG+C20+F+G,1,H0_unconstrained_MFP,Unconstrained 181-taxon 3D+AKAP7 ML tree (Q.INSECT+I+G4),-15924.50333,0.0,0.251,1.0,False
+LG+C20+F+G,2,H0b_unconstrained_C20_PMSF,Unconstrained 181-taxon 3D+AKAP7 ML tree (LG+C20+F+G PMSF),-15925.31189,0.80855,0.274,0.569,False
+LG+C20+F+G,3,H1_Sobeco_with_AKAP7,PX207553 sister to Cellular AKAP7 (independent capture),-15931.78756,7.2842,0.0547,0.262,False
+LG+C20+F+G,4,H2_Sobeco_with_RVA,PX207553 sister to Rotavirus A VP3,-15927.55819,3.0549,0.179,0.454,False
+LG+C20+F+G,5,H3_Sobeco_with_ToV,PX207553 sister to Torovirus,-15930.6768,6.1735,0.0676,0.352,False
+LG+C20+F+G,6,H4_Sobeco_with_EmbecoAlpha,PX207553 sister to Embeco+AlphaCoV NS2,-15932.96315,8.4598,0.024,0.135,False
+LG+C20+F+G,7,H5_Sobeco_with_Merbeco,PX207553 sister to Merbecovirus NS4b,-15929.33233,4.829,0.141,0.373,False
+LG+C20+F+G,8,H6_Sobeco_with_RVBG,PX207553 sister to Rotavirus B/G VP3,-15931.65326,7.1499,0.00802,0.0696,False

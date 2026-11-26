@@ -1,0 +1,4 @@
+tree_idx,logL,deltaL,bp_RELL,bp_RELL_sign,p_KH,p_KH_sign,p_SH,p_SH_sign,p_WKH,p_WKH_sign,p_WSH,p_WSH_sign,c_ELW,c_ELW_sign,p_AU,p_AU_sign,topology,description,model,rejected_AU_0.05
+1,-35617.19309,0.0,0.755,+,0.917,+,1.0,+,0.815,+,0.948,+,0.729,+,1.0,+,RdRp_Unconstrained_QINSECT_R4,Unconstrained NidoRdRp ML (Q.INSECT+R4; ToV bl=8.63 LBA-rooted inside BetaCoV),Q.INSECT+R4,False
+2,-35621.26717,4.0741,0.0572,+,0.0828,+,0.434,+,0.0828,+,0.156,+,0.0819,+,0.11,+,RdRp_ICTV_BetaCoV_Constrained,ICTV-rooted NidoRdRp ML (Q.INSECT+R4; BetaCoV n=88 monophyletic outside ToV),Q.INSECT+R4,False
+3,-35629.33794,12.145,0.188,+,0.185,+,0.204,+,0.185,+,0.208,+,0.189,+,0.189,+,RdRp_Deposited_GTR20FO_Topo,Deposited IQ-TREE 1.6.11 GTR20+FO topology evaluated under Q.INSECT+R4,Q.INSECT+R4,False

@@ -1,0 +1,151 @@
+IQ-TREE 3.1.4 built Sep 29 2026
+
+Input file name: results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/AlphaCoV_PDE.fasta
+Type of analysis: tree reconstruction
+Random seed number: 2024
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Piyumal Demotte, Hector Banos,
+Andrew J. Roger, Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman,
+Matthew W. Hahn, Mario dos Reis, Le Sy Vinh, Gavin Huttley, Robert Lanfear, Bui Quang Minh (2026)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Molecular Biology and Evolution, msag117.
+https://doi.org/10.1093/molbev/msag117
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 8 sequences with 278 amino-acid sites
+Number of constant sites: 134 (= 48.2014% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 134 (= 48.2014% of all sites)
+Number of parsimony informative sites: 30
+Number of distinct site patterns: 152
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+F+G4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0533
+  pi(R) = 0.0546
+  pi(N) = 0.0305
+  pi(D) = 0.0751
+  pi(C) = 0.0405
+  pi(Q) = 0.0237
+  pi(E) = 0.0742
+  pi(G) = 0.0401
+  pi(H) = 0.0401
+  pi(I) = 0.0619
+  pi(L) = 0.0806
+  pi(K) = 0.0505
+  pi(M) = 0.0191
+  pi(F) = 0.0642
+  pi(P) = 0.0360
+  pi(S) = 0.0728
+  pi(T) = 0.0382
+  pi(W) = 0.0209
+  pi(Y) = 0.0587
+  pi(V) = 0.0651
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.6223
+
+ Category  Relative_rate  Proportion
+  1         0.0577         0.2500
+  2         0.3244         0.2500
+  3         0.8923         0.2500
+  4         2.7256         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -1875.5166 (s.e. 67.2392)
+Unconstrained log-likelihood (without tree): -1282.3367
+Number of free parameters (#branches + #model parameters): 33
+Akaike information criterion (AIC) score: 3817.0333
+Corrected Akaike information criterion (AICc) score: 3826.2300
+Bayesian information criterion (BIC) score: 3936.7448
+
+Total tree length (sum of branch lengths): 1.4855
+Sum of internal branch lengths: 0.1410 (9.4935% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0036) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'KY370045' is drawn at root
+
++--KY370045
+|
+|  +---KY370054
++--|
+|  +--------------------------------------------------------MZ577265
+|
+|        +--MK163627
+|     +--|
+|     |  +--MW802582
+|  +**|
+|  |  |  +--MT549854
+|  |  +--|
+|  |     +--MT820626
++--|
+   +--MZ328301
+
+Tree in newick format:
+
+(KY370045:0.0089370762,(KY370054:0.0915091002,MZ577265:1.0767403803):0.0553166479,(((MK163627:0.0309396418,MW802582:0.0264005686):0.0135454139,(MT549854:0.0368892092,MT820626:0.0408906130):0.0077063481):0.0000021286,MZ328301:0.0321499452):0.0644531719);
+
+
+USER TREES
+----------
+
+See results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/AlphaCoV_PDE_AU.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH    p-WKH    p-WSH       c-ELW       p-AU
+-------------------------------------------------------------------------------------------
+  1 -1873.856382       0       1 +      1 +      1 +      1 +      1 +         1 +        1 + 
+  2 -1920.976367   47.12       0 - 0.0001 - 0.0001 - 0.0001 -  0.508 +  5.06e-07 - 1.46e-08 - 
+  3 -1920.976367   47.12       0 - 0.0001 - 0.0001 - 0.0001 -  0.128 +  5.06e-07 - 1.46e-08 - 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+p-WKH   : p-value of weighted KH test.
+p-WSH   : p-value of weighted SH test.
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/AlphaCoV_PDE_AU.treefile -m "JTT+F+G4{0.62228}" --length 278
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/AlphaCoV_PDE.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/AlphaCoV_PDE.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Nov 25 00:32:42 2026
+Total CPU time used: 0.0586 seconds (0h:0m:0s)
+Total wall-clock time used: 0.145 seconds (0h:0m:0s)
+

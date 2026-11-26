@@ -1,0 +1,661 @@
+{
+  "5JJ2_MLI_A301_to_2VFK_AMP_P_dist_A": 0.856,
+  "ortholog_active_site_geometry": [
+    {
+      "structure": "2VFK_Rat_AKAP7_AMP",
+      "length_aa": 205,
+      "motif1": "HIT (H132)",
+      "motif2": "HLT (H224)",
+      "H1_H2_CA_dist_A": 8.665,
+      "H1_H2_NE2_dist_A": 7.119,
+      "H1_H2_ND1_dist_A": 9.588
+    },
+    {
+      "structure": "2VFY_Rat_AKAP7_apo",
+      "length_aa": 203,
+      "motif1": "HIT (H132)",
+      "motif2": "HLT (H224)",
+      "H1_H2_CA_dist_A": 8.722,
+      "H1_H2_NE2_dist_A": 7.939,
+      "H1_H2_ND1_dist_A": 8.739
+    },
+    {
+      "structure": "5JJ2_TrueHuman_AKAP7_MLI",
+      "length_aa": 211,
+      "motif1": "HIT (H127)",
+      "motif2": "HLT (H219)",
+      "H1_H2_CA_dist_A": 8.354,
+      "H1_H2_NE2_dist_A": 7.01,
+      "H1_H2_ND1_dist_A": 9.401
+    },
+    {
+      "structure": "AF_Q9P0M2_Human_AKAP7_PDE205",
+      "length_aa": 205,
+      "motif1": "HIT (H127)",
+      "motif2": "HLT (H219)",
+      "H1_H2_CA_dist_A": 8.455,
+      "H1_H2_NE2_dist_A": 7.303,
+      "H1_H2_ND1_dist_A": 9.756
+    }
+  ],
+  "ortholog_pairwise": [
+    {
+      "model": "2VFK_Rat_AKAP7_AMP",
+      "target": "2VFY_Rat_AKAP7_apo",
+      "len_query": 205,
+      "len_target": 203,
+      "L_ali": 203,
+      "RMSD": 0.52,
+      "seq_id_struct": 1.0,
+      "TM_norm_query": 0.98113,
+      "TM_norm_target": 0.99071,
+      "TM_max": 0.99071,
+      "TM_min": 0.98113
+    },
+    {
+      "model": "2VFK_Rat_AKAP7_AMP",
+      "target": "5JJ2_TrueHuman_AKAP7_MLI",
+      "len_query": 205,
+      "len_target": 211,
+      "L_ali": 204,
+      "RMSD": 1.14,
+      "seq_id_struct": 0.838,
+      "TM_norm_query": 0.95603,
+      "TM_norm_target": 0.92976,
+      "TM_max": 0.95603,
+      "TM_min": 0.92976
+    },
+    {
+      "model": "2VFK_Rat_AKAP7_AMP",
+      "target": "AF_Q9P0M2_Human_AKAP7_PDE205",
+      "len_query": 205,
+      "len_target": 205,
+      "L_ali": 205,
+      "RMSD": 0.7,
+      "seq_id_struct": 0.834,
+      "TM_norm_query": 0.98359,
+      "TM_norm_target": 0.98359,
+      "TM_max": 0.98359,
+      "TM_min": 0.98359
+    },
+    {
+      "model": "2VFY_Rat_AKAP7_apo",
+      "target": "5JJ2_TrueHuman_AKAP7_MLI",
+      "len_query": 203,
+      "len_target": 211,
+      "L_ali": 203,
+      "RMSD": 1.18,
+      "seq_id_struct": 0.837,
+      "TM_norm_query": 0.95995,
+      "TM_norm_target": 0.92475,
+      "TM_max": 0.95995,
+      "TM_min": 0.92475
+    },
+    {
+      "model": "2VFY_Rat_AKAP7_apo",
+      "target": "AF_Q9P0M2_Human_AKAP7_PDE205",
+      "len_query": 203,
+      "len_target": 205,
+      "L_ali": 203,
+      "RMSD": 0.68,
+      "seq_id_struct": 0.837,
+      "TM_norm_query": 0.98477,
+      "TM_norm_target": 0.9753,
+      "TM_max": 0.98477,
+      "TM_min": 0.9753
+    },
+    {
+      "model": "5JJ2_TrueHuman_AKAP7_MLI",
+      "target": "AF_Q9P0M2_Human_AKAP7_PDE205",
+      "len_query": 211,
+      "len_target": 205,
+      "L_ali": 204,
+      "RMSD": 0.75,
+      "seq_id_struct": 1.0,
+      "TM_norm_query": 0.95152,
+      "TM_norm_target": 0.979,
+      "TM_max": 0.979,
+      "TM_min": 0.95152
+    }
+  ],
+  "5JJ2_TrueHuman_AKAP7_MLI": {
+    "A_full": {
+      "clade_means": {
+        "Embeco": {
+          "n": 4,
+          "RMSD_mean": 2.718,
+          "Rat2VFK_RMSD_mean": 2.373,
+          "TM_norm_viral_mean": 0.5797,
+          "TM_norm_AKAP7_mean": 0.7327,
+          "seq_id_struct_mean": 0.1828
+        },
+        "Merbeco": {
+          "n": 4,
+          "RMSD_mean": 3.402,
+          "Rat2VFK_RMSD_mean": 3.225,
+          "TM_norm_viral_mean": 0.5815,
+          "TM_norm_AKAP7_mean": 0.6826,
+          "seq_id_struct_mean": 0.1437
+        },
+        "RVA": {
+          "n": 1,
+          "RMSD_mean": 2.83,
+          "Rat2VFK_RMSD_mean": 2.73,
+          "TM_norm_viral_mean": 0.7908,
+          "TM_norm_AKAP7_mean": 0.5638,
+          "seq_id_struct_mean": 0.225
+        },
+        "RVBG": {
+          "n": 7,
+          "RMSD_mean": 2.607,
+          "Rat2VFK_RMSD_mean": 2.471,
+          "TM_norm_viral_mean": 0.7526,
+          "TM_norm_AKAP7_mean": 0.4457,
+          "seq_id_struct_mean": 0.161
+        },
+        "Rodent_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 2.89,
+          "Rat2VFK_RMSD_mean": 2.57,
+          "TM_norm_viral_mean": 0.5746,
+          "TM_norm_AKAP7_mean": 0.7246,
+          "seq_id_struct_mean": 0.2
+        },
+        "Shrew_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 4.05,
+          "Rat2VFK_RMSD_mean": 3.85,
+          "TM_norm_viral_mean": 0.4923,
+          "TM_norm_AKAP7_mean": 0.5636,
+          "seq_id_struct_mean": 0.179
+        },
+        "Torovirus": {
+          "n": 1,
+          "RMSD_mean": 2.64,
+          "Rat2VFK_RMSD_mean": 2.14,
+          "TM_norm_viral_mean": 0.7833,
+          "TM_norm_AKAP7_mean": 0.5568,
+          "seq_id_struct_mean": 0.209
+        }
+      },
+      "Merbeco_mean_RMSD": 3.402,
+      "Other_func_mean_RMSD": 2.677,
+      "Merbeco_vs_other_func_RMSD_MWU_p": 0.0017391,
+      "Merbeco_vs_other_func_TM_viral_MWU_p": 0.01732,
+      "seqid_vs_TM_viral_spearman_rho": 0.3528,
+      "seqid_vs_TM_viral_spearman_p": 0.15097,
+      "seqid_vs_RMSD_spearman_rho": -0.353,
+      "corr_RMSD_with_Rat2VFK_r": 0.9401,
+      "corr_TM_viral_with_Rat2VFK_r": 0.9975,
+      "mean_abs_delta_RMSD_vs_Rat2VFK": 0.22,
+      "mean_abs_delta_TM_viral_vs_Rat2VFK": 0.0081
+    },
+    "B_plddt70": {
+      "clade_means": {
+        "Embeco": {
+          "n": 4,
+          "RMSD_mean": 2.66,
+          "Rat2VFK_RMSD_mean": 2.46,
+          "TM_norm_viral_mean": 0.6447,
+          "TM_norm_AKAP7_mean": 0.7106,
+          "seq_id_struct_mean": 0.1808
+        },
+        "Merbeco": {
+          "n": 4,
+          "RMSD_mean": 2.987,
+          "Rat2VFK_RMSD_mean": 2.935,
+          "TM_norm_viral_mean": 0.7577,
+          "TM_norm_AKAP7_mean": 0.6507,
+          "seq_id_struct_mean": 0.1545
+        },
+        "RVA": {
+          "n": 1,
+          "RMSD_mean": 2.68,
+          "Rat2VFK_RMSD_mean": 2.7,
+          "TM_norm_viral_mean": 0.7968,
+          "TM_norm_AKAP7_mean": 0.5467,
+          "seq_id_struct_mean": 0.213
+        },
+        "RVBG": {
+          "n": 7,
+          "RMSD_mean": 2.497,
+          "Rat2VFK_RMSD_mean": 2.32,
+          "TM_norm_viral_mean": 0.7567,
+          "TM_norm_AKAP7_mean": 0.4446,
+          "seq_id_struct_mean": 0.1623
+        },
+        "Rodent_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 2.91,
+          "Rat2VFK_RMSD_mean": 2.53,
+          "TM_norm_viral_mean": 0.7472,
+          "TM_norm_AKAP7_mean": 0.6861,
+          "seq_id_struct_mean": 0.211
+        },
+        "Shrew_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 3.01,
+          "Rat2VFK_RMSD_mean": 3.05,
+          "TM_norm_viral_mean": 0.7361,
+          "TM_norm_AKAP7_mean": 0.4795,
+          "seq_id_struct_mean": 0.185
+        },
+        "Torovirus": {
+          "n": 1,
+          "RMSD_mean": 2.64,
+          "Rat2VFK_RMSD_mean": 2.14,
+          "TM_norm_viral_mean": 0.7831,
+          "TM_norm_AKAP7_mean": 0.5532,
+          "seq_id_struct_mean": 0.21
+        }
+      },
+      "Merbeco_mean_RMSD": 2.987,
+      "Other_func_mean_RMSD": 2.596,
+      "Merbeco_vs_other_func_RMSD_MWU_p": 0.0053442,
+      "Merbeco_vs_other_func_TM_viral_MWU_p": 0.67745,
+      "seqid_vs_TM_viral_spearman_rho": 0.1631,
+      "seqid_vs_TM_viral_spearman_p": 0.51776,
+      "seqid_vs_RMSD_spearman_rho": -0.0109,
+      "corr_RMSD_with_Rat2VFK_r": 0.8346,
+      "corr_TM_viral_with_Rat2VFK_r": 0.9881,
+      "mean_abs_delta_RMSD_vs_Rat2VFK": 0.193,
+      "mean_abs_delta_TM_viral_vs_Rat2VFK": 0.0067
+    },
+    "C_core_compact": {
+      "clade_means": {
+        "Embeco": {
+          "n": 1,
+          "RMSD_mean": 2.39,
+          "Rat2VFK_RMSD_mean": 2.25,
+          "TM_norm_viral_mean": 0.8045,
+          "TM_norm_AKAP7_mean": 0.7046,
+          "seq_id_struct_mean": 0.207
+        },
+        "Merbeco": {
+          "n": 2,
+          "RMSD_mean": 3.105,
+          "Rat2VFK_RMSD_mean": 3.195,
+          "TM_norm_viral_mean": 0.7159,
+          "TM_norm_AKAP7_mean": 0.694,
+          "seq_id_struct_mean": 0.1405
+        },
+        "RVA": {
+          "n": 1,
+          "RMSD_mean": 2.83,
+          "Rat2VFK_RMSD_mean": 2.73,
+          "TM_norm_viral_mean": 0.7908,
+          "TM_norm_AKAP7_mean": 0.5638,
+          "seq_id_struct_mean": 0.225
+        },
+        "RVBG": {
+          "n": 7,
+          "RMSD_mean": 2.607,
+          "Rat2VFK_RMSD_mean": 2.471,
+          "TM_norm_viral_mean": 0.7526,
+          "TM_norm_AKAP7_mean": 0.4457,
+          "seq_id_struct_mean": 0.161
+        },
+        "Rodent_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 2.9,
+          "Rat2VFK_RMSD_mean": 2.92,
+          "TM_norm_viral_mean": 0.7668,
+          "TM_norm_AKAP7_mean": 0.6778,
+          "seq_id_struct_mean": 0.205
+        },
+        "Torovirus": {
+          "n": 1,
+          "RMSD_mean": 2.64,
+          "Rat2VFK_RMSD_mean": 2.14,
+          "TM_norm_viral_mean": 0.7833,
+          "TM_norm_AKAP7_mean": 0.5568,
+          "seq_id_struct_mean": 0.209
+        }
+      },
+      "Merbeco_mean_RMSD": 3.105,
+      "Other_func_mean_RMSD": 2.637,
+      "Merbeco_vs_other_func_RMSD_MWU_p": 0.018975,
+      "Merbeco_vs_other_func_TM_viral_MWU_p": 0.012821,
+      "seqid_vs_TM_viral_spearman_rho": 0.9629,
+      "seqid_vs_TM_viral_spearman_p": 1.3494e-07,
+      "seqid_vs_RMSD_spearman_rho": -0.3719,
+      "corr_RMSD_with_Rat2VFK_r": 0.9234,
+      "corr_TM_viral_with_Rat2VFK_r": 0.9593,
+      "mean_abs_delta_RMSD_vs_Rat2VFK": 0.145,
+      "mean_abs_delta_TM_viral_vs_Rat2VFK": 0.0109
+    },
+    "C_core_plddt70": {
+      "clade_means": {
+        "Embeco": {
+          "n": 1,
+          "RMSD_mean": 2.39,
+          "Rat2VFK_RMSD_mean": 2.25,
+          "TM_norm_viral_mean": 0.8045,
+          "TM_norm_AKAP7_mean": 0.7046,
+          "seq_id_struct_mean": 0.207
+        },
+        "Merbeco": {
+          "n": 2,
+          "RMSD_mean": 2.945,
+          "Rat2VFK_RMSD_mean": 2.98,
+          "TM_norm_viral_mean": 0.7514,
+          "TM_norm_AKAP7_mean": 0.6599,
+          "seq_id_struct_mean": 0.1435
+        },
+        "RVA": {
+          "n": 1,
+          "RMSD_mean": 2.68,
+          "Rat2VFK_RMSD_mean": 2.7,
+          "TM_norm_viral_mean": 0.7968,
+          "TM_norm_AKAP7_mean": 0.5467,
+          "seq_id_struct_mean": 0.213
+        },
+        "RVBG": {
+          "n": 7,
+          "RMSD_mean": 2.497,
+          "Rat2VFK_RMSD_mean": 2.32,
+          "TM_norm_viral_mean": 0.7567,
+          "TM_norm_AKAP7_mean": 0.4446,
+          "seq_id_struct_mean": 0.1623
+        },
+        "Rodent_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 2.9,
+          "Rat2VFK_RMSD_mean": 2.92,
+          "TM_norm_viral_mean": 0.7658,
+          "TM_norm_AKAP7_mean": 0.6738,
+          "seq_id_struct_mean": 0.206
+        },
+        "Torovirus": {
+          "n": 1,
+          "RMSD_mean": 2.64,
+          "Rat2VFK_RMSD_mean": 2.14,
+          "TM_norm_viral_mean": 0.7831,
+          "TM_norm_AKAP7_mean": 0.5532,
+          "seq_id_struct_mean": 0.21
+        }
+      },
+      "Merbeco_mean_RMSD": 2.945,
+      "Other_func_mean_RMSD": 2.554,
+      "Merbeco_vs_other_func_RMSD_MWU_p": 0.030208,
+      "Merbeco_vs_other_func_TM_viral_MWU_p": 0.32051,
+      "seqid_vs_TM_viral_spearman_rho": 0.8226,
+      "seqid_vs_TM_viral_spearman_p": 0.00055576,
+      "seqid_vs_RMSD_spearman_rho": -0.2011,
+      "corr_RMSD_with_Rat2VFK_r": 0.9172,
+      "corr_TM_viral_with_Rat2VFK_r": 0.9546,
+      "mean_abs_delta_RMSD_vs_Rat2VFK": 0.159,
+      "mean_abs_delta_TM_viral_vs_Rat2VFK": 0.0074
+    }
+  },
+  "AF_Q9P0M2_Human_AKAP7_PDE205": {
+    "A_full": {
+      "clade_means": {
+        "Embeco": {
+          "n": 4,
+          "RMSD_mean": 2.312,
+          "Rat2VFK_RMSD_mean": 2.373,
+          "TM_norm_viral_mean": 0.5831,
+          "TM_norm_AKAP7_mean": 0.7589,
+          "seq_id_struct_mean": 0.1848
+        },
+        "Merbeco": {
+          "n": 4,
+          "RMSD_mean": 3.202,
+          "Rat2VFK_RMSD_mean": 3.225,
+          "TM_norm_viral_mean": 0.5703,
+          "TM_norm_AKAP7_mean": 0.687,
+          "seq_id_struct_mean": 0.149
+        },
+        "RVA": {
+          "n": 1,
+          "RMSD_mean": 2.7,
+          "Rat2VFK_RMSD_mean": 2.73,
+          "TM_norm_viral_mean": 0.7921,
+          "TM_norm_AKAP7_mean": 0.5787,
+          "seq_id_struct_mean": 0.22
+        },
+        "RVBG": {
+          "n": 7,
+          "RMSD_mean": 2.396,
+          "Rat2VFK_RMSD_mean": 2.471,
+          "TM_norm_viral_mean": 0.7603,
+          "TM_norm_AKAP7_mean": 0.4601,
+          "seq_id_struct_mean": 0.1626
+        },
+        "Rodent_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 2.52,
+          "Rat2VFK_RMSD_mean": 2.57,
+          "TM_norm_viral_mean": 0.5794,
+          "TM_norm_AKAP7_mean": 0.7519,
+          "seq_id_struct_mean": 0.209
+        },
+        "Shrew_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 3.88,
+          "Rat2VFK_RMSD_mean": 3.85,
+          "TM_norm_viral_mean": 0.492,
+          "TM_norm_AKAP7_mean": 0.5783,
+          "seq_id_struct_mean": 0.177
+        },
+        "Torovirus": {
+          "n": 1,
+          "RMSD_mean": 2.13,
+          "Rat2VFK_RMSD_mean": 2.14,
+          "TM_norm_viral_mean": 0.8037,
+          "TM_norm_AKAP7_mean": 0.5807,
+          "seq_id_struct_mean": 0.221
+        }
+      },
+      "Merbeco_mean_RMSD": 3.202,
+      "Other_func_mean_RMSD": 2.384,
+      "Merbeco_vs_other_func_RMSD_MWU_p": 0.0017307,
+      "Merbeco_vs_other_func_TM_viral_MWU_p": 0.0058824,
+      "seqid_vs_TM_viral_spearman_rho": 0.3664,
+      "seqid_vs_TM_viral_spearman_p": 0.13481,
+      "seqid_vs_RMSD_spearman_rho": -0.5003,
+      "corr_RMSD_with_Rat2VFK_r": 0.9765,
+      "corr_TM_viral_with_Rat2VFK_r": 0.9999,
+      "mean_abs_delta_RMSD_vs_Rat2VFK": 0.086,
+      "mean_abs_delta_TM_viral_vs_Rat2VFK": 0.003
+    },
+    "B_plddt70": {
+      "clade_means": {
+        "Embeco": {
+          "n": 4,
+          "RMSD_mean": 2.462,
+          "Rat2VFK_RMSD_mean": 2.46,
+          "TM_norm_viral_mean": 0.6509,
+          "TM_norm_AKAP7_mean": 0.737,
+          "seq_id_struct_mean": 0.181
+        },
+        "Merbeco": {
+          "n": 4,
+          "RMSD_mean": 2.97,
+          "Rat2VFK_RMSD_mean": 2.935,
+          "TM_norm_viral_mean": 0.7577,
+          "TM_norm_AKAP7_mean": 0.6668,
+          "seq_id_struct_mean": 0.1535
+        },
+        "RVA": {
+          "n": 1,
+          "RMSD_mean": 2.65,
+          "Rat2VFK_RMSD_mean": 2.7,
+          "TM_norm_viral_mean": 0.8001,
+          "TM_norm_AKAP7_mean": 0.5625,
+          "seq_id_struct_mean": 0.213
+        },
+        "RVBG": {
+          "n": 7,
+          "RMSD_mean": 2.297,
+          "Rat2VFK_RMSD_mean": 2.32,
+          "TM_norm_viral_mean": 0.7648,
+          "TM_norm_AKAP7_mean": 0.4592,
+          "seq_id_struct_mean": 0.1637
+        },
+        "Rodent_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 2.46,
+          "Rat2VFK_RMSD_mean": 2.53,
+          "TM_norm_viral_mean": 0.7558,
+          "TM_norm_AKAP7_mean": 0.7106,
+          "seq_id_struct_mean": 0.222
+        },
+        "Shrew_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 2.93,
+          "Rat2VFK_RMSD_mean": 3.05,
+          "TM_norm_viral_mean": 0.7421,
+          "TM_norm_AKAP7_mean": 0.494,
+          "seq_id_struct_mean": 0.185
+        },
+        "Torovirus": {
+          "n": 1,
+          "RMSD_mean": 2.13,
+          "Rat2VFK_RMSD_mean": 2.14,
+          "TM_norm_viral_mean": 0.8029,
+          "TM_norm_AKAP7_mean": 0.5765,
+          "seq_id_struct_mean": 0.222
+        }
+      },
+      "Merbeco_mean_RMSD": 2.97,
+      "Other_func_mean_RMSD": 2.369,
+      "Merbeco_vs_other_func_RMSD_MWU_p": 0.0017307,
+      "Merbeco_vs_other_func_TM_viral_MWU_p": 0.43922,
+      "seqid_vs_TM_viral_spearman_rho": 0.2442,
+      "seqid_vs_TM_viral_spearman_p": 0.32882,
+      "seqid_vs_RMSD_spearman_rho": -0.3553,
+      "corr_RMSD_with_Rat2VFK_r": 0.9426,
+      "corr_TM_viral_with_Rat2VFK_r": 0.9954,
+      "mean_abs_delta_RMSD_vs_Rat2VFK": 0.072,
+      "mean_abs_delta_TM_viral_vs_Rat2VFK": 0.0048
+    },
+    "C_core_compact": {
+      "clade_means": {
+        "Embeco": {
+          "n": 1,
+          "RMSD_mean": 2.26,
+          "Rat2VFK_RMSD_mean": 2.25,
+          "TM_norm_viral_mean": 0.821,
+          "TM_norm_AKAP7_mean": 0.7359,
+          "seq_id_struct_mean": 0.207
+        },
+        "Merbeco": {
+          "n": 2,
+          "RMSD_mean": 3.1,
+          "Rat2VFK_RMSD_mean": 3.195,
+          "TM_norm_viral_mean": 0.6952,
+          "TM_norm_AKAP7_mean": 0.6905,
+          "seq_id_struct_mean": 0.1425
+        },
+        "RVA": {
+          "n": 1,
+          "RMSD_mean": 2.7,
+          "Rat2VFK_RMSD_mean": 2.73,
+          "TM_norm_viral_mean": 0.7921,
+          "TM_norm_AKAP7_mean": 0.5787,
+          "seq_id_struct_mean": 0.22
+        },
+        "RVBG": {
+          "n": 7,
+          "RMSD_mean": 2.396,
+          "Rat2VFK_RMSD_mean": 2.471,
+          "TM_norm_viral_mean": 0.7603,
+          "TM_norm_AKAP7_mean": 0.4601,
+          "seq_id_struct_mean": 0.1626
+        },
+        "Rodent_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 2.82,
+          "Rat2VFK_RMSD_mean": 2.92,
+          "TM_norm_viral_mean": 0.7789,
+          "TM_norm_AKAP7_mean": 0.7042,
+          "seq_id_struct_mean": 0.182
+        },
+        "Torovirus": {
+          "n": 1,
+          "RMSD_mean": 2.13,
+          "Rat2VFK_RMSD_mean": 2.14,
+          "TM_norm_viral_mean": 0.8037,
+          "TM_norm_AKAP7_mean": 0.5807,
+          "seq_id_struct_mean": 0.221
+        }
+      },
+      "Merbeco_mean_RMSD": 3.1,
+      "Other_func_mean_RMSD": 2.425,
+      "Merbeco_vs_other_func_RMSD_MWU_p": 0.018842,
+      "Merbeco_vs_other_func_TM_viral_MWU_p": 0.012821,
+      "seqid_vs_TM_viral_spearman_rho": 0.924,
+      "seqid_vs_TM_viral_spearman_p": 6.4457e-06,
+      "seqid_vs_RMSD_spearman_rho": -0.5992,
+      "corr_RMSD_with_Rat2VFK_r": 0.9818,
+      "corr_TM_viral_with_Rat2VFK_r": 0.9971,
+      "mean_abs_delta_RMSD_vs_Rat2VFK": 0.072,
+      "mean_abs_delta_TM_viral_vs_Rat2VFK": 0.0033
+    },
+    "C_core_plddt70": {
+      "clade_means": {
+        "Embeco": {
+          "n": 1,
+          "RMSD_mean": 2.26,
+          "Rat2VFK_RMSD_mean": 2.25,
+          "TM_norm_viral_mean": 0.821,
+          "TM_norm_AKAP7_mean": 0.7359,
+          "seq_id_struct_mean": 0.207
+        },
+        "Merbeco": {
+          "n": 2,
+          "RMSD_mean": 2.91,
+          "Rat2VFK_RMSD_mean": 2.98,
+          "TM_norm_viral_mean": 0.7518,
+          "TM_norm_AKAP7_mean": 0.6764,
+          "seq_id_struct_mean": 0.1445
+        },
+        "RVA": {
+          "n": 1,
+          "RMSD_mean": 2.65,
+          "Rat2VFK_RMSD_mean": 2.7,
+          "TM_norm_viral_mean": 0.8001,
+          "TM_norm_AKAP7_mean": 0.5625,
+          "seq_id_struct_mean": 0.213
+        },
+        "RVBG": {
+          "n": 7,
+          "RMSD_mean": 2.297,
+          "Rat2VFK_RMSD_mean": 2.32,
+          "TM_norm_viral_mean": 0.7648,
+          "TM_norm_AKAP7_mean": 0.4592,
+          "seq_id_struct_mean": 0.1637
+        },
+        "Rodent_AlphaCoV": {
+          "n": 1,
+          "RMSD_mean": 2.82,
+          "Rat2VFK_RMSD_mean": 2.92,
+          "TM_norm_viral_mean": 0.7784,
+          "TM_norm_AKAP7_mean": 0.7004,
+          "seq_id_struct_mean": 0.183
+        },
+        "Torovirus": {
+          "n": 1,
+          "RMSD_mean": 2.13,
+          "Rat2VFK_RMSD_mean": 2.14,
+          "TM_norm_viral_mean": 0.8029,
+          "TM_norm_AKAP7_mean": 0.5765,
+          "seq_id_struct_mean": 0.222
+        }
+      },
+      "Merbeco_mean_RMSD": 2.91,
+      "Other_func_mean_RMSD": 2.358,
+      "Merbeco_vs_other_func_RMSD_MWU_p": 0.030031,
+      "Merbeco_vs_other_func_TM_viral_MWU_p": 0.20513,
+      "seqid_vs_TM_viral_spearman_rho": 0.8803,
+      "seqid_vs_TM_viral_spearman_p": 7.1557e-05,
+      "seqid_vs_RMSD_spearman_rho": -0.5076,
+      "corr_RMSD_with_Rat2VFK_r": 0.9894,
+      "corr_TM_viral_with_Rat2VFK_r": 0.9921,
+      "mean_abs_delta_RMSD_vs_Rat2VFK": 0.038,
+      "mean_abs_delta_TM_viral_vs_Rat2VFK": 0.0035
+    }
+  }
+}

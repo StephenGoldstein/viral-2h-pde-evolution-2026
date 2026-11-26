@@ -1,0 +1,214 @@
+{
+  "mfp_model": "Q.INSECT+I+G4",
+  "placements": {
+    "181_3D_MFP": {
+      "sob_edge_len": 1.4123,
+      "parent_sup": "90.6/67",
+      "sisters_rooted_on_AKAP7": [
+        {
+          "n_leaves": 63,
+          "clades": {
+            "RVA+MH285839": 35,
+            "RVBG": 28
+          },
+          "edge_len": 1.4798,
+          "sup": "90.7/81"
+        }
+      ]
+    },
+    "181_3D_LGC20FG_PMSF": {
+      "sob_edge_len": 1.3235,
+      "parent_sup": "93.6/80",
+      "sisters_rooted_on_AKAP7": [
+        {
+          "n_leaves": 35,
+          "clades": {
+            "RVA+MH285839": 35
+          },
+          "edge_len": 2.938,
+          "sup": "99.8/96"
+        }
+      ]
+    }
+  },
+  "au_rows_mfp": [
+    {
+      "model": "Q.INSECT+I+G4",
+      "tree_idx": 1,
+      "hypothesis": "H0_unconstrained_MFP",
+      "description": "Unconstrained 181-taxon 3D+AKAP7 ML tree (Q.INSECT+I+G4)",
+      "logL": -15980.04601,
+      "deltaL": 0.0,
+      "c_ELW": 0.242,
+      "p_AU": 1.0,
+      "rejected_0.05": false
+    },
+    {
+      "model": "Q.INSECT+I+G4",
+      "tree_idx": 2,
+      "hypothesis": "H0b_unconstrained_C20_PMSF",
+      "description": "Unconstrained 181-taxon 3D+AKAP7 ML tree (LG+C20+F+G PMSF)",
+      "logL": -15986.21467,
+      "deltaL": 6.1687,
+      "c_ELW": 0.105,
+      "p_AU": 0.316,
+      "rejected_0.05": false
+    },
+    {
+      "model": "Q.INSECT+I+G4",
+      "tree_idx": 3,
+      "hypothesis": "H1_Sobeco_with_AKAP7",
+      "description": "PX207553 sister to Cellular AKAP7 (independent capture)",
+      "logL": -15983.68264,
+      "deltaL": 3.6366,
+      "c_ELW": 0.104,
+      "p_AU": 0.42,
+      "rejected_0.05": false
+    },
+    {
+      "model": "Q.INSECT+I+G4",
+      "tree_idx": 4,
+      "hypothesis": "H2_Sobeco_with_RVA",
+      "description": "PX207553 sister to Rotavirus A VP3",
+      "logL": -15982.37559,
+      "deltaL": 2.3296,
+      "c_ELW": 0.2,
+      "p_AU": 0.524,
+      "rejected_0.05": false
+    },
+    {
+      "model": "Q.INSECT+I+G4",
+      "tree_idx": 5,
+      "hypothesis": "H3_Sobeco_with_ToV",
+      "description": "PX207553 sister to Torovirus",
+      "logL": -15983.53395,
+      "deltaL": 3.4879,
+      "c_ELW": 0.111,
+      "p_AU": 0.507,
+      "rejected_0.05": false
+    },
+    {
+      "model": "Q.INSECT+I+G4",
+      "tree_idx": 6,
+      "hypothesis": "H4_Sobeco_with_EmbecoAlpha",
+      "description": "PX207553 sister to Embeco+AlphaCoV NS2",
+      "logL": -15984.95658,
+      "deltaL": 4.9106,
+      "c_ELW": 0.0494,
+      "p_AU": 0.21,
+      "rejected_0.05": false
+    },
+    {
+      "model": "Q.INSECT+I+G4",
+      "tree_idx": 7,
+      "hypothesis": "H5_Sobeco_with_Merbeco",
+      "description": "PX207553 sister to Merbecovirus NS4b",
+      "logL": -15983.99912,
+      "deltaL": 3.9531,
+      "c_ELW": 0.176,
+      "p_AU": 0.451,
+      "rejected_0.05": false
+    },
+    {
+      "model": "Q.INSECT+I+G4",
+      "tree_idx": 8,
+      "hypothesis": "H6_Sobeco_with_RVBG",
+      "description": "PX207553 sister to Rotavirus B/G VP3",
+      "logL": -15986.68187,
+      "deltaL": 6.6359,
+      "c_ELW": 0.0124,
+      "p_AU": 0.107,
+      "rejected_0.05": false
+    }
+  ],
+  "au_rows_c20": [
+    {
+      "model": "LG+C20+F+G",
+      "tree_idx": 1,
+      "hypothesis": "H0_unconstrained_MFP",
+      "description": "Unconstrained 181-taxon 3D+AKAP7 ML tree (Q.INSECT+I+G4)",
+      "logL": -15924.50333,
+      "deltaL": 0.0,
+      "c_ELW": 0.251,
+      "p_AU": 1.0,
+      "rejected_0.05": false
+    },
+    {
+      "model": "LG+C20+F+G",
+      "tree_idx": 2,
+      "hypothesis": "H0b_unconstrained_C20_PMSF",
+      "description": "Unconstrained 181-taxon 3D+AKAP7 ML tree (LG+C20+F+G PMSF)",
+      "logL": -15925.31189,
+      "deltaL": 0.80855,
+      "c_ELW": 0.274,
+      "p_AU": 0.569,
+      "rejected_0.05": false
+    },
+    {
+      "model": "LG+C20+F+G",
+      "tree_idx": 3,
+      "hypothesis": "H1_Sobeco_with_AKAP7",
+      "description": "PX207553 sister to Cellular AKAP7 (independent capture)",
+      "logL": -15931.78756,
+      "deltaL": 7.2842,
+      "c_ELW": 0.0547,
+      "p_AU": 0.262,
+      "rejected_0.05": false
+    },
+    {
+      "model": "LG+C20+F+G",
+      "tree_idx": 4,
+      "hypothesis": "H2_Sobeco_with_RVA",
+      "description": "PX207553 sister to Rotavirus A VP3",
+      "logL": -15927.55819,
+      "deltaL": 3.0549,
+      "c_ELW": 0.179,
+      "p_AU": 0.454,
+      "rejected_0.05": false
+    },
+    {
+      "model": "LG+C20+F+G",
+      "tree_idx": 5,
+      "hypothesis": "H3_Sobeco_with_ToV",
+      "description": "PX207553 sister to Torovirus",
+      "logL": -15930.6768,
+      "deltaL": 6.1735,
+      "c_ELW": 0.0676,
+      "p_AU": 0.352,
+      "rejected_0.05": false
+    },
+    {
+      "model": "LG+C20+F+G",
+      "tree_idx": 6,
+      "hypothesis": "H4_Sobeco_with_EmbecoAlpha",
+      "description": "PX207553 sister to Embeco+AlphaCoV NS2",
+      "logL": -15932.96315,
+      "deltaL": 8.4598,
+      "c_ELW": 0.024,
+      "p_AU": 0.135,
+      "rejected_0.05": false
+    },
+    {
+      "model": "LG+C20+F+G",
+      "tree_idx": 7,
+      "hypothesis": "H5_Sobeco_with_Merbeco",
+      "description": "PX207553 sister to Merbecovirus NS4b",
+      "logL": -15929.33233,
+      "deltaL": 4.829,
+      "c_ELW": 0.141,
+      "p_AU": 0.373,
+      "rejected_0.05": false
+    },
+    {
+      "model": "LG+C20+F+G",
+      "tree_idx": 8,
+      "hypothesis": "H6_Sobeco_with_RVBG",
+      "description": "PX207553 sister to Rotavirus B/G VP3",
+      "logL": -15931.65326,
+      "deltaL": 7.1499,
+      "c_ELW": 0.00802,
+      "p_AU": 0.0696,
+      "rejected_0.05": false
+    }
+  ]
+}
