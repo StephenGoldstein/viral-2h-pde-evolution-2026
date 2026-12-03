@@ -1,17 +1,23 @@
 #!/usr/bin/env python3
 """
-Render Publication Main Figures 4, 5, and 6 (300 DPI PNG + Vector SVG)
+Render Publication Main Figures 3 and 4 (300 DPI PNG)
 in dual Reference (output/publication_figures/) and Clean Editable
-(output/publication_figures/editable/) versions.
+(output/publication_figures/editable/) versions:
+  - Fig 3 (Fig3_Revising_ASR_and_Merbeco.png):
+      2x2 Cause -> Correction synthesis overturning 2024 Conclusions 3 & 4:
+      A: Outgroup-Induced ASR Bias (mouse AKAP7 pull)
+      B: Blind 3D Walk-Back Audit (viral-only 3D-anchored on human 5JJ2)
+      C: Disordered Tails Inflate Full RMSD (AncMerbeco vs AncHKU25 PyMOL 3D)
+      D: Effect of pLDDT >= 70 Masking (ancestral pairwise RMSD drop)
+  - Fig 4 (Fig4_RVG_Cascade_Flagship.png):
+      Avian Rotavirus G active-site loop remodeling & post-inactivation purifying selection.
 
-Google-Docs-calibrated Nature house style (enforced by scripts/pub_style_audit.py):
+Ruthless house style (enforced by scripts/pub_style_audit.py):
   - 100% empirical data read directly from saved CSV/JSON/Newick/PyMOL files
   - ZERO random / np.random imports or calls
-  - Arial font ONLY, Google-Docs-calibrated >= 12.2–13.0 pt floor on ~11.8 in canvas
-    (prints at ~7.0–8.5 pt at full 6.5 in Google Doc width)
+  - Arial font ONLY, strict minimum fontsize >= 11.8 pt everywhere
   - ZERO AI text boxes (bbox= banned), borderless legends (frameon=False)
   - Refined light line weights (lw <= 2.2 pt), centered concise panel titles
-  - Pixel-aligned panel letters (omitted in editable)
 """
 
 import os
@@ -32,7 +38,6 @@ from pub_style import (
     INK_BLACK,
     INK_SUB,
     PALETTE,
-    SHADE_AMBER,
     SHADE_GREEN,
     SHADE_LIGHT,
     SHADE_RED,
@@ -47,20 +52,16 @@ os.makedirs(OUT_DIR, exist_ok=True)
 os.makedirs(EDIT_DIR, exist_ok=True)
 
 
-def make_fig4(editable=False):
+def make_fig3(editable=False):
     apply_pub_style()
-    fig = plt.figure(figsize=(11.8, 9.2))
-    gs = gridspec.GridSpec(
-        2, 2,
-        top=0.92, bottom=0.11, left=0.16, right=0.97,
-        hspace=0.52, wspace=0.48,
-    )
+    fig = plt.figure(figsize=(12.2, 9.8))
+    gs = gridspec.GridSpec(2, 2, top=0.92, bottom=0.09, left=0.135, right=0.970, hspace=0.52, wspace=0.38)
 
     clades5 = ["Embeco", "Merbeco", "RVA", "RVBG", "ToV"]
     disp5 = ["Embecovirus", "Merbecovirus", "Rotavirus A", "Rotavirus B/G", "Torovirus"]
     yp = np.arange(len(clades5))[::-1]
 
-    # Panel A: Outgroup Peeking Bias
+    # Panel A: Outgroup-Induced ASR Bias (Cause of Conclusion 3 artifact)
     axA = fig.add_subplot(gs[0, 0])
     circ = pd.read_csv("results/ws2_asr_divergence/ws2_3_circularity_summary.csv")
     t1 = circ[(circ["track"] == "TrackI_DepositedAln") & (circ["comparison"].str.contains("FreeMidpoint"))].set_index("clade")
@@ -74,46 +75,21 @@ def make_fig4(editable=False):
     if not editable:
         for y, p10, p01 in zip(yp, pulled, rev_m):
             axA.text(p10 + 0.28, y + 0.18, str(p10), va="center", ha="left",
-                     fontsize=12.6, fontweight="bold", color=PALETTE["RVBG"])
+                     fontsize=12.4, fontweight="bold", color=PALETTE["RVBG"])
             axA.text(p01 + 0.28, y - 0.18, str(p01), va="center", ha="left",
-                     fontsize=12.6, fontweight="bold", color=PALETTE["Embeco"])
+                     fontsize=12.4, fontweight="bold", color=PALETTE["Embeco"])
         axA.set_title("Outgroup-Induced ASR Bias", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-        axA.legend(loc="upper center", bbox_to_anchor=(0.48, -0.17), ncol=2, frameon=False, fontsize=12.4, columnspacing=1.0)
-        axA.set_xlabel("Discordant Root Sites vs. Mouse AKAP7", fontsize=13.0, fontweight="bold")
+        axA.legend(loc="upper center", bbox_to_anchor=(0.48, -0.18), ncol=2, frameon=False, fontsize=12.2, columnspacing=1.0)
+        axA.set_xlabel("Discordant Root Sites vs. Mouse AKAP7", fontsize=12.8, fontweight="bold")
 
     axA.set_yticks(yp)
-    axA.set_yticklabels(disp5 if not editable else [""] * len(disp5), fontsize=12.6, fontweight="bold", color=INK_BLACK)
+    axA.set_yticklabels(disp5 if not editable else [""] * len(disp5), fontsize=12.4, fontweight="bold", color=INK_BLACK)
     axA.set_xlim(0, 12.2)
-    axA.tick_params(axis="x", labelsize=12.4)
+    axA.tick_params(axis="x", labelsize=12.2)
     clean_ax(axA, grid_axis="x")
 
-    # Panel B: 1D vs 3D Column Equivalence
+    # Panel B: Blind 3D Walk-Back Audit (Correction of Conclusion 3)
     axB = fig.add_subplot(gs[0, 1])
-    t2 = pd.read_csv("results/ws2_asr_divergence/phase3_track3/track2_mafft_vs_3d_accuracy.csv").set_index("clade")
-    prec = [float(t2.loc[c, "precision_pct"]) for c in clades5]
-    gt10 = [float(t2.loc[c, "pct_mafft_pairs_gt10A"]) for c in clades5]
-    mid_err = [100.0 - p - g for p, g in zip(prec, gt10)]
-
-    axB.barh(yp, prec, height=0.56, color="#047857", edgecolor=INK_BLACK, lw=0.80, label="<5 Å")
-    axB.barh(yp, mid_err, left=prec, height=0.56, color="#F59E0B", edgecolor=INK_BLACK, lw=0.80, label="5–10 Å")
-    axB.barh(yp, gt10, left=[p + m for p, m in zip(prec, mid_err)], height=0.56, color=PALETTE["RVBG"], edgecolor=INK_BLACK, lw=0.80, label=">10 Å")
-    if not editable:
-        for y, p, m, g in zip(yp, prec, mid_err, gt10):
-            axB.text(p / 2.0, y, f"{p:.0f}%", va="center", ha="center", fontsize=12.4, fontweight="bold", color=BG_WHITE)
-            axB.text(p + m / 2.0, y, f"{m:.0f}%", va="center", ha="center", fontsize=12.2, fontweight="bold", color=INK_BLACK)
-            axB.text(100.0 - g / 2.0, y, f"{g:.0f}%", va="center", ha="center", fontsize=12.4, fontweight="bold", color=BG_WHITE)
-        axB.set_title("1D vs. 3D Column Equivalence", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-        axB.legend(loc="upper center", bbox_to_anchor=(0.48, -0.17), ncol=3, frameon=False, fontsize=12.4, columnspacing=1.0)
-        axB.set_xlabel("MAFFT Columns vs. 3D US-align (%)", fontsize=13.0, fontweight="bold")
-
-    axB.set_yticks(yp)
-    axB.set_yticklabels(disp5 if not editable else [""] * len(disp5), fontsize=12.6, fontweight="bold", color=INK_BLACK)
-    axB.set_xlim(0, 102)
-    axB.tick_params(axis="x", labelsize=12.4)
-    clean_ax(axB)
-
-    # Panel C: Blind 3D Walk-Back Audit
-    axC = fig.add_subplot(gs[1, 0])
     t3 = pd.read_csv("results/ws2_asr_divergence/phase3_track3/track3_3d_anchored_scores.csv")
     t3_h = t3[(t3["anchor_3d"] == "5JJ2_TrueHuman") & (t3["msa_mode"] == "pure_mafft_viral") & (t3["akap7_ortholog"] == "Human_5JJ2_Q9P0M2")].set_index("clade")
     t1_tot = [float(t1.loc[c, "delta_total_pct"]) for c in clades5]
@@ -121,121 +97,48 @@ def make_fig4(editable=False):
     t3_lo = [t3_awp[i] - float(t3_h.loc[c, "delta_AWP_id_vs_bal_ci95_lo"]) for i, c in enumerate(clades5)]
     t3_hi = [float(t3_h.loc[c, "delta_AWP_id_vs_bal_ci95_hi"]) - t3_awp[i] for i, c in enumerate(clades5)]
 
-    axC.axvline(0.0, color=INK_BLACK, lw=1.15)
-    axC.axvspan(-2.25, 2.25, color=SHADE_LIGHT, zorder=0, label="Midpoint")
-    axC.barh(yp + 0.18, t1_tot, height=0.33, color="#94A3B8", edgecolor=INK_BLACK, lw=0.80, label="2024 mouse")
-    axC.barh(yp - 0.18, t3_awp, height=0.33, color=[PALETTE[c] for c in clades5], edgecolor=INK_BLACK, lw=0.80,
+    axB.axvline(0.0, color=INK_BLACK, lw=1.15)
+    axB.axvspan(-2.25, 2.25, color=SHADE_LIGHT, zorder=0, label="Midpoint")
+    axB.barh(yp + 0.18, t1_tot, height=0.33, color="#94A3B8", edgecolor=INK_BLACK, lw=0.80, label="2024 mouse")
+    axB.barh(yp - 0.18, t3_awp, height=0.33, color=[PALETTE[c] for c in clades5], edgecolor=INK_BLACK, lw=0.80,
              xerr=[t3_lo, t3_hi], capsize=3.5, error_kw=dict(ecolor=INK_BLACK, lw=1.15),
              label="Blind 3D (5JJ2)")
     if not editable:
         for y, v1, v3, lo, hi in zip(yp, t1_tot, t3_awp, t3_lo, t3_hi):
-            axC.text(v1 + 0.30, y + 0.18, f"+{v1:.1f}", va="center", ha="left",
-                     fontsize=12.4, fontweight="bold", color=INK_SUB)
+            axB.text(v1 + 0.30, y + 0.18, f"+{v1:.1f}", va="center", ha="left",
+                     fontsize=12.2, fontweight="bold", color=INK_SUB)
             if v3 >= 0:
-                axC.text(v3 + hi + 0.30, y - 0.18, f"{v3:+.1f}", va="center", ha="left",
-                         fontsize=12.4, fontweight="bold", color=INK_BLACK)
+                axB.text(v3 + hi + 0.30, y - 0.18, f"{v3:+.1f}", va="center", ha="left",
+                         fontsize=12.2, fontweight="bold", color=INK_BLACK)
             else:
-                axC.text(v3 - lo - 0.30, y - 0.18, f"{v3:+.1f}", va="center", ha="right",
-                         fontsize=12.4, fontweight="bold", color=INK_BLACK)
-        axC.set_title("Blind 3D Walk-Back Audit", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-        axC.legend(loc="upper center", bbox_to_anchor=(0.48, -0.17), ncol=3, frameon=False, fontsize=12.2, columnspacing=0.7, handlelength=1.1)
-        axC.set_xlabel("Ancestral − Extant Identity to AKAP7 (pp)", fontsize=13.0, fontweight="bold")
+                axB.text(v3 - lo - 0.30, y - 0.18, f"{v3:+.1f}", va="center", ha="right",
+                         fontsize=12.2, fontweight="bold", color=INK_BLACK)
+        axB.set_title("Blind 3D Walk-Back Audit", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
+        axB.legend(loc="upper center", bbox_to_anchor=(0.48, -0.18), ncol=3, frameon=False, fontsize=12.0, columnspacing=0.7, handlelength=1.1)
+        axB.set_xlabel("Ancestral − Extant Identity to AKAP7 (pp)", fontsize=12.8, fontweight="bold")
 
-    axC.set_yticks(yp)
-    axC.set_yticklabels(disp5 if not editable else [""] * len(disp5), fontsize=12.6, fontweight="bold", color=INK_BLACK)
-    axC.set_xlim(-6.8, 11.2)
-    axC.tick_params(axis="x", labelsize=12.4)
-    clean_ax(axC, grid_axis="x")
+    axB.set_yticks(yp)
+    axB.set_yticklabels(disp5 if not editable else [""] * len(disp5), fontsize=12.4, fontweight="bold", color=INK_BLACK)
+    axB.set_xlim(-6.8, 11.4)
+    axB.tick_params(axis="x", labelsize=12.2)
+    clean_ax(axB, grid_axis="x")
 
-    # Panel D: Viral-Only Ancestral Folds
-    axD = fig.add_subplot(gs[1, 1])
-    vo5 = pd.read_csv("results/ws3c_af3_validation/phase3_controls/phase3_5of5_viral_only_summary.csv").set_index("clade")
-    rmsds_vo = [float(vo5.loc[c, "counterpart_RMSD_A"]) for c in clades5]
-    ptms_vo = [float(vo5.loc[c, "mean_ptm"]) for c in clades5]
-
-    axD.barh(yp, rmsds_vo, height=0.54, color=[PALETTE[c] for c in clades5], edgecolor=INK_BLACK, lw=0.80, alpha=0.90, zorder=2)
-    axD.axvline(2.0, color="#9CA3AF", ls="--", lw=1.1, zorder=1)
-    if not editable:
-        for y, rm, ptm in zip(yp, rmsds_vo, ptms_vo):
-            if rm > 1.5:
-                axD.text(rm - 0.08, y, f"{rm:.2f} Å (pTM {ptm:.2f})",
-                         va="center", ha="right", fontsize=12.2, fontweight="bold", color=BG_WHITE, zorder=3)
-            else:
-                axD.text(rm + 0.07, y, f"{rm:.2f} Å (pTM {ptm:.2f})",
-                         va="center", ha="left", fontsize=12.2, fontweight="bold", color=INK_BLACK, zorder=3)
-        axD.set_title("Blind Ancestral Folds Match 2024", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-        axD.set_xlabel("Core Cα RMSD vs. 2024 Fold (Å)", fontsize=13.0, fontweight="bold")
-
-    axD.set_yticks(yp)
-    axD.set_yticklabels(disp5 if not editable else [""] * len(disp5), fontsize=12.6, fontweight="bold", color=INK_BLACK)
-    axD.set_xlim(0, 2.75)
-    axD.tick_params(axis="x", labelsize=12.4)
-    clean_ax(axD, grid_axis="x")
-
-    out_stem = os.path.join(EDIT_DIR, "Fig4_ASR_WalkBack_Revision_editable") if editable else os.path.join(OUT_DIR, "Fig4_ASR_WalkBack_Revision")
-    save_pub_fig(fig, out_stem)
-
-
-def make_fig5(editable=False):
-    apply_pub_style()
-    fig = plt.figure(figsize=(11.8, 9.2))
-    gs = gridspec.GridSpec(
-        2, 2,
-        top=0.92, bottom=0.09, left=0.11, right=0.97,
-        hspace=0.44, wspace=0.46,
-    )
-
-    # Panel A: Per-Residue Model Confidence
-    axA = fig.add_subplot(gs[0, 0])
-    plddt = pd.read_csv("results/ws3_structures/per_residue_plddt.csv")
-    rep_models = [
-        ("AncMerbeco", "AncMerbeco", PALETTE["Merbeco"], "-", 2.0),
-        ("AncHKU25", "AncHKU25", "#F59E0B", "--", 1.7),
-        ("AncEmbeco", "AncEmbeco", PALETTE["Embeco"], "-", 1.7),
-        ("AncRVA", "AncRVA", PALETTE["RVA"], "-", 1.7),
-        ("AncRVBG", "AncRVBG", PALETTE["RVBG"], "-", 1.7),
-    ]
-    axA.axhspan(0, 70, color=SHADE_RED, alpha=0.65, zorder=0)
-    axA.axhline(70, color=PALETTE["RVBG"], ls="--", lw=1.25, label="pLDDT = 70", zorder=1)
-    axA.axvspan(1, 50, color=SHADE_AMBER, alpha=0.50, zorder=0)
-    for mname, lbl, col, ls, lw in rep_models:
-        sub = plddt[plddt["model"] == mname].sort_values("res_num")
-        axA.plot(sub["res_num"].values, sub["plddt"].values, color=col, ls=ls, lw=lw, label=lbl, zorder=3)
-    if not editable:
-        axA.text(26, 19.0, "Merbeco\nN-term", ha="center", va="center", fontsize=12.0, fontweight="bold", color="#92400E")
-        axA.set_xlabel("Residue Position", fontsize=13.0, fontweight="bold")
-        axA.set_ylabel("AF2 Confidence (pLDDT)", fontsize=13.0, fontweight="bold")
-        axA.set_title("Per-Residue Model Confidence", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-        h_all, l_all = axA.get_legend_handles_labels()
-        # Order: 5 viral models + pLDDT=70 cutoff cleanly in 2x3 grid at bottom right
-        order_idx = [1, 2, 3, 4, 5, 0]
-        axA.legend([h_all[i] for i in order_idx], [l_all[i] for i in order_idx],
-                   loc="lower right", bbox_to_anchor=(1.00, 0.00), frameon=False, ncol=2,
-                   fontsize=11.8, columnspacing=0.7, handlelength=1.2, handletextpad=0.35)
-
-    axA.set_xlim(0, 284)
-    axA.set_xticks([0, 50, 100, 150, 200, 250])
-    axA.set_ylim(6, 103)
-    axA.set_yticks([20, 40, 60, 80, 100])
-    axA.tick_params(labelsize=12.2)
-    clean_ax(axA, grid_axis="y")
-
-    # Panel B: PyMOL Superposition WITH clear box-free pointer arrows explaining WHY tails inflate RMSD!
-    axB = fig.add_subplot(gs[0, 1])
+    # Panel C: PyMOL 3D Superposition of AncMerbeco vs AncHKU25 (Cause of Conclusion 4 artifact)
+    axC = fig.add_subplot(gs[1, 0])
     im_merb = Image.open("output/publication_figures/pymol_panels/panel_fig5b_merbeco_tail_3d.png")
-    axB.imshow(im_merb, extent=[0, 1, 0, 1])
-    axB.set_xlim(0, 1)
-    axB.set_ylim(0, 1)
-    axB.axis("off")
+    axC.imshow(im_merb, extent=[0, 1, 0, 1])
+    axC.set_xlim(0, 1)
+    axC.set_ylim(0, 1)
+    axC.axis("off")
     if not editable:
-        axB.set_title("Disordered Tails Inflate Full RMSD", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=8)
-        axB.annotate(
+        axC.set_title("Disordered Tails Inflate Full RMSD", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=8)
+        axC.annotate(
             "Folded core\n(1.31 Å RMSD)",
             xy=(0.25, 0.50), xytext=(0.01, 0.22),
-            fontsize=12.4, fontweight="bold", color=INK_BLACK, ha="left", va="center",
+            fontsize=12.2, fontweight="bold", color=INK_BLACK, ha="left", va="center",
             arrowprops=dict(arrowstyle="-|>", color=INK_BLACK, lw=1.25, shrinkA=2, shrinkB=4),
         )
-        axB.annotate(
+        axC.annotate(
             "Disordered N-term\n(2.81 Å full-length)",
             xy=(0.86, 0.80), xytext=(0.99, 0.99),
             fontsize=12.2, fontweight="bold", color=PALETTE["Merbeco"], ha="right", va="top",
@@ -243,11 +146,11 @@ def make_fig5(editable=False):
         )
         h_m = mpatches.Patch(facecolor=PALETTE["Merbeco"], edgecolor=INK_BLACK, lw=0.70, label="AncMerbeco")
         h_h = mpatches.Patch(facecolor=PALETTE["Embeco"], edgecolor=INK_BLACK, lw=0.70, label="AncHKU25")
-        axB.legend(handles=[h_m, h_h], loc="upper center", bbox_to_anchor=(0.50, -0.01),
+        axC.legend(handles=[h_m, h_h], loc="upper center", bbox_to_anchor=(0.50, -0.02),
                    ncol=2, frameon=False, fontsize=12.4, handlelength=1.1, columnspacing=1.2)
 
-    # Panel C: Effect of pLDDT >= 70 Masking (explicitly states Anc vs. Anc comparisons!)
-    axC = fig.add_subplot(gs[1, 0])
+    # Panel D: Effect of pLDDT >= 70 Masking (Correction of Conclusion 4)
+    axD = fig.add_subplot(gs[1, 1])
     pwA = pd.read_csv("results/ws3_structures/pairwise_regimeA_full.csv")
     pwB = pd.read_csv("results/ws3_structures/pairwise_regimeB_plddt70.csv")
 
@@ -263,76 +166,35 @@ def make_fig5(editable=False):
         ("AncEmbeco vs. MHV", get_pair(pwA, "AncEmbeco", "AncMHV"), get_pair(pwB, "AncEmbeco", "AncMHV"), "#1E3A8A", 1.5, -0.02, -0.11),
     ]
     for lbl, r_full, r_p70, col, lw, dl_y, dr_y in slope_pairs:
-        axC.plot([0, 1], [r_full, r_p70], color=col, lw=lw, marker="o", markersize=7.5, markeredgecolor=INK_BLACK, zorder=3)
+        axD.plot([0, 1], [r_full, r_p70], color=col, lw=lw, marker="o", markersize=7.5, markeredgecolor=INK_BLACK, zorder=3)
         if not editable:
-            axC.text(-0.07, r_full + dl_y, f"{r_full:.2f}", ha="right", va="center", fontsize=12.4, fontweight="bold", color=col)
-            axC.text(1.07, r_p70 + dr_y, f"{r_p70:.2f}  {lbl}", ha="left", va="center", fontsize=12.2, fontweight="bold", color=col)
+            axD.text(-0.07, r_full + dl_y, f"{r_full:.2f}", ha="right", va="center", fontsize=12.4, fontweight="bold", color=col)
+            axD.text(1.07, r_p70 + dr_y, f"{r_p70:.2f}  {lbl}", ha="left", va="center", fontsize=12.2, fontweight="bold", color=col)
 
-    axC.set_xticks([0, 1])
-    axC.set_xticklabels(["Full-Length", "pLDDT ≥ 70"] if not editable else ["", ""], fontsize=12.8, fontweight="bold", color=INK_BLACK)
-    axC.set_xlim(-0.46, 3.05)
-    axC.set_ylim(0.74, 3.30)
-    axC.tick_params(axis="y", labelsize=12.2)
+    axD.set_xticks([0, 1])
+    axD.set_xticklabels(["Full-Length", "pLDDT ≥ 70"] if not editable else ["", ""], fontsize=12.6, fontweight="bold", color=INK_BLACK)
+    axD.set_xlim(-0.46, 3.24)
+    axD.set_ylim(0.74, 3.30)
+    axD.tick_params(axis="y", labelsize=12.2)
     if not editable:
-        axC.set_ylabel("Ancestral Pairwise Cα RMSD (Å)", fontsize=12.8, fontweight="bold")
-        axC.set_title("Effect of pLDDT ≥ 70 Masking", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-    clean_ax(axC, grid_axis="y")
+        axD.set_ylabel("Ancestral Pairwise Cα RMSD (Å)", fontsize=12.8, fontweight="bold")
+        axD.set_title("Effect of pLDDT ≥ 70 Masking", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
+    clean_ax(axD, grid_axis="y")
 
-    # Panel D: Core Divergence vs. Human AKAP7 (5JJ2) — explicitly named in title & x-axis!
-    axD = fig.add_subplot(gs[1, 1])
-    hs = pd.read_csv("results/ws3_structures/vs_true_HsAKAP7_all_regimes.csv")
-    hs_b = hs[(hs["regime"] == "B_plddt70") & (hs["target_human_ref"] == "5JJ2_TrueHuman_AKAP7_MLI") & (hs["source_type"] == "AF2_v2.1.2")]
-    ec = pd.read_csv("results/ws3_structures/experimental_crystal_benchmark.csv")
-    ec_b = ec[ec["regime"] == "B_plddt70"]
-
-    clade_map_hs = [
-        ("Merbecovirus", hs_b[hs_b["clade"] == "Merbeco"]["RMSD"].values, PALETTE["Merbeco"]),
-        ("Rodent α-CoV", hs_b[hs_b["clade"] == "Rodent_AlphaCoV"]["RMSD"].values, PALETTE["AlphaCoV"]),
-        ("Rotavirus A", hs_b[hs_b["clade"] == "RVA"]["RMSD"].values, PALETTE["RVA"]),
-        ("Torovirus", hs_b[hs_b["clade"] == "Torovirus"]["RMSD"].values, PALETTE["ToV"]),
-        ("Embecovirus", hs_b[hs_b["clade"] == "Embeco"]["RMSD"].values, PALETTE["Embeco"]),
-        ("Rotavirus B/G", hs_b[hs_b["clade"] == "RVBG"]["RMSD"].values, PALETTE["RVBG"]),
-    ]
-    rva_crys = float(ec_b[(ec_b["model_A"] == "AncRVA") & (ec_b["model_B"] == "5AF2_RVA_VP3")]["RMSD"].iloc[0])
-    mhv_crys = float(ec_b[(ec_b["model_A"] == "AncMHV") & (ec_b["model_B"] == "4Z5V_MHV_NS2")]["RMSD"].iloc[0])
-
-    rows_d = [(lbl, float(np.mean(vals)), vals, col) for lbl, vals, col in clade_map_hs] + [
-        ("AncMHV vs. 4Z5V", mhv_crys, [mhv_crys], "#374151"),
-        ("AncRVA vs. 5AF2", rva_crys, [rva_crys], "#374151"),
-    ]
-    yp4 = np.arange(len(rows_d))[::-1]
-    for y, (lbl, mean_v, vals, col) in zip(yp4, rows_d):
-        is_ctrl = "vs." in lbl
-        axD.barh(y, mean_v, height=0.56, color=col, alpha=0.35 if not is_ctrl else 0.78, edgecolor=INK_BLACK, lw=0.80)
-        if not is_ctrl:
-            axD.scatter(vals, [y] * len(vals), s=44, color=col, edgecolor=INK_BLACK, lw=0.75, zorder=4)
-        if not editable:
-            axD.text(max(max(vals), mean_v) + 0.12, y, f"{mean_v:.2f} Å" + (f" (n={len(vals)})" if not is_ctrl else ""),
-                     va="center", ha="left", fontsize=12.4, fontweight="bold", color=INK_BLACK)
-
-    axD.axhline(1.5, color=INK_BLACK, ls="--", lw=1.05)
-    axD.set_yticks(yp4)
-    axD.set_yticklabels([r[0] for r in rows_d] if not editable else [""] * len(rows_d), fontsize=12.4, fontweight="bold", color=INK_BLACK)
-    axD.set_xlim(0, 5.15)
-    axD.set_xticks([0, 1, 2, 3, 4])
-    axD.tick_params(axis="x", labelsize=12.2)
-    if not editable:
-        axD.set_xlabel("Core Cα RMSD vs. Reference Crystal (Å)", fontsize=12.8, fontweight="bold")
-        axD.set_title("Core Divergence vs. Human AKAP7 (5JJ2)", loc="center", fontsize=14.6, fontweight="bold", color=INK_BLACK, pad=10)
-    clean_ax(axD, grid_axis="x")
-
-    out_stem = os.path.join(EDIT_DIR, "Fig5_pLDDT_Structural_Refinement_editable") if editable else os.path.join(OUT_DIR, "Fig5_pLDDT_Structural_Refinement")
+    out_stem = os.path.join(EDIT_DIR, "Fig3_Revising_ASR_and_Merbeco_editable") if editable else os.path.join(OUT_DIR, "Fig3_Revising_ASR_and_Merbeco")
     save_pub_fig(fig, out_stem)
 
 
-def make_fig6(editable=False):
+def make_fig4(editable=False):
     apply_pub_style()
-    fig = plt.figure(figsize=(12.2, 10.0))
-    gs_top = gridspec.GridSpec(1, 2, top=0.92, bottom=0.52, left=0.03, right=0.97, width_ratios=[1.22, 1.0], wspace=0.10)
-    gs_bot = gridspec.GridSpec(1, 2, top=0.43, bottom=0.13, left=0.19, right=0.97, width_ratios=[1.0, 1.02], wspace=0.56)
+    fig = plt.figure(figsize=(12.4, 10.0))
+    gs_top_a = gridspec.GridSpec(1, 1, top=0.92, bottom=0.52, left=0.03, right=0.51)
+    gs_top_b = gridspec.GridSpec(1, 1, top=0.92, bottom=0.52, left=0.57, right=0.97)
+    gs_bot_c = gridspec.GridSpec(1, 1, top=0.43, bottom=0.13, left=0.16, right=0.49)
+    gs_bot_d = gridspec.GridSpec(1, 1, top=0.43, bottom=0.13, left=0.64, right=0.97)
 
-    # Panel A: Expanded 34-Taxon VP3 Phylogeny (Duck/Gull RVG = Sky Blue #0284C7, distinct from RVB Teal #0F766E!)
-    axA = fig.add_subplot(gs_top[0, 0])
+    # Panel A: Expanded 34-Taxon VP3 Phylogeny
+    axA = fig.add_subplot(gs_top_a[0, 0])
     t_vp3 = dendropy.Tree.get(
         path="results/ws3b_rvbg_deep_dive/evolution/iqtree3_expanded/expanded_vp3_backbone.treefile",
         schema="newick", preserve_underscores=True
@@ -476,8 +338,8 @@ def make_fig6(editable=False):
         axA.set_title("RVG VP3 Phylogeny & Codon ASR", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
     axA.axis("off")
 
-    # Panel B: PyMOL Active-Site Loop Shift WITH clear box-free pointer arrows (ZERO "apo" jargon!)
-    axB = fig.add_subplot(gs_top[0, 1])
+    # Panel B: PyMOL Active-Site Loop Shift
+    axB = fig.add_subplot(gs_top_b[0, 0])
     im_rvg = Image.open("output/publication_figures/pymol_panels/panel_fig6b_rvg_loop_3d.png")
     axB.imshow(im_rvg, extent=[0, 1, 0, 1])
     axB.set_xlim(0, 1)
@@ -502,8 +364,8 @@ def make_fig6(editable=False):
         axB.legend(handles=[h_rvb, h_rvg], loc="upper center", bbox_to_anchor=(0.50, -0.02),
                    ncol=2, frameon=False, fontsize=12.2, handlelength=1.1, columnspacing=1.0)
 
-    # Panel C: Active-Site Backbone Widening (clear physical term, Duck/Gull Sky Blue!)
-    axC = fig.add_subplot(gs_bot[0, 0])
+    # Panel C: Active-Site Backbone Widening
+    axC = fig.add_subplot(gs_bot_c[0, 0])
     g1 = pd.read_csv("results/ws3c_af3_validation/group1_rvbg_ensemble_summary.csv").set_index("job_name")
     cascade_jobs = [
         ("RVBactive_GU391303_apo", "RVBactive (HMT)", PALETTE["RVB"]),
@@ -530,7 +392,7 @@ def make_fig6(editable=False):
             axC.text(m + s + 0.14, y, f"{m:.2f} ± {s:.2f}", va="center", ha="left",
                      fontsize=12.0, fontweight="bold", color=INK_BLACK)
         axC.set_xlabel("Backbone Spacing Cβ18–Cβ90 (Å)", fontsize=12.8, fontweight="bold")
-        axC.set_title("Active-Site Backbone Widening", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
+        axC.set_title("Active-Site Backbone Widening", x=0.33, loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
 
     axC.set_yticks(ypc)
     axC.set_yticklabels([lb for _, lb, _ in cascade_jobs] if not editable else [""] * len(cascade_jobs),
@@ -540,8 +402,8 @@ def make_fig6(editable=False):
     axC.tick_params(axis="x", labelsize=12.2)
     clean_ax(axC, grid_axis="x")
 
-    # Panel D: Post-Inactivation Purifying Selection (kept intact, calibrated fonts!)
-    axD = fig.add_subplot(gs_bot[0, 1])
+    # Panel D: Post-Inactivation Purifying Selection
+    axD = fig.add_subplot(gs_bot_d[0, 0])
     om = pd.read_csv("results/ws3b_rvbg_deep_dive/evolution/codon_selection_clade_ml_omega.csv").set_index("clade_id")
     sel_groups = [
         ("RVB_Human", "RVB Human (n=8)", PALETTE["RVB"]),
@@ -579,16 +441,15 @@ def make_fig6(editable=False):
         h_vp3 = plt.Line2D([0], [0], marker="D", color=INK_BLACK, markerfacecolor=BG_WHITE, markersize=7.0, lw=0, label="VP3 backbone")
         axD.legend(handles=[h_pde, h_vp3], loc="upper center", bbox_to_anchor=(0.48, -0.17), ncol=2, frameon=False, fontsize=12.2, columnspacing=1.0)
         axD.set_xlabel("Purifying Selection Ratio dN/dS", fontsize=12.8, fontweight="bold")
-        axD.set_title("Post-Inactivation Purifying Selection", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
+        axD.set_title("Post-Inactivation Purifying Selection", x=0.39, loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
     clean_ax(axD, grid_axis="x")
 
-    out_stem = os.path.join(EDIT_DIR, "Fig6_RVG_Cascade_Flagship_editable") if editable else os.path.join(OUT_DIR, "Fig6_RVG_Cascade_Flagship")
+    out_stem = os.path.join(EDIT_DIR, "Fig4_RVG_Cascade_Flagship_editable") if editable else os.path.join(OUT_DIR, "Fig4_RVG_Cascade_Flagship")
     save_pub_fig(fig, out_stem)
 
 
 if __name__ == "__main__":
     for ed in (False, True):
+        make_fig3(editable=ed)
         make_fig4(editable=ed)
-        make_fig5(editable=ed)
-        make_fig6(editable=ed)
-    print("[CALIBRATED DONE] Main Figs 4-6 (Reference + Editable).")
+    print("[CALIBRATED DONE] Main Figs 3-4 (Reference + Editable).")

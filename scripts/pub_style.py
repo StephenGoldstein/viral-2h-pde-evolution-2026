@@ -116,7 +116,7 @@ def apply_pub_style():
 
 
 def clean_ax(ax, grid_axis=None):
-    """Enforce open top/right spines, refined light strokes, and optional subtle grid."""
+    """Enforce open top/right spines, refined light strokes, and zero background gridlines."""
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
     ax.spines["left"].set_color(INK_BLACK)
@@ -124,9 +124,7 @@ def clean_ax(ax, grid_axis=None):
     ax.spines["left"].set_linewidth(0.95)
     ax.spines["bottom"].set_linewidth(0.95)
     ax.tick_params(colors=INK, which="both", width=0.90, length=4.0)
-    if grid_axis in ("x", "y", "both"):
-        ax.grid(True, axis=grid_axis, color=GRID_LINE, linestyle="--", linewidth=0.55, alpha=0.75)
-        ax.set_axisbelow(True)
+    ax.grid(False)
 
 
 def add_panel_label(ax, letter, x=-0.12, y=1.08, fontsize=18):

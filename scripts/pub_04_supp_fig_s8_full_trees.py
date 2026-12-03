@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Render Publication Supplemental Figure S6 (300 DPI PNG + Vector SVG):
+Render Publication Supplemental Figure S8 (300 DPI PNG):
 Full Uncollapsed 173-Tip Pan-Viral 2H-PDE Phylogenies (360° circular fan layout)
 for both:
   A: All Viral PDEs (2024 MSA, JTT+F+I+G4)
@@ -32,7 +32,6 @@ def draw_circular_full_173_tree(ax, tree_path, clade_defs, title):
     t = dendropy.Tree.get(path=tree_path, schema="newick", preserve_underscores=True)
     all_taxa = {lf.taxon.label for lf in t.leaf_node_iter()}
 
-    # Root centrally on {ToV, Embeco, AlphaCoV} vs {Merbeco, RVA, RVBG} for clean unrooted symmetry
     right_set = (set(clade_defs["ToV"]) | set(clade_defs["Embeco"]) | set(clade_defs["AlphaCoV"])) & all_taxa
     for e in t.postorder_edge_iter():
         if e.head_node is t.seed_node:
@@ -51,7 +50,6 @@ def draw_circular_full_173_tree(ax, tree_path, clade_defs, title):
 
     leaves = list(t.leaf_node_iter())
     n_l = len(leaves)
-    # Assign angular positions uniformly around 360°
     angles = {lf: 2.0 * np.pi * i / n_l for i, lf in enumerate(leaves)}
     radii = {t.seed_node: 0.0}
 
@@ -101,7 +99,6 @@ def draw_circular_full_173_tree(ax, tree_path, clade_defs, title):
         r = radii[lf]
         cn = taxon_to_clade.get(lf.taxon.label, "Other")
         col = PALETTE.get(cn, INK_BLACK)
-        # Subtle dotted radial leader to aligned outer ring eliminates all inner-tip collisions
         if r < r_ring - 0.02 * max_r:
             ax.plot([r * np.cos(a), (r_ring - 0.01 * max_r) * np.cos(a)],
                     [r * np.sin(a), (r_ring - 0.01 * max_r) * np.sin(a)],
@@ -125,7 +122,6 @@ def draw_circular_full_173_tree(ax, tree_path, clade_defs, title):
     ax.set_title(title, loc="center", fontsize=14.0, fontweight="bold", color=INK_BLACK, pad=8)
     ax.axis("off")
 
-    # Aligned scale bar at bottom-left
     sb_x = -lim * 0.92
     sb_y = -lim * 0.90
     ax.plot([sb_x, sb_x + 1.0], [sb_y, sb_y], color=INK_BLACK, lw=1.4)
@@ -133,7 +129,7 @@ def draw_circular_full_173_tree(ax, tree_path, clade_defs, title):
             color=INK_BLACK, ha="center", va="top")
 
 
-def make_fig_s6():
+def make_fig_s8():
     apply_pub_style()
     with open("results/ws1_phylogenetics/metadata/clade_definitions.json") as fh:
         cdefs_raw = json.load(fh)["bipartitions_7"]
@@ -165,7 +161,6 @@ def make_fig_s6():
         "All 173 Viral PDEs (3D Core, Q.INSECT+I+R4)",
     )
 
-    # Single unified borderless clade legend centered across bottom (dynamic counts from clade_defs)
     handles = [
         mpatches.Patch(facecolor=PALETTE["Embeco"], edgecolor=INK_BLACK, lw=0.7, label=f"Embecovirus (n={len(clade_defs['Embeco'])})"),
         mpatches.Patch(facecolor=PALETTE["AlphaCoV"], edgecolor=INK_BLACK, lw=0.7, label=f"Rodent α-CoV (n={len(clade_defs['AlphaCoV'])})"),
@@ -177,9 +172,9 @@ def make_fig_s6():
     fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.50, 0.015),
                ncol=6, frameon=False, fontsize=11.2, handlelength=1.2, columnspacing=1.3)
 
-    save_pub_fig(fig, os.path.join(OUT_DIR, "FigS6_FullUncollapsed_ViralPDE_Trees"))
+    save_pub_fig(fig, os.path.join(OUT_DIR, "FigS8_FullUncollapsed_ViralPDE_Trees"))
 
 
 if __name__ == "__main__":
-    make_fig_s6()
-    print("[DONE] Supplemental Fig S6 (Full 173-Tip Uncollapsed Trees).")
+    make_fig_s8()
+    print("[DONE] Supplemental Fig S8 (Full 173-Tip Uncollapsed Trees).")

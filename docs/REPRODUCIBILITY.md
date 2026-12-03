@@ -62,23 +62,23 @@ Every figure panel reads directly from saved machine-readable outputs under `res
 
 | Figure | Output File | Generator Script | Primary Data Inputs |
 | :--- | :--- | :--- | :--- |
-| **Figure 1** | `output/publication_figures/Fig1_PanViral_Phylogeny.png` | `scripts/pub_01_main_figs_1_3.py` (`make_fig1`) | `results/ws1_phylogenetics/01_reinferred_trees/`, `results/ws1_phylogenetics/05_phase3_followups/ws1_f2_3d_core/`, `results/ws1_phylogenetics/05_phase3_followups/ws1_f1_embeco_alpha/` |
-| **Figure 2** | `output/publication_figures/Fig2_Sobecovirus_Discovery.png` | `scripts/pub_01_main_figs_1_3.py` (`make_fig2`) | `results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/`, `output/publication_figures/pymol_panels/panel_fig2c_sobeco_3d.png` |
-| **Figure 3** | `output/publication_figures/Fig3_Nidovirus_Recombination.png` | `scripts/pub_01_main_figs_1_3.py` (`make_fig3`) | `results/ws1_phylogenetics/04_pde_rdrp_congruence/` |
-| **Figure 4** | `output/publication_figures/Fig4_ASR_WalkBack_Revision.png` | `scripts/pub_02_main_figs_4_6.py` (`make_fig4`) | `results/ws2_asr_divergence/`, `results/ws3c_af3_validation/` |
-| **Figure 5** | `output/publication_figures/Fig5_pLDDT_Structural_Refinement.png` | `scripts/pub_02_main_figs_4_6.py` (`make_fig5`) | `results/ws3_structures/`, `original_data/structural_models/`, `output/publication_figures/pymol_panels/panel_fig5b_merbeco_tail_3d.png` |
-| **Figure 6** | `output/publication_figures/Fig6_RVG_Cascade_Flagship.png` | `scripts/pub_02_main_figs_4_6.py` (`make_fig6`) | `results/ws3b_rvbg_deep_dive/`, `results/ws3c_af3_validation/`, `results/peer_review_fixes/`, `output/publication_figures/pymol_panels/panel_fig6b_rvg_loop_3d.png` |
+| **Figure 1** | `output/publication_figures/Fig1_PanViral_Phylogeny.png` | `scripts/pub_01_main_figs_1_2.py` (`make_fig1`) | `results/ws1_phylogenetics/01_reinferred_trees/`, `results/ws1_phylogenetics/05_phase3_followups/ws1_f2_3d_core/`, `results/ws1_phylogenetics/05_phase3_followups/ws1_f1_embeco_alpha/` |
+| **Figure 2** | `output/publication_figures/Fig2_Sobecovirus_Discovery.png` | `scripts/pub_01_main_figs_1_2.py` (`make_fig2`) | `results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/`, `output/publication_figures/pymol_panels/panel_fig2c_sobeco_3d.png` |
+| **Figure 3** | `output/publication_figures/Fig3_Revising_ASR_and_Merbeco.png` | `scripts/pub_02_main_figs_3_4.py` (`make_fig3`) | `results/ws2_asr_divergence/`, `results/ws3_structures/`, `output/publication_figures/pymol_panels/panel_fig5b_merbeco_tail_3d.png` |
+| **Figure 4** | `output/publication_figures/Fig4_RVG_Cascade_Flagship.png` | `scripts/pub_02_main_figs_3_4.py` (`make_fig4`) | `results/ws3b_rvbg_deep_dive/`, `results/ws3c_af3_validation/`, `results/peer_review_fixes/`, `output/publication_figures/pymol_panels/panel_fig6b_rvg_loop_3d.png` |
 
 ### Supplemental Figures
 
 | Figure | Output File | Generator Script | Primary Data Inputs |
 | :--- | :--- | :--- | :--- |
-| **Figure S1** | `output/publication_figures/FigS1_ModelGains_and_AlignmentSensitivity.png` | `scripts/pub_03_supp_figs_s1_s5.py` (`make_figs1`) | `results/ws1_phylogenetics/01_reinferred_trees/`, `02_denovo_alignments/`, `03_topology_tests/` |
-| **Figure S2** | `output/publication_figures/FigS2_Embeco_AlphaCoV_Transfer.png` | `scripts/pub_03_supp_figs_s1_s5.py` (`make_figs2`) | `results/ws1_phylogenetics/05_phase3_followups/ws1_f1_embeco_alpha/` |
-| **Figure S3** | `output/publication_figures/FigS3_Sobecovirus_and_Soracovirus_Controls.png` | `scripts/pub_03_supp_figs_s1_s5.py` (`make_figs3`) | `results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/`, `results/ws3c_af3_validation/phase3_controls/` |
-| **Figure S4** | `output/publication_figures/FigS4_2VFK_Crystals_Mantel_AncMerbeco.png` | `scripts/pub_03_supp_figs_s1_s5.py` (`make_figs4`) | `results/ws3_structures/`, `results/ws3c_af3_validation/phase3_controls/` |
-| **Figure S5** | `output/publication_figures/FigS5_ASR_Confidence_and_RVG_Saturation_Audit.png` | `scripts/pub_03_supp_figs_s1_s5.py` (`make_figs5`) | `results/ws2_asr_divergence/`, `results/ws3b_rvbg_deep_dive/evolution/`, `results/peer_review_fixes/` |
-| **Figure S6** | `output/publication_figures/FigS6_FullUncollapsed_ViralPDE_Trees.png` | `scripts/pub_04_supp_fig_s6_full_trees.py` | `results/ws1_phylogenetics/01_reinferred_trees/`, `results/ws1_phylogenetics/05_phase3_followups/ws1_f2_3d_core/` |
+| **Figure S1** | `output/publication_figures/FigS1_ModelGains_and_AlignmentSensitivity.png` | `scripts/pub_03_supp_figs_s1_s7.py` (`make_fig_s1`) | `results/ws1_phylogenetics/01_reinferred_trees/`, `02_denovo_alignments/`, `03_topology_tests/` |
+| **Figure S2** | `output/publication_figures/FigS2_Embeco_AlphaCoV_Transfer.png` | `scripts/pub_03_supp_figs_s1_s7.py` (`make_fig_s2`) | `results/ws1_phylogenetics/05_phase3_followups/ws1_f1_embeco_alpha/` |
+| **Figure S3** | `output/publication_figures/FigS3_Sobecovirus_and_Soracovirus_Controls.png` | `scripts/pub_03_supp_figs_s1_s7.py` (`make_fig_s3`) | `results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/`, `results/ws3c_af3_validation/phase3_controls/` |
+| **Figure S4** | `output/publication_figures/FigS4_Nidovirus_Recombination.png` | `scripts/pub_03_supp_figs_s1_s7.py` (`make_fig_s4`) | `results/ws1_phylogenetics/04_pde_rdrp_congruence/` |
+| **Figure S5** | `output/publication_figures/FigS5_ASR_Controls.png` | `scripts/pub_03_supp_figs_s1_s7.py` (`make_fig_s5`) | `results/ws2_asr_divergence/`, `results/ws3c_af3_validation/phase3_controls/` |
+| **Figure S6** | `output/publication_figures/FigS6_pLDDT_and_Structural_Controls.png` | `scripts/pub_03_supp_figs_s1_s7.py` (`make_fig_s6`) | `results/ws3_structures/`, `original_data/structural_models/` |
+| **Figure S7** | `output/publication_figures/FigS7_RVG_Controls.png` | `scripts/pub_03_supp_figs_s1_s7.py` (`make_fig_s7`) | `results/ws3c_af3_validation/phase3_controls/`, `results/ws3b_rvbg_deep_dive/evolution/`, `results/peer_review_fixes/` |
+| **Figure S8** | `output/publication_figures/FigS8_FullUncollapsed_ViralPDE_Trees.png` | `scripts/pub_04_supp_fig_s8_full_trees.py` | `results/ws1_phylogenetics/01_reinferred_trees/`, `results/ws1_phylogenetics/05_phase3_followups/ws1_f2_3d_core/` |
 
 ---
 

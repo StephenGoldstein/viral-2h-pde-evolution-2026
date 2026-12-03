@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
 """
-Render Publication Main Figures 1, 2, and 3 (300 DPI PNG + Vector SVG)
+Render Publication Main Figures 1 and 2 (300 DPI PNG)
 in dual Reference (output/publication_figures/) and Clean Editable
 (output/publication_figures/editable/) versions.
 
 Ruthless house style (enforced by scripts/pub_style_audit.py):
   - 100% empirical data read directly from saved CSV/JSON/Newick/PyMOL files
   - ZERO random / np.random imports or calls
-  - Arial font ONLY, strict minimum fontsize >= 11.0 pt everywhere (ZERO fine print)
+  - Arial font ONLY, strict minimum fontsize >= 11.8 pt everywhere (>= 9.8 pt unbolded node supports)
   - ZERO AI text boxes (bbox= banned), borderless legends (frameon=False)
   - Refined light line weights (lw <= 2.2 pt), centered concise panel titles
-  - Pixel-aligned panel letters & scale bars (letters/floating text omitted in editable)
 """
 
 import json
@@ -450,8 +449,8 @@ def make_fig1(editable=False):
 
     fig = plt.figure(figsize=(11.8, 8.8))
     gs_top = gridspec.GridSpec(1, 2, top=0.93, bottom=0.51, left=0.03, right=0.98, wspace=0.04)
-    gs_c = gridspec.GridSpec(1, 1, top=0.42, bottom=0.11, left=0.108, right=0.446)
-    gs_d = gridspec.GridSpec(1, 1, top=0.42, bottom=0.08, left=0.525, right=0.970)
+    gs_c = gridspec.GridSpec(1, 1, top=0.42, bottom=0.11, left=0.095, right=0.430)
+    gs_d = gridspec.GridSpec(1, 1, top=0.42, bottom=0.08, left=0.515, right=0.980)
 
     axA = fig.add_subplot(gs_top[0, 0])
     draw_unrooted_radial_collapsed_tree(
@@ -471,7 +470,6 @@ def make_fig1(editable=False):
         editable=editable,
     )
 
-    # Panel C: Clade Support Comparisons
     axC = fig.add_subplot(gs_c[0, 0])
     cols_bip = ["Merbeco", "RVA+MH285839", "RVBG", "ToV", "AlphaCoV", "Embeco", "Embeco+AlphaCoV"]
     col_disp = ["Merb", "RVA", "RVB/G", "ToV", "α-CoV", "Emb", "Emb+\nα-CoV"]
@@ -520,22 +518,15 @@ def make_fig1(editable=False):
 
 
 def draw_coronaviridae_radial_collapsed_tree(ax, editable=False):
-    """
-    Draw Panel 2B: Unconstrained 130-taxon Coronaviridae RdRp (Q.INSECT+R4)
-    as a true unrooted equal-angle radial phylogram with proportional collapsed
-    clade wedges — exact visual grammar of Figure 1A–B, including ALL 4 genera
-    (Alpha, Beta, Gamma, Delta) + Sobecovirus!
-    """
+    """Draw Panel 2B: Unconstrained 130-taxon Coronaviridae RdRp (Q.INSECT+R4) radial phylogram."""
     tf = "results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/sobecovirus_phylo/cov130_and_ictv148_check/Coronaviridae_130_qinset_r4.treefile"
     t = dendropy.Tree.get(path=tf, schema="newick", preserve_underscores=True)
     all_t = {lf.taxon.label for lf in t.leaf_node_iter()}
 
-    # Identify exact monophyletic clades directly from bipartitions
     sob_set = {x for x in all_t if any(k in x for k in ["PX207553", "OR640966", "OR640967"])}
     gamma_set = {x for x in all_t if any(k in x for k in ["KF793826", "NC_001451", "NC_010646", "NC_046965", "NC_048214"])}
     delta_set = {x for x in all_t if any(k in x for k in ["MK625640", "NC_011547", "NC_016994", "NC_016996"])}
 
-    # First root temporarily on Gamma+Delta (n=9) to extract clean clade sets
     gd_set = gamma_set | delta_set
     for e in t.postorder_edge_iter():
         if e.head_node is t.seed_node:
@@ -554,7 +545,6 @@ def draw_coronaviridae_radial_collapsed_tree(ax, editable=False):
     alpha_set = next({lf.taxon.label for lf in nd.leaf_nodes()} for nd in t.postorder_node_iter()
                      if len(nd.leaf_nodes()) == 30 and any("AF304460" in lf.taxon.label for lf in nd.leaf_nodes()))
 
-    # Now root centrally on Betacoronavirus (n=91) vs {Alpha+Gamma+Delta} (n=39) for balanced radial symmetry!
     beta_set = emb_set | merb_set | sarb_set | sob_set
     for e in t.postorder_edge_iter():
         if e.head_node is t.seed_node:
@@ -624,8 +614,6 @@ def draw_coronaviridae_radial_collapsed_tree(ax, editable=False):
             layout_sub(k, cur, cur + sp, (nx, ny))
             cur += sp
 
-    # Right hemisphere = Betacoronavirus (4 clades: Embeco, Sarbeco/Nobeco, Merbeco, Sobeco)
-    # Left hemisphere = Alpha, Gamma, Delta
     layout_sub(chs_root[0], 82.0, -86.0, (0.0, 0.0))
     layout_sub(chs_root[1], 250.0, 110.0, (0.0, 0.0))
 
@@ -665,7 +653,6 @@ def draw_coronaviridae_radial_collapsed_tree(ax, editable=False):
             draw_br(ch)
     draw_br(t.seed_node)
 
-    # Highlight key internal nodes: BetaCoV (100/100) and Merbeco+Sobeco (90/94)
     ms_set = merb_set | sob_set
     for nd in t.postorder_node_iter():
         if nd is t.seed_node or nd in node_to_clade:
@@ -761,12 +748,11 @@ def draw_coronaviridae_radial_collapsed_tree(ax, editable=False):
 def make_fig2(editable=False):
     apply_pub_style()
     fig = plt.figure(figsize=(11.8, 9.2))
-    gs_a = gridspec.GridSpec(1, 1, top=0.91, bottom=0.52, left=0.03, right=0.50)
-    gs_b = gridspec.GridSpec(1, 1, top=0.91, bottom=0.52, left=0.52, right=0.98)
-    gs_c = gridspec.GridSpec(1, 1, top=0.43, bottom=0.11, left=0.04, right=0.47)
-    gs_d = gridspec.GridSpec(1, 1, top=0.43, bottom=0.13, left=0.66, right=0.97)
+    gs_a = gridspec.GridSpec(1, 1, top=0.91, bottom=0.52, left=0.03, right=0.49)
+    gs_b = gridspec.GridSpec(1, 1, top=0.91, bottom=0.52, left=0.57, right=0.98)
+    gs_c = gridspec.GridSpec(1, 1, top=0.43, bottom=0.11, left=0.03, right=0.508)
+    gs_d = gridspec.GridSpec(1, 1, top=0.43, bottom=0.13, left=0.64, right=0.97)
 
-    # Panel A: 2H-PDE Genome Location (title centered over full panel width, >= 12.2 pt everywhere!)
     axA = fig.add_subplot(gs_a[0, 0])
     genomes = [
         ("Sobecovirus", PALETTE["Sobecovirus"], [
@@ -816,15 +802,13 @@ def make_fig2(editable=False):
     axA.set_xlim(-3.55, 10.0)
     axA.set_ylim(-0.55, len(genomes) - 0.40)
     if not editable:
-        axA.set_title("2H-PDE Genome Location", x=0.56, loc="center",
+        axA.set_title("2H-PDE Genome Location", x=0.52, loc="center",
                       fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
     axA.axis("off")
 
-    # Panel B: Radial Collapsed-Clade Coronavirus RdRp Phylogeny
     axB = fig.add_subplot(gs_b[0, 0])
     draw_coronaviridae_radial_collapsed_tree(axB, editable=editable)
 
-    # Panel C: PyMOL 3D Superposition vs. Rodent (Rat) AKAP7 (2VFK) + full 4-color legend (incl. Red His & Orange Thr!)
     axC = fig.add_subplot(gs_c[0, 0])
     im_sob = Image.open("output/publication_figures/pymol_panels/panel_fig2c_sobeco_3d.png")
     axC.imshow(im_sob)
@@ -839,7 +823,6 @@ def make_fig2(editable=False):
         axC.legend(handles=[h_px, h_rat, h_his, h_thr], loc="upper center", bbox_to_anchor=(0.50, -0.01),
                    ncol=2, frameon=False, fontsize=12.0, handlelength=1.1, columnspacing=1.2)
 
-    # Panel D: Sobecovirus PDE Placement (6 concrete candidate sister clades — 0/6 rejected!)
     axD = fig.add_subplot(gs_d[0, 0])
     au181 = pd.read_csv("results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/sobecovirus_cellular_akap7_and_motifs/sobecovirus_181_3d_with_akap7_au_tests.csv")
     mfp181 = au181[(au181["model"] == "Q.INSECT+I+G4") & (~au181["hypothesis"].str.contains("H0b"))].copy()
@@ -864,7 +847,7 @@ def make_fig2(editable=False):
         for y, pm, pc in zip(yp, p_mfp, p_c20):
             axD.text(max(pm, pc) + 0.02, y, f"{pm:.2f} / {pc:.2f}", va="center", ha="left",
                      fontsize=12.2, fontweight="bold", color=INK_BLACK)
-        axD.set_title("Sobecovirus PDE Placement", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
+        axD.set_title("Sobecovirus PDE Placement", x=0.41, loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
         axD.legend(loc="upper center", bbox_to_anchor=(0.48, -0.17), ncol=2, frameon=False, fontsize=12.2)
         axD.set_xlabel("AU Test p-value", fontsize=12.8, fontweight="bold")
 
@@ -881,190 +864,8 @@ def make_fig2(editable=False):
     save_pub_fig(fig, out_stem)
 
 
-def make_fig3(editable=False):
-    from Bio import SeqIO
-
-    apply_pub_style()
-    fig = plt.figure(figsize=(11.8, 9.4))
-    gs = gridspec.GridSpec(
-        2, 2,
-        top=0.92, bottom=0.10, left=0.11, right=0.97,
-        hspace=0.52, wspace=0.54,
-    )
-
-    # Panel A: PDE vs. RdRp Incongruence (empirical 1,000-UFBoot2 RF distributions)
-    axA = fig.add_subplot(gs[0, 0])
-    rf_dist = pd.read_csv("results/ws1_phylogenetics/04_pde_rdrp_congruence/empirical_89taxon_rf_distributions.csv")
-    pde_noise = rf_dist[rf_dist["distribution"] == "PDE173_internal_boot_noise"]["norm_rf"].values
-    rdrp_noise = rf_dist[rf_dist["distribution"] == "RdRp_internal_boot_noise"]["norm_rf"].values
-    cross_boot = rf_dist[rf_dist["distribution"] == "PDE173_boot_vs_RdRp_boot"]["norm_rf"].values
-
-    bins = np.linspace(0.08, 0.78, 36)
-    axA.hist(pde_noise, bins=bins, density=True, alpha=0.58, color=PALETTE["Embeco"], edgecolor=INK_BLACK, lw=0.60,
-             label="PDE noise")
-    axA.hist(rdrp_noise, bins=bins, density=True, alpha=0.50, color=PALETTE["Merbeco"], edgecolor=INK_BLACK, lw=0.60,
-             label="RdRp noise")
-    axA.hist(cross_boot, bins=bins, density=True, alpha=0.75, color=PALETTE["RVBG"], edgecolor=INK_BLACK, lw=0.65,
-             label="PDE vs. RdRp")
-    axA.axvline(0.6163, color=INK_BLACK, ls="--", lw=1.40)
-    axA.set_xlim(0.06, 0.88)
-    axA.set_ylim(0, 15.6)
-    axA.tick_params(labelsize=12.2)
-    if not editable:
-        axA.text(0.655, 14.5, "ML RF\n= 0.62", ha="left", va="top", fontsize=12.4, fontweight="bold", color=INK_BLACK)
-        axA.set_xlabel("Normalized RF Distance (89 Taxa)", fontsize=12.8, fontweight="bold")
-        axA.set_ylabel("Empirical Density", fontsize=12.8, fontweight="bold")
-        axA.set_title("PDE vs. RdRp Incongruence", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-        axA.legend(loc="upper left", frameon=False, fontsize=12.0)
-    clean_ax(axA, grid_axis="y")
-
-    # Panel B: Intra-Clade Incongruence
-    axB = fig.add_subplot(gs[0, 1])
-    ic_df = pd.read_csv("results/ws1_phylogenetics/04_pde_rdrp_congruence/intraclade_rf_decomposition.csv").set_index("clade")
-    au_pc = pd.read_csv("results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/per_clade_bidirectional_au_tests.csv")
-
-    order_c = ["Embeco", "AlphaCoV", "ToV", "Merbeco"]
-    disp_c = ["Embeco (n=52)", "α-CoV (n=8)", "Torovirus (n=18)", "Merbeco (n=11)"]
-    yp = np.arange(len(order_c))[::-1]
-    for y, cl in zip(yp, order_c):
-        rf_obs = float(ic_df.loc[cl, "ML_norm_rf_PDE173_vs_RdRp_ICTV"])
-        noise_hi = max(float(ic_df.loc[cl, "PDE173_internal_mean_rf"]), float(ic_df.loc[cl, "RdRp_internal_mean_rf"]))
-        col = PALETTE[cl]
-        axB.barh(y, noise_hi, height=0.38, color="#CBD5E1", edgecolor=INK_BLACK, lw=0.75, zorder=2)
-        if rf_obs > noise_hi:
-            axB.plot([noise_hi, rf_obs], [y, y], color=col, lw=2.0, zorder=3)
-        axB.scatter([rf_obs], [y], s=85, color=col, edgecolor=INK_BLACK, lw=0.90, zorder=4)
-        if not editable:
-            if cl == "Embeco":
-                tag = f"{rf_obs:.2f} (13 conflicts)"
-            elif cl == "AlphaCoV":
-                tag = f"{rf_obs:.2f} (p=0.002)"
-            else:
-                tag = f"{rf_obs:.2f} (NS)"
-            axB.text(rf_obs + 0.05, y, tag, ha="left", va="center", fontsize=12.2, fontweight="bold",
-                     color=INK_BLACK if cl in ("ToV", "Merbeco") else col)
-
-    axB.set_yticks(yp)
-    axB.set_yticklabels(disp_c if not editable else [""] * len(disp_c), fontsize=12.2, fontweight="bold", color=INK_BLACK)
-    axB.set_xlim(0, 1.56)
-    axB.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
-    axB.set_ylim(-0.60, 3.55)
-    axB.tick_params(axis="x", labelsize=12.2)
-    if not editable:
-        h_noise = mpatches.Patch(facecolor="#CBD5E1", edgecolor=INK_BLACK, lw=0.75, label="Boot noise")
-        h_obs = plt.Line2D([0], [0], marker="o", color=INK_BLACK, markerfacecolor=PALETTE["Embeco"], markersize=7.5, lw=0, label="Observed RF")
-        axB.legend(handles=[h_noise, h_obs], loc="upper center", bbox_to_anchor=(0.48, -0.17), ncol=2, frameon=False, fontsize=12.2)
-        axB.set_xlabel("Intra-Clade RF Distance", fontsize=12.8, fontweight="bold")
-        axB.set_title("Intra-Clade Incongruence", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-    clean_ax(axB, grid_axis="x")
-
-    # Panel C: Crystal-clear 2D Pairwise Embecovirus Scatter (1,326 pairs — ZERO cryptic accessions!)
-    axC = fig.add_subplot(gs[1, 0])
-    m89 = pd.read_csv("results/ws1_phylogenetics/metadata/matched_89_nido_taxa.csv")
-    emb_m = m89[m89["clade"] == "Embeco"].reset_index(drop=True)
-    pde_aln = {r.id: str(r.seq) for r in SeqIO.parse("original_data/phylogenetics/ViralPDEs.fasta", "fasta")}
-    rdrp_aln = {r.id: str(r.seq) for r in SeqIO.parse("original_data/phylogenetics/NidoRdRp.fasta", "fasta")}
-
-    def pdist(s1, s2):
-        diffs, comps = 0, 0
-        for a, b in zip(s1, s2):
-            if a in "-X?" or b in "-X?":
-                continue
-            comps += 1
-            if a != b:
-                diffs += 1
-        return 100.0 * diffs / comps if comps >= 50 else np.nan
-
-    all_dr, all_dp = [], []
-    for i in range(len(emb_m)):
-        for j in range(i + 1, len(emb_m)):
-            r1, r2 = emb_m.iloc[i], emb_m.iloc[j]
-            dp = pdist(pde_aln[r1["pde_id"]], pde_aln[r2["pde_id"]])
-            dr = pdist(rdrp_aln[r1["rdrp_id"]], rdrp_aln[r2["rdrp_id"]])
-            if not np.isnan(dp) and not np.isnan(dr):
-                all_dr.append(dr)
-                all_dp.append(dp)
-
-    all_dr, all_dp = np.array(all_dr), np.array(all_dp)
-    is_swap = (all_dr < 5.0) & (all_dp > 20.0)
-    m_fit, b_fit = np.polyfit(all_dr[~is_swap], all_dp[~is_swap], 1)
-    xs_fit = np.linspace(0.0, 12.2, 100)
-    axC.plot(xs_fit, m_fit * xs_fit + b_fit, color=PALETTE["Embeco"], ls="--", lw=1.35, alpha=0.85,
-             zorder=1, label="Vertical trend (r=0.89)")
-    axC.scatter(all_dr[~is_swap], all_dp[~is_swap], s=22, color=PALETTE["Embeco"], alpha=0.24, edgecolors="none",
-                zorder=2, label="Vertical (n=1,218)")
-    axC.scatter(all_dr[is_swap], all_dp[is_swap], s=32, color=PALETTE["RVBG"], edgecolor=INK_BLACK, lw=0.45, alpha=0.84,
-                zorder=3, label="Swap (low RdRp)")
-
-    # Highlight the 3 canonical PDE-sister counterparts (low PDE, higher RdRp) from smoking-gun CSV
-    sg = pd.read_csv("results/ws1_phylogenetics/04_pde_rdrp_congruence/per_clade_audit/smoking_gun_pairwise_aa_diffs.csv")
-    pde_sis = sg[sg["note"].str.contains("PDE sister", case=False)]
-    axC.scatter(pde_sis["rdrp_pct_diff"], pde_sis["pde_pct_diff"], s=65, marker="D",
-                color=PALETTE["Merbeco"], edgecolor=INK_BLACK, lw=0.80, zorder=4, label="Swap (low PDE)")
-
-    axC.set_xlim(-0.5, 17.8)
-    axC.set_ylim(-2.5, 64.0)
-    axC.tick_params(labelsize=12.2)
-    if not editable:
-        axC.legend(loc="lower right", bbox_to_anchor=(1.01, 0.02), frameon=False, fontsize=11.8,
-                   handletextpad=0.35, labelspacing=0.28)
-        axC.annotate(
-            "Modular PDE swaps\n(RdRp <5%, PDE 26–48%)",
-            xy=(1.5, 39.0), xytext=(0.1, 56.5),
-            fontsize=11.8, fontweight="bold", color=PALETTE["RVBG"], ha="left", va="center",
-            arrowprops=dict(arrowstyle="-|>", color=PALETTE["RVBG"], lw=1.2, shrinkA=2, shrinkB=4),
-        )
-        axC.set_xlabel("RdRp AA Divergence (%)", fontsize=12.8, fontweight="bold")
-        axC.set_ylabel("PDE AA Divergence (%)", fontsize=12.8, fontweight="bold")
-        axC.set_title("Embecovirus Recombination Pairs", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-    clean_ax(axC, grid_axis="both")
-
-    # Panel D: Critical Panel — Source of PDE–RdRp Incongruence (ΔlnL decomposition)
-    axD = fig.add_subplot(gs[1, 1])
-    au89 = pd.read_csv("results/ws1_phylogenetics/04_pde_rdrp_congruence/pde_89_vs_rdrp_au_test.csv")
-    d_full_rdrp = float(au89[au89["topology"] == "T7_Full_RdRp_New_IQT3_ICTV_Rooted"]["deltaL"].iloc[0])
-    d_4clade_free = float(au89[au89["topology"] == "T5_InterClade_4Clade_RdRp_Backbone"]["deltaL"].iloc[0])
-    d_emb = float(au_pc[(au_pc["clade"] == "Embeco") & (au_pc["alignment_gene"] == "PDE")]["other_deltaL"].iloc[0])
-    d_alp = float(au_pc[(au_pc["clade"] == "AlphaCoV") & (au_pc["alignment_gene"] == "PDE")]["other_deltaL"].iloc[0])
-    d_tov = float(au_pc[(au_pc["clade"] == "ToV") & (au_pc["alignment_gene"] == "PDE")]["other_deltaL"].iloc[0])
-    d_mer = float(au_pc[(au_pc["clade"] == "Merbeco") & (au_pc["alignment_gene"] == "PDE")]["other_deltaL"].iloc[0])
-
-    cats = [
-        "Full 89-taxon RdRp",
-        "Embecovirus only",
-        "Rodent α-CoV only",
-        "Torovirus only",
-        "Inter-clade backbone",
-        "Merbecovirus only",
-    ]
-    vals = [d_full_rdrp, d_emb, d_alp, d_tov, d_4clade_free, d_mer]
-    cols_d = [INK_BLACK, PALETTE["Embeco"], PALETTE["AlphaCoV"], PALETTE["ToV"], "#047857", PALETTE["Merbeco"]]
-    yp4 = np.arange(len(cats))[::-1]
-    axD.barh(yp4, vals, height=0.58, color=cols_d, edgecolor=INK_BLACK, lw=0.80, alpha=0.90)
-    axD.set_xscale("symlog", linthresh=10.0)
-    axD.set_xlim(0, 22000)
-    axD.set_xticks([0, 10, 100, 1000])
-    axD.set_xticklabels(["0", "$10^1$", "$10^2$", "$10^3$"] if not editable else [""] * 4, fontsize=12.2, color=INK_BLACK)
-    if not editable:
-        for y, v in zip(yp4, vals):
-            txt = f"{v:,.0f}*" if v > 100 else (f"{v:.1f}*" if v > 20 else f"{v:.1f} (NS)")
-            x_p = max(v * 1.28, v + 2.0) if v > 8 else v + 1.0
-            axD.text(x_p, y, txt, va="center", ha="left", fontsize=12.2, fontweight="bold",
-                     color=PALETTE["RVBG"] if v > 500 else INK_BLACK)
-        axD.set_xlabel("PDE Alignment Penalty ΔlnL (symlog)", fontsize=12.8, fontweight="bold")
-        axD.set_title("Source of PDE–RdRp Incongruence", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-
-    axD.set_yticks(yp4)
-    axD.set_yticklabels(cats if not editable else [""] * len(cats), fontsize=12.2, fontweight="bold", color=INK_BLACK)
-    clean_ax(axD, grid_axis="x")
-
-    out_stem = os.path.join(EDIT_DIR, "Fig3_Nidovirus_Recombination_editable") if editable else os.path.join(OUT_DIR, "Fig3_Nidovirus_Recombination")
-    save_pub_fig(fig, out_stem)
-
-
 if __name__ == "__main__":
     for ed in (False, True):
         make_fig1(editable=ed)
         make_fig2(editable=ed)
-        make_fig3(editable=ed)
-    print("[HOUSE-STYLE DONE] Main Figs 1-3 (Reference + Editable).")
+    print("[HOUSE-STYLE DONE] Main Figs 1-2 (Reference + Editable).")

@@ -4,7 +4,7 @@ Reproducible phylogenetic, ancestral sequence reconstruction (ASR), and structur
 
 ## Summary of Findings
 
-1. **Five Independent Captures Confirmed Under Rate-Heterogeneous & 3D-Anchored Modeling:** Re-inferring all nine 2024 datasets in IQ-TREE 3 with full among-site rate heterogeneity (+47.8 to +1,461.6 lnL) and an independent 100% 3D-structure-anchored 192-column core alignment confirms five independent viral 2H-PDE captures and an early *Embecovirus* → rodent *Alphacoronavirus* NS2 transfer (crown nesting rejected, AU *p* = 0.0029–0.014).
+1. **Five Independent Captures Confirmed Under Rate-Heterogeneous & 3D-Anchored Modeling:** Re-inferring all nine 2024 datasets in IQ-TREE 3 with full among-site rate heterogeneity (+47.8 to +1,461.6 lnL) and an independent 100% 3D-structure-anchored 192-column core alignment confirms five independent viral 2H-PDE captures and an early *Embecovirus* → rodent *Alphacoronavirus* NS2 transfer (nesting within the derived MHV + BCoV clade rejected, AU *p* < 10⁻⁴).
 2. **A Non-Syntenic Betacoronavirus 2H-PDE (*Sobecovirus* `PX207553.1`):** Mining 2024–2026 nidovirus genomes reveals a folded, catalytically intact post-Spike ORF3a 2H-PDE in a shrew betacoronavirus distinct from the *Alphacoronavirus* *Soracovirus* (`KY370053`), raising *Coronaviridae* 2H-PDE architectures to four non-syntenic loci.
 3. **Intra-Clade Recombination Separates From Tip Noise:** Matched 89-taxon nidovirus PDE vs. RdRp bootstrap distributions localize strong modular exchange within *Embecovirus* and *Merbecovirus* while ruling out cross-clade RdRp–PDE discordance.
 4. **Outgroup-Free ASR & Coordinate-Confidence Structural Masking:** Removing host mouse AKAP7 outgroup peeking and 1D misalignment revises the apparent ancestral "walk-back" toward cellular AKAP7; masking low-confidence AlphaFold 2 regions (`pLDDT ≥ 70`) separates disordered merbecovirus N-termini from folded-core divergence benchmarked against true human AKAP7 (`PDB 5JJ2`) and rat AKAP7 (`PDB 2VFK`).
@@ -18,7 +18,7 @@ Reproducible phylogenetic, ancestral sequence reconstruction (ASR), and structur
 ├── scripts/                       # Modular analysis (ws1–ws3c), peer-review, and figure scripts
 ├── results/                       # Saved alignments, IQ-TREE 3 outputs, AU tests, AF3 & US-align tables
 ├── output/
-│   ├── publication_figures/       # 12 publication-ready 300-DPI PNGs (Fig1–Fig6, FigS1–FigS6)
+│   ├── publication_figures/       # 12 publication-ready 300-DPI PNGs (Fig1–Fig4, FigS1–FigS8)
 │   └── paperpile_pmids.txt        # Verified PubMed identifiers for bibliography management
 ├── docs/
 │   └── REPRODUCIBILITY.md         # Full pipeline guide, software versions & figure provenance table
@@ -38,7 +38,7 @@ conda activate pnas2024_reanalysis
 # 2. Run syntax, publication style-lint, data integrity, and figure checks
 make verify
 
-# 3. Regenerate all 6 main and 6 supplemental publication figures from saved results/
+# 3. Regenerate all 4 main and 8 supplemental publication figures from saved results/
 make figures
 ```
 

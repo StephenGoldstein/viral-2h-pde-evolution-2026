@@ -4,23 +4,23 @@ CONDA_ENV ?= pnas2024_reanalysis
 PYTHON    ?= $(shell command -v conda >/dev/null 2>&1 && echo "conda run -n $(CONDA_ENV) python" || echo "python3")
 
 PUB_AUDIT_SCRIPTS := \
-	scripts/pub_01_main_figs_1_3.py \
-	scripts/pub_02_main_figs_4_6.py \
-	scripts/pub_03_supp_figs_s1_s5.py
+	scripts/pub_01_main_figs_1_2.py \
+	scripts/pub_02_main_figs_3_4.py \
+	scripts/pub_03_supp_figs_s1_s7.py
 
 PUB_FIGURES := \
 	output/publication_figures/Fig1_PanViral_Phylogeny.png \
 	output/publication_figures/Fig2_Sobecovirus_Discovery.png \
-	output/publication_figures/Fig3_Nidovirus_Recombination.png \
-	output/publication_figures/Fig4_ASR_WalkBack_Revision.png \
-	output/publication_figures/Fig5_pLDDT_Structural_Refinement.png \
-	output/publication_figures/Fig6_RVG_Cascade_Flagship.png \
+	output/publication_figures/Fig3_Revising_ASR_and_Merbeco.png \
+	output/publication_figures/Fig4_RVG_Cascade_Flagship.png \
 	output/publication_figures/FigS1_ModelGains_and_AlignmentSensitivity.png \
 	output/publication_figures/FigS2_Embeco_AlphaCoV_Transfer.png \
 	output/publication_figures/FigS3_Sobecovirus_and_Soracovirus_Controls.png \
-	output/publication_figures/FigS4_2VFK_Crystals_Mantel_AncMerbeco.png \
-	output/publication_figures/FigS5_ASR_Confidence_and_RVG_Saturation_Audit.png \
-	output/publication_figures/FigS6_FullUncollapsed_ViralPDE_Trees.png \
+	output/publication_figures/FigS4_Nidovirus_Recombination.png \
+	output/publication_figures/FigS5_ASR_Controls.png \
+	output/publication_figures/FigS6_pLDDT_and_Structural_Controls.png \
+	output/publication_figures/FigS7_RVG_Controls.png \
+	output/publication_figures/FigS8_FullUncollapsed_ViralPDE_Trees.png \
 	output/publication_figures/pymol_panels/panel_fig2c_sobeco_3d.png \
 	output/publication_figures/pymol_panels/panel_fig5b_merbeco_tail_3d.png \
 	output/publication_figures/pymol_panels/panel_fig6b_rvg_loop_3d.png
@@ -33,17 +33,17 @@ help:
 	@echo "  make verify-data     Verify read-only original_data/ integrity (83 FigShare files)"
 	@echo "  make verify-figures  Verify all 12 publication PNGs and 3 PyMOL panels exist and are valid"
 	@echo "  make verify          Run all verification checks (matches GitHub Actions CI)"
-	@echo "  make figures         Regenerate all 6 main and 6 supplemental figures from saved results/"
+	@echo "  make figures         Regenerate all 4 main and 8 supplemental figures from saved results/"
 
 env:
 	conda env create -f environment.yml
 
 check-syntax:
 	@echo "Checking Python syntax across tracked scripts/..."
-	@$(PYTHON) -c 'import glob, py_compile, subprocess; res = subprocess.run(["git", "ls-files", "scripts/*.py"], capture_output=True, text=True); files = sorted(res.stdout.splitlines()) if res.returncode == 0 and res.stdout.strip() else sorted(glob.glob("scripts/*.py")); [py_compile.compile(f, doraise=True) for f in files]; print(f"OK: {len(files)} scripts compiled cleanly.")'
+	@$(PYTHON) -c 'import glob, os, py_compile, subprocess; res = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "scripts/*.py"], capture_output=True, text=True); files = sorted({f for f in res.stdout.splitlines() if os.path.isfile(f)}) if res.returncode == 0 and res.stdout.strip() else sorted(glob.glob("scripts/*.py")); [py_compile.compile(f, doraise=True) for f in files]; print(f"OK: {len(files)} scripts compiled cleanly.")'
 
 audit-style:
-	@echo "Auditing publication figure scripts (Figs 1-6, S1-S5)..."
+	@echo "Auditing publication figure scripts (Figs 1-4, S1-S7)..."
 	@$(PYTHON) scripts/pub_style_audit.py $(PUB_AUDIT_SCRIPTS)
 
 verify-data:
@@ -58,8 +58,8 @@ verify: check-syntax audit-style verify-data verify-figures
 	@echo "All repository verification checks passed."
 
 figures:
-	$(PYTHON) scripts/pub_01_main_figs_1_3.py
-	$(PYTHON) scripts/pub_02_main_figs_4_6.py
-	$(PYTHON) scripts/pub_03_supp_figs_s1_s5.py
-	$(PYTHON) scripts/pub_04_supp_fig_s6_full_trees.py
+	$(PYTHON) scripts/pub_01_main_figs_1_2.py
+	$(PYTHON) scripts/pub_02_main_figs_3_4.py
+	$(PYTHON) scripts/pub_03_supp_figs_s1_s7.py
+	$(PYTHON) scripts/pub_04_supp_fig_s8_full_trees.py
 	@$(MAKE) verify-figures
