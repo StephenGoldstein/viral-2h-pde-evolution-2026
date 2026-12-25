@@ -101,7 +101,10 @@ Every figure panel reads directly from saved machine-readable outputs tracked un
 
 This GitHub repository tracks all analysis and figure scripts, environment specifications, curated summary tables (`.csv`, `.json`), maximum-likelihood trees (`.treefile`, `.iqtree`), alignments (`.fasta`, `.fa`, `.phy`, `.nwk`), the read-only 2024 FigShare dataset (`original_data/`), the 14 publication figures + 6 PyMOL panels (`output/publication_figures/`), public Methods & sanitized telemetry (`output/METHODS_BIORXIV.md`, `output/verified_references.json`, `output/project_telemetry_public.json`, `output/GDOC_COMMENT_RESOLUTION_CHANGELOG.md`), and the interactive web supplement (`interactive_supplement.html`).
 
-Large raw intermediate files (**~715 MB** total under `results/`, of which **~654 MB** are raw IQ-TREE 3 + AlphaFold 3 archives) are excluded via `.gitignore` and deposited on **Zenodo** (linked to a versioned GitHub Release for a citable DOI):
+Large raw intermediate files (**715.0 MB** uncompressed / **214.2 MB** `.tar.gz`, `2,257` files under `results/`, of which **~654 MB** are raw IQ-TREE 3 + AlphaFold 3 archives) are excluded via `.gitignore` and permanently archived on **Zenodo**:
+
+- **Raw Phylogenetics & AlphaFold 3 Archive (`v1.0.0`, Dataset, CC BY 4.0):** [DOI 10.5281/zenodo.25621025](https://doi.org/10.5281/zenodo.25621025) (Concept DOI `10.5281/zenodo.25621024`; record [zenodo.org/records/25621025](https://zenodo.org/records/25621025); `sha256: 2b5a7bb332db7b0e28f3b21749f06664991437dcf5cecf282f5c9ee2178ef5e9`).
+- **Repository Release (`v1.0.0`, Software, MIT):** [DOI 10.5281/zenodo.25620902](https://doi.org/10.5281/zenodo.25620902) (Concept DOI `10.5281/zenodo.25620901`; record [zenodo.org/records/25620902](https://zenodo.org/records/25620902)).
 
 | Raw Archive Category | Files | Size | Distribution |
 | :--- | ---: | ---: | :--- |
