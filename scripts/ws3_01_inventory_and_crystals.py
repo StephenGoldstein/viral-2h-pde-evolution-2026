@@ -4,7 +4,7 @@ Workstream 3 - Step 1: Complete Structural Inventory, Crystal Ref Fetching,
 and pLDDT >= 70 Masking for PNAS 2024 Viral PDE Reanalysis.
 
 Strict compliance with AGENTS.md & ANTI_MEMORY_AND_PITFALLS.md:
-- Read-only access to original_data/ and claude_reanalysis/
+- Read-only access to original_data/
 - Writes ONLY to results/ws3_structures/
 - Strict separation of Rodent_AlphaCoV (AncAlphaCoV) vs Shrew_AlphaCoV (ShrewOrf4)
 - Inspects all chains, HETATMs (including MSE), and resolutions of crystal refs
@@ -23,11 +23,11 @@ from Bio.SeqUtils import seq1
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 ORIG_STRUCT_DIR = REPO_ROOT / "original_data" / "structural_models"
-LOCAL_2VFK = REPO_ROOT / "claude_reanalysis" / "PNAS_2024_reanalysis" / "rerun" / "struct" / "2VFK.pdb"
 
 OUT_DIR = REPO_ROOT / "results" / "ws3_structures"
 PDB_REF_DIR = OUT_DIR / "pdb_refs"
 MASKED_DIR = OUT_DIR / "masked_plddt70"
+LOCAL_2VFK = PDB_REF_DIR / "2VFK_raw.pdb"
 
 PDB_REF_DIR.mkdir(parents=True, exist_ok=True)
 MASKED_DIR.mkdir(parents=True, exist_ok=True)
@@ -105,7 +105,9 @@ def fetch_crystal_pdbs():
     for pdb_id, info in CRYSTAL_REFS.items():
         raw_path = PDB_REF_DIR / f"{pdb_id}_raw.pdb"
         status = "downloaded"
-        if pdb_id == "2VFK" and LOCAL_2VFK.exists():
+        if raw_path.exists() and raw_path.stat().st_size > 0:
+            status = "cached_local"
+        elif pdb_id == "2VFK" and LOCAL_2VFK.exists() and LOCAL_2VFK.resolve() != raw_path.resolve():
             shutil.copy2(LOCAL_2VFK, raw_path)
             status = "copied_from_local_2VFK"
         else:

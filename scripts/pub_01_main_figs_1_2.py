@@ -149,7 +149,7 @@ def draw_unrooted_radial_collapsed_tree(ax, tree_path, clade_defs, exact_support
             ea_sup = exact_supports.get("Embeco+AlphaCoV", "")
             ax.scatter([nx], [ny], s=22, color=PALETTE["Embeco"], edgecolor=INK_BLACK, lw=0.70, zorder=5)
             if not editable:
-                ax.text(nx - 0.02, ny - 0.20, ea_sup, fontsize=10.2, fontweight="normal",
+                ax.text(nx + 0.05, ny - 0.28, ea_sup, fontsize=11.8, fontweight="normal",
                         color=PALETTE["Embeco"], ha="right", va="top", zorder=6)
 
     disp_names = {
@@ -193,20 +193,20 @@ def draw_unrooted_radial_collapsed_tree(ax, tree_path, clade_defs, exact_support
             sup_txt = m["support"]
             if sup_txt:
                 if cn == "Embeco":
-                    sx, sy, ha_s, va_s = cx - 0.02, cy + 0.22, "center", "bottom"
+                    sx, sy, ha_s, va_s = cx + 0.02, cy + 0.48, "left", "bottom"
                 elif cn == "AlphaCoV":
-                    sx, sy, ha_s, va_s = cx - 0.16, cy - 0.20, "right", "top"
+                    sx, sy, ha_s, va_s = cx - 0.16, cy - 0.24, "right", "top"
                 elif cn == "ToV":
-                    sx, sy, ha_s, va_s = cx - 0.18, cy + 0.14, "right", "bottom"
+                    sx, sy, ha_s, va_s = cx - 0.22, cy + 0.16, "right", "bottom"
                 elif cn == "Merbeco":
-                    sx, sy, ha_s, va_s = cx + 0.18, cy + 0.14, "left", "bottom"
+                    sx, sy, ha_s, va_s = cx + 0.20, cy + 0.16, "left", "bottom"
                 elif cn == "RVBG":
-                    sx, sy, ha_s, va_s = cx + 0.10, cy - 0.16, "left", "top"
+                    sx, sy, ha_s, va_s = cx + 0.14, cy - 0.20, "left", "top"
                 elif cn == "RVA":
-                    sx, sy, ha_s, va_s = cx + 0.18, cy - 0.14, "left", "top"
+                    sx, sy, ha_s, va_s = cx + 0.20, cy - 0.16, "left", "top"
                 else:
                     sx, sy, ha_s, va_s = cx, cy + 0.18, "center", "bottom"
-                ax.text(sx, sy, sup_txt, fontsize=10.2, fontweight="normal",
+                ax.text(sx, sy, sup_txt, fontsize=12.0, fontweight="normal",
                         color=INK_BLACK, ha=ha_s, va=va_s, zorder=6)
 
             lx = bx + 0.16 * np.cos(rad)
@@ -214,17 +214,17 @@ def draw_unrooted_radial_collapsed_tree(ax, tree_path, clade_defs, exact_support
             ha_l = "left" if np.cos(rad) >= 0 else "right"
             va_l = "center"
             if cn == "RVA":
-                lx, ly, ha_l, va_l = bx + 0.05, by - 0.22, "center", "top"
+                lx, ly, ha_l, va_l = bx + 0.05, by - 0.24, "center", "top"
             elif np.sin(rad) > 0.72:
                 va_l = "bottom"
             elif np.sin(rad) < -0.72:
                 va_l = "top"
             ax.text(lx, ly, f"{disp_names[cn]}\n(n={m['n']})",
-                    fontsize=13.5, fontweight="bold", color=INK_BLACK,
-                    ha=ha_l, va=va_l, linespacing=1.06, zorder=6)
+                    fontsize=14.6, fontweight="bold", color=INK_BLACK,
+                    ha=ha_l, va=va_l, linespacing=1.04, zorder=6)
 
-    xmin, xmax = min(all_xs) - 2.60, max(all_xs) + 2.45
-    ymin, ymax = min(all_ys) - 0.85, max(all_ys) + 0.55
+    xmin, xmax = min(all_xs) - 3.05, max(all_xs) + 3.05
+    ymin, ymax = min(all_ys) - 0.98, max(all_ys) + 0.68
     x_span = xmax - xmin
     y_span = ymax - ymin
     target_ratio = 1.44
@@ -241,14 +241,14 @@ def draw_unrooted_radial_collapsed_tree(ax, tree_path, clade_defs, exact_support
     ax.set_ylim(ymin, ymax)
     ax.set_aspect("equal", adjustable="box")
     if not editable:
-        ax.set_title(title, loc="center", fontsize=15.5, fontweight="bold", color=INK_BLACK, pad=4)
+        ax.set_title(title, loc="center", fontsize=17.5, fontweight="bold", color=INK_BLACK, pad=6)
     ax.axis("off")
 
     sb_x = xmin + 0.03 * (xmax - xmin)
     sb_y = ymin + 0.09 * (ymax - ymin)
-    ax.plot([sb_x, sb_x + 1.0], [sb_y, sb_y], color=INK_BLACK, lw=1.45)
+    ax.plot([sb_x, sb_x + 1.0], [sb_y, sb_y], color=INK_BLACK, lw=1.60)
     if not editable:
-        ax.text(sb_x + 0.5, sb_y - 0.025 * (ymax - ymin), "1.0 subs/site", fontsize=13.0, fontweight="bold",
+        ax.text(sb_x + 0.5, sb_y - 0.025 * (ymax - ymin), "1.0 subs/site", fontsize=14.4, fontweight="bold",
                 color=INK_BLACK, ha="center", va="top")
 
 
@@ -349,13 +349,13 @@ def draw_embeco_alpha_panel_d(ax, clade_defs, editable=False):
                 if len(lvs_c) in (65, 55, 53):
                     ax.scatter([x1], [y1], s=18, color=INK_BLACK, zorder=5)
                     if len(lvs_c) == 65:
-                        ax.text(x1 - 0.04, y1 + 0.14, ch.label, fontsize=10.2, fontweight="normal",
+                        ax.text(x1 - 0.04, y1 + 0.14, ch.label, fontsize=12.4, fontweight="normal",
                                 color=PALETTE["Embeco"], ha="right", va="bottom")
                     elif len(lvs_c) == 55:
-                        ax.text(x1 - 0.04, y1 + 0.14, ch.label, fontsize=10.2, fontweight="normal",
+                        ax.text(x1 - 0.04, y1 + 0.14, ch.label, fontsize=12.4, fontweight="normal",
                                 color=INK_BLACK, ha="right", va="bottom")
                     elif len(lvs_c) == 53:
-                        ax.text(x1 - 0.04, y1 + 0.14, ch.label, fontsize=10.2, fontweight="normal",
+                        ax.text(x1 - 0.04, y1 + 0.14, ch.label, fontsize=12.4, fontweight="normal",
                                 color=INK_BLACK, ha="right", va="bottom")
             draw_rect(ch)
     draw_rect(t.seed_node)
@@ -391,25 +391,25 @@ def draw_embeco_alpha_panel_d(ax, clade_defs, editable=False):
         if not editable:
             if nd.label and k in ("BCoV", "AlphaCoV"):
                 if k == "BCoV":
-                    ax.text(x0 - 0.03, y0 + 0.11, nd.label, fontsize=10.2, fontweight="normal",
+                    ax.text(x0 - 0.03, y0 + 0.12, nd.label, fontsize=12.4, fontweight="normal",
                             color=INK_BLACK, ha="right", va="bottom")
                 elif k == "AlphaCoV":
-                    ax.text(x0 - 0.05, y0 - 0.12, nd.label, fontsize=10.2, fontweight="normal",
+                    ax.text(x0 - 0.05, y0 - 0.14, nd.label, fontsize=12.4, fontweight="normal",
                             color=INK_BLACK, ha="right", va="top")
-            ax.text(x0 + tw + 0.08, y0, lbl, fontsize=13.2, fontweight="bold",
+            ax.text(x0 + tw + 0.08, y0, lbl, fontsize=15.0, fontweight="bold",
                     color=INK_BLACK, ha="left", va="center")
 
-    ax.set_xlim(-0.14, max_xr + 1.85)
-    ax.set_ylim(-1.02, len(y_order) - 0.15)
+    ax.set_xlim(-0.22, max_xr + 2.15)
+    ax.set_ylim(-1.08, len(y_order) - 0.10)
     if not editable:
         ax.set_title("Embecovirus + Rodent α-CoV NS2", loc="center",
-                     fontsize=15.5, fontweight="bold", color=INK_BLACK, pad=10)
+                     fontsize=17.5, fontweight="bold", color=INK_BLACK, pad=10)
     ax.axis("off")
 
-    sb_y = -0.70
-    ax.plot([0.02, 0.52], [sb_y, sb_y], color=INK_BLACK, lw=1.45)
+    sb_y = -0.72
+    ax.plot([0.02, 0.52], [sb_y, sb_y], color=INK_BLACK, lw=1.60)
     if not editable:
-        ax.text(0.27, sb_y - 0.12, "0.5 subs/site", fontsize=13.0, fontweight="bold",
+        ax.text(0.27, sb_y - 0.14, "0.5 subs/site", fontsize=14.6, fontweight="bold",
                 color=INK_BLACK, ha="center", va="top")
 
 
@@ -447,10 +447,10 @@ def make_fig1(editable=False):
             "Embeco+AlphaCoV": str(r["Embeco+AlphaCoV_label"]),
         }
 
-    fig = plt.figure(figsize=(11.8, 8.8))
-    gs_top = gridspec.GridSpec(1, 2, top=0.93, bottom=0.51, left=0.03, right=0.98, wspace=0.04)
-    gs_c = gridspec.GridSpec(1, 1, top=0.42, bottom=0.11, left=0.095, right=0.430)
-    gs_d = gridspec.GridSpec(1, 1, top=0.42, bottom=0.08, left=0.515, right=0.980)
+    fig = plt.figure(figsize=(11.2, 8.6))
+    gs_top = gridspec.GridSpec(1, 2, top=0.92, bottom=0.50, left=0.015, right=0.990, wspace=0.14)
+    gs_c = gridspec.GridSpec(1, 1, top=0.41, bottom=0.12, left=0.125, right=0.470)
+    gs_d = gridspec.GridSpec(1, 1, top=0.41, bottom=0.07, left=0.545, right=0.985)
 
     axA = fig.add_subplot(gs_top[0, 0])
     draw_unrooted_radial_collapsed_tree(
@@ -466,17 +466,17 @@ def make_fig1(editable=False):
         axB,
         "results/ws1_phylogenetics/05_phase3_followups/ws1_f2c_3d_anchored_core/iqtree3_matched_core/3D_matched_ge2clades_mfp/3D_matched_ge2clades_mfp.treefile",
         clade_defs, row_sup_dict(r_3d),
-        title="All Viral PDEs (3D Core)",
+        title="All Viral PDEs (3D-Anchored)",
         editable=editable,
     )
 
     axC = fig.add_subplot(gs_c[0, 0])
     cols_bip = ["Merbeco", "RVA+MH285839", "RVBG", "ToV", "AlphaCoV", "Embeco", "Embeco+AlphaCoV"]
-    col_disp = ["Merb", "RVA", "RVB/G", "ToV", "α-CoV", "Emb", "Emb+\nα-CoV"]
+    col_disp = ["Merb", "RVA", "RVB/\nG", "ToV", "α-CoV", "Emb", "Emb+\nα-CoV"]
     rows_src = [
         ("2024 Tree\n(no +G)", r_2024),
         ("2024 MSA\n(Panel A)", r_mfp),
-        ("3D Core\n(Panel B)", r_3d),
+        ("3D-Anchored\n(Panel B)", r_3d),
         ("MAFFT\n(de novo)", r_mafft),
         ("FAMSA\n(de novo)", r_famsa),
     ]
@@ -491,29 +491,37 @@ def make_fig1(editable=False):
         for j in range(mat.shape[1]):
             v = mat[i, j]
             axC.text(j, i, f"{int(round(v))}" if v > 0 else "N/M", ha="center", va="center",
-                     fontsize=13.0, fontweight="bold", color=BG_WHITE if v >= 72 else INK_BLACK)
+                     fontsize=14.6, fontweight="bold", color=BG_WHITE if v >= 72 else INK_BLACK)
     axC.set_xticks(range(len(col_disp)))
-    axC.set_xticklabels(col_disp if not editable else [""] * len(col_disp), fontsize=12.6, fontweight="bold", color=INK_BLACK)
+    axC.set_xticklabels(col_disp if not editable else [""] * len(col_disp), fontsize=13.0, fontweight="bold", color=INK_BLACK)
     axC.set_yticks(range(len(rows_src)))
-    axC.set_yticklabels([r[0] for r in rows_src] if not editable else [""] * len(rows_src), fontsize=12.8, fontweight="bold", color=INK_BLACK)
+    axC.set_yticklabels([r[0] for r in rows_src] if not editable else [""] * len(rows_src), fontsize=13.8, fontweight="bold", color=INK_BLACK)
     if not editable:
         axC.set_title("Clade Support Comparisons", loc="center",
-                      fontsize=15.5, fontweight="bold", color=INK_BLACK, pad=10)
-        axC.text(0.50, -0.18, "N/M = clade not monophyletic",
-                 transform=axC.transAxes, ha="center", va="top", fontsize=12.8, fontweight="bold", color=INK_BLACK)
+                      fontsize=17.5, fontweight="bold", color=INK_BLACK, pad=10)
+        axC.text(0.50, -0.23, "N/M = clade not monophyletic",
+                 transform=axC.transAxes, ha="center", va="top", fontsize=14.0, fontweight="bold", color=INK_BLACK)
     for sp in axC.spines.values():
         sp.set_visible(True)
         sp.set_color(INK_BLACK)
-        sp.set_linewidth(0.90)
+        sp.set_linewidth(0.95)
     cbar = fig.colorbar(im, ax=axC, fraction=0.052, pad=0.035)
     if not editable:
-        cbar.set_label("Support (%)", fontsize=13.0, fontweight="bold", color=INK_BLACK)
-    cbar.ax.tick_params(labelsize=12.6, colors=INK_BLACK)
+        cbar.set_label("Support (%)", fontsize=14.6, fontweight="bold", color=INK_BLACK)
+    cbar.ax.tick_params(labelsize=13.8, colors=INK_BLACK)
 
     axD = fig.add_subplot(gs_d[0, 0])
     draw_embeco_alpha_panel_d(axD, clade_defs, editable=editable)
 
+    if not editable:
+        for lbl, px, py in [("A", 0.012, 0.945), ("B", 0.525, 0.945), ("C", 0.012, 0.435), ("D", 0.525, 0.435)]:
+            fig.text(px, py, lbl, fontsize=23, fontweight="bold", color=INK_BLACK, ha="left", va="center")
+
     out_stem = os.path.join(EDIT_DIR, "Fig1_PanViral_Phylogeny_editable") if editable else os.path.join(OUT_DIR, "Fig1_PanViral_Phylogeny")
+    if not editable:
+        pdf_path = f"{out_stem}.pdf"
+        fig.savefig(pdf_path, facecolor=BG_WHITE, bbox_inches="tight", pad_inches=0.14)
+        print(f"[SAVED] {pdf_path}", flush=True)
     save_pub_fig(fig, out_stem)
 
 
@@ -662,13 +670,13 @@ def draw_coronaviridae_radial_collapsed_tree(ax, editable=False):
             nx, ny = coords[nd]
             ax.scatter([nx], [ny], s=22, color=PALETTE["Sobecovirus"], edgecolor=INK_BLACK, lw=0.70, zorder=5)
             if not editable:
-                ax.text(nx - 0.04, ny - 0.06, "90/94", fontsize=10.2, fontweight="normal",
+                ax.text(nx - 0.04, ny - 0.06, "90/94", fontsize=12.4, fontweight="normal",
                         color=PALETTE["Sobecovirus"], ha="right", va="top", zorder=6)
         elif lvs == beta_set:
             nx, ny = coords[nd]
             ax.scatter([nx], [ny], s=20, color=INK_BLACK, zorder=5)
             if not editable:
-                ax.text(nx - 0.11, ny + 0.135, "100/100", fontsize=10.2, fontweight="normal",
+                ax.text(nx - 0.11, ny + 0.145, "100/100", fontsize=12.4, fontweight="normal",
                         color=INK_BLACK, ha="center", va="bottom", zorder=6)
 
     all_xs, all_ys = [0.0], [0.0]
@@ -698,7 +706,7 @@ def draw_coronaviridae_radial_collapsed_tree(ax, editable=False):
 
         if not editable:
             if cn == "Sobeco":
-                ax.text(cx - 0.05, cy - 0.01, "100/100", fontsize=10.2, fontweight="normal",
+                ax.text(cx - 0.05, cy - 0.01, "100/100", fontsize=12.4, fontweight="normal",
                         color=PALETTE["Sobecovirus"], ha="right", va="center", zorder=6)
             lx = bx + 0.055 * np.cos(rad)
             ly = by + 0.055 * np.sin(rad)
@@ -713,12 +721,12 @@ def draw_coronaviridae_radial_collapsed_tree(ax, editable=False):
                 va_l = "bottom"
             elif cn == "Alpha":
                 va_l = "top"
-            ax.text(lx, ly, disp_map[cn], fontsize=12.6, fontweight="bold",
+            ax.text(lx, ly, disp_map[cn], fontsize=14.6, fontweight="bold",
                     color=PALETTE["Sobecovirus"] if cn == "Sobeco" else INK_BLACK,
-                    ha=ha_l, va=va_l, linespacing=1.05, zorder=6)
+                    ha=ha_l, va=va_l, linespacing=1.04, zorder=6)
 
-    xmin, xmax = min(all_xs) - 0.58, max(all_xs) + 0.72
-    ymin, ymax = min(all_ys) - 0.34, max(all_ys) + 0.30
+    xmin, xmax = min(all_xs) - 0.65, max(all_xs) + 0.85
+    ymin, ymax = min(all_ys) - 0.38, max(all_ys) + 0.34
     x_span, y_span = xmax - xmin, ymax - ymin
     target_ratio = 1.38
     if x_span / y_span < target_ratio:
@@ -734,24 +742,24 @@ def draw_coronaviridae_radial_collapsed_tree(ax, editable=False):
     ax.set_ylim(ymin, ymax)
     ax.set_aspect("equal", adjustable="box")
     if not editable:
-        ax.set_title("Coronavirus RdRp Phylogeny", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=6)
+        ax.set_title("Coronavirus RdRp Phylogeny", loc="center", fontsize=17.5, fontweight="bold", color=INK_BLACK, pad=6)
     ax.axis("off")
 
-    sb_x = xmin + 0.03 * (xmax - xmin)
-    sb_y = ymin + 0.03 * (ymax - ymin)
-    ax.plot([sb_x, sb_x + 0.2], [sb_y, sb_y], color=INK_BLACK, lw=1.45)
+    sb_x = xmin + 0.01 * (xmax - xmin)
+    sb_y = ymin + 0.01 * (ymax - ymin)
+    ax.plot([sb_x, sb_x + 0.2], [sb_y, sb_y], color=INK_BLACK, lw=1.60)
     if not editable:
-        ax.text(sb_x + 0.1, sb_y + 0.03 * (ymax - ymin), "0.2 subs/site", fontsize=12.4, fontweight="bold",
+        ax.text(sb_x + 0.1, sb_y + 0.03 * (ymax - ymin), "0.2 subs/site", fontsize=14.0, fontweight="bold",
                 color=INK_BLACK, ha="center", va="bottom")
 
 
 def make_fig2(editable=False):
     apply_pub_style()
-    fig = plt.figure(figsize=(11.8, 9.2))
-    gs_a = gridspec.GridSpec(1, 1, top=0.91, bottom=0.52, left=0.03, right=0.49)
-    gs_b = gridspec.GridSpec(1, 1, top=0.91, bottom=0.52, left=0.57, right=0.98)
-    gs_c = gridspec.GridSpec(1, 1, top=0.43, bottom=0.11, left=0.03, right=0.508)
-    gs_d = gridspec.GridSpec(1, 1, top=0.43, bottom=0.13, left=0.64, right=0.97)
+    fig = plt.figure(figsize=(11.0, 8.8))
+    gs_a = gridspec.GridSpec(1, 1, top=0.90, bottom=0.51, left=0.03, right=0.495)
+    gs_b = gridspec.GridSpec(1, 1, top=0.90, bottom=0.51, left=0.555, right=0.985)
+    gs_c = gridspec.GridSpec(1, 1, top=0.42, bottom=0.10, left=0.03, right=0.505)
+    gs_d = gridspec.GridSpec(1, 1, top=0.42, bottom=0.13, left=0.675, right=0.975)
 
     axA = fig.add_subplot(gs_a[0, 0])
     genomes = [
@@ -776,8 +784,8 @@ def make_fig2(editable=False):
             ("ORF1b", 4.75, 2.35, "#E2E8F0"), ("S/M/N", 7.25, 2.55, "#CBD5E1")
         ]),
         ("Soracovirus", PALETTE["Soracovirus"], [
-            ("ORF1ab", 0.0, 3.6, "#E2E8F0"), ("S", 3.75, 1.05, "#CBD5E1"),
-            ("ORF3", 4.95, 1.25, "#E2E8F0"), ("ORF4", 6.35, 1.75, "#DDD6FE"), ("E/M/N", 8.25, 1.55, "#E2E8F0")
+            ("ORF1ab", 0.0, 3.35, "#E2E8F0"), ("S", 3.50, 0.95, "#CBD5E1"),
+            ("ORF3", 4.60, 1.55, "#E2E8F0"), ("ORF4", 6.30, 1.80, "#DDD6FE"), ("E/M/N", 8.25, 1.55, "#E2E8F0")
         ]),
     ]
     for idx, (gname, gcol, blocks) in enumerate(genomes):
@@ -786,24 +794,24 @@ def make_fig2(editable=False):
         for blbl, x0, w, fcol in blocks:
             is_pde = fcol not in ("#E2E8F0", "#CBD5E1")
             rect = mpatches.FancyBboxPatch(
-                (x0, y - 0.30), w, 0.60, boxstyle="round,pad=0.03",
-                facecolor=fcol, edgecolor=INK_BLACK, lw=0.90 if is_pde else 0.70, zorder=2
+                (x0, y - 0.32), w, 0.64, boxstyle="round,pad=0.03",
+                facecolor=fcol, edgecolor=INK_BLACK, lw=0.95 if is_pde else 0.70, zorder=2
             )
             axA.add_patch(rect)
             if not editable:
                 tcol = BG_WHITE if (is_pde and fcol != "#DDD6FE") else INK_BLACK
                 axA.text(x0 + w / 2.0, y, blbl, ha="center", va="center",
-                         fontsize=11.8, fontweight="bold" if is_pde else "normal",
+                         fontsize=12.6, fontweight="bold" if is_pde else "normal",
                          color=tcol, zorder=3)
         if not editable:
-            axA.text(-0.25, y, gname, ha="right", va="center", fontsize=12.4,
+            axA.text(-0.25, y, gname, ha="right", va="center", fontsize=14.4,
                      fontweight="bold", color=gcol if idx == 0 else INK_BLACK)
 
-    axA.set_xlim(-3.55, 10.0)
+    axA.set_xlim(-4.20, 10.0)
     axA.set_ylim(-0.55, len(genomes) - 0.40)
     if not editable:
-        axA.set_title("2H-PDE Genome Location", x=0.52, loc="center",
-                      fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
+        axA.set_title("2H-PDE Genome Location", x=0.54, loc="center",
+                      fontsize=17.5, fontweight="bold", color=INK_BLACK, pad=10)
     axA.axis("off")
 
     axB = fig.add_subplot(gs_b[0, 0])
@@ -815,13 +823,13 @@ def make_fig2(editable=False):
     axC.axis("off")
     if not editable:
         axC.set_title("Sobecovirus ORF3a vs. Rat AKAP7", loc="center",
-                      fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=8)
+                      fontsize=17.5, fontweight="bold", color=INK_BLACK, pad=8)
         h_px = mpatches.Patch(facecolor=PALETTE["Sobecovirus"], edgecolor=INK_BLACK, lw=0.70, label="PX207553.1 ORF3a")
         h_rat = mpatches.Patch(facecolor="#CBD5E1", edgecolor=INK_BLACK, lw=0.70, label="Rat AKAP7 (2VFK)")
         h_his = mpatches.Patch(facecolor="#DC2626", edgecolor=INK_BLACK, lw=0.70, label="Catalytic His")
         h_thr = mpatches.Patch(facecolor="#EA8C0A", edgecolor=INK_BLACK, lw=0.70, label="Catalytic Thr")
         axC.legend(handles=[h_px, h_rat, h_his, h_thr], loc="upper center", bbox_to_anchor=(0.50, -0.01),
-                   ncol=2, frameon=False, fontsize=12.0, handlelength=1.1, columnspacing=1.2)
+                   ncol=2, frameon=False, fontsize=13.8, handlelength=1.1, columnspacing=1.0)
 
     axD = fig.add_subplot(gs_d[0, 0])
     au181 = pd.read_csv("results/ws1_phylogenetics/05_phase3_followups/ws1_f3_shrew_homologs/sobecovirus_cellular_akap7_and_motifs/sobecovirus_181_3d_with_akap7_au_tests.csv")
@@ -839,26 +847,30 @@ def make_fig2(editable=False):
     p_mfp = [float(mfp181[mfp181["hypothesis"] == h]["p_AU"].iloc[0]) for h, _ in h_order]
     p_c20 = [float(c20181[c20181["hypothesis"] == h]["p_AU"].iloc[0]) for h, _ in h_order]
 
-    axD.axvline(0.05, color=PALETTE["RVBG"], ls="--", lw=1.25, zorder=1)
+    axD.axvline(0.05, color=PALETTE["RVBG"], ls="--", lw=1.35, zorder=1)
     axD.barh(yp + 0.17, p_mfp, height=0.31, color=PALETTE["Sobecovirus"], edgecolor=INK_BLACK, lw=0.75, label="Q.INSECT")
     axD.barh(yp - 0.17, p_c20, height=0.31, color="#94A3B8", edgecolor=INK_BLACK, lw=0.75, label="LG+C20")
     if not editable:
-        axD.text(0.07, 5.45, "p = 0.05 (0/6 rejected)", fontsize=12.0, fontweight="bold", color=PALETTE["RVBG"], va="bottom", ha="left")
+        axD.text(0.07, 5.45, "p = 0.05 (0/6 rejected)", fontsize=13.4, fontweight="bold", color=PALETTE["RVBG"], va="bottom", ha="left")
         for y, pm, pc in zip(yp, p_mfp, p_c20):
             axD.text(max(pm, pc) + 0.02, y, f"{pm:.2f} / {pc:.2f}", va="center", ha="left",
-                     fontsize=12.2, fontweight="bold", color=INK_BLACK)
-        axD.set_title("Sobecovirus PDE Placement", x=0.41, loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-        axD.legend(loc="upper center", bbox_to_anchor=(0.48, -0.17), ncol=2, frameon=False, fontsize=12.2)
-        axD.set_xlabel("AU Test p-value", fontsize=12.8, fontweight="bold")
+                     fontsize=13.6, fontweight="bold", color=INK_BLACK)
+        axD.set_title("Sobecovirus PDE Placement", x=0.35, loc="center", fontsize=17.5, fontweight="bold", color=INK_BLACK, pad=10)
+        axD.legend(loc="upper center", bbox_to_anchor=(0.45, -0.20), ncol=2, frameon=False, fontsize=14.0)
+        axD.set_xlabel("AU Test p-value", fontsize=14.6, fontweight="bold")
 
     axD.set_yticks(yp)
     axD.set_yticklabels([lbl for _, lbl in h_order] if not editable else [""] * len(h_order),
-                        fontsize=12.4, fontweight="bold", color=INK_BLACK)
-    axD.set_xlim(0, 0.88)
+                        fontsize=14.0, fontweight="bold", color=INK_BLACK)
+    axD.set_xlim(0, 0.96)
     axD.set_xticks([0.0, 0.2, 0.4, 0.6])
     axD.set_ylim(-0.6, 5.95)
-    axD.tick_params(axis="x", labelsize=12.2)
+    axD.tick_params(axis="x", labelsize=13.8)
     clean_ax(axD, grid_axis="x")
+
+    if not editable:
+        for lbl, px, py in [("A", 0.012, 0.935), ("B", 0.530, 0.935), ("C", 0.012, 0.445), ("D", 0.530, 0.445)]:
+            fig.text(px, py, lbl, fontsize=23, fontweight="bold", color=INK_BLACK, ha="left", va="center")
 
     out_stem = os.path.join(EDIT_DIR, "Fig2_Sobecovirus_Discovery_editable") if editable else os.path.join(OUT_DIR, "Fig2_Sobecovirus_Discovery")
     save_pub_fig(fig, out_stem)

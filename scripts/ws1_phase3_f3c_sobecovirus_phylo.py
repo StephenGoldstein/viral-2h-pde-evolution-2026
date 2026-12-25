@@ -327,7 +327,7 @@ def main():
     df_au.to_csv(OUT_DIR / "sobecovirus_175_au_tests.csv", index=False)
 
     # Also inspect Sobecovirus placement inside BOTH NidoRdRp 146-taxon FL-only AND 148-taxon trees (rooted at ToV)
-    from dash_01_export_ws1 import build_nidordrp_tip_classifier
+    from ws1_phylo_utils import build_nidordrp_tip_classifier
     nido_tip_info, _, tov_set_145 = build_nidordrp_tip_classifier()
     tov_tip = sorted(tov_set_145)[0]
     rdrp_t2c = {k: v["clade"] for k, v in nido_tip_info.items()}

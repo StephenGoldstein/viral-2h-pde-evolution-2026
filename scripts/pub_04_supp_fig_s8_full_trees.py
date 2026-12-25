@@ -4,7 +4,7 @@ Render Publication Supplemental Figure S8 (300 DPI PNG):
 Full Uncollapsed 173-Tip Pan-Viral 2H-PDE Phylogenies (360° circular fan layout)
 for both:
   A: All Viral PDEs (2024 MSA, JTT+F+I+G4)
-  B: All Viral PDEs (3D Core, Q.INSECT+I+R4)
+  B: All Viral PDEs (3D-Anchored, Q.INSECT+I+R4)
 
 Every single one of the 173 tips is displayed individually with clade-colored
 branches and radially oriented accession labels, complementing the collapsed
@@ -119,13 +119,13 @@ def draw_circular_full_173_tree(ax, tree_path, clade_defs, title):
     ax.set_xlim(-lim, lim)
     ax.set_ylim(-lim, lim)
     ax.set_aspect("equal", adjustable="box")
-    ax.set_title(title, loc="center", fontsize=14.0, fontweight="bold", color=INK_BLACK, pad=8)
+    ax.set_title(title, loc="center", fontsize=18.5, fontweight="bold", color=INK_BLACK, pad=10)
     ax.axis("off")
 
     sb_x = -lim * 0.92
     sb_y = -lim * 0.90
-    ax.plot([sb_x, sb_x + 1.0], [sb_y, sb_y], color=INK_BLACK, lw=1.4)
-    ax.text(sb_x + 0.5, sb_y - 0.03 * lim, "1.0 subs/site", fontsize=11.0, fontweight="bold",
+    ax.plot([sb_x, sb_x + 1.0], [sb_y, sb_y], color=INK_BLACK, lw=1.6)
+    ax.text(sb_x + 0.5, sb_y - 0.03 * lim, "1.0 subs/site", fontsize=14.5, fontweight="bold",
             color=INK_BLACK, ha="center", va="top")
 
 
@@ -158,7 +158,7 @@ def make_fig_s8():
         axB,
         "results/ws1_phylogenetics/05_phase3_followups/ws1_f2c_3d_anchored_core/iqtree3_matched_core/3D_matched_ge2clades_mfp/3D_matched_ge2clades_mfp.treefile",
         clade_defs,
-        "All 173 Viral PDEs (3D Core, Q.INSECT+I+R4)",
+        "All 173 Viral PDEs (3D-Anchored, Q.INSECT+I+R4)",
     )
 
     handles = [
@@ -170,7 +170,10 @@ def make_fig_s8():
         mpatches.Patch(facecolor=PALETTE["RVBG"], edgecolor=INK_BLACK, lw=0.7, label=f"Rotavirus B/G (n={len(clade_defs['RVBG'])})"),
     ]
     fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.50, 0.015),
-               ncol=6, frameon=False, fontsize=11.2, handlelength=1.2, columnspacing=1.3)
+               ncol=6, frameon=False, fontsize=14.2, handlelength=1.2, columnspacing=1.1)
+
+    for lbl, px, py in [("A", 0.015, 0.950), ("B", 0.510, 0.950)]:
+        fig.text(px, py, lbl, fontsize=26, fontweight="bold", color=INK_BLACK, ha="left", va="center")
 
     save_pub_fig(fig, os.path.join(OUT_DIR, "FigS8_FullUncollapsed_ViralPDE_Trees"))
 

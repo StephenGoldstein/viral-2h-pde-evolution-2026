@@ -25,7 +25,7 @@ from Bio.Data.PDBData import protein_letters_3to1
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "results" / "ws2_asr_divergence"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
-LOCAL_2VFK = ROOT / "claude_reanalysis" / "PNAS_2024_reanalysis" / "rerun" / "struct" / "2VFK.pdb"
+LOCAL_2VFK = ROOT / "results" / "ws3_structures" / "pdb_refs" / "2VFK_raw.pdb"
 
 
 def fetch_url(url: str, timeout: int = 25, sleep_after: float = 0.8, max_retries: int = 6) -> str:

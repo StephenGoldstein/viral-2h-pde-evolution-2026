@@ -6,7 +6,7 @@ panels using headless PyMOL for compositing into Main Figures 2, 5, and 6.
 Outputs (under output/publication_figures/pymol_panels/):
   1. panel_fig2c_sobeco_3d.png       -- Sobecovirus PX207553.1 AF3 core vs Rat AKAP7 (2VFK)
   2. panel_fig5b_merbeco_tail_3d.png -- AncMerbeco vs AncHKU25 disordered N-term vs folded core
-  3. panel_fig6b_rvg_loop_3d.png     -- Apo RVBactive vs Apo RVGinactive localized 93-98 loop shift
+  3. panel_fig6b_rvg_loop_3d.png     -- Ligand-free RVBactive vs RVGinactive localized 93-98 loop shift
 """
 
 import os
@@ -145,7 +145,7 @@ png {out2}, dpi=300
 """
     run_pml(pml2, "fig5b_merbeco")
 
-    # --- PANEL 3: Apo RVBactive vs Apo RVGinactive Localized 93-98 Trailing Loop Shift ---
+    # --- PANEL 3: Ligand-free RVBactive vs RVGinactive Localized 93-98 Trailing Loop Shift ---
     # Exact motif numbers in RVBactive and RVGinactive
     rvb_h1, rvb_t1 = rvb_m1[0][0], rvb_m1[0][0] + 2
     rvb_h2, rvb_t2 = rvb_m2[0][0], rvb_m2[0][0] + 2

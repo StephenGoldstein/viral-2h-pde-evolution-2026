@@ -1,0 +1,1901 @@
+{
+  "dataset_counts": {
+    "Outgroup_2HPDE::Outgroup_2HPDE": 4,
+    "Vertebrate_AKAP7::AKAP7_Amphibian": 1,
+    "Vertebrate_AKAP7::AKAP7_Avian": 10,
+    "Vertebrate_AKAP7::AKAP7_Mammal": 17,
+    "Vertebrate_AKAP7::AKAP7_Reptile": 1,
+    "Vertebrate_AKAP7::AKAP7_Teleost": 1,
+    "Viral_173::AlphaCoV": 10,
+    "Viral_173::Embeco": 55,
+    "Viral_173::Merbeco": 27,
+    "Viral_173::RVA": 35,
+    "Viral_173::RVB": 20,
+    "Viral_173::RVG": 8,
+    "Viral_173::ToV": 18,
+    "Viral_Shrew::Sobecovirus": 1,
+    "Viral_Shrew::Soracovirus": 1
+  },
+  "total_sequences_audited": 209,
+  "clade_motif_summary": {
+    "Embeco": {
+      "n": 55,
+      "m3_A_n": 55,
+      "m2_DE_n": 55,
+      "ADEx_n": 55,
+      "PxxF_P1_n": 55,
+      "PxxF_F4_n": 55,
+      "PxxF_FYCA4_n": 55,
+      "HP_G2_n": 55,
+      "HP_V3_n": 55,
+      "RxxG_G4_n": 54,
+      "Rloop_G2_n": 10,
+      "Rloop_D2_n": 45,
+      "Rloop_Q2_n": 0,
+      "Rloop_Q3_n": 55,
+      "Rloop_E3_n": 0,
+      "Rloop_S4_n": 55,
+      "Rloop_R5_n": 55,
+      "Cat1_HxST_n": 54,
+      "Cat2_HxST_n": 55,
+      "top_up3": [
+        [
+          "ADK",
+          41
+        ],
+        [
+          "ADR",
+          8
+        ],
+        [
+          "ADN",
+          3
+        ],
+        [
+          "ADM",
+          2
+        ],
+        [
+          "ADS",
+          1
+        ]
+      ],
+      "top_pxxf": [
+        [
+          "PNHF",
+          33
+        ],
+        [
+          "PTHF",
+          20
+        ],
+        [
+          "PSHF",
+          2
+        ]
+      ],
+      "top_rxxg": [
+        [
+          "RRRG",
+          15
+        ],
+        [
+          "RDKG",
+          14
+        ],
+        [
+          "REKG",
+          11
+        ],
+        [
+          "SEKG",
+          7
+        ],
+        [
+          "RGRG",
+          3
+        ]
+      ],
+      "top_rloop": [
+        [
+          "ADQSR",
+          42
+        ],
+        [
+          "IGQSR",
+          6
+        ],
+        [
+          "AGQSR",
+          3
+        ],
+        [
+          "CDQSR",
+          2
+        ],
+        [
+          "VGQSR",
+          1
+        ]
+      ]
+    },
+    "AlphaCoV": {
+      "n": 10,
+      "m3_A_n": 10,
+      "m2_DE_n": 10,
+      "ADEx_n": 10,
+      "PxxF_P1_n": 10,
+      "PxxF_F4_n": 10,
+      "PxxF_FYCA4_n": 10,
+      "HP_G2_n": 10,
+      "HP_V3_n": 9,
+      "RxxG_G4_n": 9,
+      "Rloop_G2_n": 10,
+      "Rloop_D2_n": 0,
+      "Rloop_Q2_n": 0,
+      "Rloop_Q3_n": 10,
+      "Rloop_E3_n": 0,
+      "Rloop_S4_n": 10,
+      "Rloop_R5_n": 10,
+      "Cat1_HxST_n": 10,
+      "Cat2_HxST_n": 10,
+      "top_up3": [
+        [
+          "ADK",
+          7
+        ],
+        [
+          "ADN",
+          2
+        ],
+        [
+          "ADR",
+          1
+        ]
+      ],
+      "top_pxxf": [
+        [
+          "PTHF",
+          9
+        ],
+        [
+          "PNYF",
+          1
+        ]
+      ],
+      "top_rxxg": [
+        [
+          "KNAG",
+          4
+        ],
+        [
+          "NNAG",
+          2
+        ],
+        [
+          "KDAG",
+          2
+        ],
+        [
+          "RNAG",
+          1
+        ],
+        [
+          "REAF",
+          1
+        ]
+      ],
+      "top_rloop": [
+        [
+          "CGQSR",
+          10
+        ]
+      ]
+    },
+    "ToV": {
+      "n": 18,
+      "m3_A_n": 18,
+      "m2_DE_n": 18,
+      "ADEx_n": 18,
+      "PxxF_P1_n": 18,
+      "PxxF_F4_n": 18,
+      "PxxF_FYCA4_n": 18,
+      "HP_G2_n": 18,
+      "HP_V3_n": 18,
+      "RxxG_G4_n": 18,
+      "Rloop_G2_n": 1,
+      "Rloop_D2_n": 17,
+      "Rloop_Q2_n": 0,
+      "Rloop_Q3_n": 18,
+      "Rloop_E3_n": 0,
+      "Rloop_S4_n": 14,
+      "Rloop_R5_n": 18,
+      "Cat1_HxST_n": 18,
+      "Cat2_HxST_n": 18,
+      "top_up3": [
+        [
+          "ADQ",
+          13
+        ],
+        [
+          "ADE",
+          3
+        ],
+        [
+          "ADD",
+          2
+        ]
+      ],
+      "top_pxxf": [
+        [
+          "PTHF",
+          17
+        ],
+        [
+          "PRHF",
+          1
+        ]
+      ],
+      "top_rxxg": [
+        [
+          "RQHG",
+          17
+        ],
+        [
+          "REHG",
+          1
+        ]
+      ],
+      "top_rloop": [
+        [
+          "CDQSR",
+          12
+        ],
+        [
+          "CDQTR",
+          3
+        ],
+        [
+          "CDQKR",
+          1
+        ],
+        [
+          "RDQSR",
+          1
+        ],
+        [
+          "CGQSR",
+          1
+        ]
+      ]
+    },
+    "RVA": {
+      "n": 35,
+      "m3_A_n": 35,
+      "m2_DE_n": 34,
+      "ADEx_n": 34,
+      "PxxF_P1_n": 35,
+      "PxxF_F4_n": 35,
+      "PxxF_FYCA4_n": 35,
+      "HP_G2_n": 0,
+      "HP_V3_n": 35,
+      "RxxG_G4_n": 0,
+      "Rloop_G2_n": 35,
+      "Rloop_D2_n": 0,
+      "Rloop_Q2_n": 0,
+      "Rloop_Q3_n": 35,
+      "Rloop_E3_n": 0,
+      "Rloop_S4_n": 35,
+      "Rloop_R5_n": 35,
+      "Cat1_HxST_n": 35,
+      "Cat2_HxST_n": 35,
+      "top_up3": [
+        [
+          "ADD",
+          34
+        ],
+        [
+          "AGD",
+          1
+        ]
+      ],
+      "top_pxxf": [
+        [
+          "PNYF",
+          34
+        ],
+        [
+          "PGNF",
+          1
+        ]
+      ],
+      "top_rxxg": [
+        [
+          "YKEQ",
+          14
+        ],
+        [
+          "YRNH",
+          10
+        ],
+        [
+          "YKSQ",
+          3
+        ],
+        [
+          "YRAH",
+          2
+        ],
+        [
+          "YKKQ",
+          2
+        ]
+      ],
+      "top_rloop": [
+        [
+          "FGQSR",
+          35
+        ]
+      ]
+    },
+    "RVB": {
+      "n": 20,
+      "m3_A_n": 20,
+      "m2_DE_n": 20,
+      "ADEx_n": 20,
+      "PxxF_P1_n": 20,
+      "PxxF_F4_n": 0,
+      "PxxF_FYCA4_n": 20,
+      "HP_G2_n": 20,
+      "HP_V3_n": 17,
+      "RxxG_G4_n": 0,
+      "Rloop_G2_n": 0,
+      "Rloop_D2_n": 0,
+      "Rloop_Q2_n": 20,
+      "Rloop_Q3_n": 20,
+      "Rloop_E3_n": 0,
+      "Rloop_S4_n": 0,
+      "Rloop_R5_n": 20,
+      "Cat1_HxST_n": 20,
+      "Cat2_HxST_n": 20,
+      "top_up3": [
+        [
+          "ADD",
+          10
+        ],
+        [
+          "ADK",
+          7
+        ],
+        [
+          "ADE",
+          3
+        ]
+      ],
+      "top_pxxf": [
+        [
+          "PKFA",
+          9
+        ],
+        [
+          "PTHC",
+          6
+        ],
+        [
+          "PKYA",
+          4
+        ],
+        [
+          "PTYC",
+          1
+        ]
+      ],
+      "top_rxxg": [
+        [
+          "RSMD",
+          9
+        ],
+        [
+          "RTMD",
+          7
+        ],
+        [
+          "RSFD",
+          4
+        ]
+      ],
+      "top_rloop": [
+        [
+          "CQQHR",
+          13
+        ],
+        [
+          "CQQTR",
+          7
+        ]
+      ]
+    },
+    "RVG": {
+      "n": 8,
+      "m3_A_n": 8,
+      "m2_DE_n": 8,
+      "ADEx_n": 8,
+      "PxxF_P1_n": 8,
+      "PxxF_F4_n": 0,
+      "PxxF_FYCA4_n": 8,
+      "HP_G2_n": 0,
+      "HP_V3_n": 8,
+      "RxxG_G4_n": 2,
+      "Rloop_G2_n": 0,
+      "Rloop_D2_n": 0,
+      "Rloop_Q2_n": 8,
+      "Rloop_Q3_n": 8,
+      "Rloop_E3_n": 0,
+      "Rloop_S4_n": 6,
+      "Rloop_R5_n": 8,
+      "Cat1_HxST_n": 8,
+      "Cat2_HxST_n": 3,
+      "top_up3": [
+        [
+          "ADD",
+          2
+        ],
+        [
+          "ADH",
+          2
+        ],
+        [
+          "ADR",
+          2
+        ],
+        [
+          "ADY",
+          1
+        ],
+        [
+          "ADN",
+          1
+        ]
+      ],
+      "top_pxxf": [
+        [
+          "PQYY",
+          4
+        ],
+        [
+          "PTYY",
+          2
+        ],
+        [
+          "PKFY",
+          2
+        ]
+      ],
+      "top_rxxg": [
+        [
+          "RQNK",
+          2
+        ],
+        [
+          "RQNR",
+          2
+        ],
+        [
+          "RRAG",
+          2
+        ],
+        [
+          "RQNH",
+          1
+        ],
+        [
+          "RRNK",
+          1
+        ]
+      ],
+      "top_rloop": [
+        [
+          "CQQSR",
+          6
+        ],
+        [
+          "CQQHR",
+          2
+        ]
+      ]
+    },
+    "Sobecovirus": {
+      "n": 1,
+      "m3_A_n": 1,
+      "m2_DE_n": 1,
+      "ADEx_n": 1,
+      "PxxF_P1_n": 1,
+      "PxxF_F4_n": 1,
+      "PxxF_FYCA4_n": 1,
+      "HP_G2_n": 1,
+      "HP_V3_n": 1,
+      "RxxG_G4_n": 1,
+      "Rloop_G2_n": 1,
+      "Rloop_D2_n": 0,
+      "Rloop_Q2_n": 0,
+      "Rloop_Q3_n": 1,
+      "Rloop_E3_n": 0,
+      "Rloop_S4_n": 0,
+      "Rloop_R5_n": 1,
+      "Cat1_HxST_n": 1,
+      "Cat2_HxST_n": 1,
+      "top_up3": [
+        [
+          "AEV",
+          1
+        ]
+      ],
+      "top_pxxf": [
+        [
+          "PTHF",
+          1
+        ]
+      ],
+      "top_rxxg": [
+        [
+          "RVLG",
+          1
+        ]
+      ],
+      "top_rloop": [
+        [
+          "FGQKR",
+          1
+        ]
+      ]
+    },
+    "Merbeco": {
+      "n": 27,
+      "m3_A_n": 0,
+      "m2_DE_n": 3,
+      "ADEx_n": 0,
+      "PxxF_P1_n": 27,
+      "PxxF_F4_n": 0,
+      "PxxF_FYCA4_n": 27,
+      "HP_G2_n": 21,
+      "HP_V3_n": 21,
+      "RxxG_G4_n": 26,
+      "Rloop_G2_n": 0,
+      "Rloop_D2_n": 0,
+      "Rloop_Q2_n": 0,
+      "Rloop_Q3_n": 0,
+      "Rloop_E3_n": 0,
+      "Rloop_S4_n": 23,
+      "Rloop_R5_n": 2,
+      "Cat1_HxST_n": 27,
+      "Cat2_HxST_n": 27,
+      "top_up3": [
+        [
+          "HPG",
+          5
+        ],
+        [
+          "CEK",
+          3
+        ],
+        [
+          "PPQ",
+          3
+        ],
+        [
+          "QQE",
+          2
+        ],
+        [
+          "RQE",
+          2
+        ]
+      ],
+      "top_pxxf": [
+        [
+          "PTHY",
+          19
+        ],
+        [
+          "PTHC",
+          8
+        ]
+      ],
+      "top_rxxg": [
+        [
+          "KEHG",
+          5
+        ],
+        [
+          "KVHG",
+          4
+        ],
+        [
+          "KIHG",
+          4
+        ],
+        [
+          "RVQG",
+          3
+        ],
+        [
+          "LVQG",
+          2
+        ]
+      ],
+      "top_rloop": [
+        [
+          "IYNSH",
+          6
+        ],
+        [
+          "IYNSQ",
+          3
+        ],
+        [
+          "IHNSH",
+          3
+        ],
+        [
+          "VYHTG",
+          2
+        ],
+        [
+          "LYHSG",
+          2
+        ]
+      ]
+    },
+    "Soracovirus": {
+      "n": 1,
+      "m3_A_n": 0,
+      "m2_DE_n": 0,
+      "ADEx_n": 0,
+      "PxxF_P1_n": 0,
+      "PxxF_F4_n": 0,
+      "PxxF_FYCA4_n": 1,
+      "HP_G2_n": 1,
+      "HP_V3_n": 0,
+      "RxxG_G4_n": 1,
+      "Rloop_G2_n": 0,
+      "Rloop_D2_n": 0,
+      "Rloop_Q2_n": 0,
+      "Rloop_Q3_n": 0,
+      "Rloop_E3_n": 0,
+      "Rloop_S4_n": 0,
+      "Rloop_R5_n": 0,
+      "Cat1_HxST_n": 1,
+      "Cat2_HxST_n": 0,
+      "top_up3": [
+        [
+          "IRT",
+          1
+        ]
+      ],
+      "top_pxxf": [
+        [
+          "VTHY",
+          1
+        ]
+      ],
+      "top_rxxg": [
+        [
+          "CSWG",
+          1
+        ]
+      ],
+      "top_rloop": [
+        [
+          "CESRD",
+          1
+        ]
+      ]
+    },
+    "AKAP7_All30": {
+      "n": 30,
+      "m3_A_n": 0,
+      "m2_DE_n": 0,
+      "ADEx_n": 0,
+      "PxxF_P1_n": 29,
+      "PxxF_F4_n": 30,
+      "PxxF_FYCA4_n": 30,
+      "HP_G2_n": 8,
+      "HP_V3_n": 29,
+      "RxxG_G4_n": 30,
+      "Rloop_G2_n": 28,
+      "Rloop_D2_n": 0,
+      "Rloop_Q2_n": 0,
+      "Rloop_Q3_n": 0,
+      "Rloop_E3_n": 28,
+      "Rloop_S4_n": 15,
+      "Rloop_R5_n": 27,
+      "Cat1_HxST_n": 30,
+      "Cat2_HxST_n": 30,
+      "top_up3": [
+        [
+          "DYQ",
+          17
+        ],
+        [
+          "QYQ",
+          8
+        ],
+        [
+          "QSQ",
+          2
+        ],
+        [
+          "EYQ",
+          1
+        ],
+        [
+          "QKR",
+          1
+        ]
+      ],
+      "top_pxxf": [
+        [
+          "PNYF",
+          29
+        ],
+        [
+          "ANYF",
+          1
+        ]
+      ],
+      "top_rxxg": [
+        [
+          "QEKG",
+          25
+        ],
+        [
+          "REKG",
+          2
+        ],
+        [
+          "QERG",
+          1
+        ],
+        [
+          "KEKG",
+          1
+        ],
+        [
+          "EERG",
+          1
+        ]
+      ],
+      "top_rloop": [
+        [
+          "AGESR",
+          12
+        ],
+        [
+          "AGEER",
+          4
+        ],
+        [
+          "AGEGR",
+          3
+        ],
+        [
+          "AGEDR",
+          3
+        ],
+        [
+          "VGESR",
+          2
+        ]
+      ]
+    },
+    "Outgroup_2HPDE": {
+      "n": 4,
+      "m3_A_n": 0,
+      "m2_DE_n": 0,
+      "ADEx_n": 0,
+      "PxxF_P1_n": 0,
+      "PxxF_F4_n": 0,
+      "PxxF_FYCA4_n": 3,
+      "HP_G2_n": 0,
+      "HP_V3_n": 0,
+      "RxxG_G4_n": 0,
+      "Rloop_G2_n": 0,
+      "Rloop_D2_n": 0,
+      "Rloop_Q2_n": 0,
+      "Rloop_Q3_n": 0,
+      "Rloop_E3_n": 0,
+      "Rloop_S4_n": 0,
+      "Rloop_R5_n": 0,
+      "Cat1_HxST_n": 4,
+      "Cat2_HxST_n": 4,
+      "top_up3": [
+        [
+          "---",
+          3
+        ],
+        [
+          "--N",
+          1
+        ]
+      ],
+      "top_pxxf": [
+        [
+          "MAIA",
+          1
+        ],
+        [
+          "WATH",
+          1
+        ],
+        [
+          "-PLY",
+          1
+        ],
+        [
+          "SGLY",
+          1
+        ]
+      ],
+      "top_rxxg": [
+        [
+          "VEID",
+          1
+        ],
+        [
+          "EEFN",
+          1
+        ],
+        [
+          "----",
+          1
+        ],
+        [
+          "A---",
+          1
+        ]
+      ],
+      "top_rloop": [
+        [
+          "RAW-E",
+          1
+        ],
+        [
+          "TFY-Q",
+          1
+        ],
+        [
+          "DVDKL",
+          1
+        ],
+        [
+          "SYDYP",
+          1
+        ]
+      ]
+    }
+  },
+  "coevolution_and_exception_audit": {
+    "established_lineages_6_primary": {
+      "lineages_ADEx_and_Q": [
+        "Embeco+AlphaCoV",
+        "ToV",
+        "RVA",
+        "RVB/G"
+      ],
+      "lineages_neither": [
+        "Vertebrate_AKAP7",
+        "Merbecovirus"
+      ],
+      "table_2x2": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "fisher_two_sided_p": 0.066667,
+      "fisher_one_sided_p": 0.066667,
+      "exact_fraction": "1/15",
+      "note": "Primary phylogenetically controlled test across 5 established viral captures + vertebrate AKAP7 (perfect 6/6 concordance, underpowered to cross 0.05 due to small N=6)."
+    },
+    "established_viral_only_5": {
+      "table_2x2": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "fisher_two_sided_p": 0.2,
+      "exact_fraction": "1/5"
+    },
+    "conditional_lineages_7_if_Sobecovirus_independent": {
+      "lineages_ADEx_and_Q": [
+        "Embeco+AlphaCoV",
+        "ToV",
+        "RVA",
+        "RVB/G",
+        "Sobecovirus"
+      ],
+      "lineages_neither": [
+        "Vertebrate_AKAP7",
+        "Merbecovirus"
+      ],
+      "table_2x2": [
+        [
+          5,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "fisher_two_sided_p": 0.047619,
+      "fisher_one_sided_p": 0.047619,
+      "exact_fraction": "1/21",
+      "note": "Conditional sensitivity ONLY if Sobecovirus PX207553.1 is an independent 6th host capture (unresolved in Finding 2; 0/6 3D-anchored AU topology hypotheses rejected)."
+    },
+    "soracovirus_exclusion_note": "Soracovirus KY370053 ORF4 is excluded from Fisher tests: unplaced catalytically dead singleton (Cat-2 HLKI) whose USalign 3D register is V6-T7-H8-Y9 / C112-E113-S114-R115-D116 and whose AF3 ensemble collapses into disorder across the R-loop (pLDDT 23.5-44.0).",
+    "naive_pseudoreplicated_tip_level_204": {
+      "table_2x2": [
+        [
+          146,
+          0
+        ],
+        [
+          1,
+          57
+        ]
+      ],
+      "fisher_two_sided_p": 3.061705985188962e-50,
+      "warning": "Pseudoreplicated across tips within clades; reported ONLY to contrast with lineage-level test."
+    },
+    "within_non_merbeco_147_tips": {
+      "n_total": 147,
+      "n_dev_m3_not_A": 0,
+      "n_dev_m2_not_DE": 1,
+      "n_dev_rloop3_not_Q": 0,
+      "exception_ids": [
+        "KY055418"
+      ],
+      "rva_exceptions": [
+        {
+          "seq_id": "KY055418",
+          "up3_ungapped": "AGD",
+          "pxxf": "PGNF",
+          "rxxg": "YRNH",
+          "rloop": "FGQSR",
+          "host": "Sus scrofa domesticus; asymptomatic animal"
+        }
+      ],
+      "ky055418_vs_hm534674_audit": {
+        "aligned_len": 142,
+        "total_mismatches": 13,
+        "mismatches_in_residues_1_to_21": 11,
+        "mismatch_positions_1based": [
+          2,
+          5,
+          6,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          52,
+          135
+        ],
+        "caveat": "11/13 mismatches between KY055418 and sister HM534674 cluster in N-terminal residues 2-21 (AGD-PGNF...RSEEHTPC vs ADD-PNYF...NIPYEYDV), raising the possibility of a single-isolate sequencing/assembly artifact rather than a confirmed natural D->G escape variant."
+      }
+    },
+    "within_merbeco_27_tips": {
+      "n_total": 27,
+      "n_with_A_at_m3": 0,
+      "n_with_DE_at_m2": 3,
+      "ids_with_DE_at_m2": [
+        {
+          "seq_id": "HKU5",
+          "up3_ungapped": "CEK",
+          "rloop": "VYHTG"
+        },
+        {
+          "seq_id": "MN611520_-_nonstructural_protein_NS3c_translation",
+          "up3_ungapped": "CEK",
+          "rloop": "LYHTG"
+        },
+        {
+          "seq_id": "KJ473820_-_Orf4b_-_hypothetical_protein_ORF3c_translation",
+          "up3_ungapped": "CEK",
+          "rloop": "VYHTG"
+        }
+      ],
+      "n_with_Q_at_rloop3": 0,
+      "ids_retaining_R_at_rloop5": [
+        {
+          "seq_id": "MERSr-CoV_Hsavii",
+          "up3_ungapped": "ISQ",
+          "rloop": "LYNSR"
+        },
+        {
+          "seq_id": "MERSr-CoV_Pkuhlii",
+          "up3_ungapped": "TSQ",
+          "rloop": "LYNSR"
+        }
+      ]
+    }
+  },
+  "akap7_nterm_collapse_test": {
+    "All_30_Vertebrates": {
+      "n_species": 30,
+      "nterm_prox": {
+        "total_aa": 1382,
+        "core_total_aa": 6150,
+        "ad_dipeptide_total": 4,
+        "species_with_zero_AD_dipeptide": 26,
+        "ae_dipeptide_total": 3,
+        "residues": {
+          "A": {
+            "nterm_count": 51,
+            "nterm_pct": 3.69,
+            "nterm_median_pct": 2.22,
+            "core_pct": 4.8,
+            "swissprot_bg_pct": 8.25,
+            "fold_vs_bg": 0.447,
+            "fold_vs_core": 0.769,
+            "binom_p_vs_bg": 1.0922181328817934e-11,
+            "fisher_p_vs_core": 0.07582411548568398,
+            "wilcoxon_p_vs_core": 0.009198636338810282
+          },
+          "D": {
+            "nterm_count": 137,
+            "nterm_pct": 9.91,
+            "nterm_median_pct": 9.35,
+            "core_pct": 5.07,
+            "swissprot_bg_pct": 5.46,
+            "fold_vs_bg": 1.816,
+            "fold_vs_core": 1.954,
+            "binom_p_vs_bg": 4.623289596864193e-11,
+            "fisher_p_vs_core": 1.3380765874361834e-10,
+            "wilcoxon_p_vs_core": 8.145194746295177e-05
+          },
+          "E": {
+            "nterm_count": 153,
+            "nterm_pct": 11.07,
+            "nterm_median_pct": 11.37,
+            "core_pct": 7.77,
+            "swissprot_bg_pct": 6.72,
+            "fold_vs_bg": 1.647,
+            "fold_vs_core": 1.424,
+            "binom_p_vs_bg": 2.643132040740221e-09,
+            "fisher_p_vs_core": 0.00010578059245087642,
+            "wilcoxon_p_vs_core": 0.0024102124631886317
+          },
+          "K": {
+            "nterm_count": 278,
+            "nterm_pct": 20.12,
+            "nterm_median_pct": 20.0,
+            "core_pct": 10.0,
+            "swissprot_bg_pct": 5.8,
+            "fold_vs_bg": 3.468,
+            "fold_vs_core": 2.012,
+            "binom_p_vs_bg": 2.7137724045044094e-73,
+            "fisher_p_vs_core": 4.555673698394069e-23,
+            "wilcoxon_p_vs_core": 1.726772765612998e-06
+          },
+          "Q": {
+            "nterm_count": 44,
+            "nterm_pct": 3.18,
+            "nterm_median_pct": 2.27,
+            "core_pct": 4.18,
+            "swissprot_bg_pct": 3.93,
+            "fold_vs_bg": 0.81,
+            "fold_vs_core": 0.762,
+            "binom_p_vs_bg": 0.1659678981032286,
+            "fisher_p_vs_core": 0.0944019051191648,
+            "wilcoxon_p_vs_core": 0.0009596669457361274
+          },
+          "AD_sum": {
+            "nterm_count": 188,
+            "nterm_pct": 13.6,
+            "nterm_median_pct": 13.33,
+            "core_pct": 9.87,
+            "swissprot_bg_pct": 13.71,
+            "fold_vs_bg": 0.992,
+            "fold_vs_core": 1.378,
+            "binom_p_vs_bg": 0.937679174618503,
+            "fisher_p_vs_core": 6.943613386719519e-05,
+            "wilcoxon_p_vs_core": 0.0018310442183452134
+          },
+          "ADKQ": {
+            "nterm_count": 510,
+            "nterm_pct": 36.9,
+            "nterm_median_pct": 36.97,
+            "core_pct": 24.05,
+            "swissprot_bg_pct": 23.44,
+            "fold_vs_bg": 1.574,
+            "fold_vs_core": 1.535,
+            "binom_p_vs_bg": 3.3405324898896277e-29,
+            "fisher_p_vs_core": 1.4835078529739705e-21,
+            "wilcoxon_p_vs_core": 1.919722783767457e-06
+          }
+        }
+      },
+      "nterm_full": {
+        "total_aa": 3377,
+        "core_total_aa": 6150,
+        "ad_dipeptide_total": 19,
+        "species_with_zero_AD_dipeptide": 17,
+        "ae_dipeptide_total": 20,
+        "residues": {
+          "A": {
+            "nterm_count": 305,
+            "nterm_pct": 9.03,
+            "nterm_median_pct": 6.24,
+            "core_pct": 4.8,
+            "swissprot_bg_pct": 8.25,
+            "fold_vs_bg": 1.095,
+            "fold_vs_core": 1.883,
+            "binom_p_vs_bg": 0.10377850455746529,
+            "fisher_p_vs_core": 1.7839797417652174e-15,
+            "wilcoxon_p_vs_core": 0.006639536470174789
+          },
+          "D": {
+            "nterm_count": 202,
+            "nterm_pct": 5.98,
+            "nterm_median_pct": 6.15,
+            "core_pct": 5.07,
+            "swissprot_bg_pct": 5.46,
+            "fold_vs_bg": 1.096,
+            "fold_vs_core": 1.179,
+            "binom_p_vs_bg": 0.18484306566418982,
+            "fisher_p_vs_core": 0.06444928506699062,
+            "wilcoxon_p_vs_core": 0.03098480962216854
+          },
+          "E": {
+            "nterm_count": 311,
+            "nterm_pct": 9.21,
+            "nterm_median_pct": 8.8,
+            "core_pct": 7.77,
+            "swissprot_bg_pct": 6.72,
+            "fold_vs_bg": 1.37,
+            "fold_vs_core": 1.185,
+            "binom_p_vs_bg": 3.5793892154233134e-08,
+            "fisher_p_vs_core": 0.015966901199880926,
+            "wilcoxon_p_vs_core": 0.0032229889184236526
+          },
+          "K": {
+            "nterm_count": 389,
+            "nterm_pct": 11.52,
+            "nterm_median_pct": 12.89,
+            "core_pct": 10.0,
+            "swissprot_bg_pct": 5.8,
+            "fold_vs_bg": 1.986,
+            "fold_vs_core": 1.152,
+            "binom_p_vs_bg": 1.4841128790780612e-36,
+            "fisher_p_vs_core": 0.021368392639293993,
+            "wilcoxon_p_vs_core": 0.0033771688428784505
+          },
+          "Q": {
+            "nterm_count": 134,
+            "nterm_pct": 3.97,
+            "nterm_median_pct": 4.26,
+            "core_pct": 4.18,
+            "swissprot_bg_pct": 3.93,
+            "fold_vs_bg": 1.01,
+            "fold_vs_core": 0.95,
+            "binom_p_vs_bg": 0.894289722246387,
+            "fisher_p_vs_core": 0.6658866490935782,
+            "wilcoxon_p_vs_core": 0.9344224197912996
+          },
+          "AD_sum": {
+            "nterm_count": 507,
+            "nterm_pct": 15.01,
+            "nterm_median_pct": 15.0,
+            "core_pct": 9.87,
+            "swissprot_bg_pct": 13.71,
+            "fold_vs_bg": 1.095,
+            "fold_vs_core": 1.521,
+            "binom_p_vs_bg": 0.029491477251031965,
+            "fisher_p_vs_core": 1.8950539496972243e-13,
+            "wilcoxon_p_vs_core": 1.218356192111969e-05
+          },
+          "ADKQ": {
+            "nterm_count": 1030,
+            "nterm_pct": 30.5,
+            "nterm_median_pct": 31.43,
+            "core_pct": 24.05,
+            "swissprot_bg_pct": 23.44,
+            "fold_vs_bg": 1.301,
+            "fold_vs_core": 1.268,
+            "binom_p_vs_bg": 6.047911264260192e-21,
+            "fisher_p_vs_core": 1.1257288845591989e-11,
+            "wilcoxon_p_vs_core": 4.283187254624714e-06
+          }
+        }
+      }
+    },
+    "Mammals_17": {
+      "n_species": 17,
+      "nterm_prox": {
+        "total_aa": 785,
+        "core_total_aa": 3485,
+        "ad_dipeptide_total": 0,
+        "species_with_zero_AD_dipeptide": 17,
+        "ae_dipeptide_total": 0,
+        "residues": {
+          "A": {
+            "nterm_count": 25,
+            "nterm_pct": 3.18,
+            "nterm_median_pct": 2.22,
+            "core_pct": 4.16,
+            "swissprot_bg_pct": 8.25,
+            "fold_vs_bg": 0.386,
+            "fold_vs_core": 0.765,
+            "binom_p_vs_bg": 8.639506691867441e-09,
+            "fisher_p_vs_core": 0.2260839573242947,
+            "wilcoxon_p_vs_core": 0.06694611959241828
+          },
+          "D": {
+            "nterm_count": 102,
+            "nterm_pct": 12.99,
+            "nterm_median_pct": 13.33,
+            "core_pct": 4.59,
+            "swissprot_bg_pct": 5.46,
+            "fold_vs_bg": 2.38,
+            "fold_vs_core": 2.83,
+            "binom_p_vs_bg": 1.2244968079639404e-15,
+            "fisher_p_vs_core": 6.648157044257156e-16,
+            "wilcoxon_p_vs_core": 0.00028678077102259157
+          },
+          "E": {
+            "nterm_count": 64,
+            "nterm_pct": 8.15,
+            "nterm_median_pct": 8.33,
+            "core_pct": 7.83,
+            "swissprot_bg_pct": 6.72,
+            "fold_vs_bg": 1.213,
+            "fold_vs_core": 1.041,
+            "binom_p_vs_bg": 0.11625085966057738,
+            "fisher_p_vs_core": 0.7695054558879223,
+            "wilcoxon_p_vs_core": 0.9057283595955855
+          },
+          "K": {
+            "nterm_count": 153,
+            "nterm_pct": 19.49,
+            "nterm_median_pct": 18.75,
+            "core_pct": 9.93,
+            "swissprot_bg_pct": 5.8,
+            "fold_vs_bg": 3.36,
+            "fold_vs_core": 1.963,
+            "binom_p_vs_bg": 1.7694783235937345e-39,
+            "fisher_p_vs_core": 1.2907169899984734e-12,
+            "wilcoxon_p_vs_core": 0.00029018956562024996
+          },
+          "Q": {
+            "nterm_count": 33,
+            "nterm_pct": 4.2,
+            "nterm_median_pct": 4.17,
+            "core_pct": 4.51,
+            "swissprot_bg_pct": 3.93,
+            "fold_vs_bg": 1.07,
+            "fold_vs_core": 0.933,
+            "binom_p_vs_bg": 0.6462786750264595,
+            "fisher_p_vs_core": 0.7741689097119249,
+            "wilcoxon_p_vs_core": 0.16233625699794518
+          },
+          "AD_sum": {
+            "nterm_count": 127,
+            "nterm_pct": 16.18,
+            "nterm_median_pct": 15.56,
+            "core_pct": 8.75,
+            "swissprot_bg_pct": 13.71,
+            "fold_vs_bg": 1.18,
+            "fold_vs_core": 1.849,
+            "binom_p_vs_bg": 0.048474413280111164,
+            "fisher_p_vs_core": 3.941157974873326e-09,
+            "wilcoxon_p_vs_core": 0.0002919049007944203
+          },
+          "ADKQ": {
+            "nterm_count": 313,
+            "nterm_pct": 39.87,
+            "nterm_median_pct": 40.0,
+            "core_pct": 23.19,
+            "swissprot_bg_pct": 23.44,
+            "fold_vs_bg": 1.701,
+            "fold_vs_core": 1.72,
+            "binom_p_vs_bg": 1.684476905793528e-24,
+            "fisher_p_vs_core": 1.634820883086962e-20,
+            "wilcoxon_p_vs_core": 1.52587890625e-05
+          }
+        }
+      },
+      "nterm_full": {
+        "total_aa": 1617,
+        "core_total_aa": 3485,
+        "ad_dipeptide_total": 5,
+        "species_with_zero_AD_dipeptide": 14,
+        "ae_dipeptide_total": 2,
+        "residues": {
+          "A": {
+            "nterm_count": 133,
+            "nterm_pct": 8.23,
+            "nterm_median_pct": 6.1,
+            "core_pct": 4.16,
+            "swissprot_bg_pct": 8.25,
+            "fold_vs_bg": 0.997,
+            "fold_vs_core": 1.977,
+            "binom_p_vs_bg": 1.0,
+            "fisher_p_vs_core": 8.66886371914259e-09,
+            "wilcoxon_p_vs_core": 0.0395355224609375
+          },
+          "D": {
+            "nterm_count": 133,
+            "nterm_pct": 8.23,
+            "nterm_median_pct": 9.76,
+            "core_pct": 4.59,
+            "swissprot_bg_pct": 5.46,
+            "fold_vs_bg": 1.506,
+            "fold_vs_core": 1.792,
+            "binom_p_vs_bg": 5.026248047872822e-06,
+            "fisher_p_vs_core": 5.299529038709826e-07,
+            "wilcoxon_p_vs_core": 0.0003814697265625
+          },
+          "E": {
+            "nterm_count": 149,
+            "nterm_pct": 9.21,
+            "nterm_median_pct": 8.8,
+            "core_pct": 7.83,
+            "swissprot_bg_pct": 6.72,
+            "fold_vs_bg": 1.371,
+            "fold_vs_core": 1.176,
+            "binom_p_vs_bg": 0.00012677919261195328,
+            "fisher_p_vs_core": 0.10126227078087494,
+            "wilcoxon_p_vs_core": 0.1593780517578125
+          },
+          "K": {
+            "nterm_count": 176,
+            "nterm_pct": 10.88,
+            "nterm_median_pct": 13.33,
+            "core_pct": 9.93,
+            "swissprot_bg_pct": 5.8,
+            "fold_vs_bg": 1.877,
+            "fold_vs_core": 1.096,
+            "binom_p_vs_bg": 3.782049633621071e-15,
+            "fisher_p_vs_core": 0.2974213594108014,
+            "wilcoxon_p_vs_core": 0.02769850218732311
+          },
+          "Q": {
+            "nterm_count": 61,
+            "nterm_pct": 3.77,
+            "nterm_median_pct": 3.66,
+            "core_pct": 4.51,
+            "swissprot_bg_pct": 3.93,
+            "fold_vs_bg": 0.96,
+            "fold_vs_core": 0.837,
+            "binom_p_vs_bg": 0.7980175045501434,
+            "fisher_p_vs_core": 0.23504912900504607,
+            "wilcoxon_p_vs_core": 0.20101460866543308
+          },
+          "AD_sum": {
+            "nterm_count": 266,
+            "nterm_pct": 16.45,
+            "nterm_median_pct": 15.85,
+            "core_pct": 8.75,
+            "swissprot_bg_pct": 13.71,
+            "fold_vs_bg": 1.2,
+            "fold_vs_core": 1.88,
+            "binom_p_vs_bg": 0.0018568065134530335,
+            "fisher_p_vs_core": 3.027921068069212e-15,
+            "wilcoxon_p_vs_core": 1.52587890625e-05
+          },
+          "ADKQ": {
+            "nterm_count": 503,
+            "nterm_pct": 31.11,
+            "nterm_median_pct": 32.93,
+            "core_pct": 23.19,
+            "swissprot_bg_pct": 23.44,
+            "fold_vs_bg": 1.327,
+            "fold_vs_core": 1.342,
+            "binom_p_vs_bg": 1.9526420537830245e-12,
+            "fisher_p_vs_core": 2.468438414433453e-09,
+            "wilcoxon_p_vs_core": 1.52587890625e-05
+          }
+        }
+      }
+    },
+    "Birds_10": {
+      "n_species": 10,
+      "nterm_prox": {
+        "total_aa": 470,
+        "core_total_aa": 2050,
+        "ad_dipeptide_total": 2,
+        "species_with_zero_AD_dipeptide": 8,
+        "ae_dipeptide_total": 0,
+        "residues": {
+          "A": {
+            "nterm_count": 18,
+            "nterm_pct": 3.83,
+            "nterm_median_pct": 4.25,
+            "core_pct": 5.56,
+            "swissprot_bg_pct": 8.25,
+            "fold_vs_bg": 0.464,
+            "fold_vs_core": 0.689,
+            "binom_p_vs_bg": 0.00020268689860501783,
+            "fisher_p_vs_core": 0.1367687432412412,
+            "wilcoxon_p_vs_core": 0.03515625
+          },
+          "D": {
+            "nterm_count": 26,
+            "nterm_pct": 5.53,
+            "nterm_median_pct": 6.38,
+            "core_pct": 6.05,
+            "swissprot_bg_pct": 5.46,
+            "fold_vs_bg": 1.013,
+            "fold_vs_core": 0.915,
+            "binom_p_vs_bg": 0.9190154119762461,
+            "fisher_p_vs_core": 0.746088087507917,
+            "wilcoxon_p_vs_core": 0.826171875
+          },
+          "E": {
+            "nterm_count": 74,
+            "nterm_pct": 15.74,
+            "nterm_median_pct": 14.89,
+            "core_pct": 7.71,
+            "swissprot_bg_pct": 6.72,
+            "fold_vs_bg": 2.343,
+            "fold_vs_core": 2.043,
+            "binom_p_vs_bg": 1.4940531048454985e-11,
+            "fisher_p_vs_core": 3.3079212207079965e-07,
+            "wilcoxon_p_vs_core": 0.001953125
+          },
+          "K": {
+            "nterm_count": 96,
+            "nterm_pct": 20.43,
+            "nterm_median_pct": 21.28,
+            "core_pct": 10.44,
+            "swissprot_bg_pct": 5.8,
+            "fold_vs_bg": 3.522,
+            "fold_vs_core": 1.957,
+            "binom_p_vs_bg": 4.946087094877536e-27,
+            "fisher_p_vs_core": 2.2099441723988517e-08,
+            "wilcoxon_p_vs_core": 0.001953125
+          },
+          "Q": {
+            "nterm_count": 9,
+            "nterm_pct": 1.91,
+            "nterm_median_pct": 2.13,
+            "core_pct": 3.8,
+            "swissprot_bg_pct": 3.93,
+            "fold_vs_bg": 0.487,
+            "fold_vs_core": 0.503,
+            "binom_p_vs_bg": 0.02309861442796722,
+            "fisher_p_vs_core": 0.048711101038276305,
+            "wilcoxon_p_vs_core": 0.001953125
+          },
+          "AD_sum": {
+            "nterm_count": 44,
+            "nterm_pct": 9.36,
+            "nterm_median_pct": 8.51,
+            "core_pct": 11.61,
+            "swissprot_bg_pct": 13.71,
+            "fold_vs_bg": 0.683,
+            "fold_vs_core": 0.806,
+            "binom_p_vs_bg": 0.0048088792116426715,
+            "fisher_p_vs_core": 0.1688771031963115,
+            "wilcoxon_p_vs_core": 0.009765625
+          },
+          "ADKQ": {
+            "nterm_count": 149,
+            "nterm_pct": 31.7,
+            "nterm_median_pct": 31.91,
+            "core_pct": 25.85,
+            "swissprot_bg_pct": 23.44,
+            "fold_vs_bg": 1.352,
+            "fold_vs_core": 1.226,
+            "binom_p_vs_bg": 4.215422648547896e-05,
+            "fisher_p_vs_core": 0.01118139472948118,
+            "wilcoxon_p_vs_core": 0.00390625
+          }
+        }
+      },
+      "nterm_full": {
+        "total_aa": 1441,
+        "core_total_aa": 2050,
+        "ad_dipeptide_total": 11,
+        "species_with_zero_AD_dipeptide": 2,
+        "ae_dipeptide_total": 15,
+        "residues": {
+          "A": {
+            "nterm_count": 156,
+            "nterm_pct": 10.83,
+            "nterm_median_pct": 11.75,
+            "core_pct": 5.56,
+            "swissprot_bg_pct": 8.25,
+            "fold_vs_bg": 1.312,
+            "fold_vs_core": 1.947,
+            "binom_p_vs_bg": 0.0006580297327159156,
+            "fisher_p_vs_core": 1.6544669160902647e-08,
+            "wilcoxon_p_vs_core": 0.02734375
+          },
+          "D": {
+            "nterm_count": 54,
+            "nterm_pct": 3.75,
+            "nterm_median_pct": 3.76,
+            "core_pct": 6.05,
+            "swissprot_bg_pct": 5.46,
+            "fold_vs_bg": 0.686,
+            "fold_vs_core": 0.62,
+            "binom_p_vs_bg": 0.0030735622732619493,
+            "fisher_p_vs_core": 0.002259453723922066,
+            "wilcoxon_p_vs_core": 0.037109375
+          },
+          "E": {
+            "nterm_count": 131,
+            "nterm_pct": 9.09,
+            "nterm_median_pct": 8.93,
+            "core_pct": 7.71,
+            "swissprot_bg_pct": 6.72,
+            "fold_vs_bg": 1.353,
+            "fold_vs_core": 1.18,
+            "binom_p_vs_bg": 0.0006066268927878472,
+            "fisher_p_vs_core": 0.1514887432736266,
+            "wilcoxon_p_vs_core": 0.01953125
+          },
+          "K": {
+            "nterm_count": 152,
+            "nterm_pct": 10.55,
+            "nterm_median_pct": 11.79,
+            "core_pct": 10.44,
+            "swissprot_bg_pct": 5.8,
+            "fold_vs_bg": 1.819,
+            "fold_vs_core": 1.01,
+            "binom_p_vs_bg": 2.6093339008438902e-12,
+            "fisher_p_vs_core": 0.9552636706097806,
+            "wilcoxon_p_vs_core": 0.154296875
+          },
+          "Q": {
+            "nterm_count": 58,
+            "nterm_pct": 4.02,
+            "nterm_median_pct": 4.29,
+            "core_pct": 3.8,
+            "swissprot_bg_pct": 3.93,
+            "fold_vs_bg": 1.024,
+            "fold_vs_core": 1.058,
+            "binom_p_vs_bg": 0.8386980761429932,
+            "fisher_p_vs_core": 0.7899637085301109,
+            "wilcoxon_p_vs_core": 0.4765625
+          },
+          "AD_sum": {
+            "nterm_count": 210,
+            "nterm_pct": 14.57,
+            "nterm_median_pct": 15.0,
+            "core_pct": 11.61,
+            "swissprot_bg_pct": 13.71,
+            "fold_vs_bg": 1.063,
+            "fold_vs_core": 1.255,
+            "binom_p_vs_bg": 0.33837542536911014,
+            "fisher_p_vs_core": 0.011727386195535879,
+            "wilcoxon_p_vs_core": 0.322265625
+          },
+          "ADKQ": {
+            "nterm_count": 420,
+            "nterm_pct": 29.15,
+            "nterm_median_pct": 30.16,
+            "core_pct": 25.85,
+            "swissprot_bg_pct": 23.44,
+            "fold_vs_bg": 1.243,
+            "fold_vs_core": 1.127,
+            "binom_p_vs_bg": 6.239595290949225e-07,
+            "fisher_p_vs_core": 0.03363761894266572,
+            "wilcoxon_p_vs_core": 0.01953125
+          }
+        }
+      }
+    },
+    "focal_mammals": {
+      "Mouse_NP061217_AA1_48": {
+        "length": 48,
+        "sequence": "MPFAAVDIQDDCGSPDVPQANPKRSKEEEEDRGDKNDHVKKRKKAKKD",
+        "AD_dipeptides": 0,
+        "AE_dipeptides": 0,
+        "A": {
+          "n": 4,
+          "pct": 8.33,
+          "bg_pct": 8.25,
+          "fold_vs_bg": 1.01,
+          "binom_p": 1.0
+        },
+        "D": {
+          "n": 8,
+          "pct": 16.67,
+          "bg_pct": 5.46,
+          "fold_vs_bg": 3.05,
+          "binom_p": 0.00419
+        },
+        "E": {
+          "n": 4,
+          "pct": 8.33,
+          "bg_pct": 6.72,
+          "fold_vs_bg": 1.24,
+          "binom_p": 0.56298
+        },
+        "K": {
+          "n": 9,
+          "pct": 18.75,
+          "bg_pct": 5.8,
+          "fold_vs_bg": 3.23,
+          "binom_p": 0.00158
+        },
+        "Q": {
+          "n": 2,
+          "pct": 4.17,
+          "bg_pct": 3.93,
+          "fold_vs_bg": 1.06,
+          "binom_p": 0.71341
+        },
+        "ADKQ": {
+          "n": 23,
+          "pct": 47.92,
+          "bg_pct": 23.44,
+          "fold_vs_bg": 2.04,
+          "binom_p": 0.00022
+        }
+      },
+      "Human_Q9P0M2_AA1_84": {
+        "length": 84,
+        "sequence": "MERPEAGGINSNECENVSRKKKMSEEFEANTMDSLVDMPFATVDIQDDCGITDEPQINLKRSQENEWVKSDQVKKRKKKRKDYQ",
+        "AD_dipeptides": 0,
+        "AE_dipeptides": 0,
+        "A": {
+          "n": 3,
+          "pct": 3.57,
+          "bg_pct": 8.25,
+          "fold_vs_bg": 0.43,
+          "binom_p": 0.16112
+        },
+        "D": {
+          "n": 8,
+          "pct": 9.52,
+          "bg_pct": 5.46,
+          "fold_vs_bg": 1.74,
+          "binom_p": 0.14036
+        },
+        "E": {
+          "n": 10,
+          "pct": 11.9,
+          "bg_pct": 6.72,
+          "fold_vs_bg": 1.77,
+          "binom_p": 0.07552
+        },
+        "K": {
+          "n": 11,
+          "pct": 13.1,
+          "bg_pct": 5.8,
+          "fold_vs_bg": 2.26,
+          "binom_p": 0.00922
+        },
+        "Q": {
+          "n": 5,
+          "pct": 5.95,
+          "bg_pct": 3.93,
+          "fold_vs_bg": 1.51,
+          "binom_p": 0.38792
+        },
+        "ADKQ": {
+          "n": 27,
+          "pct": 32.14,
+          "bg_pct": 23.44,
+          "fold_vs_bg": 1.37,
+          "binom_p": 0.07049
+        }
+      },
+      "Human_Q9P0M2_AA38_82_prox": {
+        "length": 45,
+        "sequence": "MPFATVDIQDDCGITDEPQINLKRSQENEWVKSDQVKKRKKKRKD",
+        "AD_dipeptides": 0,
+        "AE_dipeptides": 0,
+        "A": {
+          "n": 1,
+          "pct": 2.22,
+          "bg_pct": 8.25,
+          "fold_vs_bg": 0.27,
+          "binom_p": 0.1789
+        },
+        "D": {
+          "n": 6,
+          "pct": 13.33,
+          "bg_pct": 5.46,
+          "fold_vs_bg": 2.44,
+          "binom_p": 0.0347
+        },
+        "E": {
+          "n": 3,
+          "pct": 6.67,
+          "bg_pct": 6.72,
+          "fold_vs_bg": 0.99,
+          "binom_p": 1.0
+        },
+        "K": {
+          "n": 8,
+          "pct": 17.78,
+          "bg_pct": 5.8,
+          "fold_vs_bg": 3.07,
+          "binom_p": 0.004
+        },
+        "Q": {
+          "n": 4,
+          "pct": 8.89,
+          "bg_pct": 3.93,
+          "fold_vs_bg": 2.26,
+          "binom_p": 0.09977
+        },
+        "ADKQ": {
+          "n": 19,
+          "pct": 42.22,
+          "bg_pct": 23.44,
+          "fold_vs_bg": 1.8,
+          "binom_p": 0.00715
+        }
+      }
+    }
+  },
+  "exon_boundary_verdict": {
+    "human_exon3_id": "ENSE00003694064",
+    "human_exon3_aa_span": "51..97 (348aa delta)",
+    "mouse_exon3_id": "ENSMUSE00000437480",
+    "mouse_exon3_aa_span": "14..63 (314aa gamma)",
+    "spans_boundary": false,
+    "summary": "In both human AKAP7delta and mouse AKAP7gamma, a SINGLE contiguous exon (Exon 3) encodes the acidic linker, the entire NLS, DYQ, PNYF, and the first 9 residues of the PDE core. No exon boundary separates the NLS/DYQ/PNYF cassette."
+  },
+  "outgroup_3d_alignment": [
+    {
+      "protein": "yeast_CPD1_P53314",
+      "group": "Outgroup_2HPDE",
+      "organism": "Saccharomyces cerevisiae",
+      "structure_source": "AF-P53314-F1-model_v6.pdb",
+      "aligned_length": 176,
+      "rmsd_A": 3.89,
+      "tm_score_norm_query": 0.56864,
+      "tm_score_norm_5jj2": 0.63077,
+      "seq_id_3d": 0.091,
+      "equiv_up3_DYQ": "---",
+      "equiv_PxxF": "MAIA",
+      "equiv_Cat1_SFHITL": "EPHVTV",
+      "equiv_HP_core6_FGVKLA": "GKLEC-",
+      "equiv_HP_turn": "QYFKKIV",
+      "equiv_RxxG_QEKG": "VEID",
+      "equiv_Rloop_VGESR": "RAW-E",
+      "equiv_Cat2_PHLTF": "PHVSL",
+      "query_preCat2_ungapped": "DPETRSSRAATWVHEEFHPHVSL"
+    },
+    {
+      "protein": "human_USB1_Q9BQ65",
+      "group": "Outgroup_2HPDE",
+      "organism": "Homo sapiens",
+      "structure_source": "PDB 4H7W",
+      "aligned_length": 171,
+      "rmsd_A": 2.82,
+      "tm_score_norm_query": 0.74776,
+      "tm_score_norm_5jj2": 0.67415,
+      "seq_id_3d": 0.099,
+      "equiv_up3_DYQ": "--N",
+      "equiv_PxxF": "WATH",
+      "equiv_Cat1_SFHITL": "VFHLSL",
+      "equiv_HP_core6_FGVKLA": "YTLEV-",
+      "equiv_HP_turn": "NQEKTRTFIG",
+      "equiv_RxxG_QEKG": "EEFN",
+      "equiv_Rloop_VGESR": "TFY-Q",
+      "equiv_Cat2_PHLTF": "FHLSL",
+      "query_preCat2_ungapped": "VDRVMEEFNLTTFYQDPSFHLSL"
+    },
+    {
+      "protein": "human_CNPase_P09543",
+      "group": "Outgroup_2HPDE",
+      "organism": "Homo sapiens",
+      "structure_source": "PDB 1WOJ",
+      "aligned_length": 143,
+      "rmsd_A": 4.16,
+      "tm_score_norm_query": 0.48745,
+      "tm_score_norm_5jj2": 0.48379,
+      "seq_id_3d": 0.091,
+      "equiv_up3_DYQ": "---",
+      "equiv_PxxF": "-PLY",
+      "equiv_Cat1_SFHITL": "VLHCTT",
+      "equiv_HP_core6_FGVKLA": "-TARVE",
+      "equiv_HP_turn": "PKTTG",
+      "equiv_RxxG_QEKG": "----",
+      "equiv_Rloop_VGESR": "DVDKL",
+      "equiv_Cat2_PHLTF": "AHITL",
+      "query_preCat2_ungapped": "DVDKLSPTDNLPRGSRAHITL"
+    },
+    {
+      "protein": "phage_Acb1_A0A868BQY3",
+      "group": "Outgroup_2HPDE",
+      "organism": "Erwinia phage FBB1 (T4 ortholog P04533)",
+      "structure_source": "PDB 7T26",
+      "aligned_length": 132,
+      "rmsd_A": 3.18,
+      "tm_score_norm_query": 0.72346,
+      "tm_score_norm_5jj2": 0.5052,
+      "seq_id_3d": 0.114,
+      "equiv_up3_DYQ": "---",
+      "equiv_PxxF": "SGLY",
+      "equiv_Cat1_SFHITL": "KLHTTI",
+      "equiv_HP_core6_FGVKLA": "VFLEM-",
+      "equiv_HP_turn": "ETQSGNRALV",
+      "equiv_RxxG_QEKG": "A---",
+      "equiv_Rloop_VGESR": "SYDYP",
+      "equiv_Cat2_PHLTF": "PHITL",
+      "query_preCat2_ungapped": "AKALGASYDYPDYRPHITL"
+    },
+    {
+      "protein": "MHV_NS2_4Z5V",
+      "group": "Viral_RefCrystal",
+      "organism": "Murine hepatitis virus (Embeco)",
+      "structure_source": "PDB 4Z5V",
+      "aligned_length": 149,
+      "rmsd_A": 2.45,
+      "tm_score_norm_query": 0.77587,
+      "tm_score_norm_5jj2": 0.60191,
+      "seq_id_3d": 0.114,
+      "equiv_up3_DYQ": "--P",
+      "equiv_PxxF": "NHFI",
+      "equiv_Cat1_SFHITL": "APHVSI",
+      "equiv_HP_core6_FGVKLA": "LGLDVR",
+      "equiv_HP_turn": "RCLV",
+      "equiv_RxxG_QEKG": "RRRG",
+      "equiv_Rloop_VGESR": "ADQSR",
+      "equiv_Cat2_PHLTF": "PHCTV",
+      "query_preCat2_ungapped": "IVEILRRRGCTADQSRHWIPHCTV"
+    },
+    {
+      "protein": "RVA_VP3_4RPT",
+      "group": "Viral_RefCrystal",
+      "organism": "Rotavirus A (RVA)",
+      "structure_source": "PDB 4RPT",
+      "aligned_length": 143,
+      "rmsd_A": 2.74,
+      "tm_score_norm_query": 0.79039,
+      "tm_score_norm_5jj2": 0.56993,
+      "seq_id_3d": 0.14,
+      "equiv_up3_DYQ": "-DD",
+      "equiv_PxxF": "PNYF",
+      "equiv_Cat1_SFHITL": "IPHLTF",
+      "equiv_HP_core6_FGVKLA": "LSANV-",
+      "equiv_HP_turn": "DGIYV",
+      "equiv_RxxG_QEKG": "YKSQ",
+      "equiv_Rloop_VGESR": "FGSRM",
+      "equiv_Cat2_PHLTF": "PHITL",
+      "query_preCat2_ungapped": "YNLFYKSQITFGQSRMFIPHITL"
+    },
+    {
+      "protein": "Soracovirus_KY370053",
+      "group": "Viral_Shrew",
+      "organism": "Wencheng Sm shrew coronavirus",
+      "structure_source": "AF2 ShrewOrf4",
+      "aligned_length": 162,
+      "rmsd_A": 4.05,
+      "tm_score_norm_query": 0.49233,
+      "tm_score_norm_5jj2": 0.56361,
+      "seq_id_3d": 0.179,
+      "equiv_up3_DYQ": "-RT",
+      "equiv_PxxF": "VTHY",
+      "equiv_Cat1_SFHITL": "NMHVTL",
+      "equiv_HP_core6_FGVKLA": "FGLTVG",
+      "equiv_HP_turn": "NNLEHVA",
+      "equiv_RxxG_QEKG": "CSWG",
+      "equiv_Rloop_VGESR": "CESRD",
+      "equiv_Cat2_PHLTF": "AHLKI",
+      "query_preCat2_ungapped": "FQQFLCSWGIRCESRDKFIAHLKI"
+    }
+  ]
+}

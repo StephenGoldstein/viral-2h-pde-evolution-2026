@@ -12,6 +12,7 @@ dependencies:
   - hmmer=3.4
   - usalign=20241201
   - foldseek
+  - pymol-open-source
   - biopython=1.88
   - dendropy=5.1.3
   - numpy>=2.0

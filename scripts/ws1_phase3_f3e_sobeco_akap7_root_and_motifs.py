@@ -37,7 +37,7 @@ from Bio.SeqUtils import seq1
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
-from dash_05_export_phase3 import load_clade_meta
+from ws1_phylo_utils import load_clade_meta
 
 F3_DIR = REPO_ROOT / "results" / "ws1_phylogenetics" / "05_phase3_followups" / "ws1_f3_shrew_homologs"
 OUT_DIR = F3_DIR / "sobecovirus_cellular_akap7_and_motifs"

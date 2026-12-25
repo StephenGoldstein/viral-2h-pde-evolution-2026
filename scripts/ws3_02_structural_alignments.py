@@ -31,7 +31,6 @@ from tmtools import tm_align
 REPO_ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = REPO_ROOT / "results" / "ws3_structures"
 INV_CSV = OUT_DIR / "model_inventory.csv"
-CLAUDE_VS_AKAP = REPO_ROOT / "claude_reanalysis" / "PNAS_2024_reanalysis" / "rerun" / "struct" / "model_vs_HsAKAP7.csv"
 
 RE_LEN1 = re.compile(r"Length of Structure_1:\s+(\d+)\s+residues")
 RE_LEN2 = re.compile(r"Length of Structure_2:\s+(\d+)\s+residues")
@@ -278,18 +277,6 @@ def main():
     max_diff_A = float(np.nanmax(np.abs(vsA["TM_norm_target"] - vsA["tmtools_TM_norm_target"])))
     max_diff_B = float(np.nanmax(np.abs(vsB["TM_norm_target"] - vsB["tmtools_TM_norm_target"])))
     print(f"\n[QC] US-align vs tmtools max |dTM_norm_target|: Regime A={max_diff_A:.5f}, Regime B={max_diff_B:.5f}")
-
-    # Merge Claude's prior values for direct audit comparison
-    if CLAUDE_VS_AKAP.exists():
-        cdf = pd.read_csv(CLAUDE_VS_AKAP).rename(columns={
-            "TMscore_to_AKAP7": "claude_TM_norm_AKAP7",
-            "RMSD_to_AKAP7": "claude_RMSD",
-            "lineage": "claude_lineage",
-        })
-        vsA = vsA.merge(cdf, on="model", how="left")
-        vsB = vsB.merge(cdf, on="model", how="left")
-        vsC = vsC.merge(cdf, on="model", how="left")
-        vsC70 = vsC70.merge(cdf, on="model", how="left")
 
     vs_all = pd.concat([vsA, vsB, vsC, vsC70], ignore_index=True)
     vs_all.to_csv(OUT_DIR / "vs_2VFK_all_regimes.csv", index=False)

@@ -4,7 +4,7 @@ Workstream 2 — Script 1: Forensic Audit of AKAP7 Provenance, Claude's 'X'=='X'
 Unequal Slicing, AD(D/K/Q) Motif Edits, and Honest Apples-to-Apples Cross-Clade Divergence.
 
 Strictly adheres to AGENTS.md & ANTI_MEMORY_AND_PITFALLS.md:
-- Never modifies original_data/, Supplementary Files/, claude_reanalysis/, or memory/.
+- Never modifies original_data/ or Supplementary Files/.
 - Excludes {'-', 'X', 'x', '?', '.', '*'} from all clean sequence identity calculations.
 - Strictly separates Rodent AlphaCoV (n=10, AncAlphaCoV) from Shrew AlphaCoV ORF4 (KY370053, ShrewOrf4).
 - Documents exact Mouse NM_018747 vs Rat 2VFK (misannotated as Homo sapiens in PDB) vs true Human NP_057461.2 provenance.
@@ -27,7 +27,7 @@ from Bio.Data.PDBData import protein_letters_3to1
 ROOT = Path(__file__).resolve().parent.parent
 ORIG_PHYLO = ROOT / "original_data" / "phylogenetics"
 ORIG_STRUCT = ROOT / "original_data" / "structural_models"
-PDB_2VFK = ROOT / "claude_reanalysis" / "PNAS_2024_reanalysis" / "rerun" / "struct" / "2VFK.pdb"
+PDB_2VFK = ROOT / "results" / "ws3_structures" / "pdb_refs" / "2VFK_raw.pdb"
 OUT_DIR = ROOT / "results" / "ws2_asr_divergence"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 

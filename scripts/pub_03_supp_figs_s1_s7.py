@@ -50,9 +50,9 @@ os.makedirs(EDIT_DIR, exist_ok=True)
 
 def make_fig_s1(editable=False):
     apply_pub_style()
-    fig = plt.figure(figsize=(12.4, 9.8))
-    gs_top = gridspec.GridSpec(1, 2, top=0.92, bottom=0.54, left=0.15, right=0.96, width_ratios=[1.04, 1.0], wspace=0.56)
-    gs_bot = gridspec.GridSpec(1, 1, top=0.42, bottom=0.12, left=0.31, right=0.95)
+    fig = plt.figure(figsize=(12.2, 9.8))
+    gs_top = gridspec.GridSpec(1, 2, top=0.91, bottom=0.53, left=0.165, right=0.96, width_ratios=[1.02, 1.0], wspace=0.58)
+    gs_bot = gridspec.GridSpec(1, 1, top=0.41, bottom=0.12, left=0.34, right=0.95)
 
     # Panel A: Rate-Heterogeneity Log-Likelihood Gains Across 9 Datasets
     axA = fig.add_subplot(gs_top[0, 0])
@@ -63,30 +63,30 @@ def make_fig_s1(editable=False):
     cols = [PALETTE["Merbeco"] if not bool(r["deposited_has_rate_het"]) else PALETTE["Embeco"] for _, r in df9.iterrows()]
     axA.barh(yp, df9["delta_logL_vs_deposited"].values, height=0.60, color=cols, edgecolor=INK_BLACK, lw=0.80)
     axA.set_xscale("symlog", linthresh=5.0)
-    axA.set_xlim(0, 8.0e5)
+    axA.set_xlim(0, 1.2e6)
     axA.set_xticks([0, 10, 100, 1000, 10000, 100000])
     axA.set_xticklabels(["0", "$10^1$", "$10^2$", "$10^3$", "$10^4$", "$10^5$"] if not editable else [""] * 6,
-                        fontsize=12.0, color=INK_BLACK)
+                        fontsize=13.2, color=INK_BLACK)
     if not editable:
         for y, (_, r) in zip(yp, df9.iterrows()):
             v = float(r["delta_logL_vs_deposited"])
             x_t = max(v * 1.28, v + 0.6) if v > 5 else v + 0.4
             axA.text(x_t, y, f"+{v:,.0f}" if v >= 100 else f"+{v:.1f}",
-                     va="center", ha="left", fontsize=12.0, fontweight="bold", color=INK_BLACK)
-        axA.set_xlabel("Log-Likelihood Gain ΔlnL (IQ-TREE 3 vs. 2024)", fontsize=12.6, fontweight="bold")
-        axA.set_title("Model Fit Gains (+G / +R)", loc="center", fontsize=14.8, fontweight="bold", color=INK_BLACK, pad=10)
+                     va="center", ha="left", fontsize=13.2, fontweight="bold", color=INK_BLACK)
+        axA.set_xlabel("Log-Likelihood Gain ΔlnL (IQ-TREE 3 vs. 2024)", fontsize=13.8, fontweight="bold")
+        axA.set_title("Model Fit Gains (+G / +R)", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
         h1 = mpatches.Patch(facecolor=PALETTE["Merbeco"], edgecolor=INK_BLACK, lw=0.75, label="2024 lacked +G/+R")
         h2 = mpatches.Patch(facecolor=PALETTE["Embeco"], edgecolor=INK_BLACK, lw=0.75, label="2024 had +G4")
-        axA.legend(handles=[h1, h2], loc="lower right", frameon=False, fontsize=11.8)
+        axA.legend(handles=[h1, h2], loc="lower right", frameon=False, fontsize=12.8)
     axA.set_yticks(yp)
-    axA.set_yticklabels(df9["dataset"].values if not editable else [""] * len(df9), fontsize=12.0, fontweight="bold", color=INK_BLACK)
+    axA.set_yticklabels(df9["dataset"].values if not editable else [""] * len(df9), fontsize=13.2, fontweight="bold", color=INK_BLACK)
     clean_ax(axA, grid_axis="x")
 
     # Panel B: De Novo Alignment Sensitivity Heatmap
     axB = fig.add_subplot(gs_top[0, 1])
     dn = pd.read_csv("results/ws1_phylogenetics/02_denovo_alignments/denovo_alignment_sensitivity_summary.csv")
     cols_bip = ["Merbeco", "RVA+MH285839", "RVBG", "ToV", "AlphaCoV", "Embeco", "Embeco+AlphaCoV"]
-    col_disp = ["Merb", "RVA", "RVB/G", "ToV", "α-CoV", "Emb", "Emb+\nα-CoV"]
+    col_disp = ["Merb", "RVA", "RVB/\nG", "ToV", "α-CoV", "Emb", "Emb+\nα-CoV"]
     mat = np.zeros((len(dn), len(cols_bip)))
     for i, (_, r) in enumerate(dn.iterrows()):
         for j, c in enumerate(cols_bip):
@@ -97,22 +97,22 @@ def make_fig_s1(editable=False):
         for j in range(mat.shape[1]):
             v = mat[i, j]
             axB.text(j, i, f"{int(round(v))}" if v > 0 else "N/M", ha="center", va="center",
-                     fontsize=12.0, fontweight="bold", color=BG_WHITE if v >= 72 else INK_BLACK)
+                     fontsize=13.2, fontweight="bold", color=BG_WHITE if v >= 72 else INK_BLACK)
     ylabels_b = [f"{r['aligner']}\n({r['trimming']})" for _, r in dn.iterrows()]
     axB.set_xticks(range(len(col_disp)))
-    axB.set_xticklabels(col_disp if not editable else [""] * len(col_disp), fontsize=11.8, fontweight="bold", color=INK_BLACK)
+    axB.set_xticklabels(col_disp if not editable else [""] * len(col_disp), fontsize=12.2, fontweight="bold", color=INK_BLACK)
     axB.set_yticks(range(len(dn)))
-    axB.set_yticklabels(ylabels_b if not editable else [""] * len(dn), fontsize=11.8, fontweight="bold", color=INK_BLACK)
+    axB.set_yticklabels(ylabels_b if not editable else [""] * len(dn), fontsize=12.6, fontweight="bold", color=INK_BLACK)
     if not editable:
-        axB.set_title("De Novo Alignment Sensitivity", loc="center", fontsize=14.8, fontweight="bold", color=INK_BLACK, pad=10)
+        axB.set_title("De Novo Alignment Sensitivity", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
     for sp in axB.spines.values():
         sp.set_visible(True)
         sp.set_color(INK_BLACK)
-        sp.set_linewidth(0.90)
+        sp.set_linewidth(0.95)
     cbar = fig.colorbar(im, ax=axB, fraction=0.048, pad=0.03)
     if not editable:
-        cbar.set_label("UFBoot2 (%)", fontsize=12.2, fontweight="bold", color=INK_BLACK)
-    cbar.ax.tick_params(labelsize=11.8, colors=INK_BLACK)
+        cbar.set_label("UFBoot2 (%)", fontsize=13.4, fontweight="bold", color=INK_BLACK)
+    cbar.ax.tick_params(labelsize=12.8, colors=INK_BLACK)
 
     # Panel C: Pan-Viral PDE vs. Rotavirus VP3 AU Topology Tests
     axC = fig.add_subplot(gs_bot[0, 0])
@@ -148,19 +148,23 @@ def make_fig_s1(editable=False):
                 txt = f"p = {p:.2f} (ΔlnL = {dl:.1f})"
                 col_t = INK_BLACK
                 x_t = p + 0.025
-            axC.text(x_t, y, txt, va="center", ha="left", fontsize=12.0, fontweight="bold", color=col_t)
-        axC.set_xlabel("AU Test p-value (Viral PDE vs. Rotavirus VP3 Backbone)", fontsize=12.6, fontweight="bold")
+            axC.text(x_t, y, txt, va="center", ha="left", fontsize=13.2, fontweight="bold", color=col_t)
+        axC.set_xlabel("AU Test p-value (Viral PDE vs. Rotavirus VP3 Backbone)", fontsize=13.8, fontweight="bold")
         axC.set_title("Topology Tests: Viral PDE vs. Rotavirus VP3 Backbone", loc="center",
-                      fontsize=14.8, fontweight="bold", color=INK_BLACK, pad=10)
+                      fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
         h_nr = mpatches.Patch(facecolor="#94A3B8", edgecolor=INK_BLACK, lw=0.75, label="Not rejected (p ≥ 0.05, Viral PDE)")
         h_rj = mpatches.Patch(facecolor=PALETTE["RVBG"], edgecolor=INK_BLACK, lw=0.75, label="Rejected (p < 0.05, Rotavirus VP3)")
-        axC.legend(handles=[h_nr, h_rj], loc="upper center", bbox_to_anchor=(0.48, -0.17), ncol=2, frameon=False, fontsize=12.0)
+        axC.legend(handles=[h_nr, h_rj], loc="upper center", bbox_to_anchor=(0.48, -0.20), ncol=2, frameon=False, fontsize=13.2)
     axC.set_yticks(ypc)
-    axC.set_yticklabels([p[0] for p in picks] if not editable else [""] * len(picks), fontsize=12.0, fontweight="bold", color=INK_BLACK)
-    axC.set_xlim(0, 1.44)
+    axC.set_yticklabels([p[0] for p in picks] if not editable else [""] * len(picks), fontsize=13.2, fontweight="bold", color=INK_BLACK)
+    axC.set_xlim(0, 1.54)
     axC.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
-    axC.tick_params(axis="x", labelsize=12.0)
+    axC.tick_params(axis="x", labelsize=13.2)
     clean_ax(axC, grid_axis="x")
+
+    if not editable:
+        for lbl, px, py in [("A", 0.012, 0.942), ("B", 0.515, 0.942), ("C", 0.012, 0.440)]:
+            fig.text(px, py, lbl, fontsize=23, fontweight="bold", color=INK_BLACK, ha="left", va="center")
 
     out_stem = os.path.join(EDIT_DIR, "FigS1_ModelGains_and_AlignmentSensitivity_editable") if editable else os.path.join(OUT_DIR, "FigS1_ModelGains_and_AlignmentSensitivity")
     save_pub_fig(fig, out_stem)
@@ -168,7 +172,7 @@ def make_fig_s1(editable=False):
 
 def make_fig_s2(editable=False):
     apply_pub_style()
-    fig, ax = plt.subplots(figsize=(10.2, 5.8))
+    fig, ax = plt.subplots(figsize=(9.8, 5.8))
     df = pd.read_csv("results/ws1_phylogenetics/05_phase3_followups/ws1_f1_embeco_alpha_65taxon/ws1_f1_au_tests_summary.csv")
     dsets = [d for d in df["dataset"].unique().tolist() if "Outgroup70" in d]
     hyps = [
@@ -176,8 +180,8 @@ def make_fig_s2(editable=False):
         ("H2_", "Nested with basal Bank-Vole clade", PALETTE["Merbeco"]),
         ("H3_", "Nested within MHV + BCoV clade", PALETTE["RVBG"]),
     ]
-    x = np.arange(len(dsets)) * 1.28
-    w = 0.31
+    x = np.arange(len(dsets)) * 1.50
+    w = 0.37
     for idx, (hkey, hlbl, col) in enumerate(hyps):
         vals, paus = [], []
         for ds in dsets:
@@ -185,11 +189,11 @@ def make_fig_s2(editable=False):
             vals.append(float(sub["deltaL"].iloc[0]) if len(sub) else 0.0)
             paus.append(float(sub["p_AU"].iloc[0]) if len(sub) else 1.0)
         offs = (idx - 1) * w
-        ax.bar(x + offs, vals, width=w * 0.84, color=col, edgecolor=INK_BLACK, lw=0.80, label=hlbl)
+        ax.bar(x + offs, vals, width=w * 0.80, color=col, edgecolor=INK_BLACK, lw=0.80, label=hlbl)
         if not editable:
             for xi, v, p in zip(x + offs, vals, paus):
                 pt = "$p < 10^{-4}$*" if p < 1e-4 else (f"p={p:.3f}*" if p < 0.05 else f"p={p:.2f}")
-                ax.text(xi, v + 5.5, f"{v:.1f}\n{pt}", ha="center", va="bottom", fontsize=11.8, fontweight="bold",
+                ax.text(xi, v + 5.5, f"{v:.1f}\n{pt}", ha="center", va="bottom", fontsize=12.2, fontweight="bold",
                         color=PALETTE["RVBG"] if p < 0.05 else INK_BLACK)
 
     ax.set_xticks(x)
@@ -197,13 +201,13 @@ def make_fig_s2(editable=False):
         d.replace("Outgroup70_", "").replace("FullNS2", "Full NS2").replace("3D_anchored", "3D Anchored").replace("_", " ")
         for d in dsets
     ]
-    ax.set_xticklabels(x_disp if not editable else [""] * len(dsets), fontsize=12.4, fontweight="bold", color=INK_BLACK)
-    ax.set_ylim(0, 415)
-    ax.tick_params(axis="y", labelsize=12.0)
+    ax.set_xticklabels(x_disp if not editable else [""] * len(dsets), fontsize=13.8, fontweight="bold", color=INK_BLACK)
+    ax.set_ylim(0, 425)
+    ax.tick_params(axis="y", labelsize=13.4)
     if not editable:
-        ax.set_ylabel("Log-Likelihood Penalty ΔlnL (AU Test)", fontsize=12.8, fontweight="bold")
-        ax.set_title("Embecovirus → Rodent α-CoV NS2 Transfer", loc="center", fontsize=14.8, fontweight="bold", color=INK_BLACK, pad=10)
-        ax.legend(loc="upper left", frameon=False, fontsize=12.2)
+        ax.set_ylabel("Log-Likelihood Penalty ΔlnL (AU Test)", fontsize=14.2, fontweight="bold")
+        ax.set_title("Embecovirus → Rodent α-CoV NS2 Transfer", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
+        ax.legend(loc="upper left", frameon=False, fontsize=13.4)
     clean_ax(ax, grid_axis="y")
 
     out_stem = os.path.join(EDIT_DIR, "FigS2_Embeco_AlphaCoV_Transfer_editable") if editable else os.path.join(OUT_DIR, "FigS2_Embeco_AlphaCoV_Transfer")
@@ -212,8 +216,8 @@ def make_fig_s2(editable=False):
 
 def make_fig_s3(editable=False):
     apply_pub_style()
-    fig = plt.figure(figsize=(12.2, 6.2))
-    gs = gridspec.GridSpec(1, 2, top=0.89, bottom=0.14, left=0.20, right=0.97, width_ratios=[1.05, 1.0], wspace=0.66)
+    fig = plt.figure(figsize=(12.2, 6.4))
+    gs = gridspec.GridSpec(1, 2, top=0.87, bottom=0.14, left=0.22, right=0.97, width_ratios=[1.05, 1.0], wspace=0.72)
 
     # Panel A: PX207553.1 Core 3D Fold Matches
     axA = fig.add_subplot(gs[0, 0])
@@ -259,15 +263,15 @@ def make_fig_s3(editable=False):
         for y, (_, r) in zip(yp, nb_px.iterrows()):
             v = float(r["TM_max"])
             axA.text(v + 0.02, y, f"{v:.2f} ({float(r['RMSD_A']):.2f} Å)", va="center", ha="left",
-                     fontsize=11.8, fontweight="bold", color=INK_BLACK)
-        axA.set_xlabel("3D Fold Similarity (TM-score, max)", fontsize=12.6, fontweight="bold")
-        axA.set_title("Sobecovirus 3D Fold Matches", loc="center", fontsize=14.8, fontweight="bold", color=INK_BLACK, pad=10)
+                     fontsize=13.0, fontweight="bold", color=INK_BLACK)
+        axA.set_xlabel("3D Fold Similarity (TM-score, max)", fontsize=13.8, fontweight="bold")
+        axA.set_title("Sobecovirus 3D Fold Matches", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
     axA.set_yticks(yp)
     axA.set_yticklabels([clean_t.get(str(x), str(x)) for x in nb_px["target"]] if not editable else [""] * len(nb_px),
-                        fontsize=12.0, fontweight="bold", color=INK_BLACK)
-    axA.set_xlim(0, 1.32)
+                        fontsize=13.2, fontweight="bold", color=INK_BLACK)
+    axA.set_xlim(0, 1.44)
     axA.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
-    axA.tick_params(axis="x", labelsize=12.0)
+    axA.tick_params(axis="x", labelsize=13.2)
     clean_ax(axA, grid_axis="x")
 
     # Panel B: Soracovirus ORF4 Placement Tests
@@ -278,13 +282,13 @@ def make_fig_s3(editable=False):
     axB.axvline(0.05, color=PALETTE["RVBG"], ls="--", lw=1.35)
     axB.barh(ypb, sh_au["p_AU"].values, height=0.56, color=PALETTE["Soracovirus"], edgecolor=INK_BLACK, lw=0.80, alpha=0.86)
     if not editable:
-        axB.text(0.07, len(sh_au) - 0.50, "p = 0.05 (0/6 rejected)", fontsize=11.8, fontweight="bold",
+        axB.text(0.07, len(sh_au) - 0.50, "p = 0.05 (0/6 rejected)", fontsize=13.0, fontweight="bold",
                  color=PALETTE["RVBG"], va="bottom", ha="left")
         for y, (_, r) in zip(ypb, sh_au.iterrows()):
             axB.text(float(r["p_AU"]) + 0.025, y, f"{float(r['p_AU']):.2f}",
-                     va="center", ha="left", fontsize=12.0, fontweight="bold", color=INK_BLACK)
-        axB.set_xlabel("AU Test p-value (174-Taxon Viral PDE)", fontsize=12.6, fontweight="bold")
-        axB.set_title("Soracovirus ORF4 Placement", loc="center", fontsize=14.8, fontweight="bold", color=INK_BLACK, pad=10)
+                     va="center", ha="left", fontsize=13.4, fontweight="bold", color=INK_BLACK)
+        axB.set_xlabel("AU Test p-value (174-Taxon Viral PDE)", fontsize=13.8, fontweight="bold")
+        axB.set_title("Soracovirus ORF4 Placement", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
     short_h = [
         str(h).replace("S1_Shrew_with_AlphaCoV", "With Rodent α-CoV")
         .replace("S2_Shrew_with_EmbecoAlphaCoV", "With Embeco + α-CoV")
@@ -295,12 +299,16 @@ def make_fig_s3(editable=False):
         for h in sh_au["hypothesis"]
     ]
     axB.set_yticks(ypb)
-    axB.set_yticklabels(short_h if not editable else [""] * len(short_h), fontsize=12.0, fontweight="bold", color=INK_BLACK)
+    axB.set_yticklabels(short_h if not editable else [""] * len(short_h), fontsize=13.4, fontweight="bold", color=INK_BLACK)
     axB.set_xlim(0, 0.85)
     axB.set_ylim(-0.6, len(sh_au) - 0.05)
     axB.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8])
-    axB.tick_params(axis="x", labelsize=12.0)
+    axB.tick_params(axis="x", labelsize=13.2)
     clean_ax(axB, grid_axis="x")
+
+    if not editable:
+        for lbl, px, py in [("A", 0.012, 0.925), ("B", 0.505, 0.925)]:
+            fig.text(px, py, lbl, fontsize=23, fontweight="bold", color=INK_BLACK, ha="left", va="center")
 
     out_stem = os.path.join(EDIT_DIR, "FigS3_Sobecovirus_and_Soracovirus_Controls_editable") if editable else os.path.join(OUT_DIR, "FigS3_Sobecovirus_and_Soracovirus_Controls")
     save_pub_fig(fig, out_stem)
@@ -311,11 +319,11 @@ def make_fig_s4(editable=False):
     from Bio import SeqIO
 
     apply_pub_style()
-    fig = plt.figure(figsize=(11.8, 9.4))
+    fig = plt.figure(figsize=(11.6, 9.4))
     gs = gridspec.GridSpec(
         2, 2,
-        top=0.92, bottom=0.10, left=0.11, right=0.97,
-        hspace=0.52, wspace=0.54,
+        top=0.91, bottom=0.10, left=0.115, right=0.975,
+        hspace=0.55, wspace=0.60,
     )
 
     # Panel A: PDE vs. RdRp Incongruence (empirical 1,000-UFBoot2 RF distributions)
@@ -332,16 +340,16 @@ def make_fig_s4(editable=False):
              label="RdRp noise")
     axA.hist(cross_boot, bins=bins, density=True, alpha=0.75, color=PALETTE["RVBG"], edgecolor=INK_BLACK, lw=0.65,
              label="PDE vs. RdRp")
-    axA.axvline(0.6163, color=INK_BLACK, ls="--", lw=1.40)
-    axA.set_xlim(0.06, 0.88)
-    axA.set_ylim(0, 15.6)
-    axA.tick_params(labelsize=12.2)
+    axA.axvline(0.6163, color=INK_BLACK, ls="--", lw=1.45)
+    axA.set_xlim(0.06, 0.90)
+    axA.set_ylim(0, 15.8)
+    axA.tick_params(labelsize=13.4)
     if not editable:
-        axA.text(0.655, 14.5, "ML RF\n= 0.62", ha="left", va="top", fontsize=12.4, fontweight="bold", color=INK_BLACK)
-        axA.set_xlabel("Normalized RF Distance (89 Taxa)", fontsize=12.8, fontweight="bold")
-        axA.set_ylabel("Empirical Density", fontsize=12.8, fontweight="bold")
-        axA.set_title("PDE vs. RdRp Incongruence", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
-        axA.legend(loc="upper left", frameon=False, fontsize=12.0)
+        axA.text(0.655, 14.5, "ML RF\n= 0.62", ha="left", va="top", fontsize=13.8, fontweight="bold", color=INK_BLACK)
+        axA.set_xlabel("Normalized RF Distance (89 Taxa)", fontsize=14.0, fontweight="bold")
+        axA.set_ylabel("Empirical Density", fontsize=14.0, fontweight="bold")
+        axA.set_title("PDE vs. RdRp Incongruence", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
+        axA.legend(loc="upper left", frameon=False, fontsize=13.0)
     clean_ax(axA, grid_axis="y")
 
     # Panel B: Intra-Clade Incongruence
@@ -367,21 +375,21 @@ def make_fig_s4(editable=False):
                 tag = f"{rf_obs:.2f} (p=0.002)"
             else:
                 tag = f"{rf_obs:.2f} (NS)"
-            axB.text(rf_obs + 0.05, y, tag, ha="left", va="center", fontsize=12.2, fontweight="bold",
+            axB.text(rf_obs + 0.05, y, tag, ha="left", va="center", fontsize=13.2, fontweight="bold",
                      color=INK_BLACK if cl in ("ToV", "Merbeco") else col)
 
     axB.set_yticks(yp)
-    axB.set_yticklabels(disp_c if not editable else [""] * len(disp_c), fontsize=12.2, fontweight="bold", color=INK_BLACK)
-    axB.set_xlim(0, 1.56)
+    axB.set_yticklabels(disp_c if not editable else [""] * len(disp_c), fontsize=13.4, fontweight="bold", color=INK_BLACK)
+    axB.set_xlim(0, 1.72)
     axB.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
     axB.set_ylim(-0.60, 3.55)
-    axB.tick_params(axis="x", labelsize=12.2)
+    axB.tick_params(axis="x", labelsize=13.4)
     if not editable:
         h_noise = mpatches.Patch(facecolor="#CBD5E1", edgecolor=INK_BLACK, lw=0.75, label="Boot noise")
-        h_obs = plt.Line2D([0], [0], marker="o", color=INK_BLACK, markerfacecolor=PALETTE["Embeco"], markersize=7.5, lw=0, label="Observed RF")
-        axB.legend(handles=[h_noise, h_obs], loc="upper center", bbox_to_anchor=(0.48, -0.17), ncol=2, frameon=False, fontsize=12.2)
-        axB.set_xlabel("Intra-Clade RF Distance", fontsize=12.8, fontweight="bold")
-        axB.set_title("Intra-Clade Incongruence", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
+        h_obs = plt.Line2D([0], [0], marker="o", color=INK_BLACK, markerfacecolor=PALETTE["Embeco"], markersize=8.0, lw=0, label="Observed RF")
+        axB.legend(handles=[h_noise, h_obs], loc="upper center", bbox_to_anchor=(0.45, -0.20), ncol=2, frameon=False, fontsize=13.4)
+        axB.set_xlabel("Intra-Clade RF Distance", fontsize=14.0, fontweight="bold")
+        axB.set_title("Intra-Clade Incongruence", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
     clean_ax(axB, grid_axis="x")
 
     # Panel C: Pairwise Embecovirus Scatter (1,326 pairs)
@@ -415,7 +423,7 @@ def make_fig_s4(editable=False):
     is_swap = (all_dr < 5.0) & (all_dp > 20.0)
     m_fit, b_fit = np.polyfit(all_dr[~is_swap], all_dp[~is_swap], 1)
     xs_fit = np.linspace(0.0, 12.2, 100)
-    axC.plot(xs_fit, m_fit * xs_fit + b_fit, color=PALETTE["Embeco"], ls="--", lw=1.35, alpha=0.85,
+    axC.plot(xs_fit, m_fit * xs_fit + b_fit, color=PALETTE["Embeco"], ls="--", lw=1.40, alpha=0.85,
              zorder=1, label="Vertical trend (r=0.89)")
     axC.scatter(all_dr[~is_swap], all_dp[~is_swap], s=22, color=PALETTE["Embeco"], alpha=0.24, edgecolors="none",
                 zorder=2, label="Vertical (n=1,218)")
@@ -427,21 +435,21 @@ def make_fig_s4(editable=False):
     axC.scatter(pde_sis["rdrp_pct_diff"], pde_sis["pde_pct_diff"], s=65, marker="D",
                 color=PALETTE["Merbeco"], edgecolor=INK_BLACK, lw=0.80, zorder=4, label="Swap (low PDE)")
 
-    axC.set_xlim(-0.5, 17.8)
-    axC.set_ylim(-2.5, 64.0)
-    axC.tick_params(labelsize=12.2)
+    axC.set_xlim(-0.5, 18.2)
+    axC.set_ylim(-2.5, 66.0)
+    axC.tick_params(labelsize=13.4)
     if not editable:
-        axC.legend(loc="lower right", bbox_to_anchor=(1.01, 0.02), frameon=False, fontsize=11.8,
-                   handletextpad=0.35, labelspacing=0.28)
+        axC.legend(loc="lower right", bbox_to_anchor=(1.02, 0.01), frameon=False, fontsize=12.4,
+                   handletextpad=0.35, labelspacing=0.24)
         axC.annotate(
             "Modular PDE swaps\n(RdRp <5%, PDE 26–48%)",
-            xy=(1.5, 39.0), xytext=(0.1, 56.5),
-            fontsize=11.8, fontweight="bold", color=PALETTE["RVBG"], ha="left", va="center",
-            arrowprops=dict(arrowstyle="-|>", color=PALETTE["RVBG"], lw=1.2, shrinkA=2, shrinkB=4),
+            xy=(1.5, 39.0), xytext=(0.1, 58.5),
+            fontsize=12.6, fontweight="bold", color=PALETTE["RVBG"], ha="left", va="center",
+            arrowprops=dict(arrowstyle="-|>", color=PALETTE["RVBG"], lw=1.25, shrinkA=2, shrinkB=4),
         )
-        axC.set_xlabel("RdRp AA Divergence (%)", fontsize=12.8, fontweight="bold")
-        axC.set_ylabel("PDE AA Divergence (%)", fontsize=12.8, fontweight="bold")
-        axC.set_title("Embecovirus Recombination Pairs", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
+        axC.set_xlabel("RdRp AA Divergence (%)", fontsize=14.0, fontweight="bold")
+        axC.set_ylabel("PDE AA Divergence (%)", fontsize=14.0, fontweight="bold")
+        axC.set_title("Embecovirus Recombination Pairs", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
     clean_ax(axC, grid_axis="both")
 
     # Panel D: Source of PDE–RdRp Incongruence (ΔlnL decomposition)
@@ -467,21 +475,25 @@ def make_fig_s4(editable=False):
     yp4 = np.arange(len(cats))[::-1]
     axD.barh(yp4, vals, height=0.58, color=cols_d, edgecolor=INK_BLACK, lw=0.80, alpha=0.90)
     axD.set_xscale("symlog", linthresh=10.0)
-    axD.set_xlim(0, 22000)
+    axD.set_xlim(0, 35000)
     axD.set_xticks([0, 10, 100, 1000])
-    axD.set_xticklabels(["0", "$10^1$", "$10^2$", "$10^3$"] if not editable else [""] * 4, fontsize=12.2, color=INK_BLACK)
+    axD.set_xticklabels(["0", "$10^1$", "$10^2$", "$10^3$"] if not editable else [""] * 4, fontsize=13.4, color=INK_BLACK)
     if not editable:
         for y, v in zip(yp4, vals):
             txt = f"{v:,.0f}*" if v > 100 else (f"{v:.1f}*" if v > 20 else f"{v:.1f} (NS)")
             x_p = max(v * 1.28, v + 2.0) if v > 8 else v + 1.0
-            axD.text(x_p, y, txt, va="center", ha="left", fontsize=12.2, fontweight="bold",
+            axD.text(x_p, y, txt, va="center", ha="left", fontsize=13.4, fontweight="bold",
                      color=PALETTE["RVBG"] if v > 500 else INK_BLACK)
-        axD.set_xlabel("PDE Alignment Penalty ΔlnL (symlog)", fontsize=12.8, fontweight="bold")
-        axD.set_title("Source of PDE–RdRp Incongruence", loc="center", fontsize=15.0, fontweight="bold", color=INK_BLACK, pad=10)
+        axD.set_xlabel("PDE Alignment Penalty ΔlnL (symlog)", fontsize=14.0, fontweight="bold")
+        axD.set_title("Source of PDE–RdRp Incongruence", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
 
     axD.set_yticks(yp4)
-    axD.set_yticklabels(cats if not editable else [""] * len(cats), fontsize=12.2, fontweight="bold", color=INK_BLACK)
+    axD.set_yticklabels(cats if not editable else [""] * len(cats), fontsize=13.4, fontweight="bold", color=INK_BLACK)
     clean_ax(axD, grid_axis="x")
+
+    if not editable:
+        for lbl, px, py in [("A", 0.012, 0.942), ("B", 0.495, 0.942), ("C", 0.012, 0.440), ("D", 0.495, 0.440)]:
+            fig.text(px, py, lbl, fontsize=23, fontweight="bold", color=INK_BLACK, ha="left", va="center")
 
     out_stem = os.path.join(EDIT_DIR, "FigS4_Nidovirus_Recombination_editable") if editable else os.path.join(OUT_DIR, "FigS4_Nidovirus_Recombination")
     save_pub_fig(fig, out_stem)
@@ -490,9 +502,9 @@ def make_fig_s4(editable=False):
 def make_fig_s5(editable=False):
     """Supplemental Figure S5: ASR Methodological Controls (1D vs 3D accuracy, AF3 folds, root posteriors)."""
     apply_pub_style()
-    fig = plt.figure(figsize=(12.2, 9.2))
-    gs_top = gridspec.GridSpec(1, 2, top=0.92, bottom=0.57, left=0.145, right=0.97, wspace=0.46)
-    gs_bot = gridspec.GridSpec(1, 1, top=0.37, bottom=0.09, left=0.28, right=0.80)
+    fig = plt.figure(figsize=(12.0, 9.2))
+    gs_top = gridspec.GridSpec(1, 2, top=0.91, bottom=0.56, left=0.155, right=0.975, wspace=0.54)
+    gs_bot = gridspec.GridSpec(1, 1, top=0.36, bottom=0.09, left=0.28, right=0.80)
 
     clades5 = ["Embeco", "Merbeco", "RVA", "RVBG", "ToV"]
     disp5 = ["Embecovirus", "Merbecovirus", "Rotavirus A", "Rotavirus B/G", "Torovirus"]
@@ -511,16 +523,16 @@ def make_fig_s5(editable=False):
     axA.barh(yp, gt10, left=[p + m for p, m in zip(prec, mid_err)], height=0.56, color=PALETTE["RVBG"], edgecolor=INK_BLACK, lw=0.80, label="Misaligned (>10 Å)")
     if not editable:
         for y, p, m, g in zip(yp, prec, mid_err, gt10):
-            axA.text(p / 2.0, y, f"{p:.0f}%", va="center", ha="center", fontsize=12.2, fontweight="bold", color=BG_WHITE)
-            axA.text(p + m / 2.0, y, f"{m:.0f}%", va="center", ha="center", fontsize=12.0, fontweight="bold", color=INK_BLACK)
-            axA.text(100.0 - g / 2.0, y, f"{g:.0f}%", va="center", ha="center", fontsize=12.2, fontweight="bold", color=BG_WHITE)
-        axA.set_title("Viral–AKAP7 Sequence Alignment Accuracy", loc="center", fontsize=14.4, fontweight="bold", color=INK_BLACK, pad=10)
-        axA.legend(loc="upper center", bbox_to_anchor=(0.48, -0.19), ncol=3, frameon=False, fontsize=11.8, columnspacing=0.8, handlelength=1.1, handletextpad=0.35)
-        axA.set_xlabel("MAFFT-Aligned Residue Pairs (%)", fontsize=12.6, fontweight="bold")
+            axA.text(p / 2.0, y, f"{p:.0f}%", va="center", ha="center", fontsize=13.2, fontweight="bold", color=BG_WHITE)
+            axA.text(p + m / 2.0, y, f"{m:.0f}%", va="center", ha="center", fontsize=12.6, fontweight="bold", color=INK_BLACK)
+            axA.text(100.0 - g / 2.0, y, f"{g:.0f}%", va="center", ha="center", fontsize=13.2, fontweight="bold", color=BG_WHITE)
+        axA.set_title("Viral–AKAP7 Alignment Accuracy", loc="center", fontsize=16.5, fontweight="bold", color=INK_BLACK, pad=10)
+        axA.legend(loc="upper center", bbox_to_anchor=(0.48, -0.22), ncol=3, frameon=False, fontsize=12.4, columnspacing=0.6, handlelength=1.0, handletextpad=0.3)
+        axA.set_xlabel("MAFFT-Aligned Residue Pairs (%)", fontsize=13.8, fontweight="bold")
     axA.set_yticks(yp)
-    axA.set_yticklabels(disp5 if not editable else [""] * len(disp5), fontsize=12.2, fontweight="bold", color=INK_BLACK)
+    axA.set_yticklabels(disp5 if not editable else [""] * len(disp5), fontsize=13.4, fontweight="bold", color=INK_BLACK)
     axA.set_xlim(0, 102)
-    axA.tick_params(axis="x", labelsize=12.0)
+    axA.tick_params(axis="x", labelsize=13.2)
     clean_ax(axA)
 
     # Panel B: Blind Viral-Only Ancestral Folds vs 2024 AF2
@@ -533,18 +545,18 @@ def make_fig_s5(editable=False):
     axB.axvline(2.0, color="#9CA3AF", ls="--", lw=1.1, zorder=1)
     if not editable:
         for y, rm, ptm in zip(yp, rmsds_vo, ptms_vo):
-            if rm > 1.5:
+            if rm > 1.65:
                 axB.text(rm - 0.08, y, f"{rm:.2f} Å (pTM {ptm:.2f})",
-                         va="center", ha="right", fontsize=12.0, fontweight="bold", color=BG_WHITE, zorder=3)
+                         va="center", ha="right", fontsize=12.6, fontweight="bold", color=BG_WHITE, zorder=3)
             else:
                 axB.text(rm + 0.07, y, f"{rm:.2f} Å (pTM {ptm:.2f})",
-                         va="center", ha="left", fontsize=12.0, fontweight="bold", color=INK_BLACK, zorder=3)
-        axB.set_title("Blind Ancestral Folds Match 2024", loc="center", fontsize=14.8, fontweight="bold", color=INK_BLACK, pad=10)
-        axB.set_xlabel("Core Cα RMSD vs. 2024 Fold (Å)", fontsize=12.6, fontweight="bold")
+                         va="center", ha="left", fontsize=12.6, fontweight="bold", color=INK_BLACK, zorder=3)
+        axB.set_title("Blind Ancestral Folds Match 2024", loc="center", fontsize=16.5, fontweight="bold", color=INK_BLACK, pad=10)
+        axB.set_xlabel("Core Cα RMSD vs. 2024 Fold (Å)", fontsize=13.8, fontweight="bold")
     axB.set_yticks(yp)
-    axB.set_yticklabels(disp5 if not editable else [""] * len(disp5), fontsize=12.2, fontweight="bold", color=INK_BLACK)
-    axB.set_xlim(0, 2.75)
-    axB.tick_params(axis="x", labelsize=12.0)
+    axB.set_yticklabels(disp5 if not editable else [""] * len(disp5), fontsize=13.4, fontweight="bold", color=INK_BLACK)
+    axB.set_xlim(0, 3.05)
+    axB.tick_params(axis="x", labelsize=13.2)
     clean_ax(axB, grid_axis="x")
 
     # Panel C: Blind Ancestral Sequence Confidence (Root Posterior Probability)
@@ -557,16 +569,20 @@ def make_fig_s5(editable=False):
         for y, (_, r) in zip(ypc, t3_sub.iterrows()):
             v = float(r["n1_mean_max_pp"])
             axC.text(v + 0.025, y, f"{v:.2f} (n={int(r['n_viral'])})", va="center", ha="left",
-                     fontsize=12.0, fontweight="bold", color=INK_BLACK)
-        axC.set_xlabel("Mean Root Posterior Probability", fontsize=12.6, fontweight="bold")
-        axC.set_title("Blind Ancestral Sequence Confidence", loc="center", fontsize=14.8, fontweight="bold", color=INK_BLACK, pad=10)
+                     fontsize=13.4, fontweight="bold", color=INK_BLACK)
+        axC.set_xlabel("Mean Root Posterior Probability", fontsize=13.8, fontweight="bold")
+        axC.set_title("Blind Ancestral Sequence Confidence", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
     axC.set_yticks(ypc)
     axC.set_yticklabels([clade_disp_map.get(c, c) for c in t3_sub["clade"].values] if not editable else [""] * len(t3_sub),
-                        fontsize=12.2, fontweight="bold", color=INK_BLACK)
-    axC.set_xlim(0, 1.38)
+                        fontsize=13.4, fontweight="bold", color=INK_BLACK)
+    axC.set_xlim(0, 1.44)
     axC.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
-    axC.tick_params(axis="x", labelsize=12.0)
+    axC.tick_params(axis="x", labelsize=13.2)
     clean_ax(axC, grid_axis="x")
+
+    if not editable:
+        for lbl, px, py in [("A", 0.012, 0.942), ("B", 0.525, 0.942), ("C", 0.140, 0.390)]:
+            fig.text(px, py, lbl, fontsize=23, fontweight="bold", color=INK_BLACK, ha="left", va="center")
 
     out_stem = os.path.join(EDIT_DIR, "FigS5_ASR_Controls_editable") if editable else os.path.join(OUT_DIR, "FigS5_ASR_Controls")
     save_pub_fig(fig, out_stem)
@@ -575,9 +591,9 @@ def make_fig_s5(editable=False):
 def make_fig_s6(editable=False):
     """Supplemental Figure S6: pLDDT Profiles, Human 5JJ2 vs Rat 2VFK & Mantel Structural Controls."""
     apply_pub_style()
-    fig = plt.figure(figsize=(13.8, 9.8))
-    gs_top = gridspec.GridSpec(1, 2, top=0.92, bottom=0.55, left=0.075, right=0.975, width_ratios=[0.96, 1.04], wspace=0.54)
-    gs_bot = gridspec.GridSpec(1, 3, top=0.43, bottom=0.10, left=0.075, right=0.975, wspace=0.34)
+    fig = plt.figure(figsize=(13.6, 9.8))
+    gs_top = gridspec.GridSpec(1, 2, top=0.91, bottom=0.54, left=0.075, right=0.975, width_ratios=[0.95, 1.05], wspace=0.56)
+    gs_bot = gridspec.GridSpec(1, 3, top=0.42, bottom=0.10, left=0.075, right=0.975, wspace=0.38)
 
     # Panel A: Per-Residue Model Confidence
     axA = fig.add_subplot(gs_top[0, 0])
@@ -596,21 +612,21 @@ def make_fig_s6(editable=False):
         sub = plddt[plddt["model"] == mname].sort_values("res_num")
         axA.plot(sub["res_num"].values, sub["plddt"].values, color=col, ls=ls, lw=lw, label=lbl, zorder=3)
     if not editable:
-        axA.text(26, 19.0, "Merbeco\nN-term", ha="center", va="center", fontsize=12.0, fontweight="bold", color="#92400E")
-        axA.set_xlabel("Residue Position", fontsize=12.6, fontweight="bold")
-        axA.set_ylabel("AF2 Confidence (pLDDT)", fontsize=12.6, fontweight="bold")
-        axA.set_title("Per-Residue Model Confidence", loc="center", fontsize=14.6, fontweight="bold", color=INK_BLACK, pad=10)
+        axA.text(26, 19.0, "Merbeco\nN-term", ha="center", va="center", fontsize=12.6, fontweight="bold", color="#92400E")
+        axA.set_xlabel("Residue Position", fontsize=14.0, fontweight="bold")
+        axA.set_ylabel("AF2 Confidence (pLDDT)", fontsize=14.0, fontweight="bold")
+        axA.set_title("Per-Residue Model Confidence", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
         h_all, l_all = axA.get_legend_handles_labels()
         order_idx = [1, 2, 3, 4, 5, 0]
         axA.legend([h_all[i] for i in order_idx], [l_all[i] for i in order_idx],
                    loc="lower right", bbox_to_anchor=(1.00, 0.00), frameon=False, ncol=2,
-                   fontsize=11.8, columnspacing=0.7, handlelength=1.2, handletextpad=0.35)
+                   fontsize=12.2, columnspacing=0.6, handlelength=1.1, handletextpad=0.35)
 
     axA.set_xlim(0, 284)
     axA.set_xticks([0, 50, 100, 150, 200, 250])
     axA.set_ylim(6, 103)
     axA.set_yticks([20, 40, 60, 80, 100])
-    axA.tick_params(labelsize=12.0)
+    axA.tick_params(labelsize=13.2)
     clean_ax(axA, grid_axis="y")
 
     # Panel B: Core Divergence vs. Human AKAP7 (5JJ2)
@@ -643,20 +659,20 @@ def make_fig_s6(editable=False):
             axB.scatter(vals, [y] * len(vals), s=44, color=col, edgecolor=INK_BLACK, lw=0.75, zorder=4)
         if not editable:
             axB.text(max(max(vals), mean_v) + 0.12, y, f"{mean_v:.2f} Å" + (f" (n={len(vals)})" if not is_ctrl else ""),
-                     va="center", ha="left", fontsize=12.0, fontweight="bold", color=INK_BLACK)
+                     va="center", ha="left", fontsize=12.8, fontweight="bold", color=INK_BLACK)
 
     axB.axhline(1.5, color=INK_BLACK, ls="--", lw=1.05)
     if not editable:
-        axB.text(4.98, 1.28, "AF2 vs. matched\nviral crystals", ha="right", va="top",
-                 fontsize=11.8, fontweight="bold", color="#374151", linespacing=1.08)
+        axB.text(5.35, 1.28, "AF2 vs. matched\nviral crystals", ha="right", va="top",
+                 fontsize=12.4, fontweight="bold", color="#374151", linespacing=1.08)
     axB.set_yticks(yp4)
-    axB.set_yticklabels([r[0] for r in rows_d] if not editable else [""] * len(rows_d), fontsize=12.0, fontweight="bold", color=INK_BLACK)
-    axB.set_xlim(0, 5.10)
+    axB.set_yticklabels([r[0] for r in rows_d] if not editable else [""] * len(rows_d), fontsize=12.8, fontweight="bold", color=INK_BLACK)
+    axB.set_xlim(0, 5.45)
     axB.set_xticks([0, 1, 2, 3, 4])
-    axB.tick_params(axis="x", labelsize=12.0)
+    axB.tick_params(axis="x", labelsize=13.2)
     if not editable:
-        axB.set_xlabel("Core Cα RMSD vs. Reference Crystal (Å)", fontsize=12.6, fontweight="bold")
-        axB.set_title("Core Divergence vs. Human AKAP7 (5JJ2)", loc="center", fontsize=14.6, fontweight="bold", color=INK_BLACK, pad=10)
+        axB.set_xlabel("Core Cα RMSD vs. Reference Crystal (Å)", fontsize=13.8, fontweight="bold")
+        axB.set_title("Core Divergence vs. Human AKAP7 (5JJ2)", loc="center", fontsize=16.5, fontweight="bold", color=INK_BLACK, pad=10)
     clean_ax(axB, grid_axis="x")
 
     # Panel C: Human 5JJ2 vs Rat 2VFK RMSD Invariance
@@ -671,14 +687,14 @@ def make_fig_s6(editable=False):
     r_val = float(np.corrcoef(hs_all["Rat2VFK_RMSD"].values, hs_all["RMSD"].values)[0, 1])
     axC.set_xlim(lim_lo, lim_hi)
     axC.set_ylim(lim_lo, lim_hi)
-    axC.tick_params(labelsize=11.8)
+    axC.tick_params(labelsize=12.8)
     if not editable:
         axC.text(0.05, 0.94, f"r = {r_val:.3f} (n = {len(hs_all)})", transform=axC.transAxes,
-                 ha="left", va="top", fontsize=11.8, fontweight="bold", color=INK_BLACK)
-        axC.set_xlabel("Core RMSD vs. Rat 2VFK (Å)", fontsize=12.4, fontweight="bold")
-        axC.set_ylabel("Core RMSD vs. Human 5JJ2 (Å)", fontsize=12.4, fontweight="bold")
-        axC.set_title("Human 5JJ2 vs. Rat 2VFK", loc="center", fontsize=14.4, fontweight="bold", color=INK_BLACK, pad=10)
-        axC.legend(loc="lower right", frameon=False, fontsize=11.8, ncol=2, columnspacing=0.4, handletextpad=0.2)
+                 ha="left", va="top", fontsize=12.8, fontweight="bold", color=INK_BLACK)
+        axC.set_xlabel("Core RMSD vs. Rat 2VFK (Å)", fontsize=13.6, fontweight="bold")
+        axC.set_ylabel("Core RMSD vs. Human 5JJ2 (Å)", fontsize=13.6, fontweight="bold")
+        axC.set_title("Human 5JJ2 vs. Rat 2VFK", loc="center", fontsize=16.0, fontweight="bold", color=INK_BLACK, pad=10)
+        axC.legend(loc="lower right", frameon=False, fontsize=12.0, ncol=2, columnspacing=0.35, handletextpad=0.2)
     clean_ax(axC, grid_axis="both")
 
     # Panel D: Core Sequence-Structure Coupling (Mantel)
@@ -694,14 +710,14 @@ def make_fig_s6(editable=False):
     xs = np.linspace(10, 92, 100)
     axD.plot(xs, m * xs + b, color=PALETTE["RVBG"], lw=1.6, ls="--")
     axD.set_ylim(-0.20, 3.15)
-    axD.tick_params(labelsize=11.8)
+    axD.tick_params(labelsize=12.8)
     if not editable:
         axD.text(0.96, 0.94, "r = −0.95 (78 pairs)\nMantel p = 0.0001", transform=axD.transAxes,
-                 ha="right", va="top", fontsize=11.8, fontweight="bold", color=INK_BLACK)
-        axD.set_xlabel("Core Structural Identity (%)", fontsize=12.4, fontweight="bold")
-        axD.set_ylabel("Pairwise Core Cα RMSD (Å)", fontsize=12.4, fontweight="bold")
-        axD.set_title("Sequence–Structure Coupling", loc="center", fontsize=14.4, fontweight="bold", color=INK_BLACK, pad=10)
-        axD.legend(loc="lower left", frameon=False, fontsize=11.8)
+                 ha="right", va="top", fontsize=12.6, fontweight="bold", color=INK_BLACK)
+        axD.set_xlabel("Core Structural Identity (%)", fontsize=13.6, fontweight="bold")
+        axD.set_ylabel("Pairwise Core Cα RMSD (Å)", fontsize=13.6, fontweight="bold")
+        axD.set_title("Sequence–Structure Coupling", loc="center", fontsize=16.0, fontweight="bold", color=INK_BLACK, pad=10)
+        axD.legend(loc="lower left", frameon=False, fontsize=12.4)
     clean_ax(axD, grid_axis="both")
 
     # Panel E: n=6 Clade Means vs Human 5JJ2
@@ -713,8 +729,8 @@ def make_fig_s6(editable=False):
         "RVA": (0.55, +0.007, "left"),
         "Torovirus": (0.55, -0.004, "left"),
         "Rodent_AlphaCoV": (0.55, +0.001, "left"),
-        "RVBG": (0.00, -0.012, "center"),
-        "Merbeco": (0.10, +0.012, "center"),
+        "RVBG": (0.00, -0.013, "center"),
+        "Merbeco": (0.10, +0.013, "center"),
     }
     disp_cm = {"Rodent_AlphaCoV": "α-CoV", "Torovirus": "Torovirus", "Embeco": "Embeco", "Merbeco": "Merbeco", "RVA": "RVA", "RVBG": "RVB/G"}
     for _, r in cm_c.iterrows():
@@ -724,21 +740,25 @@ def make_fig_s6(editable=False):
         axE.scatter([xv0], [yv0], s=100, color=col, edgecolor=INK_BLACK, lw=0.9, zorder=4)
         if not editable:
             dx, dy, ha = offsets_d.get(cl, (0.4, 0.003, "left"))
-            axE.text(xv0 + dx, yv0 + dy, disp_cm.get(cl, cl), fontsize=11.8, fontweight="bold", color=col, ha=ha, va="center")
+            axE.text(xv0 + dx, yv0 + dy, disp_cm.get(cl, cl), fontsize=12.4, fontweight="bold", color=col, ha=ha, va="center")
     xv, yv = cm_c["seq_id_5JJ2"].values * 100.0, cm_c["TM_norm_viral_5JJ2"].values
     md, bd = np.polyfit(xv, yv, 1)
     xs2 = np.linspace(13, 25.5, 50)
     axE.plot(xs2, md * xs2 + bd, color=INK_BLACK, ls="--", lw=1.4)
-    axE.set_xlim(12.2, 29.5)
-    axE.set_ylim(0.73, 0.858)
-    axE.tick_params(labelsize=11.8)
+    axE.set_xlim(11.8, 30.2)
+    axE.set_ylim(0.728, 0.862)
+    axE.tick_params(labelsize=12.8)
     if not editable:
         axE.text(0.05, 0.94, "n = 6 clades\nρ = 0.83, p = 0.042", transform=axE.transAxes,
-                 ha="left", va="top", fontsize=11.8, fontweight="bold", color=INK_BLACK)
-        axE.set_xlabel("Clade Mean Identity to 5JJ2 (%)", fontsize=12.4, fontweight="bold")
-        axE.set_ylabel("Clade Mean TM-score vs. 5JJ2", fontsize=12.4, fontweight="bold")
-        axE.set_title("Clade-Level Coupling vs. 5JJ2", loc="center", fontsize=14.4, fontweight="bold", color=INK_BLACK, pad=10)
+                 ha="left", va="top", fontsize=12.6, fontweight="bold", color=INK_BLACK)
+        axE.set_xlabel("Clade Mean Identity to 5JJ2 (%)", fontsize=13.6, fontweight="bold")
+        axE.set_ylabel("Clade Mean TM-score vs. 5JJ2", fontsize=13.6, fontweight="bold")
+        axE.set_title("Clade-Level Coupling vs. 5JJ2", loc="center", fontsize=16.0, fontweight="bold", color=INK_BLACK, pad=10)
     clean_ax(axE, grid_axis="both")
+
+    if not editable:
+        for lbl, px, py in [("A", 0.010, 0.942), ("B", 0.440, 0.942), ("C", 0.010, 0.450), ("D", 0.340, 0.450), ("E", 0.670, 0.450)]:
+            fig.text(px, py, lbl, fontsize=23, fontweight="bold", color=INK_BLACK, ha="left", va="center")
 
     out_stem = os.path.join(EDIT_DIR, "FigS6_pLDDT_and_Structural_Controls_editable") if editable else os.path.join(OUT_DIR, "FigS6_pLDDT_and_Structural_Controls")
     save_pub_fig(fig, out_stem)
@@ -748,8 +768,8 @@ def make_fig_s7(editable=False):
     """Supplemental Figure S7: Avian RVG Controls (Crystal Active-Site Spacings, dS Saturation, Codon ASR)."""
     apply_pub_style()
     fig = plt.figure(figsize=(12.6, 9.6))
-    gs_top = gridspec.GridSpec(1, 2, top=0.92, bottom=0.54, left=0.22, right=0.97, width_ratios=[0.96, 1.08], wspace=0.38)
-    gs_bot = gridspec.GridSpec(1, 1, top=0.42, bottom=0.11, left=0.10, right=0.97)
+    gs_top = gridspec.GridSpec(1, 2, top=0.91, bottom=0.53, left=0.235, right=0.975, width_ratios=[0.95, 1.08], wspace=0.40)
+    gs_bot = gridspec.GridSpec(1, 1, top=0.41, bottom=0.11, left=0.10, right=0.975)
 
     # Panel A: Experimental Crystal Active-Site Cleft Widths
     axA = fig.add_subplot(gs_top[0, 0])
@@ -761,18 +781,18 @@ def make_fig_s7(editable=False):
     if not editable:
         for y, (_, r) in zip(ypb, cr.iterrows()):
             v = float(r["pincer_T1_pos2_A"])
-            axA.text(v + 0.18, y, f"{v:.2f} Å", va="center", ha="left", fontsize=12.0, fontweight="bold", color=INK_BLACK)
-        axA.set_xlabel("Thr/Ser Hydroxyl Spacing (Å)", fontsize=12.6, fontweight="bold")
-        axA.set_title("Crystal Active-Site Spacings", loc="center", fontsize=14.8, fontweight="bold", color=INK_BLACK, pad=10)
+            axA.text(v + 0.18, y, f"{v:.2f} Å", va="center", ha="left", fontsize=13.0, fontweight="bold", color=INK_BLACK)
+        axA.set_xlabel("Thr/Ser Hydroxyl Spacing (Å)", fontsize=13.8, fontweight="bold")
+        axA.set_title("Crystal Active-Site Spacings", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
     short_cr = [str(s).replace("_TrueHuman_AKAP7_MLI", " Human AKAP7").replace("_Rat_AKAP7_AMP", " Rat AKAP7 (AMP)")
                 .replace("_Rat_AKAP7_apo", " Rat AKAP7 (free)").replace("_MHV_NS2_apo_", " MHV ")
                 .replace("_RVA_VP3_apo_", " RVA ").replace("_RVA_VP3_A2P_", " RVA (A2P) ")
                 .replace("chainA", "chain A").replace("chainB", "chain B")
                 .replace("_", " ") for s in cr["structure"]]
     axA.set_yticks(ypb)
-    axA.set_yticklabels(short_cr if not editable else [""] * len(short_cr), fontsize=11.8, fontweight="bold", color=INK_BLACK)
-    axA.set_xlim(0, 12.6)
-    axA.tick_params(axis="x", labelsize=12.0)
+    axA.set_yticklabels(short_cr if not editable else [""] * len(short_cr), fontsize=12.8, fontweight="bold", color=INK_BLACK)
+    axA.set_xlim(0, 13.4)
+    axA.tick_params(axis="x", labelsize=13.2)
     clean_ax(axA, grid_axis="x")
 
     # Panel B: RVG Synonymous Saturation Audit
@@ -783,8 +803,8 @@ def make_fig_s7(editable=False):
     axB.set_xlim(0.0, 2.85)
     axB.set_ylim(0.45, 42.0)
     axB.set_yticks([1, 2, 5, 10, 20])
-    axB.set_yticklabels(["1", "2", "5", "10", "20"], fontsize=12.0)
-    axB.tick_params(axis="x", labelsize=12.0)
+    axB.set_yticklabels(["1", "2", "5", "10", "20"], fontsize=13.2)
+    axB.tick_params(axis="x", labelsize=13.2)
 
     annot_pos = {
         "RVB_BovCapEq":               (0.30, 27.0, "left"),
@@ -816,24 +836,24 @@ def make_fig_s7(editable=False):
         verd = str(r["saturation_verdict"])
         is_ok = ("UNSATURATED" in verd) or ("Pigeon" in grp)
         col = PALETTE["RVA"] if is_ok else PALETTE["RVBG"]
-        axB.scatter([ds_v], [tt_v], s=80, color=col, edgecolor=INK_BLACK, lw=0.85, zorder=4)
+        axB.scatter([ds_v], [tt_v], s=84, color=col, edgecolor=INK_BLACK, lw=0.85, zorder=4)
         if not editable:
             lbl = short_names.get(grp, grp)
             tx, ty, ha = annot_pos.get(grp, (ds_v + 0.1, tt_v * 1.1, "left"))
             axB.annotate(
                 lbl, xy=(ds_v, tt_v), xytext=(tx, ty),
-                fontsize=11.8, fontweight="bold", color=col, ha=ha, va="center",
+                fontsize=12.4, fontweight="bold", color=col, ha=ha, va="center",
                 arrowprops=dict(arrowstyle="-", color=col, lw=0.85, shrinkA=2, shrinkB=4),
                 zorder=5,
             )
 
-    axB.axvline(1.0, color=PALETTE["RVBG"], ls="--", lw=1.3)
-    axB.axhline(2.0, color=PALETTE["RVBG"], ls=":", lw=1.3)
+    axB.axvline(1.0, color=PALETTE["RVBG"], ls="--", lw=1.35)
+    axB.axhline(2.0, color=PALETTE["RVBG"], ls=":", lw=1.35)
     if not editable:
-        axB.text(1.05, 36.0, "dS = 1.0", ha="left", va="top", fontsize=11.8, fontweight="bold", color=PALETTE["RVBG"])
-        axB.set_xlabel("Median Synonymous Distance dS", fontsize=12.6, fontweight="bold")
-        axB.set_ylabel("3rd-Pos Ts/Tv (log scale)", fontsize=12.6, fontweight="bold")
-        axB.set_title("RVG Synonymous Saturation Audit", loc="center", fontsize=14.8, fontweight="bold", color=INK_BLACK, pad=10)
+        axB.text(1.05, 36.0, "dS = 1.0", ha="left", va="top", fontsize=12.6, fontweight="bold", color=PALETTE["RVBG"])
+        axB.set_xlabel("Median Synonymous Distance dS", fontsize=13.8, fontweight="bold")
+        axB.set_ylabel("3rd-Pos Ts/Tv (log scale)", fontsize=13.8, fontweight="bold")
+        axB.set_title("RVG Synonymous Saturation Audit", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
     clean_ax(axB, grid_axis="both")
 
     # Panel C: RVG Codon ASR Rate-Heterogeneity Sensitivity
@@ -847,12 +867,12 @@ def make_fig_s7(editable=False):
     if not editable:
         for xi, (_, r) in zip(x, casr.iterrows()):
             axC.text(xi - w, float(r["PP_Ser"]) + 0.025, f"{float(r['PP_Ser']):.2f}", ha="center", va="bottom",
-                     fontsize=11.8, fontweight="bold", color="#92400E")
+                     fontsize=12.6, fontweight="bold", color="#92400E")
             axC.text(xi, float(r["PP_Asn"]) + 0.025, f"{float(r['PP_Asn']):.2f}", ha="center", va="bottom",
-                     fontsize=11.8, fontweight="bold", color=PALETTE["RVBG"])
-        axC.set_ylabel("Marginal AA Posterior Probability", fontsize=12.6, fontweight="bold")
-        axC.set_title("RVG Codon ASR Rate-Heterogeneity Sensitivity", loc="center", fontsize=14.8, fontweight="bold", color=INK_BLACK, pad=10)
-        axC.legend(loc="upper right", ncol=3, frameon=False, fontsize=12.0)
+                     fontsize=12.6, fontweight="bold", color=PALETTE["RVBG"])
+        axC.set_ylabel("Marginal AA Posterior Probability", fontsize=13.8, fontweight="bold")
+        axC.set_title("RVG Codon ASR Rate-Heterogeneity Sensitivity", loc="center", fontsize=17.0, fontweight="bold", color=INK_BLACK, pad=10)
+        axC.legend(loc="upper right", ncol=3, frameon=False, fontsize=13.2)
     short_x = []
     for _, r in casr.iterrows():
         scope = "34-tx" if "Full34" in str(r["run"]) else "12-tx"
@@ -866,10 +886,14 @@ def make_fig_s7(editable=False):
         nd = "Node13" if "Node13" in str(r["node_desc"]) else "Node12"
         short_x.append(f"{scope} {mod}\n{nd}")
     axC.set_xticks(x)
-    axC.set_xticklabels(short_x if not editable else [""] * len(short_x), fontsize=11.8, fontweight="bold", color=INK_BLACK)
-    axC.set_ylim(0, 1.18)
-    axC.tick_params(axis="y", labelsize=12.0)
+    axC.set_xticklabels(short_x if not editable else [""] * len(short_x), fontsize=12.8, fontweight="bold", color=INK_BLACK)
+    axC.set_ylim(0, 1.22)
+    axC.tick_params(axis="y", labelsize=13.2)
     clean_ax(axC, grid_axis="y")
+
+    if not editable:
+        for lbl, px, py in [("A", 0.012, 0.942), ("B", 0.515, 0.942), ("C", 0.012, 0.440)]:
+            fig.text(px, py, lbl, fontsize=23, fontweight="bold", color=INK_BLACK, ha="left", va="center")
 
     out_stem = os.path.join(EDIT_DIR, "FigS7_RVG_Controls_editable") if editable else os.path.join(OUT_DIR, "FigS7_RVG_Controls")
     save_pub_fig(fig, out_stem)

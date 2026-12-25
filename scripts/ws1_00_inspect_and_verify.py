@@ -36,7 +36,7 @@ def extract_accession_prefix(seq_id: str) -> str:
 
 
 def claude_key(lbl: str) -> str:
-    """Exact key function from claude_reanalysis/.../cophylo_congruence.py L15-17."""
+    """Naive prefix-split key function demonstrating accession/strain prefix collisions."""
     m = re.match(r"^([A-Z]{1,2}_?\d{5,8})", lbl)
     return m.group(1) if m else lbl.split("_")[0]
 

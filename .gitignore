@@ -82,13 +82,14 @@ results/**/*terms_of_use.md
 results/**/*.lock
 results/ws3b_rvbg_deep_dive/af3_predictions/
 results/ws3c_af3_validation/phase3_af3_raw/
-results/ws1_phylogenetics/00_audit/
+results/ws1_phylogenetics/00_audit/*
+!results/ws1_phylogenetics/00_audit/genbank_host_metadata.json
 results/**/*.pdb
 !results/ws3b_rvbg_deep_dive/structure/superposed/2VFK_Rat_AKAP7_AMP_on_2VFK.pdb
 !results/ws3c_af3_validation/phase3_controls/pdb_chainA/PX207553_Sobecovirus_ORF3a_core79_232_AMP_m0.pdb
 
 # =============================================================================
-# Output Directory: Track Final Publication Figures & Reference Identifiers Only
+# Output Directory: Track Final Publication Figures, Public Methods & Metadata
 # =============================================================================
 output/*
 !output/publication_figures/
@@ -98,3 +99,7 @@ output/publication_figures/*
 output/publication_figures/pymol_panels/*
 !output/publication_figures/pymol_panels/*.png
 !output/paperpile_pmids.txt
+!output/METHODS_BIORXIV.md
+!output/GDOC_COMMENT_RESOLUTION_CHANGELOG.md
+!output/verified_references.json
+!output/project_telemetry_public.json

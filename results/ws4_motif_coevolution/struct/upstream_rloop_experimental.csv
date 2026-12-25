@@ -1,0 +1,18 @@
+structure_id,label,chain,clade,up3_seq,rloop_seq,u3_present,u2_present,u1_present,B_u3,B_u2,B_u2_od2,B_u1,B_rl2,B_rl3,B_rl4,d_u3N_rl2O,d_u2O_rl3SC,u2O_rl3SC_atom,d_u2SC_rl2O,d_u2SC_rl2N,d_u2SC_rl4N,d_u2SC_rl4SC,d_u1SC_rl4SC,d_rl3SC_rl5SC,direct_hbonds_le35,water_bridges_le35
+5JJ2,"Human AKAP7 (MLI, 1.25 A)",A,Vertebrate_AKAP7,DYQ,VGESR,True,True,True,25.2,20.9,,19.9,23.6,36.6,45.4,11.26,9.62,OE1,2.65,3.24,7.52,10.01,10.43,4.26,Y83.OH--G211.N(3.24); Y83.OH--G211.O(2.65),
+2VFK,"Rat AKAP7 (+5'-AMP, 1.50 A)",A,Vertebrate_AKAP7,-YQ,AGESR,False,True,True,,15.5,,17.8,17.5,25.8,24.1,,5.88,OE2,2.68,3.13,7.32,9.34,12.99,2.83,Y88.OH--G216.N(3.13); Y88.OH--G216.O(2.68),
+2VFY,"Rat AKAP7 (apo, 1.80 A)",A,Vertebrate_AKAP7,-YQ,AGESR,False,True,True,,26.1,,29.7,31.2,39.0,39.3,,7.08,OE2,2.72,3.14,7.51,9.41,13.66,,Y88.OH--G216.N(3.14); Y88.OH--G216.O(2.72),
+4Z5V,"MHV NS2 (apo, 3.05 A)",A,Embecovirus,---,ADQSR,False,False,False,,,,,75.8,80.9,91.0,,,,,,,,,3.18,,
+4Z5V,"MHV NS2 (apo, 3.05 A)",B,Embecovirus,--K,ADQS-,False,False,True,,,,95.7,90.0,88.9,92.2,,,,,,,,7.84,,,
+4RPT,"RVA VP3 PDE (MLI/EDO, 1.35 A)",A,RVA,ADD,FGQSR,True,True,True,19.2,18.9,23.6,18.0,20.2,25.4,25.6,9.52,2.74,NE2,12.66,11.78,11.1,11.61,5.72,11.03,D695.O--Q790.NE2(2.74),HOH:A:1204[D696.OD1(3.09)<->S791.OG(3.00)]; HOH:A:1224[D696.OD1(2.91)<->Q790.O(3.33)]
+4RPT,"RVA VP3 PDE (MLI/EDO, 1.35 A)",B,RVA,--D,FGQSR,False,False,True,,,,45.6,36.2,48.0,45.5,,,,,,,,5.26,10.29,,
+5AF2,"RVA VP3 PDE (apo/tag-A695, 1.39 A)",A,RVA,-AD,FGQSR,False,True,True,,36.7,,29.9,10.6,13.9,15.4,,10.05,OE1,,,,,7.1,12.71,,
+5AF2,"RVA VP3 PDE (apo/tag-A695, 1.39 A)",B,RVA,-AD,FGQSR,False,True,True,,46.1,,29.8,10.0,12.0,14.1,,12.85,NE2,,,,,7.23,12.67,,
+5AF2,"RVA VP3 PDE (apo/tag-A695, 1.39 A)",C,RVA,-AD,FGQSR,False,True,True,,40.2,,31.6,16.8,20.1,17.9,,11.69,OE1,,,,,6.87,12.18,,
+5AF2,"RVA VP3 PDE (apo/tag-A695, 1.39 A)",D,RVA,-AD,FGQSR,False,True,True,,47.4,,37.0,17.9,21.0,17.1,,11.91,OE1,,,,,6.84,12.45,,
+4YE2,"RVA VP3 PDE (+A2P chA / SO4 chB, 3.10 A)",A,RVA,ADD,FGQSR,True,True,True,48.7,58.0,67.22,48.7,31.3,39.3,54.8,5.1,3.89,OE1,5.27,8.05,3.89,2.5,9.3,4.09,D695.OD2--S791.OG(2.50),
+4YE2,"RVA VP3 PDE (+A2P chA / SO4 chB, 3.10 A)",B,RVA,-DD,FGQSR,False,True,True,,42.7,42.66,46.9,66.3,52.2,52.8,,10.38,NE2,16.06,13.7,18.67,20.04,15.82,10.44,,
+6O6B,"RVA VP3 FL Tetramer (cryo-EM, 2.70 A)",A,RVA,ADD,FGQSR,True,True,True,58.7,58.7,58.7,58.7,58.7,58.7,58.7,3.05,3.36,NE2,5.28,8.01,3.66,5.34,13.95,4.24,A694.N--G789.O(3.05); D695.O--Q790.NE2(3.36),
+6O6B,"RVA VP3 FL Tetramer (cryo-EM, 2.70 A)",B,RVA,ADD,FGQSR,True,True,True,58.7,58.7,58.7,58.7,58.7,58.7,58.7,3.05,3.36,NE2,5.28,8.01,3.66,5.34,13.96,4.24,A694.N--G789.O(3.05); D695.O--Q790.NE2(3.36),
+6O6B,"RVA VP3 FL Tetramer (cryo-EM, 2.70 A)",C,RVA,ADD,FGQSR,True,True,True,58.7,58.7,58.7,58.7,58.7,58.7,58.7,3.05,3.36,NE2,5.28,8.01,3.66,5.34,13.96,4.24,A694.N--G789.O(3.05); D695.O--Q790.NE2(3.36),
+6O6B,"RVA VP3 FL Tetramer (cryo-EM, 2.70 A)",D,RVA,ADD,FGQSR,True,True,True,58.7,58.7,58.7,58.7,58.7,58.7,58.7,3.05,3.36,NE2,5.28,8.01,3.66,5.34,13.96,4.24,A694.N--G789.O(3.05); D695.O--Q790.NE2(3.36),

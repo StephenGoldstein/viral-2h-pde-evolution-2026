@@ -33,16 +33,22 @@ jobs:
           print(f"OK: {len(files)} Python scripts compiled cleanly.")
           PY
 
+      - name: Validate shell scripts syntax
+        run: bash -n scripts/fetch_external_data.sh
+
       - name: Run publication figure AST style & empiricism linter
         run: |
           python scripts/pub_style_audit.py \
             scripts/pub_01_main_figs_1_2.py \
             scripts/pub_02_main_figs_3_4.py \
-            scripts/pub_03_supp_figs_s1_s7.py
+            scripts/pub_03_supp_figs_s1_s7.py \
+            scripts/pub_05_main_fig_5_motifs.py \
+            scripts/pub_06_supp_fig_s9_motif_audit.py
 
-      - name: Verify original_data/ and publication PNG deliverables
+      - name: Verify original_data/, 14 figures + 6 PyMOL panels, public docs & path hygiene
         run: |
           python - <<'PY'
+          import glob, json
           from pathlib import Path
           import yaml
 
@@ -50,12 +56,13 @@ jobs:
           orig_files = [p for p in Path("original_data").rglob("*") if p.is_file()]
           assert len(orig_files) == 83, f"Expected 83 files in original_data/, got {len(orig_files)}"
 
-          # 2. All 12 publication PNGs (4 Main + 8 Supp) + 3 PyMOL 3D panels
+          # 2. All 14 publication PNGs (5 Main + 9 Supp) + 6 PyMOL 3D panels
           expected_pngs = [
               "output/publication_figures/Fig1_PanViral_Phylogeny.png",
               "output/publication_figures/Fig2_Sobecovirus_Discovery.png",
               "output/publication_figures/Fig3_Revising_ASR_and_Merbeco.png",
               "output/publication_figures/Fig4_RVG_Cascade_Flagship.png",
+              "output/publication_figures/Fig5_Motif_Coevolution.png",
               "output/publication_figures/FigS1_ModelGains_and_AlignmentSensitivity.png",
               "output/publication_figures/FigS2_Embeco_AlphaCoV_Transfer.png",
               "output/publication_figures/FigS3_Sobecovirus_and_Soracovirus_Controls.png",
@@ -64,8 +71,12 @@ jobs:
               "output/publication_figures/FigS6_pLDDT_and_Structural_Controls.png",
               "output/publication_figures/FigS7_RVG_Controls.png",
               "output/publication_figures/FigS8_FullUncollapsed_ViralPDE_Trees.png",
+              "output/publication_figures/FigS9_WS4_Motif_Geometry_Audit.png",
               "output/publication_figures/pymol_panels/panel_fig2c_sobeco_3d.png",
               "output/publication_figures/pymol_panels/panel_fig5b_merbeco_tail_3d.png",
+              "output/publication_figures/pymol_panels/panel_fig5b_motifs_3d.png",
+              "output/publication_figures/pymol_panels/panel_fig5c_akap7_pocket.png",
+              "output/publication_figures/pymol_panels/panel_fig5c_rva_pocket.png",
               "output/publication_figures/pymol_panels/panel_fig6b_rvg_loop_3d.png",
           ]
           PNG_SIG = b"\x89PNG\r\n\x1a\n"
@@ -74,16 +85,49 @@ jobs:
               assert p.is_file(), f"Missing publication asset: {rel}"
               assert p.read_bytes()[:8] == PNG_SIG, f"Invalid PNG signature: {rel}"
 
-          # 3. Validate CITATION.cff and environment.yml syntax
-          for yml in ("CITATION.cff", "environment.yml"):
-              data = yaml.safe_load(Path(yml).read_text())
-              assert isinstance(data, dict) and data, f"Invalid YAML in {yml}"
+          # 3. Required public deliverables & clean-checkout metadata
+          required_files = [
+              "interactive_supplement.html",
+              "output/METHODS_BIORXIV.md",
+              "output/GDOC_COMMENT_RESOLUTION_CHANGELOG.md",
+              "output/verified_references.json",
+              "output/project_telemetry_public.json",
+              "results/ws1_phylogenetics/00_audit/genbank_host_metadata.json",
+              "scripts/fetch_external_data.sh",
+          ]
+          for rel in required_files:
+              p = Path(rel)
+              assert p.is_file() and p.stat().st_size > 0, f"Missing required deliverable: {rel}"
 
-          # 4. Hygiene: zero local machine paths or file:// URIs in tracked docs/configs
-          for doc in ("README.md", "docs/REPRODUCIBILITY.md", "CITATION.cff", "environment.yml"):
-              txt = Path(doc).read_text()
-              assert "/Users/" not in txt, f"Hardcoded local path in {doc}"
+          # 4. Validate YAML and public JSON syntax
+          for yml in ("CITATION.cff", "environment.yml"):
+              data = yaml.safe_load(Path(yml).read_text(encoding="utf-8"))
+              assert isinstance(data, dict) and data, f"Invalid YAML in {yml}"
+          for js in ("output/verified_references.json", "output/project_telemetry_public.json"):
+              json.loads(Path(js).read_text(encoding="utf-8"))
+
+          # 5. Hygiene: zero hardcoded /Users/ paths or excluded-dir refs in scripts, docs, configs, public output
+          scan_scripts = sorted(glob.glob("scripts/*.py") + glob.glob("scripts/*.sh"))
+          for f in scan_scripts:
+              txt = Path(f).read_text(encoding="utf-8")
+              assert "/Users/" not in txt, f"Hardcoded local /Users/ path in {f}"
+              assert "claude_reanalysis" not in txt, f"Excluded directory reference in {f}"
+
+          doc_files = [
+              "README.md",
+              "docs/REPRODUCIBILITY.md",
+              "CITATION.cff",
+              "environment.yml",
+              "output/METHODS_BIORXIV.md",
+              "output/GDOC_COMMENT_RESOLUTION_CHANGELOG.md",
+              "output/verified_references.json",
+              "output/project_telemetry_public.json",
+          ]
+          for doc in doc_files:
+              txt = Path(doc).read_text(encoding="utf-8")
+              assert "/Users/" not in txt, f"Hardcoded local /Users/ path in {doc}"
+              assert ".gemini" not in txt, f"Local .gemini path in {doc}"
               assert "file://" not in txt, f"Local file:// URI in {doc}"
 
-          print("OK: original_data (83 files), 15 PNGs, YAML metadata, and doc hygiene verified.")
+          print(f"OK: original_data (83 files), {len(expected_pngs)} PNGs, {len(scan_scripts)} scripts, public docs, and path hygiene verified.")
           PY

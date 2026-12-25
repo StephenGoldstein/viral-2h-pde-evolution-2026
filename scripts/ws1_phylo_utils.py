@@ -332,3 +332,124 @@ def normalized_rf(tree1: dendropy.Tree, tree2: dendropy.Tree):
     max_rf = 2 * (n - 3)
     rf = dendropy.calculate.treecompare.symmetric_difference(tree1, tree2)
     return rf, max_rf, rf / max_rf if max_rf > 0 else 0.0
+
+
+def build_nidordrp_tip_classifier(ws1_dir=None) -> tuple:
+    """
+    Derive exact monophyletic Nidovirus RdRp clade/subgenus assignments for all 145
+    taxa directly from NidoRdRp_ICTV_BetaCoV_rooted.treefile + matched_89_nido_taxa.csv.
+    Returns (tip_info_dict, key_bipartitions_dict, tov_set).
+    """
+    from pathlib import Path
+    import pandas as pd
+
+    ws1_root = (
+        Path(ws1_dir)
+        if ws1_dir is not None
+        else Path(__file__).resolve().parent.parent / "results" / "ws1_phylogenetics"
+    )
+    m89 = pd.read_csv(ws1_root / "metadata" / "matched_89_nido_taxa.csv")
+    rdrp_to_pde = dict(zip(m89["rdrp_id"], m89["clade"]))
+    rdrp_to_pde_id = dict(zip(m89["rdrp_id"], m89["pde_id"]))
+    tov_set = set(m89[m89["clade"] == "ToV"]["rdrp_id"])
+    assert len(tov_set) == 18
+
+    t = dendropy.Tree.get(
+        path=str(
+            ws1_root
+            / "04_pde_rdrp_congruence"
+            / "nidordrp_ictv_rooting_test"
+            / "NidoRdRp_ICTV_BetaCoV_rooted.treefile"
+        ),
+        schema="newick",
+        preserve_underscores=True,
+    )
+    all_tips = {lf.taxon.label for lf in t.leaf_node_iter()}
+    assert len(all_tips) == 145
+
+    for nd in t.postorder_node_iter():
+        if {lf.taxon.label for lf in nd.leaf_iter()} == tov_set:
+            t.reroot_at_edge(nd.edge, update_bipartitions=True)
+            break
+
+    def clade_containing(anchor_substrings: list, exact_size: int):
+        matches = []
+        for nd in t.preorder_node_iter():
+            if nd is t.seed_node:
+                continue
+            ls = {lf.taxon.label for lf in nd.leaf_iter()}
+            if len(ls) == exact_size and all(any(sub in x for x in ls) for sub in anchor_substrings):
+                matches.append(ls)
+        if not matches:
+            raise RuntimeError(f"Clade not found for {anchor_substrings} size={exact_size}")
+        return matches[0]
+
+    coronaviridae = all_tips - tov_set  # n=127
+    betacov = clade_containing(["MN908947", "JX869059", "AY391777"], exact_size=88)
+    embeco = clade_containing(["AY391777", "AB354579"], exact_size=53)
+    merbeco = clade_containing(["JX869059", "KC869678"], exact_size=24)
+    sarbeco = clade_containing(["MN908947", "AY278741"], exact_size=8)
+    hibeco = clade_containing(["MT350598", "MG762674"], exact_size=2)
+    nobeco = {"Nobeco_-_NC_025217_-_FL_RdRp"}
+    alphacov = clade_containing(["AF304460", "AY567487"], exact_size=30)
+    gammacov = clade_containing(["NC_001451", "NC_010646"], exact_size=5)
+    deltacov = clade_containing(["NC_011547", "NC_016994"], exact_size=4)
+
+    parts = [tov_set, embeco, merbeco, sarbeco, nobeco, hibeco, alphacov, gammacov, deltacov]
+    assert sum(len(p) for p in parts) == 145
+    assert set().union(*parts) == all_tips
+    assert betacov == (embeco | merbeco | sarbeco | nobeco | hibeco)
+
+    clade_specs = [
+        ("ToV", tov_set, "Torovirus", True),
+        ("Embeco", embeco, "Betacoronavirus", True),
+        ("Merbeco", merbeco, "Betacoronavirus", True),
+        ("Sarbeco", sarbeco, "Betacoronavirus", False),
+        ("Nobeco", nobeco, "Betacoronavirus", False),
+        ("Hibeco", hibeco, "Betacoronavirus", False),
+        ("AlphaCoV", alphacov, "Alphacoronavirus", False),
+        ("GammaCoV", gammacov, "Gammacoronavirus", False),
+        ("DeltaCoV", deltacov, "Deltacoronavirus", False),
+    ]
+
+    tip_info = {}
+    for cname, members, genus, subgenus_pde_lineage in clade_specs:
+        for tip in members:
+            matched_pde_clade = rdrp_to_pde.get(tip)
+            matched_pde_id = rdrp_to_pde_id.get(tip)
+            is_matched = matched_pde_clade is not None
+            if is_matched:
+                hl = f"{matched_pde_clade.lower()}_pde_matched"
+                suffix = f"[{cname}, matched PDE+]"
+            elif subgenus_pde_lineage:
+                hl = f"{cname.lower()}_unmatched"
+                suffix = f"[{cname}]"
+            else:
+                hl = "pde_negative_lineage"
+                suffix = f"[{cname}, PDE-]"
+            tip_info[tip] = {
+                "clade": cname,
+                "label": f"{tip} {suffix}",
+                "highlight": hl,
+                "meta": {
+                    "genus": genus,
+                    "pde_matched_89": is_matched,
+                    "matched_pde_clade": matched_pde_clade,
+                    "matched_pde_id": matched_pde_id,
+                },
+            }
+
+    assert len(tip_info) == 145
+    key_bips = {
+        "ToV": tov_set,
+        "Coronaviridae": coronaviridae,
+        "Betacoronavirus": betacov,
+        "Embeco": embeco,
+        "Merbeco": merbeco,
+        "Sarbeco": sarbeco,
+        "Hibeco": hibeco,
+        "AlphaCoV": alphacov,
+        "GammaCoV": gammacov,
+        "DeltaCoV": deltacov,
+    }
+    return tip_info, key_bips, tov_set
