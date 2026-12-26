@@ -1,0 +1,42 @@
+{
+  "title": "Horizontal acquisition of innate immune antagonists by RNA viruses (2026 Re-Evaluation)",
+  "upload_type": "software",
+  "description": "<p>Reproducible 2026 phylogenetic, ancestral sequence reconstruction, structural biology, and motif co-evolution re-evaluation and extension of Goldstein &amp; Elde (2024, <em>PNAS</em> 121(5):e2312691121), conducted November 21 &ndash; December 25, 2026.</p><p><strong>Key resources:</strong></p><ul><li><strong>Interactive Supplement (GitHub Pages):</strong> <a href=\"https://stephengoldstein.github.io/viral-2h-pde-evolution-2026/interactive_supplement.html\">https://stephengoldstein.github.io/viral-2h-pde-evolution-2026/interactive_supplement.html</a></li><li><strong>Companion Raw IQ-TREE 3 &amp; AlphaFold 3 Data Archive (Zenodo, CC BY 4.0):</strong> <a href=\"https://doi.org/10.5281/zenodo.25621024\">https://doi.org/10.5281/zenodo.25621024</a></li><li><strong>Original 2024 PNAS Dataset (FigShare):</strong> <a href=\"https://figshare.com/projects/Viral_PDE_Evolution/164854\">https://figshare.com/projects/Viral_PDE_Evolution/164854</a></li></ul><p><strong>Six Main Findings (5 Main + 9 Supplemental Figures, 100% reproducible via <code>make verify &amp;&amp; make figures</code>):</strong></p><ol><li>Rate-heterogeneous IQ-TREE 3 models and an independent two-stage US-align + MAFFT 3D-anchored alignment confirm at least five independent viral 2H-PDE captures and early <em>Embecovirus</em>-to-rodent <em>Alphacoronavirus</em> NS2 transfer.</li><li>Wildlife genome screening uncovers an intact post-Spike <code>ORF3a</code> 2H-PDE in a South Korean shrew betacoronavirus (subgenus <em>Sobecovirus</em>, <code>PX207553.1</code>), while matched PDE/RdRp phylogenetics localize &gt;99.7% of nidovirus incongruence to intra-clade modular recombination.</li><li>Updated viral-only 3D-anchored ASR and disorder-masked structural controls revise 2024 ancestral convergence (mouse <code>NM_018747</code> outgroup pull + 1D misalignment), merbecovirus RMSD inflation (unmasked Importin-&alpha; NLS tails), and RCSB <code>PDB 2VFK</code> species provenance (rat AKAP7 <code>Q6JP77</code>, leaving <code>PDB 5JJ2</code> as the sole true human AKAP7 crystal).</li><li>Expanded avian Rotavirus G VP3 sampling resolves pre-inactivation trailing loop <code>93&ndash;98</code> remodeling prior to parallel <code>S90R</code>/<code>S90N</code> catalytic losses, alongside strong purifying selection (<code>dN/dS &approx; 0.10</code>) maintaining folded inactive avian RVG PDE domains.</li><li>Across 209 2H-PDE sequences (including four non-AKAP7 superfamily outgroups) and eight experimental crystal/cryo-EM structures, four conserved AKAP7-derived motifs form the core structural scaffold and substrate-binding pocket (directly mapping MHV <code>L94P</code> onto the middle &beta;-hairpin).</li><li>Convergent lineage-level co-evolution links the viral upstream <code>A-(D/E)-x</code> motif to a bifunctional R-loop <code>E&rarr;Q</code> switch across independent non-merbecovirus viral captures.</li></ol>",
+  "creators": [
+    {
+      "name": "Goldstein, Stephen A."
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "virology",
+    "phylogenetics",
+    "2H-phosphodiesterase",
+    "AKAP7",
+    "OAS-RNase L",
+    "coronavirus",
+    "rotavirus",
+    "AlphaFold 3",
+    "IQ-TREE",
+    "structural biology",
+    "co-evolution",
+    "ancestral sequence reconstruction"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25621024",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1073/pnas.2312691121",
+      "relation": "continues",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://stephengoldstein.github.io/viral-2h-pde-evolution-2026/interactive_supplement.html",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
