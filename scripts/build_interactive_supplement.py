@@ -1122,7 +1122,7 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
     </div>
 
     <h2>Compute and agent telemetry</h2>
-    <p>All analyses ran inside a single pinned Conda environment (<code>pnas2024_reanalysis</code>) under fixed random seeds. The 715.0 MB uncompressed (214.2 MB compressed, 2,257 files) raw IQ-TREE 3 replicate/state and five-model AlphaFold 3 archive is permanently archived on Zenodo (<a href="https://doi.org/10.5281/zenodo.25621025" target="_blank" rel="noopener">10.5281/zenodo.25621025</a>), alongside the versioned v1.0.0 repository release (<a href="https://doi.org/10.5281/zenodo.25620902" target="_blank" rel="noopener">10.5281/zenodo.25620902</a>).</p>
+    <p>All analyses ran between November 21 and December 25, 2026 inside a single pinned Conda environment (<code>pnas2024_reanalysis</code>) under fixed random seeds across six stratified project phases. The 715.0 MB uncompressed (214.2 MB compressed, 2,257 files) raw IQ-TREE 3 replicate/state and five-model AlphaFold 3 archive is permanently archived on Zenodo (<a href="https://doi.org/10.5281/zenodo.25621025" target="_blank" rel="noopener">10.5281/zenodo.25621025</a>), alongside the versioned v1.0.0 repository release (<a href="https://doi.org/10.5281/zenodo.25620902" target="_blank" rel="noopener">10.5281/zenodo.25620902</a>).</p>
     <div class="ledger-row" id="telemetry-ledger"></div>
     <div class="table-wrap">
       <table class="booktabs" id="telemetry-table">
@@ -1209,7 +1209,9 @@ tabBtns.forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab))
 // Overview Ledger
 const ts = DATA.telemetry_summary;
 document.getElementById("overview-ledger").innerHTML = [
+  ["Project Span", "Nov 21 – Dec 25, 2026"],
   ["Active Work Time", ts.active_work],
+  ["Agents", fmtNum(ts.agents)],
   ["Human Prompts", fmtNum(ts.pi_prompts)],
   ["IQ-TREE 3 Runs", fmtNum(ts.iqtree_runs)],
   ["AlphaFold 3 Models", fmtNum(ts.af3_models)],
@@ -1528,8 +1530,10 @@ document.querySelector("#qc-table tbody").innerHTML = DATA.qc_log.map(([id, flaw
 
 // Telemetry Ledger & Table
 document.getElementById("telemetry-ledger").innerHTML = [
+  ["Project Span", "Nov 21 – Dec 25, 2026"],
   ["Active Work", ts.active_work],
   ["Agents", fmtNum(ts.agents)],
+  ["Human Prompts", fmtNum(ts.pi_prompts)],
   ["Planner Turns", fmtNum(ts.turns)],
   ["Tool Calls", fmtNum(ts.tool_calls)],
   ["Total Tokens", (ts.total_tokens / 1e9).toFixed(2) + "B"],
