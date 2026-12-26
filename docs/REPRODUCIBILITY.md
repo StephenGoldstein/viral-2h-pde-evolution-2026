@@ -103,8 +103,8 @@ This GitHub repository tracks all analysis and figure scripts, environment speci
 
 Large raw intermediate files (**715.0 MB** uncompressed / **214.2 MB** `.tar.gz`, `2,257` files under `results/`, of which **~654 MB** are raw IQ-TREE 3 + AlphaFold 3 archives) are excluded via `.gitignore` and permanently archived on **Zenodo**:
 
-- **Raw Phylogenetics & AlphaFold 3 Archive (`v1.0.0`, Dataset, CC BY 4.0):** [DOI 10.5281/zenodo.25621025](https://doi.org/10.5281/zenodo.25621025) (Concept DOI `10.5281/zenodo.25621024`; record [zenodo.org/records/25621025](https://zenodo.org/records/25621025); `sha256: 2b5a7bb332db7b0e28f3b21749f06664991437dcf5cecf282f5c9ee2178ef5e9`).
-- **Repository Release (`v1.0.0`, Software, MIT):** [DOI 10.5281/zenodo.25620902](https://doi.org/10.5281/zenodo.25620902) (Concept DOI `10.5281/zenodo.25620901`; record [zenodo.org/records/25620902](https://zenodo.org/records/25620902)).
+- **Raw Phylogenetics & AlphaFold 3 Archive (`v1.0.0`, Dataset, CC BY 4.0):** [DOI 10.5281/zenodo.25621024](https://doi.org/10.5281/zenodo.25621024) (Concept DOI `10.5281/zenodo.25621024`; record [zenodo.org/records/25645000](https://zenodo.org/records/25645000); `sha256: 2b5a7bb332db7b0e28f3b21749f06664991437dcf5cecf282f5c9ee2178ef5e9`).
+- **Repository Release (`v1.0.0`, Software, MIT):** [DOI 10.5281/zenodo.25620901](https://doi.org/10.5281/zenodo.25620901) (Concept DOI `10.5281/zenodo.25620901`; record [zenodo.org/records/25644997](https://zenodo.org/records/25644997)).
 
 | Raw Archive Category | Files | Size | Distribution |
 | :--- | ---: | ---: | :--- |

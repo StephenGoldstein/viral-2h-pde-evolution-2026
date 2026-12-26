@@ -988,9 +988,9 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
         <span class="meta-sep">·</span>
         <span><a href="https://github.com/StephenGoldstein/viral-2h-pde-evolution-2026" target="_blank" rel="noopener">GitHub Repository</a></span>
         <span class="meta-sep">·</span>
-        <span><a href="https://doi.org/10.5281/zenodo.25621025" target="_blank" rel="noopener">Zenodo Raw Data (10.5281/zenodo.25621025)</a></span>
+        <span><a href="https://doi.org/10.5281/zenodo.25621024" target="_blank" rel="noopener">Zenodo Raw Data (10.5281/zenodo.25621024)</a></span>
         <span class="meta-sep">·</span>
-        <span><a href="https://doi.org/10.5281/zenodo.25620902" target="_blank" rel="noopener">Zenodo Release (10.5281/zenodo.25620902)</a></span>
+        <span><a href="https://doi.org/10.5281/zenodo.25620901" target="_blank" rel="noopener">Zenodo Release (10.5281/zenodo.25620901)</a></span>
         <span class="meta-sep">·</span>
         <span><a href="https://figshare.com/projects/Viral_PDE_Evolution/164854" target="_blank" rel="noopener">FigShare Project 164854</a></span>
       </div>
@@ -1122,7 +1122,7 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
     </div>
 
     <h2>Compute and agent telemetry</h2>
-    <p>All analyses ran between November 21 and December 25, 2026 inside a single pinned Conda environment (<code>pnas2024_reanalysis</code>) under fixed random seeds across six stratified project phases. The 715.0 MB uncompressed (214.2 MB compressed, 2,257 files) raw IQ-TREE 3 replicate/state and five-model AlphaFold 3 archive is permanently archived on Zenodo (<a href="https://doi.org/10.5281/zenodo.25621025" target="_blank" rel="noopener">10.5281/zenodo.25621025</a>), alongside the versioned v1.0.0 repository release (<a href="https://doi.org/10.5281/zenodo.25620902" target="_blank" rel="noopener">10.5281/zenodo.25620902</a>).</p>
+    <p>All analyses ran between November 21 and December 25, 2026 inside a single pinned Conda environment (<code>pnas2024_reanalysis</code>) under fixed random seeds across six stratified project phases. The 715.0 MB uncompressed (214.2 MB compressed, 2,257 files) raw IQ-TREE 3 replicate/state and five-model AlphaFold 3 archive is permanently archived on Zenodo (<a href="https://doi.org/10.5281/zenodo.25621024" target="_blank" rel="noopener">10.5281/zenodo.25621024</a>), alongside the versioned v1.0.0 repository release (<a href="https://doi.org/10.5281/zenodo.25620901" target="_blank" rel="noopener">10.5281/zenodo.25620901</a>).</p>
     <div class="ledger-row" id="telemetry-ledger"></div>
     <div class="table-wrap">
       <table class="booktabs" id="telemetry-table">
@@ -1164,7 +1164,7 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
   </section>
 
   <div class="footer-note">
-    Self-contained offline supplement · Zero external CDNs · Generated reproducibly via <code>scripts/build_interactive_supplement.py</code> · Zenodo Raw Data <a href="https://doi.org/10.5281/zenodo.25621025" target="_blank" rel="noopener">10.5281/zenodo.25621025</a> · Zenodo Release <a href="https://doi.org/10.5281/zenodo.25620902" target="_blank" rel="noopener">10.5281/zenodo.25620902</a> · Code MIT · Text and figures CC BY 4.0
+    Self-contained offline supplement · Zero external CDNs · Generated reproducibly via <code>scripts/build_interactive_supplement.py</code> · Zenodo Raw Data <a href="https://doi.org/10.5281/zenodo.25621024" target="_blank" rel="noopener">10.5281/zenodo.25621024</a> · Zenodo Release <a href="https://doi.org/10.5281/zenodo.25620901" target="_blank" rel="noopener">10.5281/zenodo.25620901</a> · Code MIT · Text and figures CC BY 4.0
   </div>
 </main>
 
