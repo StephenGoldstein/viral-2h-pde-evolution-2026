@@ -447,7 +447,7 @@ def build_payload() -> dict:
     # 7. References JSON
     refs = json.loads((OUT_DIR / "verified_references.json").read_text(encoding="utf-8"))
 
-    # 8. Main & Supplemental Figures (embedded crisp PNGs)
+    # 8. Main & Supplemental Figures (embedded crisp PNGs with standalone extended legends)
     main_figs = [
         {
             "id": "Fig 1",
@@ -455,7 +455,8 @@ def build_payload() -> dict:
             "title": "Pan-viral 2H-PDE phylogenetics and early embecovirus-to-alphacoronavirus transfer",
             "file": "Fig1_PanViral_Phylogeny.png",
             "script": "scripts/pub_01_main_figs_1_2.py",
-            "caption": "Maximum-likelihood radial phylogenies of 173 viral PDEs from the 2024 motif-anchored alignment under JTT+F+I+G4 (A) and an independent two-stage 3D-anchored 192-column alignment under Q.INSECT+I+R4 (B), bootstrap support comparisons across alignment and rate-heterogeneity regimes (C), and outgroup-rooted 70-taxon Embecovirus + Rodent α-CoV NS2 phylogram (D).",
+            "takeaway": "Restoring among-site rate heterogeneity and anchoring columns in 3D independently recover all seven viral 2H-PDE clades and place Embecovirus → rodent α-CoV NS2 transfer early near the embecovirus root.",
+            "caption": "(A) Unrooted ML tree of 173 viral PDEs from the 2024 motif-anchored alignment under BIC-optimal JTT+F+I+G4, lifting Embecovirus + rodent α-CoV branch support from 50% to 84.4/88% (SH-aLRT/UFBoot2). (B) Independent two-stage US-align + MAFFT 3D-anchored core tree (192 columns, Q.INSECT+I+R4), recovering the same seven clades across ~80% sequence divergence (Embecovirus + rodent α-CoV 95.9/90%). (C) Clade support across alignment and rate-heterogeneity regimes showing automated 1D aligners drifting out of register and fracturing embecoviruses. (D) Outgroup-rooted 70-taxon Embecovirus + rodent α-CoV NS2 phylogram (rooted on human AKAP7 5JJ2 and four toroviruses) rejecting transfer from derived MHV/BCoV lineages (AU test p ≤ 3.6 × 10⁻⁵ across all three 70-taxon alignments).",
             "img": encode_png(FIG_DIR / "Fig1_PanViral_Phylogeny.png", max_w=1600),
         },
         {
@@ -464,7 +465,8 @@ def build_payload() -> dict:
             "title": "A folded post-Spike 2H-PDE in a shrew Betacoronavirus (Sobecovirus PX207553.1)",
             "file": "Fig2_Sobecovirus_Discovery.png",
             "script": "scripts/pub_01_main_figs_1_2.py",
-            "caption": "Genomic architecture of PX207553.1 ORF3a compared with canonical nidovirus 2H-PDEs and Soracovirus KY370053 ORF4 (A), 130-taxon Coronaviridae RdRp placement inside Betacoronavirus (B), AlphaFold 3 superposition of Sobecovirus ORF3a onto rat AKAP7 PDB 2VFK highlighting catalytic His and Thr residues (C), and 181-taxon 3D-anchored AU topology tests showing 0/6 hypotheses rejected (D).",
+            "takeaway": "Wildlife genome mining uncovers an authentic, folded post-Spike 2H-PDE in a South Korean shrew betacoronavirus (Sobecovirus PX207553.1), while its deep PDE origin remains unresolved from a single sequence.",
+            "caption": "(A) Non-syntenic nidovirus 2H-PDE genomic architectures contrasting PX207553.1 ORF3a (250 aa, fused to a canonical transcription-regulatory sequence upstream of E) against canonical coronavirus/torovirus PDEs and the degraded alphacoronavirus Soracovirus KY370053 ORF4 singleton. (B) 130-taxon Coronaviridae RdRp ML phylogeny placing PX207553.1 (100/100) with partial Russian shrew sobecoviruses (OR640966.1 and OR640967.1) sister to Merbecovirus. (C) AlphaFold 3 superposition of Sobecovirus ORF3a (pTM = 0.83) onto rat AKAP7 PDB 2VFK highlighting intact catalytic His and Thr residues. (D) 181-taxon 3D-anchored AU topology tests including seven cellular AKAP7 outgroups, showing 0 of 6 constrained placements are excluded (sixth capture vs ancient transfer remains open).",
             "img": encode_png(FIG_DIR / "Fig2_Sobecovirus_Discovery.png", max_w=1600),
         },
         {
@@ -473,7 +475,8 @@ def build_payload() -> dict:
             "title": "Methodological controls overturn ancestral sequence convergence and disordered-tail merbecovirus divergence",
             "file": "Fig3_Revising_ASR_and_Merbeco.png",
             "script": "scripts/pub_02_main_figs_3_4.py",
-            "caption": "Discordant ancestral root sites pulled toward mouse AKAP7 only when mouse is included in the tree (A), collapse of ancestral sequence convergence under blind viral-only 3D-anchored ASR scored on true human AKAP7 PDB 5JJ2 (B), PyMOL superposition of full-length AncMerbeco and AncHKU25 contrasting folded core conservation against disordered N-termini (C), and pairwise Cα RMSD drop after pLDDT ≥ 70 coordinate masking (D).",
+            "takeaway": "Outgroup-free 3D-anchored controls remove the 2024 ancestral sequence convergence signal, and masking disordered N-terminal tails explains apparent intra-merbecovirus structural divergence.",
+            "caption": "(A) Fixed-topology McNemar audit across all five viral clades showing 18 vs 0 discordant ancestral root sites pulled toward mouse AKAP7 (p = 7.6 × 10⁻⁶) only when trimmed, manually grafted mouse NM_018747 is included inside clade trees. (B) Blind viral-only ancestors scored strictly on US-align <5.0 Å columns against true human AKAP7 (PDB 5JJ2) show no significant ancestral convergence in any clade (0 of 130 tests across 26 vertebrate AKAP7 orthologs after FDR correction). (C) Ray-traced PyMOL superposition of full-length AncMerbeco and AncHKU25 highlighting 50–70 aa low-confidence disordered N-terminal tails (pLDDT < 70, Importin-α NLS) surrounding a conserved core. (D) Masking coordinates below pLDDT 70 halves AncMerbeco–AncHKU25 Cα RMSD from 2.81 Å to 1.31 Å, matching embecoviruses.",
             "img": encode_png(FIG_DIR / "Fig3_Revising_ASR_and_Merbeco.png", max_w=1600),
         },
         {
@@ -482,7 +485,8 @@ def build_payload() -> dict:
             "title": "Progressive active-site degradation of avian Rotavirus G PDEs alongside strong purifying selection",
             "file": "Fig4_RVG_Cascade_Flagship.png",
             "script": "scripts/pub_02_main_figs_3_4.py",
-            "caption": "Expanded 34-taxon RVB/RVG VP3 phylogeny annotated with Motif 2 states and Ser90 codon ASR (A), ligand-free superposition of RVBactive and RVGinactive highlighting trailing loop 93–98 displacement and active-site widening (B), five-model AlphaFold 3 protein-backbone widening trajectory across ligand-free endpoints and +5′-AMP intermediate ensembles with ligand contacts excluded (C), and saturation-audited purifying selection dN/dS across empirically unsaturated clades versus VP3 backbones (D).",
+            "takeaway": "Avian Rotavirus G PDEs underwent active-site loop remodeling and backbone widening prior to parallel Ser90 catalytic losses, yet inactive pigeon/goose and galliform PDE domains still purge >90% of amino-acid changes.",
+            "caption": "(A) Expanded 34-taxon RVB/RVG VP3 phylogeny (15 complete RVG + 19 mammalian RVB) with Motif 2 states and +G4 marginal codon ASR placing an intact catalytic Ser90 at shared nodes before parallel S90R (pigeon/goose) and S90N (chicken/turkey) losses (posterior probability 0.87–0.91). (B) Ligand-free superposition of active RVB and inactive chicken RVG highlighting localized 2.6–3.2 Å trailing loop 93–98 displacement behind Motif 2. (C) Five-model AlphaFold 3 protein-backbone widening trajectory (Cβ18–Cβ90) from ligand-free RVBactive (7.04 Å) through divergent-loop duck/gull RVGs (8.86–9.19 Å) and Avocet (9.12 Å) to ligand-free chicken RVGinactive (9.37 Å); intermediate ensembles were co-folded with 5′-AMP with all ligand contacts excluded (matched endpoint ligand-free vs +5′-AMP backbone shift 0.05–0.15 Å). (D) Saturation-audited codon selection across empirically unsaturated clades showing inactive pigeon/goose (HMR, dN/dS = 0.104) and galliform (HMN, dN/dS = 0.097) PDEs match active RVB purifying selection (both p < 10⁻²⁵, 0/10 truncations).",
             "img": encode_png(FIG_DIR / "Fig4_RVG_Cascade_Flagship.png", max_w=1600),
         },
         {
@@ -491,7 +495,8 @@ def build_payload() -> dict:
             "title": "AKAP7-derived scaffold motifs and convergent viral A-(D/E)-x and R-loop E→Q co-evolution",
             "file": "Fig5_Motif_Coevolution.png",
             "script": "scripts/pub_05_main_fig_5_motifs.py",
-            "caption": "AKAP7-family motif specificity across 208 plotted 2H-PDEs (degraded Soracovirus KY370053 omitted from the 209-sequence audit) and lineage-level A-(D/E)-x × R-loop E→Q concordance (4/4 vs 0/2, exact Fisher p = 0.067 across six established lineages; 5/5 vs 0/2, p = 0.048 conditionally if Sobecovirus is an independent sixth capture) (A), PyMOL superposition of cellular AKAP7 (2VFK with 5′-AMP) and viral RVA VP3 (4RPT) highlighting all four conserved scaffold motifs in 3D (B), zoomed-in experimental pocket views comparing AKAP7 2VFK Y88–G216 and E217–R219 against viral RVA VP3 cryo-EM 6O6B A694-D695 hydrogen-bonding G789 and Q790 (C), and conserved 45-aa mammalian AKAP7 proximal cassette composition (n = 17, 0/785 AD dipeptides, A 2.6× depleted) paired with full-length N-terminal (84 aa in human AKAP7) and viral domain contexts (D).",
+            "takeaway": "Four conserved AKAP7-derived motifs build the shared 2H-PDE scaffold, while independent non-merbecovirus viral captures convergently pair an upstream A-(D/E)-x motif with a bifunctional R-loop E→Q switch.",
+            "caption": "(A) Motif audit across 208 plotted 2H-PDEs (degraded Soracovirus KY370053 omitted from the 209-sequence audit) separating pan-superfamily catalytic tetrads from four AKAP7-family scaffold motifs (0/4 non-AKAP7 outgroups) and showing exact lineage-level A-(D/E)-x × R-loop E→Q concordance (4/4 vs 0/2 across six established lineages, exact Fisher p = 0.067; 5/5 vs 0/2, p = 0.048 conditionally if Sobecovirus is an independent sixth capture). (B) PyMOL superposition of rat AKAP7 (2VFK + 5′-AMP) and viral RVA VP3 (4RPT) mapping PxxF, the mid β-hairpin LG..V (site of classical MHV L94P), the (R/Q)xxG helix-terminating turn, and the adenine-stacking R-loop in 3D. (C) Zoomed experimental pockets contrasting AKAP7 2VFK Y88–G216 and E217–R219 against viral RVA VP3 cryo-EM 6O6B A694-D695 hydrogen-bonding G789 and Q790. (D) Conserved 45-aa mammalian AKAP7 proximal cassette composition (n = 17, 0/785 contiguous AD dipeptides, A 2.6× depleted, p = 8.6 × 10⁻⁹) alongside full-length N-terminal (84 aa in human AKAP7) and viral polyprotein/N-extended architectures.",
             "img": encode_png(FIG_DIR / "Fig5_Motif_Coevolution.png", max_w=1600),
         },
     ]
@@ -502,7 +507,8 @@ def build_payload() -> dict:
             "group": "phylo",
             "title": "Model-fit gains, de novo alignment sensitivity, and pan-viral AU topology tests",
             "file": "FigS1_ModelGains_and_AlignmentSensitivity.png",
-            "caption": "Log-likelihood gains from restoring rate heterogeneity across all nine 2024 alignments (A), UFBoot2 clade support across six de novo MAFFT-L-INS-i and FAMSA regimes (B), and AU test p-values comparing deep pan-viral PDE rearrangements against forcing a single rotavirus PDE origin on the 137-taxon VP3 backbone (C).",
+            "takeaway": "Restoring among-site rate heterogeneity improves every 2024 phylogenetic model, while unrooted viral PDE trees alone remain consistent with deep rearrangements that host VP3 trees decisively reject.",
+            "caption": "(A) Log-likelihood gains (+47.8 to +1,461.6 lnL across the 5/9 deposited alignments that lacked rate heterogeneity; +0.001 to +85.6 on the remaining 4/9) from ModelFinder Plus +G4/+R rate heterogeneity in IQ-TREE 3. (B) UFBoot2 clade support across six de novo MAFFT-L-INS-i and FAMSA alignment/trimming regimes showing 1D aligner drift compared to motif- and 3D-anchored alignments. (C) Approximately Unbiased (AU) test p-values comparing 10 pan-viral PDE topologies (0/10 rejected) against forcing a single rotavirus PDE origin on the 137-taxon host VP3 backbone (ΔlnL = 331.02, p = 3.2 × 10⁻⁶).",
             "img": encode_png(FIG_DIR / "FigS1_ModelGains_and_AlignmentSensitivity.png", max_w=1500),
         },
         {
@@ -510,7 +516,8 @@ def build_payload() -> dict:
             "group": "phylo",
             "title": "Outgroup-rooted AU tests for Embecovirus to Rodent α-CoV NS2 transfer timing",
             "file": "FigS2_Embeco_AlphaCoV_Transfer.png",
-            "caption": "Log-likelihood penalties and AU p-values across three 70-taxon alignments rooted on human AKAP7 5JJ2 plus four toroviruses, decisively rejecting transfer from within the derived MHV + BCoV clade.",
+            "takeaway": "Outgroup-rooted topology tests across three independent 70-taxon NS2 alignments consistently reject horizontal transfer from derived MHV/BCoV clades.",
+            "caption": "Log-likelihood penalties (ΔlnL) and 10,000-RELL AU test p-values for partitioned full-length NS2, MAFFT core, and 3D-anchored core alignments rooted on true human AKAP7 (5JJ2) plus four toroviruses. Stem-sister placement (H1) and basal bank-vole nesting (H2) remain plausible (p = 0.046–0.140), whereas derived MHV/BCoV nesting (H3) is rejected in every 70-taxon alignment (p ≤ 3.6 × 10⁻⁵; 65-taxon unrooted p ≤ 5.3 × 10⁻⁵).",
             "img": encode_png(FIG_DIR / "FigS2_Embeco_AlphaCoV_Transfer.png", max_w=1450),
         },
         {
@@ -518,7 +525,8 @@ def build_payload() -> dict:
             "group": "sobeco",
             "title": "Sobecovirus PX207553.1 structural neighborhood and Soracovirus KY370053 placement controls",
             "file": "FigS3_Sobecovirus_and_Soracovirus_Controls.png",
-            "caption": "US-align 3D fold similarity of PX207553.1 ORF3a core against 12 viral and cellular 2H-PDEs (A) and 174-taxon AU topology tests confirming Soracovirus KY370053 ORF4 cannot be assigned to any clade (B).",
+            "takeaway": "Sobecovirus PX207553.1 adopts a canonical 2H-PDE fold without resolving to a single viral clade, whereas degraded Soracovirus KY370053 ORF4 remains an unplaceable singleton.",
+            "caption": "(A) US-align 3D fold similarity (TM-score and Cα RMSD) of the Sobecovirus PX207553.1 ORF3a AlphaFold 3 core against 12 viral and cellular 2H-PDE references. (B) 174-taxon AU topology tests across seven constrained placements of degraded Soracovirus KY370053 ORF4 confirming no placement can be assigned or excluded statistically.",
             "img": encode_png(FIG_DIR / "FigS3_Sobecovirus_and_Soracovirus_Controls.png", max_w=1500),
         },
         {
@@ -526,7 +534,8 @@ def build_payload() -> dict:
             "group": "sobeco",
             "title": "Nidovirus 89-taxon PDE versus RdRp intra-clade recombination decomposition",
             "file": "FigS4_Nidovirus_Recombination.png",
-            "caption": "Empirical 1,000-UFBoot2 normalized RF distributions separating bootstrap noise from PDE–RdRp discordance (A), intra-clade RF and bidirectional AU significance (B), pairwise Embecovirus RdRp versus PDE divergence highlighting 108 modular swap pairs (C), and symlog ΔlnL decomposition localizing >99.7% of incongruence within clades (D).",
+            "takeaway": "More than 99.7% of nidovirus PDE–RdRp phylogenetic incongruence reflects intra-clade modular recombination—concentrated in Embecovirus and rodent α-CoV—rather than inter-clade transfers.",
+            "caption": "(A) Empirical 1,000-UFBoot2 normalized Robinson–Foulds distributions across 89 matched nidoviruses separating single-gene bootstrap noise from true PDE–RdRp discordance. (B) Per-clade RF distances and bidirectional AU test significance after duplicate-sequence filtering. (C) Pairwise Embecovirus RdRp versus PDE amino-acid divergence highlighting 108 modular swap pairs (<5% RdRp divergence vs 26–48% PDE divergence). (D) Symlog ΔlnL decomposition showing full RdRp topology is decisively rejected (ΔlnL = 1,045.9, p = 1.6 × 10⁻³⁶) while leaving within-clade branching unconstrained eliminates the conflict (ΔlnL = 2.50, p = 0.568).",
             "img": encode_png(FIG_DIR / "FigS4_Nidovirus_Recombination.png", max_w=1500),
         },
         {
@@ -534,7 +543,8 @@ def build_payload() -> dict:
             "group": "asr_struct",
             "title": "Ancestral sequence alignment accuracy, blind AlphaFold 3 fold preservation, and root confidence",
             "file": "FigS5_ASR_Controls.png",
-            "caption": "Structural accuracy of 1D MAFFT-L-INS-i viral-versus-AKAP7 alignments against 3D US-align distances (A), Cα RMSD and pTM of blind viral-only AlphaFold 3 folds versus 2024 AF2 ancestors (B), and mean root marginal posterior probabilities across the five clades (C).",
+            "takeaway": "Sequence-only viral-versus-AKAP7 alignments misalign roughly half of residues in 3D, whereas blind viral-only AlphaFold 3 folds confirm that removing AKAP7 does not degrade ancestral fold integrity.",
+            "caption": "(A) Structural accuracy of 1D MAFFT-L-INS-i viral-versus-AKAP7 alignments benchmarked against 3D US-align Cα distances (45.4–63.1% column mismatch; 38.5–60.2% separated by >5 Å). (B) Backbone Cα RMSD (0.74–1.82 Å vs matched outgroup-included AF2/AF3 reference folds) and pTM of five-model blind viral-only AlphaFold 3 ancestral folds. (C) Mean marginal posterior probabilities at the deepest reconstructed root node across the five viral clades.",
             "img": encode_png(FIG_DIR / "FigS5_ASR_Controls.png", max_w=1500),
         },
         {
@@ -542,7 +552,8 @@ def build_payload() -> dict:
             "group": "asr_struct",
             "title": "Coordinate-confidence profiles, human 5JJ2 versus rat 2VFK provenance, and Mantel coupling",
             "file": "FigS6_pLDDT_and_Structural_Controls.png",
-            "caption": "Per-residue AF2 pLDDT profiles exposing disordered merbecovirus N-termini (A), masked-core RMSD against human 5JJ2 and matched viral crystal controls (B), invariance between human 5JJ2 and rat 2VFK (C), 10,000-permutation Mantel sequence-structure coupling across 78 pairs (D), and clade-mean TM-score coupling across 6 clades (E).",
+            "takeaway": "Coordinate-confidence profiles isolate merbecovirus N-terminal disorder, prove viral rankings are invariant between true human PDB 5JJ2 and misannotated rat PDB 2VFK, and confirm normal core sequence–structure coupling.",
+            "caption": "(A) Per-residue AF2 pLDDT profiles across 23 deposited models exposing 50–70 aa disordered N-terminal extensions in full-length merbecoviruses. (B) Masked-core Cα RMSD against true human AKAP7 (PDB 5JJ2) and matched viral X-ray crystal controls (4Z5V, 4RPT, 5AF2). (C) Close agreement of viral structural rankings against true human 5JJ2 versus rat 2VFK (r = 0.853). (D) 10,000-permutation Mantel test confirming strong core sequence–structure coupling across 78 viral pairs (R² = 0.900, p = 0.0001; clade means p = 0.0056). (E) Clade-mean TM-score coupling against human 5JJ2 across six independent viral clades (ρ = 0.829, p = 0.042).",
             "img": encode_png(FIG_DIR / "FigS6_pLDDT_and_Structural_Controls.png", max_w=1550),
         },
         {
@@ -550,7 +561,8 @@ def build_payload() -> dict:
             "group": "rvg",
             "title": "Experimental 2H-PDE crystal active-site spacings, RVG synonymous saturation audit, and codon ASR",
             "file": "FigS7_RVG_Controls.png",
-            "caption": "Inter-motif Thr/Ser hydroxyl spacing across nine experimental 2H-PDE crystal chains (A), synonymous distance dS versus third-position Ts/Tv saturation audit gating dN/dS inference (B), and marginal position-90 codon ASR sensitivity across uniform, +G4, and 12-taxon avian-subtree models (C).",
+            "takeaway": "Experimental crystal benchmarks restrict cleft widening to within-clade RVB/RVG comparisons, synonymous saturation audits gate dN/dS to unsaturated clades, and +G4 codon ASR tests Ser90 persistence before parallel losses.",
+            "caption": "(A) Inter-motif Thr/Ser hydroxyl spacing across nine experimental 2H-PDE crystal chains showing wide cross-family variation (active MHV NS2 4Z5V spans 9.01–9.35 Å), motivating strictly within-clade RVB/RVG structural comparisons. (B) Synonymous distance dS versus third-position Ts/Tv saturation audit excluding deep wild-bird and inter-clade pairs (including Duck HMT) from dN/dS estimation. (C) Marginal position-90 codon ASR sensitivity across uniform, +G4 (ΔBIC = −182.2), and unsaturated 12-taxon avian-subtree models.",
             "img": encode_png(FIG_DIR / "FigS7_RVG_Controls.png", max_w=1500),
         },
         {
@@ -558,7 +570,8 @@ def build_payload() -> dict:
             "group": "phylo",
             "title": "Full uncollapsed 173-tip circular viral 2H-PDE phylogenies",
             "file": "FigS8_FullUncollapsed_ViralPDE_Trees.png",
-            "caption": "Complete 360-degree uncollapsed circular phylograms displaying every individual accession colored by clade for the re-inferred 2024 motif-anchored alignment under JTT+F+I+G4 (A) and the two-stage 3D structure-guided core alignment under Q.INSECT+I+R4 (B).",
+            "takeaway": "Complete uncollapsed 173-tip circular phylograms document individual accession placements under both the 2024 motif-anchored and independent 2026 3D-anchored alignments.",
+            "caption": "Full 360-degree uncollapsed ML phylogenies colored by viral clade for (A) the re-inferred 2024 motif-anchored alignment (JTT+F+I+G4) and (B) the two-stage US-align + MAFFT 3D-anchored 192-column core alignment (Q.INSECT+I+R4), preserving every accession label and internal branch length for direct audit.",
             "img": encode_png(FIG_DIR / "FigS8_FullUncollapsed_ViralPDE_Trees.png", max_w=1650),
         },
         {
@@ -566,7 +579,8 @@ def build_payload() -> dict:
             "group": "motifs",
             "title": "Quantitative backbone dihedral and experimental versus AlphaFold 3 upstream-to-R-loop H-bond audit",
             "file": "FigS9_WS4_Motif_Geometry_Audit.png",
-            "caption": "Obligate positive-φ backbone (φ, ψ) Ramachandran geometry of the helix-terminating turn position 4 and R-loop hinge position 2 across experimental crystal/cryo-EM structures (filled) and five-model AlphaFold 3 ensembles (open) (A), and experimental versus AlphaFold 3 heavy-atom upstream-to-R-loop H-bond distances noting ligand-free MHV 4Z5V disorder, lower-resolution 4YE2:A (B = 67 Å²), and loss of contacts upon truncation at position −3 (B).",
+            "takeaway": "Quantitative backbone dihedral and heavy-atom H-bond audits confirm obligate positive-φ geometry at the (R/Q)xxG turn and strictly separate experimental RVA VP3 contacts from upstream-extended AlphaFold 3 predictions.",
+            "caption": "(A) Ramachandran (φ, ψ) angles at the (R/Q)xxG helix-terminating turn position 4 and R-loop hinge position 2 across eight experimental crystal/cryo-EM structures (filled) and 23 five-model AlphaFold 3 ensembles (open), confirming conserved positive-φ turns even in RVA Q785. (B) Heavy-atom upstream-to-R-loop H-bond distances across experimental structures (capturing state-dependent contacts in 4RPT:A, 6O6B, and lower-resolution 4YE2:A [B = 67.2 Å²], with ligand-free MHV 4Z5V A2–K6 disordered) versus upstream-extended AF3 ensembles (5/5 models) and constructs truncated at position −3 (contacts lost).",
             "img": encode_png(FIG_DIR / "FigS9_WS4_Motif_Geometry_Audit.png", max_w=1600),
         },
     ]
@@ -587,7 +601,7 @@ def build_payload() -> dict:
             "claim_2024": "Horizontal transfer of NS2 between beta- and alphacoronaviruses",
             "verdict": "Confirmed and refined",
             "confidence": "High",
-            "evidence": "Embecovirus + rodent Alphacoronavirus monophyly jumps from 50% to 84.4/88% (2024 MSA) and 95.9/90% (3D-anchored alignment). Outgroup-rooted AU tests reject transfer from the derived MHV + BCoV clade (p <= 5.3e-5), placing transfer early near the embecovirus stem or basal bank-vole split.",
+            "evidence": "Embecovirus + rodent Alphacoronavirus monophyly jumps from 50% to 84.4/88% (2024 MSA) and 95.9/90% (3D-anchored alignment). Outgroup-rooted 70-taxon AU tests reject transfer from the derived MHV + BCoV clade (p <= 3.6e-5), placing transfer early near the embecovirus stem or basal bank-vole split.",
             "target_tab": "main-figs",
         },
         {
@@ -718,6 +732,7 @@ def render_html(payload: dict) -> str:
         "turns": at["planner_turns"],
         "tool_calls": at["tool_calls_count"],
         "total_tokens": at["total_tokens_all"],
+        "cache_hit_pct": at["cache_hit_rate_pct"],
         "pi_prompts": fp_t["n_pi_user_inputs"],
         "iqtree_runs": iq_t["n_completed"],
         "iqtree_cpu": fmt_hms(iq_t["completed_cpu_time_sec"]),
@@ -725,18 +740,36 @@ def render_html(payload: dict) -> str:
         "scripts": fp_t["n_python_scripts"],
         "loc": fp_t["total_python_sloc"],
     }
+    pi_by_phase = fp_t.get("pi_inputs_by_phase", [])
     payload["telemetry_phases"] = [
         {
             "label": p["label"],
             "active_agents": p["n_active_agents"],
+            "prompts": pi_by_phase[idx] if idx < len(pi_by_phase) else None,
             "turns": p["planner_turns"],
             "tool_calls": p["tool_calls_count"],
             "total_all_tokens": p["total_tokens_all"],
             "cache_hit_pct": p["cache_hit_rate_pct"],
             "active_work_human": fmt_hms(p["active_work_sec"]),
         }
-        for p in t_raw.get("phases", [])
+        for idx, p in enumerate(t_raw.get("phases", []))
     ]
+    total_all_tok = float(at["total_tokens_all"] or 1)
+    payload["telemetry_roles"] = sorted(
+        [
+            {
+                "role_group": rg,
+                "n_agents": d["n_agents"],
+                "turns": d["planner_turns"],
+                "tool_calls": d["tool_calls_count"],
+                "total_tokens": d["total_tokens_all"],
+                "share_pct": round(100.0 * d["total_tokens_all"] / total_all_tok, 1),
+                "cache_hit_pct": d["cache_hit_rate_pct"],
+            }
+            for rg, d in t_raw.get("totals_by_role_group", {}).items()
+        ],
+        key=lambda x: -x["total_tokens"],
+    )
 
     data_json = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
 
@@ -928,18 +961,27 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
 
 /* Summary inline ledger (tufte hairline row, no SaaS cards) */
 .ledger-row {{
-  display: flex; flex-wrap: wrap; gap: 14px 28px;
-  padding: 12px 0; margin: 14px 0 20px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px 18px;
+  padding: 12px 0; margin: 14px 0 8px 0;
   border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
   font-variant-numeric: tabular-nums;
 }}
+.ledger-item {{ flex: 0 0 auto; }}
+.ledger-subnote {{
+  font-size: 12.5px; color: var(--ink-3); margin: 0 0 18px 0;
+}}
 .ledger-item .k {{
-  display: block; font-size: 11px; text-transform: uppercase;
-  letter-spacing: 0.08em; color: var(--ink-3);
+  display: block; font-size: 10.5px; text-transform: uppercase;
+  letter-spacing: 0.07em; color: var(--ink-3); white-space: nowrap;
 }}
 .ledger-item .v {{
-  font-family: var(--mono); font-size: 15px; font-weight: 600; color: var(--ink);
+  font-family: var(--mono); font-size: 14.5px; font-weight: 600; color: var(--ink); white-space: nowrap;
 }}
+.fig-caption strong {{ color: var(--ink); }}
 
 /* Lightbox modal */
 .lightbox {{
@@ -1019,6 +1061,7 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
     <p>In 2024 we showed that diverse nidoviruses and rotaviruses independently captured cellular AKAP7-like 2′,5′-phosphodiesterases (2H-PDEs) at least five times to cleave 2-5A and antagonize host OAS–RNase L signaling (<a href="https://pubmed.ncbi.nlm.nih.gov/38277437/" target="_blank" rel="noopener">Goldstein &amp; Elde, 2024</a>). This interactive supplement archives the complete 2026 re-evaluation conducted with the Gemini 4 family of models, pairing rate-heterogeneous phylogenetics, two-stage 3D structure-guided amino-acid alignments, newly sequenced wildlife genomes, AlphaFold 3 conformational ensembles, and a blind fresh-context three-reviewer audit.</p>
 
     <div class="ledger-row" id="overview-ledger"></div>
+    <div class="ledger-subnote">1.21B tokens (94.3% cache hit) across 6 stratified phases · <a href="#telemetry-section" id="jump-telemetry-link">View full compute &amp; agent telemetry tables →</a></div>
 
     <h2>2024 PNAS conclusion scorecard and new 2026 findings</h2>
     <div class="controls-bar">
@@ -1121,20 +1164,39 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
       </table>
     </div>
 
-    <h2>Compute and agent telemetry</h2>
-    <p>All analyses ran between November 21 and December 25, 2026 inside a portable Conda specification (<code>pnas2024_reanalysis</code>, <code>environment.yml</code>) under fixed random seeds across six stratified project phases (79 total Python scripts, including 67 tracked public scripts and 12 archived/local utilities). The modular raw IQ-TREE 3 replicate/state and five-model AlphaFold 3 archive (715.2 MB uncompressed across four workstream .tar.gz bundles, 2,258 files, with FILE_MANIFEST.csv and SHA256SUMS.txt) is permanently archived on Zenodo (<a href="https://doi.org/10.5281/zenodo.25621024" target="_blank" rel="noopener">10.5281/zenodo.25621024</a>, latest v1.1.0), alongside the versioned repository software release (<a href="https://doi.org/10.5281/zenodo.25620901" target="_blank" rel="noopener">10.5281/zenodo.25620901</a>, latest v1.0.1).</p>
+    <h2 id="telemetry-section">Compute and agent telemetry</h2>
+    <p>All analyses ran between November 21 and December 25, 2026 inside a portable Conda specification (<code>pnas2024_reanalysis</code>, <code>environment.yml</code>) under fixed random seeds across six stratified project phases (79 total Python scripts, including 67 tracked public scripts and 12 archived/local utilities). The modular raw IQ-TREE 3 replicate/state and five-model AlphaFold 3 archive (715.2 MB uncompressed across four workstream .tar.gz bundles, 2,258 files, with FILE_MANIFEST.csv and SHA256SUMS.txt) is permanently archived on Zenodo (<a href="https://doi.org/10.5281/zenodo.25621024" target="_blank" rel="noopener">10.5281/zenodo.25621024</a>, latest v1.1.0 record <a href="https://zenodo.org/records/25645000" target="_blank" rel="noopener">25645000</a>), alongside the versioned repository software release (<a href="https://doi.org/10.5281/zenodo.25620901" target="_blank" rel="noopener">10.5281/zenodo.25620901</a>, latest v1.0.2 record <a href="https://zenodo.org/records/25701471" target="_blank" rel="noopener">25701471</a>).</p>
     <div class="ledger-row" id="telemetry-ledger"></div>
+    <h3>Six-phase stratified workflow telemetry</h3>
     <div class="table-wrap">
       <table class="booktabs" id="telemetry-table">
         <thead>
           <tr>
             <th>Project Phase</th>
             <th class="num">Agents</th>
+            <th class="num">Prompts</th>
             <th class="num">Turns</th>
             <th class="num">Tool Calls</th>
             <th class="num">Total Tokens</th>
             <th class="num">Cache Hit</th>
             <th class="num">Active Work</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <h3>Agent breakdown by functional role group</h3>
+    <div class="table-wrap">
+      <table class="booktabs" id="telemetry-roles-table">
+        <thead>
+          <tr>
+            <th>Functional Role Group</th>
+            <th class="num">Agents</th>
+            <th class="num">Turns</th>
+            <th class="num">Tool Calls</th>
+            <th class="num">Total Tokens</th>
+            <th class="num">Share</th>
+            <th class="num">Cache Hit</th>
           </tr>
         </thead>
         <tbody></tbody>
@@ -1209,15 +1271,22 @@ tabBtns.forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab))
 // Overview Ledger
 const ts = DATA.telemetry_summary;
 document.getElementById("overview-ledger").innerHTML = [
-  ["Project Span", "Nov 21 – Dec 25, 2026"],
-  ["Active Work Time", ts.active_work],
+  ["Project Span", "Nov 21–Dec 25, 2026"],
+  ["Active Work", ts.active_work],
   ["Agents", fmtNum(ts.agents)],
   ["Human Prompts", fmtNum(ts.pi_prompts)],
   ["IQ-TREE 3 Runs", fmtNum(ts.iqtree_runs)],
-  ["AlphaFold 3 Models", fmtNum(ts.af3_models)],
-  ["Publication Figures", "5 Main · 9 Supp"],
-  ["Verified References", fmtNum(DATA.refs.length)],
+  ["AF3 Models", fmtNum(ts.af3_models)],
+  ["Figures", "5 Main · 9 Supp"],
+  ["References", fmtNum(DATA.refs.length)],
 ].map(([k, v]) => `<div class="ledger-item"><span class="k">${{esc(k)}}</span><span class="v">${{esc(v)}}</span></div>`).join("");
+
+document.getElementById("jump-telemetry-link").addEventListener("click", e => {{
+  e.preventDefault();
+  switchTab("methods");
+  const el = document.getElementById("telemetry-section");
+  if (el) el.scrollIntoView({{ behavior: "smooth", block: "start" }});
+}});
 
 // Scorecard
 function renderScorecard(filter) {{
@@ -1248,12 +1317,15 @@ document.querySelectorAll("#scorecard-filters .filter-btn").forEach(btn => {{
 const ALL_FIGS = [...DATA.main_figs, ...DATA.supp_figs];
 let lbIdx = 0;
 const lb = document.getElementById("lightbox");
+function renderLegendHtml(f) {{
+  return f.takeaway ? `<strong>${{esc(f.takeaway)}}</strong> ${{esc(f.caption)}}` : esc(f.caption);
+}}
 function openLightbox(idx) {{
   lbIdx = (idx + ALL_FIGS.length) % ALL_FIGS.length;
   const f = ALL_FIGS[lbIdx];
   document.getElementById("lb-title").textContent = f.id + " · " + f.title;
   document.getElementById("lb-img").src = f.img;
-  document.getElementById("lb-cap").textContent = f.caption;
+  document.getElementById("lb-cap").innerHTML = renderLegendHtml(f);
   lb.classList.add("open");
 }}
 function closeLightbox() {{ lb.classList.remove("open"); }}
@@ -1278,7 +1350,7 @@ document.getElementById("main-figs-list").innerHTML = DATA.main_figs.map((f, i) 
     <div class="fig-frame" onclick="openLightbox(${{i}})">
       <img src="${{f.img}}" alt="${{esc(f.id)}}">
     </div>
-    <div class="fig-caption">${{esc(f.caption)}}</div>
+    <div class="fig-caption">${{renderLegendHtml(f)}}</div>
   </article>
 `).join("");
 
@@ -1297,7 +1369,7 @@ function renderSuppFigs(grp) {{
         <div class="fig-frame" onclick="openLightbox(${{f.globalIdx}})">
           <img src="${{f.img}}" alt="${{esc(f.id)}}">
         </div>
-        <div class="fig-caption">${{esc(f.caption)}}</div>
+        <div class="fig-caption">${{renderLegendHtml(f)}}</div>
       </article>
     `).join("");
 }}
@@ -1542,18 +1614,49 @@ document.getElementById("telemetry-ledger").innerHTML = [
 ].map(([k, v]) => `<div class="ledger-item"><span class="k">${{esc(k)}}</span><span class="v">${{esc(v)}}</span></div>`).join("");
 
 const pRows = DATA.telemetry_phases || [];
+const phaseTotalRow = `<tr>
+  <td><strong>Total (Nov 21 – Dec 25, 2026)</strong></td>
+  <td class="num mono"><strong>${{fmtNum(ts.agents)}}</strong></td>
+  <td class="num mono"><strong>${{fmtNum(ts.pi_prompts)}}</strong></td>
+  <td class="num mono"><strong>${{fmtNum(ts.turns)}}</strong></td>
+  <td class="num mono"><strong>${{fmtNum(ts.tool_calls)}}</strong></td>
+  <td class="num mono"><strong>${{fmtNum(ts.total_tokens)}}</strong></td>
+  <td class="num mono"><strong>${{ts.cache_hit_pct !== undefined ? ts.cache_hit_pct.toFixed(2) + "%" : ""}}</strong></td>
+  <td class="num mono"><strong>${{esc(ts.active_work)}}</strong></td>
+</tr>`;
 document.querySelector("#telemetry-table tbody").innerHTML = pRows.map(p => {{
   const t = p.totals || p;
   return `<tr>
     <td><strong>${{esc(p.label || p.name || "")}}</strong></td>
     <td class="num mono">${{esc(t.active_agents ?? t.agents ?? "")}}</td>
+    <td class="num mono">${{fmtNum(t.prompts)}}</td>
     <td class="num mono">${{fmtNum(t.turns)}}</td>
     <td class="num mono">${{fmtNum(t.tool_calls)}}</td>
     <td class="num mono">${{fmtNum(t.total_all_tokens)}}</td>
-    <td class="num mono">${{t.cache_hit_pct !== undefined ? t.cache_hit_pct.toFixed(1) + "%" : ""}}</td>
+    <td class="num mono">${{t.cache_hit_pct !== undefined ? t.cache_hit_pct.toFixed(2) + "%" : ""}}</td>
     <td class="num mono">${{esc(p.active_work_human || t.active_work_human || "")}}</td>
   </tr>`;
-}}).join("");
+}}).join("") + phaseTotalRow;
+
+const rRows = DATA.telemetry_roles || [];
+const roleTotalRow = `<tr>
+  <td><strong>Total</strong></td>
+  <td class="num mono"><strong>${{fmtNum(ts.agents)}}</strong></td>
+  <td class="num mono"><strong>${{fmtNum(ts.turns)}}</strong></td>
+  <td class="num mono"><strong>${{fmtNum(ts.tool_calls)}}</strong></td>
+  <td class="num mono"><strong>${{fmtNum(ts.total_tokens)}}</strong></td>
+  <td class="num mono"><strong>100.0%</strong></td>
+  <td class="num mono"><strong>${{ts.cache_hit_pct !== undefined ? ts.cache_hit_pct.toFixed(2) + "%" : ""}}</strong></td>
+</tr>`;
+document.querySelector("#telemetry-roles-table tbody").innerHTML = rRows.map(r => `<tr>
+  <td><strong>${{esc(r.role_group)}}</strong></td>
+  <td class="num mono">${{fmtNum(r.n_agents)}}</td>
+  <td class="num mono">${{fmtNum(r.turns)}}</td>
+  <td class="num mono">${{fmtNum(r.tool_calls)}}</td>
+  <td class="num mono">${{fmtNum(r.total_tokens)}}</td>
+  <td class="num mono">${{r.share_pct.toFixed(1)}}%</td>
+  <td class="num mono">${{r.cache_hit_pct.toFixed(2)}}%</td>
+</tr>`).join("") + roleTotalRow;
 
 // References
 function renderRefs() {{

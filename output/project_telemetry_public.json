@@ -41,7 +41,7 @@
       "label": "Phase 1: Initial Autonomous Reanalysis Sprint (WS1–3c + 2VFK Audit + Dashboard)",
       "start_utc": null,
       "end_utc": "2026-11-22T08:26:50Z",
-      "description": "WS1 phylogenetics, WS2 AKAP7 provenance/ASR (`2VFK` Rat vs `5JJ2` Human), WS3/3b/3c structures & 24-job AF3 batch, 15 verifier audit rounds, Master Methods, and interactive offline dashboard build.",
+      "description": "WS1 phylogenetics, WS2 AKAP7 provenance/ASR (`2VFK` Rat vs `5JJ2` Human), WS3/3b/3c structures & 25-job AF3 batch, 15 verifier audit rounds, Master Methods, and interactive offline dashboard build.",
       "n_active_agents": 6,
       "planner_turns": 1528,
       "tool_calls_count": 2253,

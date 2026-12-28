@@ -127,6 +127,12 @@ jobs:
               assert "/Users/" not in txt, f"Hardcoded local /Users/ path in {doc}"
               assert ".gemini" not in txt, f"Local .gemini path in {doc}"
               assert "file://" not in txt, f"Local file:// URI in {doc}"
+              assert "claude" not in txt.lower(), f"Internal prior-run reference in {doc}"
 
-          print(f"OK: original_data (83 files), {len(expected_pngs)} PNGs, {len(scan_scripts)} scripts, public docs, and path hygiene verified.")
+          for md in sorted(Path("results").rglob("*.md")):
+              txt = md.read_text(encoding="utf-8")
+              assert "claude_reanalysis" not in txt, f"Excluded directory reference in {md}"
+              assert "claude" not in txt.lower(), f"Internal prior-run reference in {md}"
+
+          print(f"OK: original_data (83 files), {len(expected_pngs)} PNGs, {len(scan_scripts)} scripts, public docs, results/*.md, and path hygiene verified.")
           PY
