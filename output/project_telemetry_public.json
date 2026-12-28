@@ -409,11 +409,11 @@
       ]
     },
     {
-      "phase_id": "phase_5_figures_preprint_and_blog",
-      "label": "Phase 5: RVA VP3 6O6B Audit, 12 Publication Figures, Preprint Draft & Blog Package",
+      "phase_id": "phase_5_figures_writing_and_audit",
+      "label": "Phase 5: RVA VP3 6O6B Audit, 12 Publication Figures & Initial Drafts",
       "start_utc": "2026-11-25T08:35:07Z",
       "end_utc": "2026-12-12T07:46:42Z",
-      "description": "Cryo-EM `PDB 6O6B` VP3 contact & RTPase audit, full doc scrub, unified journal aesthetic + 12 visually inspected publication figures (4 Main + 8 Supplemental), complete `PREPRINT_DRAFT_v1.md`, human–AI collaboration essay, condensed transcript, and final QA.",
+      "description": "Cryo-EM `PDB 6O6B` VP3 contact & RTPase audit, full doc scrub, unified journal aesthetic + 12 visually inspected publication figures (4 Main + 8 Supplemental), complete initial research-note drafts, condensed transcript, and final QA.",
       "n_active_agents": 6,
       "planner_turns": 664,
       "tool_calls_count": 1336,
@@ -978,7 +978,7 @@
           "wall_clock_span_sec": 31851.0,
           "active_work_sec": 20526.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 1729,
           "planner_turns": 505,
           "tool_calls_count": 995,
@@ -1121,7 +1121,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -1264,7 +1264,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -1407,7 +1407,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -1549,7 +1549,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 110,
           "planner_turns": 33,
           "tool_calls_count": 61,
@@ -1691,7 +1691,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -1833,7 +1833,7 @@
           "wall_clock_span_sec": 1916.0,
           "active_work_sec": 1916.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 184,
           "planner_turns": 56,
           "tool_calls_count": 90,
@@ -1976,7 +1976,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -2118,7 +2118,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -2261,7 +2261,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -2404,7 +2404,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -2547,7 +2547,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -2689,7 +2689,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 165,
           "planner_turns": 43,
           "tool_calls_count": 100,
@@ -2832,7 +2832,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -2975,7 +2975,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -3116,7 +3116,7 @@
           "wall_clock_span_sec": 1258.0,
           "active_work_sec": 1258.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -3256,7 +3256,7 @@
           "wall_clock_span_sec": 745.0,
           "active_work_sec": 745.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -3398,7 +3398,7 @@
           "wall_clock_span_sec": 1005.0,
           "active_work_sec": 1005.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -3541,7 +3541,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -3683,7 +3683,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 31,
           "planner_turns": 10,
           "tool_calls_count": 17,
@@ -3826,7 +3826,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -3969,7 +3969,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -4111,7 +4111,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -4253,7 +4253,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,
@@ -4390,7 +4390,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 92,
           "planner_turns": 17,
           "tool_calls_count": 73,
@@ -4533,7 +4533,7 @@
           "wall_clock_span_sec": null,
           "active_work_sec": 0.0
         },
-        "phase_5_figures_preprint_and_blog": {
+        "phase_5_figures_writing_and_audit": {
           "total_steps": 0,
           "planner_turns": 0,
           "tool_calls_count": 0,

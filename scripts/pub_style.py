@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Unified Publication Aesthetic System for Goldstein & Elde (2024) 2026 Reanalysis
-and Extension Preprint (6 Main Figures + 5 Lean Supplemental Figures).
+and Extension Research Note (5 Main Figures + 9 Supplemental Figures).
 
 Hard visual rules (locked by PI):
   - Pure crisp white background (#FFFFFF)

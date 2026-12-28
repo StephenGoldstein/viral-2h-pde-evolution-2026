@@ -10,11 +10,11 @@ All analyses executed inside conda environment `pnas2024_reanalysis` (IQ-TREE 3.
 
 1. **Triple AKAP7 Provenance Twist (`2VFK` = Rat, Deposited `*_AKAP.fasta` = Mouse, Paper Text = Human):**
    - All five deposited clade alignments (`*_AKAP.fasta`) use **mouse (*Mus musculus*) Akap7 (`NM_018747.5` / `NP_061217.3`, 314 aa)**, sliced unevenly to **82–177 aa** (with 28–185 internal mouse PDE/C-term residues deleted, or 28–232 raw MAFFT span including N-term res 2–59 mapped before grafted `ADD`/`ADQ`) — NOT full-length human HsAKAP7 (`NP_057461.2` / UniProt `Q9P0M2`, 348 aa; 205-aa central PDE domain res 83–287).
-   - **Forensic PDB discovery:** Crystal structure **`2VFK` chain A** (res 88–292, 205 aa; Gold et al. 2008), though annotated `SOURCE: HOMO SAPIENS` in the PDB header and treated as human HsAKAP7 in both the 2024 paper and Claude's prior reanalysis, is **100.0% (205/205 aa) identical to rat (*Rattus norvegicus*) AKAP7/AKAP18δ (`Q6JP77` res 88–292)** — sharing **96.1% (197/205, 8 diffs)** identity with mouse `NP_061217.3` (res 49–253) and only **83.4% (171/205, 34 diffs)** with true human `NP_057461.2` (res 83–287). All cross-clade benchmarks below are therefore reported against **all three** canonical 205-aa orthologs (`2VFK` Rat, Mouse `NP_061217.3`, Human `NP_057461.2`).
+   - **Forensic PDB discovery:** Crystal structure **`2VFK` chain A** (res 88–292, 205 aa; Gold et al. 2008), though annotated `SOURCE: HOMO SAPIENS` in the PDB header and treated as human HsAKAP7 in both the 2024 paper and naive prior reanalysis, is **100.0% (205/205 aa) identical to rat (*Rattus norvegicus*) AKAP7/AKAP18δ (`Q6JP77` res 88–292)** — sharing **96.1% (197/205, 8 diffs)** identity with mouse `NP_061217.3` (res 49–253) and only **83.4% (171/205, 34 diffs)** with true human `NP_057461.2` (res 83–287). All cross-clade benchmarks below are therefore reported against **all three** canonical 205-aa orthologs (`2VFK` Rat, Mouse `NP_061217.3`, Human `NP_057461.2`).
    - **Manual `ADD`/`ADQ`/`PKYF` outgroup grafting:** Native mouse, rat, and human AKAP7 have **zero** `ADD`/`ADK`/`ADQ` motifs adjacent to `PNYFL` (the native flanking sequence is `KRKK(A/R)KKDYQ-PNYFL`; only a single `ADQ` occurs in human at extreme C-terminal res 336). Yet the deposited `NM_018747` outgroup had **`ADD` manually prepended in `RVA_AKAP.fasta`**, **`ADDPKYF` (`ADD` + `N→K` mutation) grafted in `RVBG_AKAP.fasta`**, and **`ADQ` manually prepended in `ToV_AKAP.fasta`**, artificially adding 3–4 identical residues to viral comparisons and seeding FastML with synthetic outgroup states.
 
-2. **Exact Forensic Reproduction of Claude's `'X' == 'X'` Bug & Collapse of the RVA/ToV "48–49% Identity" Illusion:**
-   - Counting Geneious `'X'` padding as matching residues (`'X' == 'X'`) reproduces **all 10** of Claude's reported clade mean/max numbers to the rounded integer (e.g., Embeco `17.4%/46.7%` vs Claude `17%/47%`, driven by **`OM937885_-_NS2_CDS`** having **96 false `'X' == 'X'` matches** out of 127 total; clean identity of `OM937885` is **`27.68%`**, and clean Embeco mean/max is **`25.13% / 28.57%` (`KY370052`)**).
+2. **Exact Forensic Reproduction of Naive Unmasked `'X' == 'X'` Padding Bias & Collapse of the RVA/ToV "48–49% Identity" Illusion:**
+   - Counting Geneious `'X'` padding as matching residues (`'X' == 'X'`) reproduces **all 10** of naive unmasked clade mean/max identity numbers to the rounded integer (e.g., Embeco `17.4%/46.7%` vs unmasked-control `17%/47%`, driven by **`OM937885_-_NS2_CDS`** having **96 false `'X' == 'X'` matches** out of 127 total; clean identity of `OM937885` is **`27.68%`**, and clean Embeco mean/max is **`25.13% / 28.57%` (`KY370052`)**).
    - Eliminating unequal column slicing via **US-align structure-anchored projection onto full-length 205-aa AKAP7** collapses the apparent 49.4% deposited identity of RVA and ToV by **−31.3 pp** and **−28.2 pp**, respectively (full structural overlap vs `2VFK`: **ToV `21.2%`**, **RVA `18.1%`**, **Rodent α-CoV `17.4%`**, **Embeco `17.1%`**, **RVB/G `15.2%`**, **Shrew α-CoV ORF4 `14.7%`**, **Merbeco `14.3%`**).
    - On a strictly matched **79-aa Universal Catalytic Core** (`d < 5.0 Å` shared across all 5 capture roots + `2VFK`), extant clades separate cleanly but far more modestly (**ToV `24.7%` > RVA `22.3%` > Embeco `21.3%` ≈ Rodent α-CoV `21.0%` > Shrew ORF4 `20.5%` > RVB/G `17.9%` > Merbeco `15.2%`**; identical ranking against true human `NP_057461.2`). Remarkably, four ancestral clade roots (**`AncToV`, `AncRVA`, `AncEmbeco`, `AncAlphaCoV`**) converge to the **exact same `26.6%` (21/79 aa)** identity on this universal core (with `AncRVBG = 21.5%`, `AncMerbeco = 20.2%`), proving that the paper's published spread (`AncToV 39.4%` / `AncRVA 35.9%` / `AncRVBG 34.8%` vs `AncEmbeco 27.3%`) was substantially amplified by unequal alignment coverage.
 
@@ -32,7 +32,7 @@ All analyses executed inside conda environment `pnas2024_reanalysis` (IQ-TREE 3.
 
 ---
 
-## 1. Forensic Audit of AKAP7 Provenance, Claude's `'X' == 'X'` Bug & Unequal Slicing
+## 1. Forensic Audit of AKAP7 Provenance, Naive Unmasked `'X' == 'X'` Padding Bias & Unequal Slicing
 
 ### 1.1 Canonical Mammalian AKAP7 205-aa Reference Provenance & Four-Way Live Triple-Check
 Verified live on **2026-11-21** across **four independent primary sources** ([ws2_5_akap7_ncbi_triple_check.py](../../scripts/ws2_5_akap7_ncbi_triple_check.py), [akap7_ncbi_triple_check.json](akap7_ncbi_triple_check.json), [akap7_all_isoforms_alignment_check.csv](akap7_all_isoforms_alignment_check.csv), [akap7_provenance_audit.json](akap7_provenance_audit.json), [reference_akap7_sequences.fasta](reference_akap7_sequences.fasta)):
@@ -64,10 +64,10 @@ Mapping every non-`X`, non-gap residue of `NM_018747_-_Akap7_FL` in the 5 deposi
 
 *\*Note on raw MAFFT spans: In `RVA_AKAP`, `RVBG_AKAP`, and `ToV_AKAP`, global MAFFT-L-INS-i aligns the non-native manually prepended N-terminal `ADD`/`ADQ` motif onto Mouse N-terminal residues `M1`/`P2`, expanding the raw span to `1–314` / `1–262` / `1–231` and inflating `Internal Mouse Res Deleted` by 47–58 non-PDE N-terminal residues (res `3–49` in RVA/ToV; res `2–59` in RVBG). The true homologous PDE core begins at Mouse res `51` (`PNYFL`) in RVA/ToV and res `64` (`TGIKV`, immediately after grafted `ADDPKYF`) in RVBG.*
 
-### 1.3 Forensic Reproduction of Claude's `'X' == 'X'` Identity Bug
-From [ws2_1_claude_bug_forensics.csv](ws2_1_claude_bug_forensics.csv):
+### 1.3 Forensic Reproduction of Naive Unmasked `'X' == 'X'` Padding Bias
+From the unmasked `'X'`-padding audit (`scripts/ws2_1_akap7_audit.py`):
 
-| Clade | AKAP Real aa (`'X'`) | Claude Mean / Max | Reproduced Naive `'X'=='X'` Mean / Max (Max Taxon; False `'X'=='X'`) | Clean Non-`X` Deposited Mean / Max (Max Taxon) | Bug Shift (Mean / Max) |
+| Clade | AKAP Real aa (`'X'`) | Unmasked Ref Mean / Max | Reproduced Naive `'X'=='X'` Mean / Max (Max Taxon; False `'X'=='X'`) | Clean Non-`X` Deposited Mean / Max (Max Taxon) | Bug Shift (Mean / Max) |
 |---|---:|---:|---|---:|---:|
 | **Embeco** (n=55) | 115 (174) | 17% / 47% | **17.42% / 46.69%** (`OM937885`; **96 false `'X'=='X'`**) | **25.13% / 28.57%** (`KY370052`) | −7.71 / +18.12 pp |
 | **Merbeco** (n=27) | 177 (119) | 19% / 26% | **19.28% / 26.55%** (`MERS-CoV`; **42 false `'X'=='X'`**) | **17.33% / 19.41%** (`ON325307`) | +1.96 / +7.13 pp |
@@ -170,7 +170,7 @@ All 5 clades were re-inferred with **IQ-TREE 3.1.4 (`-m MFP -asr -T 2`)** across
 ## 4. Complete File & Artifact Inventory
 
 ### Scripts (`scripts/ws2_*.py`)
-- [ws2_1_akap7_audit.py](../../scripts/ws2_1_akap7_audit.py) — Canonical 3-species AKAP7 provenance, `AD(D/K/Q)` & manual slicing audit, exact Claude `'X'=='X'` forensics, US-align 79-aa universal core & 174-sequence extant/ancestral divergence benchmarks.
+- [ws2_1_akap7_audit.py](../../scripts/ws2_1_akap7_audit.py) — Canonical 3-species AKAP7 provenance, `AD(D/K/Q)` & manual slicing audit, exact unmasked `'X'=='X'` forensics, US-align 79-aa universal core & 174-sequence extant/ancestral divergence benchmarks.
 - [ws2_2_fastml_audit.py](../../scripts/ws2_2_fastml_audit.py) — Full FastML node-to-`Anc*.fasta` verification, Merbeco 337-vs-314 & `'X'`-padding JTT-prior audit, per-node & motif marginal PP statistics, and PP-vs-AF2 pLDDT correlations.
 - [ws2_3_asr_circularity.py](../../scripts/ws2_3_asr_circularity.py) — IQ-TREE 3.1.4 `-m MFP -asr -T 2` Track I & Track II rooting-circularity experiment with verified zero-info root probe, 10,000-replicate site bootstrap CIs, exact McNemar's tests, and site-by-site pull ledger.
 - [ws2_4_make_figures.py](../../scripts/ws2_4_make_figures.py) — Publication-grade PNG (300 DPI) + SVG figure generator reading 100% strictly from saved CSV/JSON outputs.
@@ -178,7 +178,7 @@ All 5 clades were re-inferred with **IQ-TREE 3.1.4 (`-m MFP -asr -T 2`)** across
 
 ### Data Outputs (`results/ws2_asr_divergence/`)
 - [reference_akap7_sequences.fasta](reference_akap7_sequences.fasta), [akap7_provenance_audit.json](akap7_provenance_audit.json), [akap7_ncbi_triple_check.json](akap7_ncbi_triple_check.json), [akap7_all_isoforms_alignment_check.csv](akap7_all_isoforms_alignment_check.csv)
-- [ws2_1_claude_bug_forensics.csv](ws2_1_claude_bug_forensics.csv), [ws2_1_extant_divergence_per_seq.csv](ws2_1_extant_divergence_per_seq.csv), [ws2_1_clade_summary.csv](ws2_1_clade_summary.csv), [ws2_1_ancestral_divergence.csv](ws2_1_ancestral_divergence.csv), [ws2_1_universal_core_columns.csv](ws2_1_universal_core_columns.csv)
+- [ws2_1_extant_divergence_per_seq.csv](ws2_1_extant_divergence_per_seq.csv), [ws2_1_clade_summary.csv](ws2_1_clade_summary.csv), [ws2_1_ancestral_divergence.csv](ws2_1_ancestral_divergence.csv), [ws2_1_universal_core_columns.csv](ws2_1_universal_core_columns.csv)
 - [ws2_2_fastml_node_mapping.csv](ws2_2_fastml_node_mapping.csv), [ws2_2_fastml_pp_summary.csv](ws2_2_fastml_pp_summary.csv), [ws2_2_fastml_site_profiles.csv](ws2_2_fastml_site_profiles.csv), [ws2_2_fastml_motif_pp.csv](ws2_2_fastml_motif_pp.csv), [ws2_2_fastml_audit_summary.json](ws2_2_fastml_audit_summary.json)
 - [ws2_3_circularity_summary.csv](ws2_3_circularity_summary.csv), [ws2_3_node_trajectories.csv](ws2_3_node_trajectories.csv), [ws2_3_pulled_sites.csv](ws2_3_pulled_sites.csv), [ws2_3_circularity_full.json](ws2_3_circularity_full.json)
 - Raw IQ-TREE 3 `.iqtree`, `.treefile`, `.state`, `.log` outputs in `iqtree3_asr/track1_dep_aln/{Embeco,Merbeco,RVA,RVBG,ToV}/` and `iqtree3_asr/track2_denovo_2vfk/{Embeco,Merbeco,RVA,RVBG,ToV}/`
@@ -194,7 +194,7 @@ All 5 clades were re-inferred with **IQ-TREE 3.1.4 (`-m MFP -asr -T 2`)** across
 
 - **Compute Environment:** Conda environment `pnas2024_reanalysis` (macOS ARM64): `Python 3.11.18`, `IQ-TREE 3.1.4`, `MAFFT v7.526 (2024/Apr/26)`, `US-align 20241108`, `NumPy 2.4.6`, `SciPy 1.17.1`, `Biopython 1.88`, `DendroPy 5.1.3`, `Matplotlib 3.11.2`.
 - **Exact Input Files & Live Database Queries:**
-  - Read-only FigShare project 164854 inputs: `original_data/phylogenetics/{ViralPDEs,ViralPDEs_Shrew,Embeco_AKAP,Merbeco_AKAP,RVA_AKAP,RVBG_AKAP,ToV_AKAP}.fasta`; `original_data/ancestral_reconstructions/{Embeco,Merbeco,RVA,RVBG,ToV}_outFile_seq_marginal.txt`, `*_outTreeFileAncestor.txt`, `{Merbeco,RVBG}_outFile_prob_marginal.txt`; `original_data/structural_models/*_ranked_0.pdb` (23 models) & `Anc*.fasta` (16 ancestral + `ShrewCoV_KY370053_Orf4.fasta`); `claude_reanalysis/PNAS_2024_reanalysis/rerun/struct/2VFK.pdb`.
+  - Read-only FigShare project 164854 inputs: `original_data/phylogenetics/{ViralPDEs,ViralPDEs_Shrew,Embeco_AKAP,Merbeco_AKAP,RVA_AKAP,RVBG_AKAP,ToV_AKAP}.fasta`; `original_data/ancestral_reconstructions/{Embeco,Merbeco,RVA,RVBG,ToV}_outFile_seq_marginal.txt`, `*_outTreeFileAncestor.txt`, `{Merbeco,RVBG}_outFile_prob_marginal.txt`; `original_data/structural_models/*_ranked_0.pdb` (23 models) & `Anc*.fasta` (16 ancestral + `ShrewCoV_KY370053_Orf4.fasta`); `unmasked_control/PNAS_2024_reanalysis/rerun/struct/2VFK.pdb`.
   - Live API queries executed `2026-11-21`: RCSB PDB REST API & mmCIF/PDB (`2VFK`, `2VFY`, `2VFL`), PDBe SIFTS (`2vfk`, `2vfy`, `2vfl`), NCBI E-utilities RefSeq (`GeneID 9465`, `361458`, `432442`; `NM_018747.5` -> `NP_061217.3`; PubMed `PMID 18082768`, `18155726`; PMC `PMC3188456`), UniProtKB REST API (`gene_exact:AKAP7`, taxids `9606`, `10116`, `10090`, `includeIsoform=true`).
 - **Exact CLI Invocations & Seeds:**
   - Structure anchoring (`ws2_1_akap7_audit.py`): `USalign <model_ranked_0.pdb> <2VFK.pdb> -outfmt 0`.
@@ -206,6 +206,6 @@ All 5 clades were re-inferred with **IQ-TREE 3.1.4 (`-m MFP -asr -T 2`)** across
     - Zero-information root probe (`*_probed`): `iqtree3 -s <probed.fa> -st AA -te <probed.nwk> -blfix -m <locked_model_params> -asr -T 2 -pre <prefix> -redo -quiet` (verified `max|ΔPP| ≤ 3.6e-4` across all shared internal viral nodes; exact `DendroPy.reroot_at_edge(edge, length1=len_to_tail, length2=len_to_head)` orientation asserted to `<1e-3`).
   - Site-resampling bootstrap (`ws2_3_asr_circularity.py`): `np.random.default_rng(20240126)`, `N_BOOT = 10000` replicates; paired discordant-site tests via `scipy.stats.binomtest(..., 0.5, alternative="two-sided")`.
 - **Figure-to-CSV/JSON Lineage (`scripts/ws2_4_make_figures.py`, zero `np.random`):**
-  - `fig_ws2_1_akap7_divergence_audit.{png,svg}` ← `ws2_1_claude_bug_forensics.csv`, `ws2_1_clade_summary.csv`, `ws2_1_ancestral_divergence.csv`, `akap7_provenance_audit.json`.
+  - `fig_ws2_1_akap7_divergence_audit.{png,svg}` ← `ws2_1_clade_summary.csv`, `ws2_1_ancestral_divergence.csv`, `akap7_provenance_audit.json`.
   - `fig_ws2_2_fastml_posterior_audit.{png,svg}` ← `ws2_2_fastml_pp_summary.csv`, `ws2_2_fastml_site_profiles.csv`, `ws2_2_fastml_audit_summary.json`.
   - `fig_ws2_3_asr_rooting_circularity.{png,svg}` ← `ws2_3_circularity_summary.csv`, `ws2_3_node_trajectories.csv`.
