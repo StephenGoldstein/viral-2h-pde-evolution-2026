@@ -61,7 +61,7 @@ def load_json(filename: str) -> dict:
 
 
 def make_fig1_akap7_audit():
-    forensics = load_csv("ws2_1_claude_bug_forensics.csv")
+    forensics = load_csv("ws2_1_unmasked_x_padding_audit.csv")
     clade_sum = load_csv("ws2_1_clade_summary.csv")
     anc_div = load_csv("ws2_1_ancestral_divergence.csv")
     prov = load_json("akap7_provenance_audit.json")
@@ -69,7 +69,7 @@ def make_fig1_akap7_audit():
     fig, axes = plt.subplots(1, 3, figsize=(17.2, 5.4))
 
     # ------------------------------------------------------------------
-    # Panel A: Forensic reproduction & fix of Claude's 'X' == 'X' bug
+    # Panel A: Forensic reproduction & fix of naive unmasked 'X' == 'X' padding bias
     # ------------------------------------------------------------------
     ax = axes[0]
     order_a = ["Embeco", "Merbeco", "RVBG", "RVA", "ToV"]
@@ -82,9 +82,9 @@ def make_fig1_akap7_audit():
     clean_mean = [float(fmap[c]["clean_deposited_mean_pct"]) for c in order_a]
     clean_max = [float(fmap[c]["clean_deposited_max_pct"]) for c in order_a]
 
-    ax.bar(x - 1.5 * w, naive_mean, w, label="Naive 'X'=='X' mean (Claude)", color="#D55E00", alpha=0.88)
+    ax.bar(x - 1.5 * w, naive_mean, w, label="Naive 'X'=='X' mean (unmasked)", color="#D55E00", alpha=0.88)
     ax.bar(x - 0.5 * w, clean_mean, w, label="Clean non-X mean (deposited)", color="#0072B2", alpha=0.90)
-    ax.bar(x + 0.5 * w, naive_max, w, label="Naive 'X'=='X' max (Claude)", color="#E69F00", alpha=0.85, hatch="//", edgecolor="#7F3C00", linewidth=0.5)
+    ax.bar(x + 0.5 * w, naive_max, w, label="Naive 'X'=='X' max (unmasked)", color="#E69F00", alpha=0.85, hatch="//", edgecolor="#7F3C00", linewidth=0.5)
     ax.bar(x + 1.5 * w, clean_max, w, label="Clean non-X max (deposited)", color="#56B4E9", alpha=0.92, edgecolor="#004C78", linewidth=0.5)
 
     # Annotate OM937885 smoking gun dynamically from JSON
@@ -103,7 +103,7 @@ def make_fig1_akap7_audit():
     ax.set_xticklabels([f"{c}\n({fmap[c]['akap_real_aa']} aa)" for c in order_a])
     ax.set_ylabel("% Amino Acid Identity to Deposited NM_018747")
     ax.set_ylim(0, 64)
-    ax.set_title("A. Forensic Audit of Claude's 'X'=='X' Bug\n(Deposited Clade Alignments; Unequal Slicing)", pad=8)
+    ax.set_title("A. Forensic Audit of Naive 'X'=='X' Padding Bias\n(Deposited Clade Alignments; Unequal Slicing)", pad=8)
     ax.legend(loc="upper right", frameon=True, framealpha=0.92, fontsize=7.3)
     ax.grid(axis="y", linestyle=":", alpha=0.4)
 

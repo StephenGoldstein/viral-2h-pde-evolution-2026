@@ -228,7 +228,7 @@ def make_fig1():
     ax.grid(axis="x", alpha=0.25)
 
     tm_handles = [
-        plt.Line2D([0], [0], marker="o", color="#444444", markerfacecolor="white", markeredgewidth=1.6, ls="none", ms=6.5, label="TM_norm_AKAP7 (L=205, Claude-only)"),
+        plt.Line2D([0], [0], marker="o", color="#444444", markerfacecolor="white", markeredgewidth=1.6, ls="none", ms=6.5, label="TM_norm_AKAP7 (L=205, host-only norm)"),
         plt.Line2D([0], [0], marker="o", color="#444444", markerfacecolor="#444444", ls="none", ms=6.5, label="TM_norm_viral (L=viral domain)"),
     ]
     # Placed cleanly below Panel D so ShrewOrf4 hollow marker (0.484) and dumbbell are 100% unobstructed!

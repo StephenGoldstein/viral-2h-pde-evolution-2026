@@ -241,13 +241,13 @@ def build_payload() -> dict:
     g1_raw = read_csv_rows("results/ws3c_af3_validation/group1_rvbg_ensemble_summary.csv")
     keep_g1 = [
         ("RVBactive_GU391303_apo", "RVBactive GU391303 (ligand-free)"),
-        ("AncRVBG_N1_AMP", "AncRVBG Node 1"),
-        ("AncRVG_N2_AMP", "AncRVG Node 2"),
-        ("RVG_Duck_MT894415_AMP", "Duck MT894415"),
-        ("RVG_Gull_PP239051_AMP", "Black-headed Gull PP239051"),
-        ("RVG_Avocet_MH453852_AMP", "Red-necked Avocet MH453852"),
-        ("AncRVG_Phase2_N5_HMRHMN_AMP", "Anc(HMR+HMN) Node 13"),
-        ("RVG_Pigeon_KC876012_AMP", "Pigeon KC876012"),
+        ("AncRVBG_N1_AMP", "AncRVBG Node 1 (+5′-AMP, backbone)"),
+        ("AncRVG_N2_AMP", "AncRVG Node 2 (+5′-AMP, backbone)"),
+        ("RVG_Duck_MT894415_AMP", "Duck MT894415 (+5′-AMP, backbone)"),
+        ("RVG_Gull_PP239051_AMP", "Black-headed Gull PP239051 (+5′-AMP, backbone)"),
+        ("RVG_Avocet_MH453852_AMP", "Red-necked Avocet MH453852 (+5′-AMP, backbone)"),
+        ("AncRVG_Phase2_N5_HMRHMN_AMP", "Anc(HMR+HMN) Node 13 (+5′-AMP, backbone)"),
+        ("RVG_Pigeon_KC876012_AMP", "Pigeon KC876012 (+5′-AMP, backbone)"),
         ("RVGinactive_NC021589_apo", "RVGinactive Chicken NC_021589 (ligand-free)"),
     ]
     g1_idx = {r["job_name"]: r for r in g1_raw}
@@ -267,9 +267,9 @@ def build_payload() -> dict:
             "ptm": fnum(r["mean_ptm"], 3),
         })
 
-    # 6. RVB/RVG Codon Selection (dN/dS) & Position 90 Codon ASR
+    # 6. RVB/RVG Codon Selection (dN/dS) & Position 90 Codon ASR (empirically unsaturated clades only; RVG_Duck_HMT excluded per saturation audit)
     omega_raw = read_csv_rows("results/ws3b_rvbg_deep_dive/evolution/codon_selection_clade_ml_omega.csv")
-    keep_om = {"RVB_Human", "RVB_BovCapEq", "RVG_Duck_HMT", "RVG_Pigeon_Goose_HMR", "RVG_Galliform_HMN"}
+    keep_om = {"RVB_Human", "RVB_BovCapEq", "RVG_Pigeon_Goose_HMR", "RVG_Galliform_HMN"}
     omega_rows = []
     for r in omega_raw:
         if r["clade_id"] not in keep_om:
@@ -482,7 +482,7 @@ def build_payload() -> dict:
             "title": "Progressive active-site degradation of avian Rotavirus G PDEs alongside strong purifying selection",
             "file": "Fig4_RVG_Cascade_Flagship.png",
             "script": "scripts/pub_02_main_figs_3_4.py",
-            "caption": "Expanded 34-taxon RVB/RVG VP3 phylogeny annotated with Motif 2 states and Ser90 codon ASR (A), ligand-free superposition of RVBactive and RVGinactive highlighting trailing loop 93–98 displacement and active-site widening (B), stepwise widening trajectory across five-model AlphaFold 3 ensembles (C), and saturation-audited purifying selection dN/dS on inactive avian RVG PDEs versus VP3 backbones (D).",
+            "caption": "Expanded 34-taxon RVB/RVG VP3 phylogeny annotated with Motif 2 states and Ser90 codon ASR (A), ligand-free superposition of RVBactive and RVGinactive highlighting trailing loop 93–98 displacement and active-site widening (B), five-model AlphaFold 3 protein-backbone widening trajectory across ligand-free endpoints and +5′-AMP intermediate ensembles with ligand contacts excluded (C), and saturation-audited purifying selection dN/dS across empirically unsaturated clades versus VP3 backbones (D).",
             "img": encode_png(FIG_DIR / "Fig4_RVG_Cascade_Flagship.png", max_w=1600),
         },
         {
@@ -491,7 +491,7 @@ def build_payload() -> dict:
             "title": "AKAP7-derived scaffold motifs and convergent viral A-(D/E)-x and R-loop E→Q co-evolution",
             "file": "Fig5_Motif_Coevolution.png",
             "script": "scripts/pub_05_main_fig_5_motifs.py",
-            "caption": "AKAP7-family motif specificity across 209 2H-PDEs and lineage-level A-(D/E)-x × R-loop E→Q concordance (4/4 vs 0/2, exact Fisher p = 0.067 across six established lineages; 5/5 vs 0/2, p = 0.048 conditionally if Sobecovirus is an independent sixth capture) (A), PyMOL superposition of cellular AKAP7 (2VFK with 5′-AMP) and viral RVA VP3 (4RPT) highlighting all four conserved scaffold motifs in 3D (B), zoomed-in experimental pocket views comparing AKAP7 2VFK Y88–G216 and E217–R219 against viral RVA VP3 A694-D695 hydrogen-bonding G789 and Q790 (C), and mammalian AKAP7 proximal composition (n = 17, 0/785 AD dipeptides, A 2.6× depleted) paired with full-length viral domain contexts (D).",
+            "caption": "AKAP7-family motif specificity across 208 plotted 2H-PDEs (degraded Soracovirus KY370053 omitted from the 209-sequence audit) and lineage-level A-(D/E)-x × R-loop E→Q concordance (4/4 vs 0/2, exact Fisher p = 0.067 across six established lineages; 5/5 vs 0/2, p = 0.048 conditionally if Sobecovirus is an independent sixth capture) (A), PyMOL superposition of cellular AKAP7 (2VFK with 5′-AMP) and viral RVA VP3 (4RPT) highlighting all four conserved scaffold motifs in 3D (B), zoomed-in experimental pocket views comparing AKAP7 2VFK Y88–G216 and E217–R219 against viral RVA VP3 cryo-EM 6O6B A694-D695 hydrogen-bonding G789 and Q790 (C), and conserved 45-aa mammalian AKAP7 proximal cassette composition (n = 17, 0/785 AD dipeptides, A 2.6× depleted) paired with full-length N-terminal (84 aa in human AKAP7) and viral domain contexts (D).",
             "img": encode_png(FIG_DIR / "Fig5_Motif_Coevolution.png", max_w=1600),
         },
     ]
@@ -623,7 +623,7 @@ def build_payload() -> dict:
             "claim_2024": "Loss of catalytic activity in avian RVG PDE despite conserved global fold",
             "verdict": "Confirmed and extended",
             "confidence": "High (selection) · Moderate (epistasis)",
-            "evidence": "Ligand-free AF2 and five-model AF3 ensembles reveal localized 2.6–3.2 Å remodeling of trailing loop 93–98 widening the active-site cleft backbone from 7.04 to 9.37 Å before parallel S90R/S90N inactivation, followed by >90% protein-level purifying selection in pigeon/goose and galliform PDEs (dN/dS = 0.097–0.104, p < 1e-25, 0/10 truncations).",
+            "evidence": "Ligand-free AF2 models, ligand-free AF3 endpoints, and intermediate AF3 protein backbones (ligand contacts excluded; matched endpoint apo-vs-AMP shift 0.05–0.15 Å) reveal localized 2.6–3.2 Å trailing-loop remodeling widening the cleft from 7.04 Å (RVB) through divergent-loop duck/gull RVGs (8.86–9.19 Å) and Avocet (9.12 Å) to 9.37 Å (chicken RVG) before parallel S90R/S90N loss, followed by >90% purifying selection in pigeon/goose and galliform PDEs (dN/dS = 0.097–0.104, p < 1e-25, 0/10 truncations).",
             "target_tab": "main-figs",
         },
         {
@@ -666,8 +666,8 @@ def build_payload() -> dict:
 
     qc_log = [
         ("QC-1", "Invalid PMSF ΔBIC = −551.4 accounting", "IQ-TREE counts 19 × L site frequencies as k = 0 parameters in PMSF BIC, inflating mixture-model scores.", "Replaced primary trees with symmetric BIC-optimal homogeneous MFP models (JTT+F+I+G4 and Q.INSECT+I+R4); verified strict reciprocal-monophyly H2b AU test (p = 0.409)."),
-        ("QC-2", "Cross-family 7.37 Å active-site cleft ceiling falsified", "Active MHV NS2 experimental crystal PDB 4Z5V spans 9.01–9.35 Å hydroxyl spacing, breaking a cross-family width threshold.", "Restricted RVB/RVG cleft widening strictly to homologous within-clade ligand-free comparison and added 4Z5V + 2VFY crystal benchmarks (Fig S7A)."),
-        ("QC-3", "Static 5′-AMP mononucleotide docking pose failures", "AF3 5′-AMP flipped its adenine 5.57 Å on active AncRVA and pushed 5′-P solvent-facing on AncAlphaCoV yet scored ipTM 0.86 on inactive RVGinactive.", "Excluded 5′-AMP ligand-contact claims and cut synthetic mut2–mut4 constructs; anchored structural claims solely on ligand-free protein backbones and natural Avocet MH453852."),
+        ("QC-2", "Cross-family 7.37 Å active-site cleft ceiling falsified", "Active MHV NS2 experimental crystal PDB 4Z5V spans 9.01–9.35 Å hydroxyl spacing, breaking a cross-family width threshold.", "Restricted RVB/RVG cleft widening strictly to homologous within-clade backbone comparison and added 4Z5V + 2VFY crystal benchmarks (Fig S7A)."),
+        ("QC-3", "Static 5′-AMP mononucleotide docking pose failures", "AF3 5′-AMP flipped its adenine 5.57 Å on active AncRVA and pushed 5′-P solvent-facing on AncAlphaCoV yet scored ipTM 0.86 on inactive RVGinactive.", "Excluded 5′-AMP ligand-contact claims and cut synthetic mut2–mut4 constructs; anchored structural claims strictly on protein-backbone coordinates across ligand-free AF2 models, ligand-free AF3 endpoints, and intermediate AF3 ensembles (endpoint apo-vs-AMP shift 0.05–0.15 Å), plus natural Avocet MH453852."),
         ("QC-4", "Pairwise distance-matrix and phylogenetic pseudoreplication", "Naive linear regression across 78 structural pairs and Fisher tests on 16 Anseriformes RNASEL tips treated non-independent points as independent.", "Replaced with 10,000-permutation Mantel tests (p = 0.0001 across 13 models; p = 0.0056 across 6 clade means), n = 6 clade means vs 5JJ2 (ρ = 0.83, p = 0.042), and cut the N = 1 avian RNASEL claim."),
         ("QC-5", "IQ-TREE uniqueseq zero-length bootstrap ties", "Identical RdRp sequences (EF446615 = LC061273 = LC061274) were reattached at bl = 0.0000 with 97–100% deterministic bootstrap support.", "Wrote dedicated per-clade congruence audit filtering 5 duplicate groups per gene, requiring bl > 1e-4, and running bidirectional per-clade AU tests."),
         ("QC-6", "Synonymous saturation on deep avian RVG branches", "67–100% of deep wild-bird and inter-clade RVG pairs exceed dS = 1.5 with third-position Ts/Tv collapsed below 2.0.", "Gated all dN/dS inference to empirically unsaturated clades (dS < 1.0, Ts/Tv >= 3.0), isolating Galliform HMN (0.097) and Pigeon/Goose HMR (0.104)."),
@@ -979,7 +979,7 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
 <header class="masthead">
   <div class="container">
     <div class="masthead-inner">
-      <div class="masthead-kicker">VIRAL 2H-PDE EVOLUTION · 2026 RE-EVALUATION · COMMIT {git_hash} · INTERACTIVE SUPPLEMENT</div>
+      <div class="masthead-kicker">VIRAL 2H-PDE EVOLUTION · 2026 RE-EVALUATION · RELEASE v1.0.2 · INTERACTIVE SUPPLEMENT</div>
       <h1 class="masthead-title">Horizontal acquisition of innate immune antagonists by RNA viruses</h1>
       <div class="masthead-meta">
         <span>Stephen A. Goldstein</span>
@@ -1046,7 +1046,7 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
 
     <h2>How to test the open predictions experimentally</h2>
     <ol>
-      <li><strong>Red-necked Avocet RVG MH453852 enzymology and loop swap.</strong> Measure 2-5A cleavage and thermal stability of recombinant Avocet RVG PDE (HMS + remodeled 93-EDGDDK-98 loop) alongside chicken RVGinactive (N90T with or without a duck-like loop swap) to test whether loop remodeling impaired catalysis or created an epistatic barrier before parallel S90R and S90N losses.</li>
+      <li><strong>Waterbird and Avocet RVG enzymology, loop swaps, and distal scaffold reversions.</strong> Measure 2-5A cleavage and thermal stability of intact-motif duck (MT894415), Black-headed Gull (PP239051), and Red-necked Avocet (MH453852, HMS + 93-EDGDDK-98) RVG PDEs alongside chicken RVGinactive (N90T with or without ancestral loop 93–98 and distal scaffold reversions) to test whether loop remodeling and distal epistasis impaired catalysis or created an epistatic barrier before parallel S90R and S90N losses.</li>
       <li><strong>Avian RVG VP3 cryo-EM, C-terminal deletion, and RNA-binding assays.</strong> Compare full-length avian RVG VP3 against PDE-deleted and fold-destabilizing point mutants for VP3 tetramer assembly, ssRNA binding, and RNA 5′-triphosphatase activity to separate structural entrenchment from non-catalytic exaptation.</li>
       <li><strong>Sobecovirus PX207553.1 ORF3a catalysis and Eurasian shrew surveillance.</strong> Assay recombinant XZP31214.1 for 2-5A cleavage and RNase L inhibition, and recover complete genomes from Russian Crocidura sobecoviruses (OR640966.1 and OR640967.1) to break the lone ORF3a branch and resolve sixth capture versus ancient transfer.</li>
       <li><strong>Reciprocal upstream motif and R-loop E/Q double-mutant epistasis.</strong> Perform reciprocal DYQ ↔ ADK and R-loop E ↔ Q single and double swaps in mouse AKAP7CD, MHV NS2 (A4-D5-K6 with Q119), and RVA VP3 (A694-D695-D696 with Q790) to measure catalytic efficiency, thermal stability, and RNase L antagonism, alongside helix-turn reversion (K→G in the (R/Q)xxG turn) in chicken RVGinactive (N90T) to test whether these co-evolving poles tune R-loop kinetics or fold stability.</li>
@@ -1101,7 +1101,7 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
       <li><strong>Rate-heterogeneous maximum-likelihood phylogenetics.</strong> All nine deposited alignments from FigShare project 164854 were re-inferred in IQ-TREE v3.1.4 (<a href="https://pubmed.ncbi.nlm.nih.gov/42085559/" target="_blank" rel="noopener">Wong et al., 2026</a>) using ModelFinder Plus (<a href="https://pubmed.ncbi.nlm.nih.gov/28481363/" target="_blank" rel="noopener">Kalyaanamoorthy et al., 2017</a>) selecting models strictly by BIC with 1,000 UFBoot2 and 1,000 SH-aLRT replicates.</li>
       <li><strong>Two-stage 3D structure-guided amino-acid alignment.</strong> Six matched-length clade representatives (AncEmbeco_Core 181 aa, AncAlphaCoV_Core 182 aa, AncMERS_Core 207 aa, AncToV 141 aa, RVA crystal PDB 4RPT 144 aa, AncRVB 115 aa) were jointly superimposed in US-align multiple-structure mode (-mm 4; <a href="https://pubmed.ncbi.nlm.nih.gov/36038728/" target="_blank" rel="noopener">Zhang et al., 2022</a>) to establish inter-clade Cα column equivalence. Within-clade MAFFT L-INS-i alignments (<a href="https://pubmed.ncbi.nlm.nih.gov/23329690/" target="_blank" rel="noopener">Katoh &amp; Standley, 2013</a>) were mapped onto that 3D grid (<a href="https://pubmed.ncbi.nlm.nih.gov/18287115/" target="_blank" rel="noopener">Pei et al., 2008</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/36130276/" target="_blank" rel="noopener">Baltzis et al., 2022</a>), retaining 192 columns occupied by at least two clades for standard amino-acid ML tree inference (Q.INSECT+I+R4).</li>
       <li><strong>Blind viral-only ASR and host PDB provenance.</strong> Auditing RCSB PDB, SIFTS, and UniProt confirmed PDB 2VFK matches rat AKAP7 Q6JP77 (205/205 residues) despite a 2007 HOMO SAPIENS header, leaving PDB 5JJ2 (<a href="https://pubmed.ncbi.nlm.nih.gov/27487922/" target="_blank" rel="noopener">Bjerregaard-Andersen et al., 2016</a>) as the sole true human AKAP7 crystal. Blind viral-only ancestors were scored strictly on US-align &lt;5.0 Å columns anchored on 5JJ2 with 10,000 paired site-bootstraps and Benjamini–Hochberg FDR across 26 vertebrate AKAP7 orthologs.</li>
-      <li><strong>Coordinate-confidence masking and saturation-gated selection.</strong> All 23 AF2 models and 8 reference structures were evaluated under full-length and pLDDT ≥ 70 regimes paired with 10,000-permutation Mantel tests. Avian RVG codon selection (MGK+F3X4 and GY+F3X4) was gated by Nei–Gojobori JC dS and third-position Ts/Tv saturation audits, and localized loop 93–98 remodeling was verified across ligand-free AF2 and five-model AF3 ensembles (<a href="https://pubmed.ncbi.nlm.nih.gov/38718835/" target="_blank" rel="noopener">Abramson et al., 2024</a>).</li>
+      <li><strong>Coordinate-confidence masking and saturation-gated selection.</strong> All 23 AF2 models and 8 reference structures were evaluated under full-length and pLDDT ≥ 70 regimes paired with 10,000-permutation Mantel tests. Avian RVG codon selection (MGK+F3X4 and GY+F3X4) was gated by Nei–Gojobori JC dS and third-position Ts/Tv saturation audits, and localized loop 93–98 backbone remodeling was evaluated across ligand-free AF2 models, ligand-free AF3 endpoints, and intermediate AF3 protein backbones with ligand contacts excluded (<a href="https://pubmed.ncbi.nlm.nih.gov/38718835/" target="_blank" rel="noopener">Abramson et al., 2024</a>).</li>
       <li><strong>AKAP7-family motif conservation, 3D H-bond audit, and upstream motif testing.</strong> Structural anchoring of 209 2H-PDEs onto human AKAP7 PDB 5JJ2 separated pan-superfamily catalytic tetrads from four AKAP7-derived scaffold motifs, evaluated lineage-level A-(D/E)-x × R-loop E→Q concordance by exact Fisher tests, audited helix-terminating turn and R-loop hinge dihedrals plus heavy-atom H-bond distances across eight experimental PDB/cryo-EM structures separately from 115 AlphaFold 3 models, and tested upstream motif conservation via mammalian AKAP7 proximal composition and full-length viral domain architecture.</li>
     </ul>
 
@@ -1122,7 +1122,7 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
     </div>
 
     <h2>Compute and agent telemetry</h2>
-    <p>All analyses ran between November 21 and December 25, 2026 inside a single pinned Conda environment (<code>pnas2024_reanalysis</code>) under fixed random seeds across six stratified project phases. The 715.0 MB uncompressed (214.2 MB compressed, 2,257 files) raw IQ-TREE 3 replicate/state and five-model AlphaFold 3 archive is permanently archived on Zenodo (<a href="https://doi.org/10.5281/zenodo.25621024" target="_blank" rel="noopener">10.5281/zenodo.25621024</a>), alongside the versioned v1.0.0 repository release (<a href="https://doi.org/10.5281/zenodo.25620901" target="_blank" rel="noopener">10.5281/zenodo.25620901</a>).</p>
+    <p>All analyses ran between November 21 and December 25, 2026 inside a portable Conda specification (<code>pnas2024_reanalysis</code>, <code>environment.yml</code>) under fixed random seeds across six stratified project phases (79 total Python scripts, including 67 tracked public scripts and 12 archived/local utilities). The modular raw IQ-TREE 3 replicate/state and five-model AlphaFold 3 archive (715.2 MB uncompressed across four workstream .tar.gz bundles, 2,258 files, with FILE_MANIFEST.csv and SHA256SUMS.txt) is permanently archived on Zenodo (<a href="https://doi.org/10.5281/zenodo.25621024" target="_blank" rel="noopener">10.5281/zenodo.25621024</a>, latest v1.1.0), alongside the versioned repository software release (<a href="https://doi.org/10.5281/zenodo.25620901" target="_blank" rel="noopener">10.5281/zenodo.25620901</a>, latest v1.0.1).</p>
     <div class="ledger-row" id="telemetry-ledger"></div>
     <div class="table-wrap">
       <table class="booktabs" id="telemetry-table">

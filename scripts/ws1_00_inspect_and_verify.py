@@ -2,7 +2,7 @@
 """
 WS1 Step 0: Comprehensive data inspection, clade taxonomy verification,
 internal-'X' check, deposited IQ-TREE 1.6.11 log parsing, and collision-free
-89-taxon PDE-vs-RdRp matching (plus audit of Claude's 80-taxon prefix-collision bug).
+89-taxon PDE-vs-RdRp matching (plus audit of naive 80-taxon prefix-collision splitting).
 Saves canonical metadata to results/ws1_phylogenetics/metadata/.
 """
 
@@ -35,7 +35,7 @@ def extract_accession_prefix(seq_id: str) -> str:
     return seq_id
 
 
-def claude_key(lbl: str) -> str:
+def naive_prefix_key(lbl: str) -> str:
     """Naive prefix-split key function demonstrating accession/strain prefix collisions."""
     m = re.match(r"^([A-Z]{1,2}_?\d{5,8})", lbl)
     return m.group(1) if m else lbl.split("_")[0]
@@ -174,7 +174,7 @@ def verify_clade_memberships():
 
 
 def verify_89_taxon_matching(clade_meta):
-    print("\n=== 3. VERIFYING COLLISION-FREE 89-TAXON MATCHING & CLAUDE COLLISION AUDIT ===")
+    print("\n=== 3. VERIFYING COLLISION-FREE 89-TAXON MATCHING & NAIVE PREFIX-COLLISION AUDIT ===")
     vpde_recs = list(SeqIO.parse(os.path.join(PHY_DIR, "ViralPDEs.fasta"), "fasta"))
     rdrp_recs = list(SeqIO.parse(os.path.join(PHY_DIR, "NidoRdRp.fasta"), "fasta"))
 
@@ -208,46 +208,46 @@ def verify_89_taxon_matching(clade_meta):
     if os.path.exists(old_csv):
         os.remove(old_csv)
 
-    # Audit Claude's exact dict-comprehension collision behavior
-    claude_pde_all = defaultdict(list)
-    claude_pde_winner = {}
+    # Audit naive dict-comprehension prefix-collision behavior
+    naive_pde_all = defaultdict(list)
+    naive_pde_winner = {}
     for r in vpde_recs:
-        k = claude_key(r.id)
-        claude_pde_all[k].append(r.id)
-        claude_pde_winner[k] = r.id
+        k = naive_prefix_key(r.id)
+        naive_pde_all[k].append(r.id)
+        naive_pde_winner[k] = r.id
 
     rdrp_tree = dendropy.Tree.get(path=os.path.join(PHY_DIR, "NidoRdRp.treefile"), schema="newick", preserve_underscores=True)
-    claude_rdrp_all = defaultdict(list)
-    claude_rdrp_winner = {}
+    naive_rdrp_all = defaultdict(list)
+    naive_rdrp_winner = {}
     for lf in rdrp_tree.leaf_node_iter():
         lbl = lf.taxon.label
-        k = claude_key(lbl)
-        claude_rdrp_all[k].append(lbl)
-        claude_rdrp_winner[k] = lbl
+        k = naive_prefix_key(lbl)
+        naive_rdrp_all[k].append(lbl)
+        naive_rdrp_winner[k] = lbl
 
-    claude_shared = sorted(set(claude_pde_winner) & set(claude_rdrp_winner))
+    naive_shared = sorted(set(naive_pde_winner) & set(naive_rdrp_winner))
     collisions = {}
-    for k in claude_shared:
-        if len(claude_pde_all[k]) > 1 or len(claude_rdrp_all[k]) > 1:
+    for k in naive_shared:
+        if len(naive_pde_all[k]) > 1 or len(naive_rdrp_all[k]) > 1:
             collisions[k] = {
-                "pde_all": claude_pde_all[k],
-                "pde_kept_by_dict": claude_pde_winner[k],
-                "rdrp_all": claude_rdrp_all[k],
-                "rdrp_kept_by_dict": claude_rdrp_winner[k],
-                "chimeric_mismatch": claude_pde_winner[k] != claude_rdrp_winner[k],
+                "pde_all": naive_pde_all[k],
+                "pde_kept_by_dict": naive_pde_winner[k],
+                "rdrp_all": naive_rdrp_all[k],
+                "rdrp_kept_by_dict": naive_rdrp_winner[k],
+                "chimeric_mismatch": naive_pde_winner[k] != naive_rdrp_winner[k],
             }
 
     audit = {
         "true_collision_free_matches": len(df),
         "true_by_clade": dict(Counter(df["clade"])),
-        "claude_matches_after_collision": len(claude_shared),
-        "taxa_silently_dropped_by_claude": len(df) - len(claude_shared),
-        "claude_shared_key_collisions": collisions,
+        "naive_matches_after_collision": len(naive_shared),
+        "taxa_silently_dropped_by_naive_split": len(df) - len(naive_shared),
+        "naive_shared_key_collisions": collisions,
     }
-    with open(os.path.join(OUT_DIR, "claude_prefix_collision_audit.json"), "w") as fh:
+    with open(os.path.join(OUT_DIR, "naive_prefix_collision_audit.json"), "w") as fh:
         json.dump(audit, fh, indent=2)
     print(f"True collision-free matches: {len(df)} {audit['true_by_clade']}")
-    print(f"Claude matches after silent collisions: {len(claude_shared)} (dropped {audit['taxa_silently_dropped_by_claude']} ToV taxa)")
+    print(f"Naive prefix-split matches after silent collisions: {len(naive_shared)} (dropped {audit['taxa_silently_dropped_by_naive_split']} ToV taxa)")
     for k, v in collisions.items():
         print(f"  Collision {k!r}: PDE kept={v['pde_kept_by_dict']}, RdRp kept={v['rdrp_kept_by_dict']}, chimeric={v['chimeric_mismatch']}")
     return df

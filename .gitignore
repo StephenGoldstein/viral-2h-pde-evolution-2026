@@ -99,7 +99,6 @@ output/publication_figures/*
 output/publication_figures/pymol_panels/*
 !output/publication_figures/pymol_panels/*.png
 !output/paperpile_pmids.txt
-!output/METHODS_BIORXIV.md
-!output/GDOC_COMMENT_RESOLUTION_CHANGELOG.md
+!output/METHODS.md
 !output/verified_references.json
 !output/project_telemetry_public.json

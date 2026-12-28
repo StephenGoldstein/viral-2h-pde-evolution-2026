@@ -64,7 +64,7 @@ def make_fig3(editable=False):
     # Panel A: Outgroup-Induced ASR Bias (Cause of Conclusion 3 artifact)
     axA = fig.add_subplot(gs[0, 0])
     circ = pd.read_csv("results/ws2_asr_divergence/ws2_3_circularity_summary.csv")
-    t1 = circ[(circ["track"] == "TrackI_DepositedAln") & (circ["comparison"].str.contains("FreeMidpoint"))].set_index("clade")
+    t1 = circ[(circ["track"] == "TrackI_DepositedAln") & (circ["comparison"] == "A1_WithNM018747_vs_B1_ViralOnly_FixedTopo")].set_index("clade")
     pulled = [int(t1.loc[c, "n_10_pulled_to_AKAP"]) for c in clades5]
     rev_m = [int(t1.loc[c, "n_01_viral_only_matched"]) for c in clades5]
 
@@ -74,9 +74,9 @@ def make_fig3(editable=False):
              label="Viral-only ($n_{01}$)")
     if not editable:
         for y, p10, p01 in zip(yp, pulled, rev_m):
-            axA.text(p10 + 0.28, y + 0.18, str(p10), va="center", ha="left",
+            axA.text(p10 + 0.22, y + 0.18, str(p10), va="center", ha="left",
                      fontsize=14.0, fontweight="bold", color=PALETTE["RVBG"])
-            axA.text(p01 + 0.28, y - 0.18, str(p01), va="center", ha="left",
+            axA.text(p01 + 0.22, y - 0.18, str(p01), va="center", ha="left",
                      fontsize=14.0, fontweight="bold", color=PALETTE["Embeco"])
         axA.set_title("Outgroup-Induced ASR Bias", loc="center", fontsize=17.5, fontweight="bold", color=INK_BLACK, pad=10)
         axA.legend(loc="upper center", bbox_to_anchor=(0.48, -0.21), ncol=2, frameon=False, fontsize=13.6, columnspacing=0.9)
@@ -84,7 +84,7 @@ def make_fig3(editable=False):
 
     axA.set_yticks(yp)
     axA.set_yticklabels(disp5 if not editable else [""] * len(disp5), fontsize=14.0, fontweight="bold", color=INK_BLACK)
-    axA.set_xlim(0, 12.6)
+    axA.set_xlim(0, 8.2)
     axA.tick_params(axis="x", labelsize=13.6)
     clean_ax(axA, grid_axis="x")
 
@@ -98,7 +98,6 @@ def make_fig3(editable=False):
     t3_hi = [float(t3_h.loc[c, "delta_AWP_id_vs_bal_ci95_hi"]) - t3_awp[i] for i, c in enumerate(clades5)]
 
     axB.axvline(0.0, color=INK_BLACK, lw=1.15)
-    axB.axvspan(-2.25, 2.25, color=SHADE_LIGHT, zorder=0, label="Midpoint")
     axB.barh(yp + 0.18, t1_tot, height=0.33, color="#94A3B8", edgecolor=INK_BLACK, lw=0.80, label="2024 mouse")
     axB.barh(yp - 0.18, t3_awp, height=0.33, color=[PALETTE[c] for c in clades5], edgecolor=INK_BLACK, lw=0.80,
              xerr=[t3_lo, t3_hi], capsize=3.5, error_kw=dict(ecolor=INK_BLACK, lw=1.15),
@@ -114,7 +113,7 @@ def make_fig3(editable=False):
                 axB.text(v3 - lo - 0.30, y - 0.18, f"{v3:+.1f}", va="center", ha="right",
                          fontsize=13.4, fontweight="bold", color=INK_BLACK)
         axB.set_title("Blind 3D Convergence Audit", loc="center", fontsize=17.5, fontweight="bold", color=INK_BLACK, pad=10)
-        axB.legend(loc="upper center", bbox_to_anchor=(0.45, -0.21), ncol=3, frameon=False, fontsize=13.0, columnspacing=0.6, handlelength=1.0)
+        axB.legend(loc="upper center", bbox_to_anchor=(0.48, -0.21), ncol=2, frameon=False, fontsize=13.4, columnspacing=1.0, handlelength=1.1)
         axB.set_xlabel("Ancestral − Extant Identity to AKAP7 (pp)", fontsize=14.2, fontweight="bold")
 
     axB.set_yticks(yp)
@@ -411,39 +410,38 @@ def make_fig4(editable=False):
     axC.tick_params(axis="x", labelsize=13.6)
     clean_ax(axC, grid_axis="x")
 
-    # Panel D: Post-Inactivation Purifying Selection
+    # Panel D: Post-Inactivation Purifying Selection (empirically unsaturated clades only; RVG_Duck_HMT excluded per saturation audit)
     axD = fig.add_subplot(gs_bot_d[0, 0])
     om = pd.read_csv("results/ws3b_rvbg_deep_dive/evolution/codon_selection_clade_ml_omega.csv").set_index("clade_id")
     sel_groups = [
         ("RVB_Human", "RVB Human (n=8)", PALETTE["RVB"]),
         ("RVB_BovCapEq", "RVB Ungulate (n=7)", PALETTE["RVB"]),
-        ("RVG_Duck_HMT", "RVG Duck (HMT)", DUCK_BLUE),
-        ("RVG_Pigeon_Goose_HMR", "RVG Pigeon (HMR)", PALETTE["Sobecovirus"]),
-        ("RVG_Galliform_HMN", "RVG Galliform (HMN)", PALETTE["RVBG"]),
+        ("RVG_Pigeon_Goose_HMR", "RVG Pigeon/Goose\n(HMR, n=5)", PALETTE["Sobecovirus"]),
+        ("RVG_Galliform_HMN", "RVG Galliform\n(HMN, n=5)", PALETTE["RVBG"]),
     ]
     ypd = np.arange(len(sel_groups))[::-1]
     axD.axvline(1.0, color=INK_BLACK, ls="--", lw=1.35, zorder=1)
     if not editable:
-        axD.text(0.95, 4.42, "Neutral\n(dN/dS = 1)", ha="right", va="top", fontsize=13.4, fontweight="bold", color=INK_BLACK)
+        axD.text(0.95, 3.44, "Neutral\n(dN/dS = 1)", ha="right", va="top", fontsize=13.4, fontweight="bold", color=INK_BLACK)
 
     for y, (cid, lb, col) in zip(ypd, sel_groups):
         w_pde = float(om.loc[cid, "omega_PDE_MGK"])
         lo = w_pde - float(om.loc[cid, "omega_PDE_CI95_lo"])
         hi = float(om.loc[cid, "omega_PDE_CI95_hi"]) - w_pde
         w_vp3 = float(om.loc[cid, "omega_VP3_MGK"])
-        axD.barh(y, w_pde, height=0.52, color=col, edgecolor=INK_BLACK, lw=0.80, alpha=0.88, zorder=2)
+        axD.barh(y, w_pde, height=0.50, color=col, edgecolor=INK_BLACK, lw=0.80, alpha=0.88, zorder=2)
         axD.errorbar([w_pde], [y], xerr=[[lo], [hi]], fmt="none", ecolor=INK_BLACK, elinewidth=1.40, capsize=3.5, zorder=3)
         axD.scatter([w_vp3], [y], s=58, marker="D", color=BG_WHITE, edgecolor=INK_BLACK, lw=1.20, zorder=4)
         if not editable:
             axD.text(w_pde + hi + 0.04, y, f"{w_pde + 1e-9:.3f}", va="center", ha="left",
-                     fontsize=13.6, fontweight="bold", color=col if "RVG_" in cid and "Duck" not in cid else INK_BLACK)
+                     fontsize=13.6, fontweight="bold", color=col if "RVG_" in cid else INK_BLACK)
 
     axD.set_yticks(ypd)
     axD.set_yticklabels([lb for _, lb, _ in sel_groups] if not editable else [""] * len(sel_groups),
-                        fontsize=13.6, fontweight="bold", color=INK_BLACK)
+                        fontsize=13.0, fontweight="bold", color=INK_BLACK)
     axD.set_xlim(0, 1.12)
     axD.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
-    axD.set_ylim(-0.60, 4.60)
+    axD.set_ylim(-0.60, 3.62)
     axD.tick_params(axis="x", labelsize=13.6)
     if not editable:
         h_pde = mpatches.Patch(facecolor=PALETTE["RVBG"], edgecolor=INK_BLACK, lw=0.75, label="PDE dN/dS")

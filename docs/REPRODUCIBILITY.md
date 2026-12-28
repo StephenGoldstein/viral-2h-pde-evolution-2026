@@ -1,6 +1,6 @@
 # Reproducibility & Computational Provenance
 
-This document details the software environment, external data provenance, analytical pipeline, figure-to-script mappings, and verification commands for the 2026 phylogenetic, ancestral sequence reconstruction (ASR), structural biology, and motif coevolution re-evaluation of **Goldstein & Elde (2024)** (*PNAS* 121(5):e2312691121). See [`output/METHODS_BIORXIV.md`](../output/METHODS_BIORXIV.md) for the full manuscript Methods narrative and [`output/project_telemetry_public.json`](../output/project_telemetry_public.json) for sanitized computational telemetry.
+This document details the software environment, external data provenance, analytical pipeline, figure-to-script mappings, and verification commands for the 2026 phylogenetic, ancestral sequence reconstruction (ASR), structural biology, and motif coevolution re-evaluation of **Goldstein & Elde (2024)** (*PNAS* 121(5):e2312691121). See [`output/METHODS.md`](../output/METHODS.md) for the full Methods narrative and [`output/project_telemetry_public.json`](../output/project_telemetry_public.json) for sanitized computational telemetry.
 
 ---
 
@@ -99,12 +99,12 @@ Every figure panel reads directly from saved machine-readable outputs tracked un
 
 ## 5. Tracked GitHub Scope vs. Zenodo Raw Archive Boundary
 
-This GitHub repository tracks all analysis and figure scripts, environment specifications, curated summary tables (`.csv`, `.json`), maximum-likelihood trees (`.treefile`, `.iqtree`), alignments (`.fasta`, `.fa`, `.phy`, `.nwk`), the read-only 2024 FigShare dataset (`original_data/`), the 14 publication figures + 6 PyMOL panels (`output/publication_figures/`), public Methods & sanitized telemetry (`output/METHODS_BIORXIV.md`, `output/verified_references.json`, `output/project_telemetry_public.json`, `output/GDOC_COMMENT_RESOLUTION_CHANGELOG.md`), and the interactive web supplement (`interactive_supplement.html`).
+This GitHub repository tracks all `67` public analysis and figure scripts (`79` total Python scripts including `12` archived/local helper utilities recorded in telemetry), environment specifications, curated summary tables (`.csv`, `.json`), maximum-likelihood trees (`.treefile`, `.iqtree`), alignments (`.fasta`, `.fa`, `.phy`, `.nwk`), the read-only 2024 FigShare dataset (`original_data/`), the 14 publication figures + 6 PyMOL panels (`output/publication_figures/`), public Methods & sanitized telemetry (`output/METHODS.md`, `output/verified_references.json`, `output/project_telemetry_public.json`), and the interactive web supplement (`interactive_supplement.html`).
 
-Large raw intermediate files (**715.0 MB** uncompressed / **214.2 MB** `.tar.gz`, `2,257` files under `results/`, of which **~654 MB** are raw IQ-TREE 3 + AlphaFold 3 archives) are excluded via `.gitignore` and permanently archived on **Zenodo**:
+Large raw intermediate files (**715.2 MB** uncompressed / **~215 MB** compressed across four modular workstream `.tar.gz` bundles, `2,258` files under `results/`, of which **~654 MB** are raw IQ-TREE 3 + AlphaFold 3 archives) are excluded via `.gitignore` and permanently archived on **Zenodo**:
 
-- **Raw Phylogenetics & AlphaFold 3 Archive (`v1.0.0`, Dataset, CC BY 4.0):** [DOI 10.5281/zenodo.25621024](https://doi.org/10.5281/zenodo.25621024) (Concept DOI `10.5281/zenodo.25621024`; record [zenodo.org/records/25645000](https://zenodo.org/records/25645000); `sha256: 2b5a7bb332db7b0e28f3b21749f06664991437dcf5cecf282f5c9ee2178ef5e9`).
-- **Repository Release (`v1.0.0`, Software, MIT):** [DOI 10.5281/zenodo.25620901](https://doi.org/10.5281/zenodo.25620901) (Concept DOI `10.5281/zenodo.25620901`; record [zenodo.org/records/25644997](https://zenodo.org/records/25644997)).
+- **Modular Raw Phylogenetics & AlphaFold 3 Archive (`v1.1.0`, Dataset, CC BY 4.0):** Evergreen Concept DOI [10.5281/zenodo.25621024](https://doi.org/10.5281/zenodo.25621024) (latest `v1.1.0` record [zenodo.org/records/25645000](https://zenodo.org/records/25645000); four modular workstream `.tar.gz` bundles + `FILE_MANIFEST.csv` + `ZENODO_README.md` + per-bundle `SHA256SUMS.txt`).
+- **Repository Software Release (`v1.0.1`, Software, MIT):** Evergreen Concept DOI [10.5281/zenodo.25620901](https://doi.org/10.5281/zenodo.25620901) (latest `v1.0.1` record [zenodo.org/records/25644997](https://zenodo.org/records/25644997)).
 
 | Raw Archive Category | Files | Size | Distribution |
 | :--- | ---: | ---: | :--- |

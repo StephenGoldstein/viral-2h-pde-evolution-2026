@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Workstream 2 — Script 1: Forensic Audit of AKAP7 Provenance, Claude's 'X'=='X' Bug,
+Workstream 2 — Script 1: Forensic Audit of AKAP7 Provenance, Naive 'X'=='X' Padding Bias,
 Unequal Slicing, AD(D/K/Q) Motif Edits, and Honest Apples-to-Apples Cross-Clade Divergence.
 
 Strictly adheres to AGENTS.md & ANTI_MEMORY_AND_PITFALLS.md:
@@ -78,7 +78,7 @@ def strip_clean(seq: str) -> str:
 
 
 def naive_gap_only_identity(s1: str, s2: str):
-    """Reproduces Claude's buggy p-distance/identity: ignores only '-', counting 'X'=='X' as match."""
+    """Reproduces naive unmasked p-distance/identity: ignores only '-', counting 'X'=='X' as match."""
     s1, s2 = s1.upper(), s2.upper()
     paired = [(a, b) for a, b in zip(s1, s2) if a != "-" and b != "-"]
     if not paired:
@@ -285,9 +285,9 @@ def main():
         motif_audit["native_mammalian_Nterm_before_YQPNYFL"]["occurrences_of_ADD_ADK_ADQ_in_full_length"][sp_name] = hits
 
     # ------------------------------------------------------------------
-    # PART 3: Forensic Audit of Claude's 'X'=='X' Bug on all 5 *_AKAP.fasta
+    # PART 3: Forensic Audit of Naive Unmasked 'X'=='X' Padding Bias on all 5 *_AKAP.fasta
     # ------------------------------------------------------------------
-    claude_reported = {
+    unmasked_ref_values = {
         "Embeco": {"mean": 17.0, "max": 47.0},
         "Merbeco": {"mean": 19.0, "max": 26.0},
         "RVA": {"mean": 44.0, "max": 53.0},
@@ -382,8 +382,8 @@ def main():
             "akap_real_aa": len(ak_real),
             "akap_x_count": ak_seq.count("X"),
             "akap_gap_count": ak_seq.count("-"),
-            "claude_reported_mean_pct": claude_reported[clade]["mean"],
-            "claude_reported_max_pct": claude_reported[clade]["max"],
+            "unmasked_ref_values_mean_pct": unmasked_ref_values[clade]["mean"],
+            "unmasked_ref_values_max_pct": unmasked_ref_values[clade]["max"],
             "reproduced_naive_xx_mean_pct": round(float(np.mean(naive_ids)), 2),
             "reproduced_naive_xx_max_pct": round(best_naive[0], 2),
             "reproduced_naive_max_taxon": best_naive[1],
@@ -399,7 +399,7 @@ def main():
         forensic_rows.append(row)
         print(
             f"  [{clade:7s}] AKAP real={len(ak_real):3d}aa (X={ak_seq.count('X'):3d}) | "
-            f"Claude={claude_reported[clade]['mean']:.0f}%/{claude_reported[clade]['max']:.0f}% | "
+            f"UnmaskedRef={unmasked_ref_values[clade]['mean']:.0f}%/{unmasked_ref_values[clade]['max']:.0f}% | "
             f"NaiveXX={row['reproduced_naive_xx_mean_pct']:.1f}%/{row['reproduced_naive_xx_max_pct']:.1f}% ({best_naive[1][:12]}, XX={best_naive[4]}) | "
             f"CleanDep={row['clean_deposited_mean_pct']:.1f}%/{row['clean_deposited_max_pct']:.1f}% ({best_clean[1][:12]})"
         )
@@ -407,7 +407,7 @@ def main():
             motif_audit["OM937885_smoking_gun"] = om937885_info
             print(f"    [SMOKING GUN OM937885]: {om937885_info}")
 
-    # Note: Let's also check why Claude got RVA mean=44%/max=53% vs our 49.4%/51.2% (maybe denominator = all 142 cols or excluding gaps differently!)
+    # Note: Check sensitivity of naive RVA denominator variants (44%/53% vs 49.4%/51.2%) (maybe denominator = all 142 cols or excluding gaps differently!)
     # Check alternative naive formula: matches / total_aln_cols or ignoring only where BOTH are gaps
     alt_naive_check = {}
     for clade in ["Embeco", "Merbeco", "RVA", "RVBG", "ToV"]:
@@ -433,10 +433,10 @@ def main():
             "naive_both_gap_mean_max": [round(float(np.mean(ids_b)), 2), round(float(np.max(ids_b)), 2)],
             "naive_total_len_mean_max": [round(float(np.mean(ids_c)), 2), round(float(np.max(ids_c)), 2)],
         }
-    motif_audit["claude_naive_formula_diagnostics"] = alt_naive_check
+    motif_audit["naive_formula_diagnostics"] = alt_naive_check
 
-    # Save ws2_1_claude_bug_forensics.csv
-    with open(OUT_DIR / "ws2_1_claude_bug_forensics.csv", "w", newline="") as fh:
+    # Save ws2_1_unmasked_x_padding_audit.csv
+    with open(OUT_DIR / "ws2_1_unmasked_x_padding_audit.csv", "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(forensic_rows[0].keys()))
         w.writeheader()
         w.writerows(forensic_rows)

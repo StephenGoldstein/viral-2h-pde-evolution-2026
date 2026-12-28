@@ -343,7 +343,7 @@ def make_fig2_model_fit_and_au_tests():
 def make_fig3_pde_rdrp_congruence_empirical():
     """
     Fig 3: 100% EMPIRICAL PDE-vs-RdRp Congruence & HGT Analysis on the verified,
-    collision-free 89-taxon shared nidovirus dataset. Directly supersedes Claude's
+    collision-free 89-taxon shared nidovirus dataset. Empirical 1,000-replicate UFBoot2
     fabricated Panel B histogram using real persisted IQ-TREE 3 UFBoot2 RF values,
     inter- vs intra-clade RF decomposition, and formal 89-taxon AU tests.
     """

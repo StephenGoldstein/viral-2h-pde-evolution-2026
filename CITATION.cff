@@ -1,12 +1,16 @@
 cff-version: 1.2.0
-title: "Viral 2H-Phosphodiesterase Evolution (2026 Phylogenetic, Ancestral Reconstruction, and Structural Re-Evaluation)"
+title: "Horizontal acquisition of innate immune antagonists by RNA viruses (2026 Re-Evaluation)"
 message: "If you use the code, alignments, phylogenetic trees, or structural benchmarks in this repository, please cite this repository and the original 2024 PNAS study."
 type: software
+version: "1.0.2"
+date-released: "2026-12-27"
+doi: "10.5281/zenodo.25620901"
+url: "https://stephengoldstein.github.io/viral-2h-pde-evolution-2026/interactive_supplement.html"
+repository-code: "https://github.com/StephenGoldstein/viral-2h-pde-evolution-2026"
+license: MIT
 authors:
   - family-names: Goldstein
     given-names: Stephen A.
-repository-code: "https://github.com/StephenGoldstein/viral-2h-pde-evolution-2026"
-license: MIT
 keywords:
   - virology
   - phosphodiesterase
@@ -16,6 +20,7 @@ keywords:
   - ancestral-sequence-reconstruction
   - structural-biology
   - evolutionary-genomics
+  - co-evolution
 references:
   - type: article
     title: "Recurrent viral capture of cellular phosphodiesterases that antagonize OAS-RNase L"

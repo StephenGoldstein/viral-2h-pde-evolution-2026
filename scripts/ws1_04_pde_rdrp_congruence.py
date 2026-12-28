@@ -3,10 +3,10 @@
 WS1 Step 4: Rigorous PDE-vs-RdRp Congruence & HGT Test on the verified,
 collision-free 89-taxon nidovirus overlap (52 Embeco, 8 AlphaCoV, 11 Merbeco, 18 ToV).
 
-Fixes all major flaws of prior Claude reanalysis AND uncovers two genuine LBA
+Enforces collision-free 89-taxon matching and uncovers two genuine LBA
 taxon-sampling artifacts that naive subsetting misses:
-  1. Eliminates Claude's silent Torovirus prefix-collision bug (89 vs 80 taxa;
-     Claude lost 9 Toroviruses and paired PToV_HB1 PDE with PToV_Ger RdRp).
+  1. Eliminates naive Torovirus prefix-collision bugs (89 vs 80 taxa;
+     naive underscore splitting loses 9 Toroviruses and pairs PToV_HB1 PDE with PToV_Ger RdRp).
   2. Compares BOTH full-context 173-taxon ViralPDEs_mfp pruned to 89 taxa
      (LBA-free: retains all 4 clades + HGT quartet (Embeco+AlphaCoV)|(Merbeco+ToV))
      AND the 89-taxon PDE subset inferred without Rotaviruses (which exposes
