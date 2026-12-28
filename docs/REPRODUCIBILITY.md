@@ -104,7 +104,7 @@ This GitHub repository tracks all `67` public analysis and figure scripts (`79` 
 Large raw intermediate files (**715.2 MB** uncompressed / **~215 MB** compressed across four modular workstream `.tar.gz` bundles, `2,258` files under `results/`, of which **~654 MB** are raw IQ-TREE 3 + AlphaFold 3 archives) are excluded via `.gitignore` and permanently archived on **Zenodo**:
 
 - **Modular Raw Phylogenetics & AlphaFold 3 Archive (`v1.1.0`, Dataset, CC BY 4.0):** Evergreen Concept DOI [10.5281/zenodo.25621024](https://doi.org/10.5281/zenodo.25621024) (latest `v1.1.0` record [zenodo.org/records/25645000](https://zenodo.org/records/25645000); four modular workstream `.tar.gz` bundles + `FILE_MANIFEST.csv` + `ZENODO_README.md` + per-bundle `SHA256SUMS.txt`).
-- **Repository Software Release (`v1.0.2`, Software, MIT):** Evergreen Concept DOI [10.5281/zenodo.25620901](https://doi.org/10.5281/zenodo.25620901) (latest `v1.0.2` record [zenodo.org/records/25701471](https://zenodo.org/records/25701471)).
+- **Repository Software Release (`v1.0.3`, Software, MIT):** Evergreen Concept DOI [10.5281/zenodo.25620901](https://doi.org/10.5281/zenodo.25620901) (resolves automatically to the latest versioned GitHub–Zenodo snapshot, `v1.0.3`).
 
 | Raw Archive Category | Files | Size | Distribution |
 | :--- | ---: | ---: | :--- |

@@ -1021,7 +1021,7 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
 <header class="masthead">
   <div class="container">
     <div class="masthead-inner">
-      <div class="masthead-kicker">VIRAL 2H-PDE EVOLUTION · 2026 RE-EVALUATION · RELEASE v1.0.2 · INTERACTIVE SUPPLEMENT</div>
+      <div class="masthead-kicker">VIRAL 2H-PDE EVOLUTION · 2026 RE-EVALUATION · RELEASE v1.0.3 · INTERACTIVE SUPPLEMENT</div>
       <h1 class="masthead-title">Horizontal acquisition of innate immune antagonists by RNA viruses</h1>
       <div class="masthead-meta">
         <span>Stephen A. Goldstein</span>
@@ -1165,7 +1165,7 @@ table.booktabs tbody tr:hover td {{ background: var(--paper-tint); }}
     </div>
 
     <h2 id="telemetry-section">Compute and agent telemetry</h2>
-    <p>All analyses ran between November 21 and December 25, 2026 inside a portable Conda specification (<code>pnas2024_reanalysis</code>, <code>environment.yml</code>) under fixed random seeds across six stratified project phases (79 total Python scripts, including 67 tracked public scripts and 12 archived/local utilities). The modular raw IQ-TREE 3 replicate/state and five-model AlphaFold 3 archive (715.2 MB uncompressed across four workstream .tar.gz bundles, 2,258 files, with FILE_MANIFEST.csv and SHA256SUMS.txt) is permanently archived on Zenodo (<a href="https://doi.org/10.5281/zenodo.25621024" target="_blank" rel="noopener">10.5281/zenodo.25621024</a>, latest v1.1.0 record <a href="https://zenodo.org/records/25645000" target="_blank" rel="noopener">25645000</a>), alongside the versioned repository software release (<a href="https://doi.org/10.5281/zenodo.25620901" target="_blank" rel="noopener">10.5281/zenodo.25620901</a>, latest v1.0.2 record <a href="https://zenodo.org/records/25701471" target="_blank" rel="noopener">25701471</a>).</p>
+    <p>All analyses ran between November 21 and December 25, 2026 inside a portable Conda specification (<code>pnas2024_reanalysis</code>, <code>environment.yml</code>) under fixed random seeds across six stratified project phases (79 total Python scripts, including 67 tracked public scripts and 12 archived/local utilities). The modular raw IQ-TREE 3 replicate/state and five-model AlphaFold 3 archive (715.2 MB uncompressed across four workstream .tar.gz bundles, 2,258 files, with FILE_MANIFEST.csv and SHA256SUMS.txt) is permanently archived on Zenodo (<a href="https://doi.org/10.5281/zenodo.25621024" target="_blank" rel="noopener">10.5281/zenodo.25621024</a>, latest v1.1.0 record <a href="https://zenodo.org/records/25645000" target="_blank" rel="noopener">25645000</a>), alongside the versioned repository software release (<a href="https://doi.org/10.5281/zenodo.25620901" target="_blank" rel="noopener">10.5281/zenodo.25620901</a>, latest v1.0.3).</p>
     <div class="ledger-row" id="telemetry-ledger"></div>
     <h3>Six-phase stratified workflow telemetry</h3>
     <div class="table-wrap">

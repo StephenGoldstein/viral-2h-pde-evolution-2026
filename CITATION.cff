@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "Horizontal acquisition of innate immune antagonists by RNA viruses (2026 Re-Evaluation)"
 message: "If you use the code, alignments, phylogenetic trees, or structural benchmarks in this repository, please cite this repository and the original 2024 PNAS study."
 type: software
-version: "1.0.2"
+version: "1.0.3"
 date-released: "2026-12-27"
 doi: "10.5281/zenodo.25620901"
 url: "https://stephengoldstein.github.io/viral-2h-pde-evolution-2026/interactive_supplement.html"
