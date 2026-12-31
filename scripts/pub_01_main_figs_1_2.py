@@ -756,61 +756,107 @@ def draw_coronaviridae_radial_collapsed_tree(ax, editable=False):
 def make_fig2(editable=False):
     apply_pub_style()
     fig = plt.figure(figsize=(11.0, 8.8))
-    gs_a = gridspec.GridSpec(1, 1, top=0.90, bottom=0.51, left=0.03, right=0.495)
-    gs_b = gridspec.GridSpec(1, 1, top=0.90, bottom=0.51, left=0.555, right=0.985)
+    gs_a = gridspec.GridSpec(1, 1, top=0.90, bottom=0.51, left=0.02, right=0.535)
+    gs_b = gridspec.GridSpec(1, 1, top=0.90, bottom=0.51, left=0.560, right=0.988)
     gs_c = gridspec.GridSpec(1, 1, top=0.42, bottom=0.10, left=0.03, right=0.505)
     gs_d = gridspec.GridSpec(1, 1, top=0.42, bottom=0.13, left=0.675, right=0.975)
 
     axA = fig.add_subplot(gs_a[0, 0])
+    # Exact GenBank-verified individual ORF architectures (no merged E/M/N or HE/S blocks!).
+    # Each block: (label, x0, width, facecolor, y_offset, height)
+    # Neutral structural/replicase genes use clean distinct shades; 2H-PDE highlighted in clade color.
+    C_REP = "#E2E8F0"
+    C_STR = "#CBD5E1"
+    C_ACC = "#F1F5F9"
     genomes = [
         ("Sobecovirus", PALETTE["Sobecovirus"], [
-            ("ORF1ab", 0.0, 4.1, "#E2E8F0"), ("S", 4.25, 1.05, "#CBD5E1"),
-            ("ORF3a", 5.45, 2.05, PALETTE["Sobecovirus"]), ("E/M/N", 7.65, 2.15, "#E2E8F0")
+            ("ORF1ab", 0.00, 2.75, C_REP, 0.0, 0.62),
+            ("S",      2.90, 1.15, C_STR, 0.0, 0.62),
+            ("3a",     4.20, 1.25, PALETTE["Sobecovirus"], 0.0, 0.64),
+            ("3b",     5.60, 0.90, C_ACC, 0.0, 0.62),
+            ("E",      6.65, 0.72, C_STR, 0.0, 0.62),
+            ("M",      7.52, 0.85, C_STR, 0.0, 0.62),
+            ("N",      8.52, 1.15, C_STR, 0.0, 0.62),
         ]),
         ("Embecovirus", PALETTE["Embeco"], [
-            ("ORF1ab", 0.0, 4.1, "#E2E8F0"), ("NS2", 4.25, 1.85, PALETTE["Embeco"]),
-            ("HE/S", 6.25, 1.45, "#CBD5E1"), ("E/M/N", 7.85, 1.95, "#E2E8F0")
+            ("ORF1ab", 0.00, 2.45, C_REP, 0.0, 0.62),
+            ("NS2",    2.60, 1.25, PALETTE["Embeco"], 0.0, 0.64),
+            ("HE",     3.98, 0.95, C_STR, 0.0, 0.62),
+            ("S",      5.06, 1.00, C_STR, 0.0, 0.62),
+            ("4",      6.19, 0.65, C_ACC, 0.0, 0.62),
+            ("5a",     6.97, 0.78, C_ACC, 0.0, 0.62),
+            ("E",      7.88, 0.68, C_STR, 0.0, 0.62),
+            ("M",      8.69, 0.76, C_STR, 0.0, 0.62),
+            ("N",      9.58, 0.92, C_STR, 0.0, 0.62),
         ]),
         ("Rodent α-CoV", PALETTE["AlphaCoV"], [
-            ("ORF1ab", 0.0, 4.1, "#E2E8F0"), ("ORF2", 4.25, 1.85, PALETTE["AlphaCoV"]),
-            ("S", 6.25, 1.45, "#CBD5E1"), ("E/M/N", 7.85, 1.95, "#E2E8F0")
+            ("ORF1ab", 0.00, 2.45, C_REP, 0.0, 0.62),
+            ("ORF2",   2.60, 1.35, PALETTE["AlphaCoV"], 0.0, 0.64),
+            ("S",      4.08, 1.05, C_STR, 0.0, 0.62),
+            ("3",      5.26, 0.72, C_ACC, 0.0, 0.62),
+            ("E",      6.11, 0.68, C_STR, 0.0, 0.62),
+            ("M",      6.92, 0.78, C_STR, 0.0, 0.62),
+            ("6",      7.83, 0.68, C_ACC, 0.0, 0.62),
+            ("N",      8.64, 0.95, C_STR, 0.0, 0.62),
+            ("8",      9.72, 0.68, C_ACC, 0.0, 0.62),
         ]),
         ("Merbecovirus", PALETTE["Merbeco"], [
-            ("ORF1ab", 0.0, 3.6, "#E2E8F0"), ("S", 3.75, 1.05, "#CBD5E1"),
-            ("3/4a", 4.95, 1.15, "#E2E8F0"), ("ORF4b", 6.25, 1.85, PALETTE["Merbeco"]), ("E/M/N", 8.25, 1.55, "#E2E8F0")
+            ("ORF1ab", 0.00, 2.35, C_REP, 0.0, 0.62),
+            ("S",      2.50, 1.00, C_STR, 0.0, 0.62),
+            ("3",      3.63, 0.66, C_ACC, 0.0, 0.62),
+            # Bicistronic overlapping ORF4a / ORF4b (staggered upper/lower frames)
+            ("4a",     4.42, 0.92, C_ACC,  0.17, 0.36),
+            ("4b",     4.92, 1.18, PALETTE["Merbeco"], -0.17, 0.38),
+            ("5",      6.24, 0.68, C_ACC, 0.0, 0.62),
+            ("E",      7.05, 0.70, C_STR, 0.0, 0.62),
+            ("M",      7.88, 0.80, C_STR, 0.0, 0.62),
+            ("N",      8.81, 1.05, C_STR, 0.0, 0.62),
         ]),
         ("Torovirus", PALETTE["ToV"], [
-            ("pp1a", 0.0, 2.75, "#E2E8F0"), ("PDE", 2.90, 1.70, PALETTE["ToV"]),
-            ("ORF1b", 4.75, 2.35, "#E2E8F0"), ("S/M/N", 7.25, 2.55, "#CBD5E1")
+            # PDE sits at the 3' C-terminus of ORF1a, followed by -1 frameshifted ORF1b
+            ("ORF1a",  0.00, 2.05, C_REP,  0.10, 0.44),
+            ("PDE",    2.05, 1.18, PALETTE["ToV"], 0.10, 0.46),
+            ("ORF1b",  3.12, 1.85, C_REP, -0.14, 0.44),
+            ("S",      5.15, 1.15, C_STR,  0.0, 0.62),
+            ("M",      6.45, 0.95, C_STR,  0.0, 0.62),
+            ("HE",     7.55, 1.05, C_STR,  0.0, 0.62),
+            ("N",      8.75, 1.10, C_STR,  0.0, 0.62),
         ]),
         ("Soracovirus", PALETTE["Soracovirus"], [
-            ("ORF1ab", 0.0, 3.35, "#E2E8F0"), ("S", 3.50, 0.95, "#CBD5E1"),
-            ("ORF3", 4.60, 1.55, "#E2E8F0"), ("ORF4", 6.30, 1.80, "#DDD6FE"), ("E/M/N", 8.25, 1.55, "#E2E8F0")
+            ("ORF1ab", 0.00, 2.65, C_REP, 0.0, 0.62),
+            ("S",      2.80, 1.10, C_STR, 0.0, 0.62),
+            ("3",      4.05, 0.78, C_ACC, 0.0, 0.62),
+            ("ORF4",   4.98, 1.40, "#DDD6FE", 0.0, 0.64),
+            ("E",      6.53, 0.72, C_STR, 0.0, 0.62),
+            ("M",      7.40, 0.85, C_STR, 0.0, 0.62),
+            ("N",      8.40, 1.15, C_STR, 0.0, 0.62),
         ]),
     ]
     for idx, (gname, gcol, blocks) in enumerate(genomes):
         y = len(genomes) - 1 - idx
-        axA.plot([0, 9.8], [y, y], color=INK_BLACK, lw=1.0, zorder=1)
-        for blbl, x0, w, fcol in blocks:
-            is_pde = fcol not in ("#E2E8F0", "#CBD5E1")
-            rect = mpatches.FancyBboxPatch(
-                (x0, y - 0.32), w, 0.64, boxstyle="round,pad=0.03",
-                facecolor=fcol, edgecolor=INK_BLACK, lw=0.95 if is_pde else 0.70, zorder=2
+        max_x = max(b[1] + b[2] for b in blocks)
+        axA.plot([0.0, max_x], [y, y], color=INK_BLACK, lw=0.95, zorder=1)
+        for blbl, x0, w, fcol, dy, bh in blocks:
+            is_pde = fcol not in (C_REP, C_STR, C_ACC)
+            z_box = 4 if is_pde else (3 if dy != 0 else 2)
+            rect = mpatches.Rectangle(
+                (x0, y + dy - bh / 2.0), w, bh,
+                facecolor=fcol, edgecolor=INK_BLACK, lw=1.05 if is_pde else 0.75, zorder=z_box
             )
             axA.add_patch(rect)
             if not editable:
                 tcol = BG_WHITE if (is_pde and fcol != "#DDD6FE") else INK_BLACK
-                axA.text(x0 + w / 2.0, y, blbl, ha="center", va="center",
-                         fontsize=12.6, fontweight="bold" if is_pde else "normal",
-                         color=tcol, zorder=3)
+                axA.text(x0 + w / 2.0, y + dy, blbl, ha="center", va="center",
+                         fontsize=11.8, fontweight="bold" if is_pde else "normal",
+                         color=tcol, zorder=z_box + 1)
         if not editable:
-            axA.text(-0.25, y, gname, ha="right", va="center", fontsize=14.4,
+            axA.text(-0.24, y, gname, ha="right", va="center", fontsize=13.8,
                      fontweight="bold", color=gcol if idx == 0 else INK_BLACK)
 
-    axA.set_xlim(-4.20, 10.0)
-    axA.set_ylim(-0.55, len(genomes) - 0.40)
+    axA.set_xlim(-4.15, 10.65)
+    axA.set_ylim(-0.62, len(genomes) - 0.38)
     if not editable:
-        axA.set_title("2H-PDE Genome Location", x=0.54, loc="center",
+        axA.set_title("2H-PDE Genome Location", x=0.58, loc="center",
                       fontsize=17.5, fontweight="bold", color=INK_BLACK, pad=10)
     axA.axis("off")
 
