@@ -856,7 +856,7 @@ def make_fig2(editable=False):
     axA.set_xlim(-4.15, 10.65)
     axA.set_ylim(-0.62, len(genomes) - 0.38)
     if not editable:
-        axA.set_title("2H-PDE Genome Location", x=0.58, loc="center",
+        axA.set_title("2′,5′-PDE Genome Location", x=0.58, loc="center",
                       fontsize=17.5, fontweight="bold", color=INK_BLACK, pad=10)
     axA.axis("off")
 
